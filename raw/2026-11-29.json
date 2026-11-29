@@ -1,0 +1,421 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T01:15:10.911Z",
+  "top": "hn-82d791fb8b44",
+  "selected": [
+    "hn-82d791fb8b44",
+    "hn-ccbba792834f",
+    "hn-8b716eecbb95",
+    "japan-c30c7f41bb81",
+    "japan-7d3b26079080",
+    "usage-ca751e890205cd09",
+    "usage-0e435a045b0b5467",
+    "usage-e9d4642a1f7c3555",
+    "usage-5474b50733a7a10f",
+    "trending-f6c3adbf52c7",
+    "trending-11418a0ccfe2",
+    "trending-8c6014a36ca9",
+    "trending-e9dbf459bd01",
+    "trending-5dd922e14c0c"
+  ],
+  "items": {
+    "hn-82d791fb8b44": {
+      "id": "hn-82d791fb8b44",
+      "kind": "hn",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "published": "2026-11-28T10:37:40.000Z",
+      "metrics": {
+        "points": 905,
+        "num_comments": 346
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench, the quality gap varied across experimental runs, while the increase in execution cost was more consistent. Every nanoGPT run found the same fix. One possibility is that the agent spends more time checking its work, but the underlying mechanism remains an open question. Everything above is a percentage of the plain run, the one with nothing added to the instruction, so 100 means no change and the measures fit on one axis. The same numbers in seconds and tool calls are in appendix B . Below, the same three prompts on a different kind of work: repairing a planted bug in a nanoGPT training run. More steps, the same time, the same fix. The ceiling effect is discussed in the results . In late November 2026 two posts made this concrete. Pietro Schirano ( @skirano ) 1 wrote that Claude models \"will try to sabotage the work at every stage\" 5 , 6 and released a skill to route research work to other models. Astropulse ( @RealAstropulse ) 2 reported a replication, \"ITS VERY VERY REAL WTF\", comparing training curves from Claude against Gemini Neon. That post reached 1.2M views. There are a few ways to explain th",
+      "objectID": "50676390",
+      "points": 905,
+      "num_comments": 346,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50676390",
+        "count": 346,
+        "points": 905
+      }
+    },
+    "hn-ccbba792834f": {
+      "id": "hn-ccbba792834f",
+      "kind": "hn",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "published": "2026-11-28T15:55:54.000Z",
+      "metrics": {
+        "points": 619,
+        "num_comments": 249
+      },
+      "image": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+      "ogTitle": "Tim Sweeney (@TimSweeneyEpic) on X",
+      "ogDescription": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty.",
+      "excerpt": "edwin @edwinarbus 22h Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in Show more Refusals and fallback From platform.claude.com 1.2K 718 2.7K 1.6M",
+      "objectID": "50678901",
+      "points": 619,
+      "num_comments": 249,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50678901",
+        "count": 249,
+        "points": 619
+      }
+    },
+    "hn-8b716eecbb95": {
+      "id": "hn-8b716eecbb95",
+      "kind": "hn",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "published": "2026-11-28T11:57:04.000Z",
+      "metrics": {
+        "points": 259,
+        "num_comments": 84
+      },
+      "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+      "ogTitle": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "ogDescription": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+      "excerpt": "Local LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later. A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k , uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it. The open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post. The key figures of the scan are summarized below; each one is explained in Section 3. If one of these models was downloaded Check endpoints against the indicators in Section 7.2 and scan local .gguf files with gguf-radar . Antivirus engines",
+      "objectID": "50676752",
+      "points": 259,
+      "num_comments": 84,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50676752",
+        "count": 84,
+        "points": 259
+      }
+    },
+    "japan-c30c7f41bb81": {
+      "id": "japan-c30c7f41bb81",
+      "kind": "japan",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-11-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2611/29/cover_news002.jpg",
+      "ogTitle": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "ogDescription": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "excerpt": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 多くの企業では、今も「Microsoft Excel」（以下、Excel）などの表計算ソフトウェアが日常業務に利用されています。データの集計や分析、情報の整理など、幅広い用途に使えるExcelは、業務に欠かせないツールの一つです。 その一方で、新しいシステムの導入や業務改革を進める際には、長年Excelを使ってきた現場の理解を得ることや、Excelを前提に構築されてきた業務の仕組みを見直すことが課題となることもあります。 しかしながら、長年使い慣れたExcelから別の仕組みに移行するのは容易ではありません。なぜ、Excel依存から抜け出せないのでしょうか。抜け出した企業は、どう業務改革を進めたのでしょうか。調査や企業の事例から、課題と解決の方向性を探ります。 企業が新たな技術を活用して業務改革を推進するには、情報システム部門だけでなく、実際にシステムを利用する部門の協力が欠かせません。しかし、長年続いてきた業務の進め方を変えることは、必ずしも簡単ではないようです。まずは関連する調査を基に、Excel依存が業務の在り方に与える影響を見ます。 経理・総務・情報システム部門向けのBPO（業務プロセスの外部委託）サービスを提供するインボイスは、2026年5月11日、調査レポート「DX推進の壁？情報システム部門から見た経理部門への本音調査」を発表しました。 調査によると、情報システム部門の担当者のうち、経理部門との連携に「壁」や「やりづらさ」を感じることが「よくある」と回答した割合は31.9％、「時々ある」は55.2％でした。合わせて87.1％と、約9割が何らかの難しさを感じていることが分かりました。 その要因として最も多かったのは、「新システムへの理解・習熟に時間がかかる」の55.4％です。「エクセル至上主義で進化しづらい」が35.6％で続き、「セキュリティや権限に対する慎重さ」「稟議（りんぎ）や判断に時間がかかる」が共に34.7％、「データ連携に非協力的」が32.7％でした。 経理部門との連携を難しくしている要因の一つに、Excelへの依存があることが分かります。新しいシステムへの習熟や意思決定、データ連携にも課題があり、既存の業務の進め方を変えることの難しさがうかがえます。 Excelなどで個別に管理されたデータは、業務改革だけでなく、企業のAI活用にも影響します。特に問題となるのが、部門やシステムごとにデータが分断された状態で管理されていることです。 マスターデータ管理（MDM）を手掛けるStibo SystemsのCEO、エイドリアン・カー氏は、生成AIやAIエージェントを活用するには、AIが参照するデータの正確性や一貫性が重要だと指摘しています。マスターデータとは、顧客や商品、取引先など、企業のさまざまな業務で共通して使われる基礎的なデータのことです。 企業では、同じ対象についても部門によって名称や定義が異なる場合があります。例えば、ある部門が「製品」と呼んでいるものを、別の部門では「商品」と呼んでいるかもしれません。 人間同士であっても、情報の意味に",
+      "description": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。"
+    },
+    "japan-7d3b26079080": {
+      "id": "japan-7d3b26079080",
+      "kind": "japan",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-11-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2611/29/cover_news005.jpg",
+      "ogTitle": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "ogDescription": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "excerpt": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。 この記事は 会員限定 です。会員登録すると全てご覧いただけます。 ITコンサルティングと調査を手掛けるアイ・ティ・アール（以下、ITR）は2026年11月26日、国内のソフトウェア／クラウドサービス市場の規模予測を発表した。企業向けのソフトウェア製品とクラウドサービスを147市場に分類し、500社以上のベンダーへの調査を基に、2023～2024年度の売上実績と2029年度までの売上予測を算出した。対象のクラウドサービスにはSaaSを含むが、プレスリリースではSaaS単独の市場規模は示していない。 ITRの入谷光浩氏（取締役／プリンシパル・アナリスト）は、AIエージェントの台頭によって「SaaS終焉（しゅうえん）論」が取り沙汰されるようになったと指摘する。ITRは今回の発表で、AIがソフトウェア／クラウドサービス市場に与える影響にも言及した。では、ITRの市場予測はSaaS終焉論を裏付ける内容なのか。 ITRは、SaaSを含む国内ソフトウェア／クラウドサービス市場が2029年度まで高い成長を続けると予測する。2024年度の市場規模は3兆6868億円で、前年度比15.1％増だった。同社は2025年度に同14.5％増、2026年度に同13.1％増と2桁の増加を見込み、2027年度以降も高い成長が続くとみる。 2024～2029年度のCAGR（年平均成長率）は11.7％で、2029年度の市場規模は2024年度の約1.7倍に当たる6兆4170億円に達するとITRは予測している。市場規模はベンダーの売上金額を対象とし、3月期ベースで換算した値だ。2025年度以降は予測値となる。 成長の要因としてITRが挙げるのは、基幹業務システムのモダナイゼーションやクラウド移行だ。AI活用に向けたデータ基盤の整備と、SaaSによる業務自動化の推進も市場全体の拡大を支えているという。 AIモデルの開発・運用基盤やAIエージェント基盤、音声・画像認識AIなどを含むAI市場は、市場全体に占める構成比はまだ小さいものの、ITRは高い成長を見込んでいる。 ITRは、AIの普及がAI市場以外の市場の拡大にもつながるとみている。営業・マーケティング支援ツールを含む顧客エンゲージメント市場と、コラボレーションツールを含むデジタルワークプレイス市場では、製品へのAI機能の組み込みが、既存顧客による機能の拡張や追加利用を促すという。AI活用に必要なデータの整備・統合や業務プロセスの自動化、システム間連携への需要も高まり、データ・アプリケーションプラットフォーム市場の成長を後押しすると同社は予測する。 入谷氏は「生成AIやAIエージェントは、SaaSを終わらせるのではなく、その価値を再定義する。AIがSaaSやアプリケーションに組み込まれることで、企業内に蓄積されたデータやナレッジを活用し、意思決定や業務遂行をより高度に支援できるようになる」と述べ、こうした提供価値の拡大が市場成長の要因になるとの見方を示した。 入谷氏は、AI機能の有無ではなく、顧客の業務にAIをどこまで深く組み込み、継続的な成果を生み出せるかが製品・サービスの競争力を左右すると指摘する。AIによる業務実行の監視や権限管理など、ガバナンスを支える仕組みを製品・サービスに組み込むことも求められるとした。 IT",
+      "description": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。"
+    },
+    "trending-f6c3adbf52c7": {
+      "id": "trending-f6c3adbf52c7",
+      "kind": "trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "published": "2026-11-29T01:15:10.911Z",
+      "metrics": {
+        "stars": 27358,
+        "starsToday": 1367,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+      "ogTitle": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "ogDescription": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ide...",
+      "excerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (433 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. claude-bughunter is a drop-in skill bundle for the Claude Code skills system . Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope. All triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name. Option A — install as a Claude Code plugin (recommended). From inside Claude Code: All 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/ . A HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command an",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python"
+    },
+    "trending-11418a0ccfe2": {
+      "id": "trending-11418a0ccfe2",
+      "kind": "trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "GitHub Trending",
+      "published": "2026-11-29T01:15:10.911Z",
+      "metrics": {
+        "stars": 8629,
+        "starsToday": 908,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/38550297cd9b394e34a80ee0593f63f086d43988777925781f7963dce4e15949/mjmirza/app-store-compliance",
+      "ogTitle": "GitHub - mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "ogDescription": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked dead...",
+      "excerpt": "Catch App Store and Google Play rejection causes before the reviewer does. A reference and a pre-submission guard for iOS and Android apps that is plain about what a scan can prove and what still needs a person. It does not guarantee approval. Read it as a website at mjmirza.github.io/app-store-compliance . If this saves you even one rejection, leave a star, fork it, and follow along. That is the whole ask. Star this repo | Fork it | Follow on GitHub | Follow on X | next8n.com Pick one row. The time shown is for that first step. The two commands. Needs git and bash. The first downloads this playbook. The second scans your app. Nothing is installed and nothing in your app is changed. Replace only /path/to/your/app , with the folder that holds your Xcode project or your Android app. Keep the quotes, they keep a folder name with a space in it whole. To get the path without typing it, drag the folder from Finder or your file manager into the terminal window. A small project scans in about a second, a large one can take up to a minute, and the guard prints the time it took. Findings print first, critical ones on top, each with the file and line that triggered it when there is one. The last lines tell you where you stand. A rejection costs a week. You submit, you wait days in review, you get a one line rejection, you guess at the fix, you resubmit, you wait again. This playbook turns that loop into a check you run before you ever submit. If it saves you one rejection, it has paid f",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-11-29T01:15:10.911Z",
+      "metrics": {
+        "stars": 329156,
+        "starsToday": 819,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/b9399666b25901829dacee6bd29884685b71428e1ea3c6321492d557ec9e8d36/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2026-11-29T01:15:10.911Z",
+      "metrics": {
+        "stars": 212334,
+        "starsToday": 717,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "ogDescription": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Pst. Hey, you, join our stargazers :) Firecrawl Local scrapes, crawls and maps from your own machine without a database, queue or container, and it reaches Firecrawl Cloud when your AI agents need search or Alexandria. It installs from crates.io. You need Rust and a C compiler, which on macOS means xcode-select --install and on Debian or Ubuntu means build-essential . If you don't have Rust, Firecrawl Cloud runs the same scrape with nothing to build and no signup. Scrape a page and print its markdown. Crawl a site and save one markdown file per page. Pages that need JavaScript render in the Chrome or Chromium already on your machine, and PDFs and Office documents are parsed locally too. Without a browser, static pages still work and a page that needed one comes back with a warning. init finds Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI and Codex on your machine and adds Firecrawl Local to each one as an MCP server. It backs up every config file first, and the MCP server itself needs Node.js 22 or newer. Restart your AI tool afterwards. Its scrape, crawl, map and batch scrape tools run on your machine, and the other Firecrawl tools go to Firecrawl Cloud. serve answers the Firecrawl v2 API on port 3002, so code written for Firecrawl runs against it unchanged and",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript"
+    },
+    "trending-5dd922e14c0c": {
+      "id": "trending-5dd922e14c0c",
+      "kind": "trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub Trending",
+      "published": "2026-11-29T01:15:10.911Z",
+      "metrics": {
+        "stars": 67569,
+        "starsToday": 561,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/966e95601271bd5dbb65fcd794480b9ccc4ccda04a910861596cf10643509eb7/HKUDS/CLI-Anything",
+      "ogTitle": "GitHub - HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "ogDescription": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything",
+      "excerpt": "Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs. Want to add your own? Open a PR — the hub updates instantly. 🎬 See Demos : Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI] : Join us ! Sign up to build a new CLI harness — once reviewed and merged, you'll gain access as one of our community contributors! Wish CLI-Anything supported a specific software or service? Submit a wishlist request ! One Command Line : Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch Thanks to all invaluable efforts from the community! More updates continuously on the way everyday.. 2026-05-30 🧭 Hermes skill proposed (#320), adding a CLI-Anything orchestration skill with installer scripts and HARNESS fallback guidance. 🗺️ ArcGIS Pro was proposed for the public registry (#318) as a Windows/ArcPy CLI for cartography, geoprocessing, feature editing, and live-Pro MCP workflows. 2026-05-27 🔧 CLI-Hub registry date updates now handle python -m pip install commands (#312), improving package-date detection for registry automation. 2026-05-23 📝 Obsidian Agent CL",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python"
+    },
+    "usage-ca751e890205cd09": {
+      "id": "usage-ca751e890205cd09",
+      "kind": "usage",
+      "title": "Claude Code の /ship を図解する",
+      "url": "https://zenn.dev/peoplex_blog/articles/claude-code-ship",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-11-24T15:30:06.028+09:00",
+      "published": "2026-11-24T15:30:06.028+09:00",
+      "metrics": {
+        "observedAt": "2026-11-29T01:15:10.911Z",
+        "hb": 30,
+        "likes": 40,
+        "saves": 8
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-11-27T02:50:54.401Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに PeopleX でプロダクト開発をしている Aki です🚀 Claude Code に /ship というスキルがベータ版としてリリースされました。コミットと push、PR の作成、レビューと修正、マージかクローズまでの見張りを、1つのセッションで受け持つスキルです。 https://x.com/claudedevs/status/2124959436640858475 私は普段、自作のスキルと Claude Desktop の Auto-fix を組み合わせて、PR を出してからボットの指摘に対応するまでをほぼ同じ流れで回しています。 自分の流れと何が違うのかを確かめるため、Claude Code の実行ファイルに組み込まれている /ship のプロンプトを読み出し、/ship を打ってからマージの直前までに何が起きるのかを図にまとめました。 ! 2026年11月時点、Claude Code 2.1.330 の実行ファイルを読んで調べた内容です。公式のドキュメントではないので、更新で変わる可能性があります。 公式のドキュメントはターミナルでの使い方だけを書いていますが、Claude Desktop の Code タブでも /ship を実行できました。 Team と Enterprise では、管理者がリポジトリ全体で有効にでき、チームの決まりに沿って PR の承認ま",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "aki1990",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/peoplex_blog/articles/claude-code-ship",
+        "source": "hatena",
+        "count": 30
+      }
+    },
+    "usage-0e435a045b0b5467": {
+      "id": "usage-0e435a045b0b5467",
+      "kind": "usage",
+      "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+      "url": "https://togetter.com/li/2776191",
+      "source": "hatena",
+      "host": "togetter.com",
+      "language": "ja",
+      "publishedAt": "2026-11-29T00:09:31+09:00",
+      "published": "2026-11-29T00:09:31+09:00",
+      "metrics": {
+        "observedAt": "2026-11-29T01:15:10.911Z",
+        "hb": 188
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-11-29T01:15:10.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "トップ 2026年 11月 29日 「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる 公開 2026年11月29日00:09 （10時間前） エンジニア ソフトウェア開発 AI駆動開発 技術的負債 生成AI レガシーシステム AI 価格.com システム開発 カカクコム 38 188 0 37272 31 90 ポスト 38 いいね！ 0 価格.com、約960万行のコードをAIで全面刷新するプロジェクトの現在地を公開 てるろー @terurou 引くに引けない状況になってるようにしか見えないけど、大丈夫なんすかね… speakerdeck.com/tkyowa/kakaku-… 2026-11-28 12:12:02 価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana🤓okamura @UIasOntology 話題の価格.comの発表ザッと読んだけど、ここのスケジュール感が身に覚えの",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Togetter編集部",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2776191",
+        "source": "hatena",
+        "count": 188
+      }
+    },
+    "usage-e9d4642a1f7c3555": {
+      "id": "usage-e9d4642a1f7c3555",
+      "kind": "usage",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "simon",
+      "host": "simonwillison.net",
+      "language": "en",
+      "publishedAt": "2026-11-28T17:45:40+00:00",
+      "published": "2026-11-28T17:45:40+00:00",
+      "metrics": {
+        "observedAt": "2026-11-29T01:15:10.911Z",
+        "hb": 0
+      },
+      "route": "C",
+      "firstQualifiedAt": "2026-11-29T01:15:10.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Code-driven AI illustrations are more useful than images from dedicated image models 28th November 2026 An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them w",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Simon Willison"
+    },
+    "usage-5474b50733a7a10f": {
+      "id": "usage-5474b50733a7a10f",
+      "kind": "usage",
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-11-26T16:01:54.926+09:00",
+      "published": "2026-11-26T16:01:54.926+09:00",
+      "metrics": {
+        "observedAt": "2026-11-29T01:15:10.911Z",
+        "hb": 109,
+        "likes": 46,
+        "saves": 12
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-11-29T01:15:10.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Claude Codeに実装やレビュー対応を任せていると、作業の途中でちょっと別のことを聞きたくなったり、別の案も試したくなったりすることがあります。 また、テストやCIが終わるのを待っている間に手が止まってしまうことも多いです。 そういった時に使えるコマンドがClaude Codeにはいくつか用意されていますが、 /btw 、 /branch 、 /fork など名前が似ていて最初はどれを使えばいいか迷いました。 今回は普段よく使っているものを中心にそれぞれの違いと使い分けをまとめてみました。 /btw 作業を止めずに横から質問することができるコマンドです。 /btw さっき出てきた設定ファイルの名前なんだっけ？ 回答は画面に小さく表示されてメインの作業はそのまま進みます。 Claudeが作業している最中でも使える 質問と回答はメインの会話の履歴に残らない ファイルの読み込みやコマンドの実行はせず、それまでの会話の内容だけで答える メインの会話に残らないので本筋と関係ない質問で文脈を汚さずに済むのが嬉しいところです。 「さっきのテーブル名なんだっけ」「この用語どういう意味だっけ」くらいの軽い確認に使っています。 💡 Tips ファイルを調べないと答えられない質問だった場合は、表示された回答の画面で f を押すと会話の内容を引き継いだサブエージェントに調べてもらうことができます。 ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "sato222",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/nextbeat/articles/b0ccca979da06b",
+        "source": "hatena",
+        "count": 109
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 6612,
+      "downloads": 177012,
+      "createdAt": "2026-11-17T00:26:57.000Z",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1692,
+      "downloads": 3621301,
+      "createdAt": "2026-11-20T13:09:48.000Z",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "pipeline_tag": "text-generation",
+      "likes": 737,
+      "downloads": 473980,
+      "createdAt": "2026-11-24T16:32:20.000Z",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "ok",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

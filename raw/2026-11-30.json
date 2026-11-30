@@ -1,0 +1,471 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T01:55:45.438Z",
+  "top": "hn-5e3b6c9f20fc",
+  "selected": [
+    "hn-5e3b6c9f20fc",
+    "hn-090d8ba26feb",
+    "hn-cc1729875938",
+    "japan-b127433010e7",
+    "japan-1c7a5acd6a67",
+    "japan-7a04eb8a4b55",
+    "japan-0da77c206b5d",
+    "japan-b8a0b2930e1d",
+    "usage-41eabae11c1049a0",
+    "usage-e7383245b47966e6",
+    "usage-2041022f1c5039b2",
+    "trending-f6c3adbf52c7",
+    "trending-8c6014a36ca9",
+    "trending-11418a0ccfe2",
+    "trending-e9dbf459bd01",
+    "trending-5dd922e14c0c"
+  ],
+  "items": {
+    "hn-5e3b6c9f20fc": {
+      "id": "hn-5e3b6c9f20fc",
+      "kind": "hn",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "published": "2026-11-29T10:46:31.000Z",
+      "metrics": {
+        "points": 601,
+        "num_comments": 296
+      },
+      "image": "https://opengraph.githubassets.com/0ba4810e49d655a2d359d554093aa97d9d1bc35e82f68597344db25dc36f5d4d/google-antigravity/antigravity-cli/issues/1890",
+      "ogTitle": "[Bug]: agy acp --agent consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 · google-antigravity/antigravity-cli",
+      "ogDescription": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
+      "excerpt": "Starting in agy 1.5.17 , running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent ( agy acp without --agent ), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Nonce <uuid>. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop. A custom agent with no tools and a minimal prompt should draw Gemini quota at the same per-token rate in 1.5.17 as in 1.5.16 and as the default agent (~$6.00 API-equivalent per weekly percentage point on Gemini 4 Neon). In 1.5.17, --agent notools-custom draws exactly 4.00× the Gemini weekly and 5-hour quota per token compared to 1.5.16 and compared to the default agent in 1.5.17. Normalizing each run by native Neon token usage at API rates ($3/M uncached input, $15/M output; 0 cached tokens on fresh sessions): Relevant lines from ~/.gemini/antigravity-cli/log/acp-server-*.log for the two --agent notools-custom runs: Agent file ( .agents/agents/notools-custom.md ): Experiencing this too. 5-hour Usage limits drained in 45 minutes Vs 4-5 hours before. Experiencing this too. 5-hour Usage limits drained in 10 minutes Vs 4-5 hours before. 我是使用了一个完整的五小时配额，然后周配额也清空了，我记得在五小时配额使用之前当时周配额还有一半以上的。 This is intentional, not a regression. Conversations run by a custom agent ( .agents/agents/* , ",
+      "objectID": "50686688",
+      "points": 601,
+      "num_comments": 296,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50686688",
+        "count": 296,
+        "points": 601
+      }
+    },
+    "hn-090d8ba26feb": {
+      "id": "hn-090d8ba26feb",
+      "kind": "hn",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "published": "2026-11-29T19:54:02.000Z",
+      "metrics": {
+        "points": 194,
+        "num_comments": 128
+      },
+      "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
+      "ogTitle": "Andrew Curran (@AndrewCurran_) on X",
+      "ogDescription": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+      "excerpt": "Andrew Curran @AndrewCurran_ Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below. Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X. One of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote: 'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a ma",
+      "objectID": "50691466",
+      "points": 194,
+      "num_comments": 128,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50691466",
+        "count": 128,
+        "points": 194
+      }
+    },
+    "hn-cc1729875938": {
+      "id": "hn-cc1729875938",
+      "kind": "hn",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:39:37.000Z",
+      "metrics": {
+        "points": 115,
+        "num_comments": 53
+      },
+      "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+      "ogTitle": "Claude and I Found a Dwarf Planet Candidate",
+      "ogDescription": "It's the ~50th largest known object in our entire solar system.",
+      "excerpt": "Claude and I found a dwarf planet candidate. It's the ~50th largest known object in our entire solar system. That includes the Sun, planets, and moons. Among minor planets, it ranks ~27th. The Rubin Observatory is a new observatory in Chile with the largest camera ever built. We found traces of the object in its 2025 data, in a crowded strip of the Milky Way. For a week, we couldn't find more proof it existed. While the Rubin data was still strong, it was very suspicious that the object didn't appear in any older survey. Then Fable 5.2, a Claude model that released during our analysis, spotted a bug in the orbit code. With the code fixed, we tested 50 billion orbits against old public telescope images. One hit. The object was there in 2013, 2014, 2015, 2017, 2018, and 2019 across the Dark Energy Camera and the Canada-France-Hawaii Telescope. It had been sitting in public archives for 12 years. In all, we found it in 13 archival images from 2013 to 2019. With Rubin’s 2025 sightings, that’s a 12-year track, and one orbit fits every position to within 0.08 arcseconds. It's ~590 km wide based on best estimates. Using albedos measured from distant bodies beyond Neptune (TNOs) of similar brightness, the likely range is 462 km to 707 km, though the object may reach above 1000 km. A dwarf planet is in part defined by its ability to pull itself round. While we can't yet be sure of the object's shape, its large size makes this a borderline candidate for dwarf planet status. The object ",
+      "objectID": "50693649",
+      "points": 115,
+      "num_comments": 53,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50693649",
+        "count": 53,
+        "points": 115
+      }
+    },
+    "japan-b127433010e7": {
+      "id": "japan-b127433010e7",
+      "kind": "japan",
+      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-11-30T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2611/25/cover_news008.jpg",
+      "ogTitle": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "ogDescription": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+      "excerpt": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。 この記事は 会員限定 です。会員登録すると全てご覧いただけます。 ERP（統合基幹業務システム）の導入や刷新に当たって、業務内容に合わせてシステムを改変するのではなく、システムの標準機能に自社の業務を合わせる「Fit to Standard」の重要性が言われて久しい。では、Fit to Standardは日本企業にどの程度根付いているのか。 矢野経済研究所の調査結果によると、2025年のERPパッケージライセンス市場規模（エンドユーザー渡し価格ベース）は前年比13.1％増の2020億7000万円だった。市場の伸びは2024年よりも落ち着いたが、前年比10％を超える成長率を維持しており成長の傾向は続いていると同社はみる（注1）。 2026年については、AIエージェントを活用するための土台としてERPを新調、移行する動きが市場の成長を後押しすると予測する。 一方で、同調査結果の副題には「Fit to Standardに限界」という文言が入っている。 同調査を手掛けた矢野経済研究所の小山博子氏（主席研究員）は、なぜ「Fit to Standardの限界」を指摘するのか。AIの活用が広がる中で、ERPの位置付けがどう変わるのかと併せて聞いた。 ERPが扱う業務領域は広い。小山氏は、全ての領域でFit to Standardに限界があるとは考えていないと説明する。 Fit to Standardを一律に進めるのではなく、進めるべき領域とそうでない領域を切り分けるべきだというのが同氏の考えだ。「企業によって差がつかない、どの企業がやっても同じ結果になる部分では、Fit to Standardだけでいいと思います」。その領域として同氏が具体的に挙げるのが、経費精算や固定資産管理だ。 小山氏がFit to Standardに限界があるとみるのは、企業によって違いが出る領域だ。製造業の原価計算や生産計画を例に挙げ、「これらを標準に合わせれば、競争力が失われてしまいます」と指摘する。製造業では、長年蓄積したノウハウや熟練者の判断に支えられた業務が強みになっている。こうした業務を標準に合わせると、支障が出たり強みが失われたりする可能性があるという。 標準に合わせにくい領域がある例として小山氏が挙げるのは、ある国内ITベンダーの対応だ。このベンダーは以前カスタマイズできないSaaS製品を提供していたが、ユーザー企業からカスタマイズの要望が多く寄せられ、カスタマイズ可能な製品に切り替えたという。 小山氏はFit to Standardの課題は、標準化によって得られるものと失われるものの見極めが難しい点にあると指摘する。同じ業務を標準化しても、カスタマイズしても各社が同じ結果を得られるとは限らないため、個々の企業に合った標準化の範囲と、標準化に加える独自の部分を各社が考える必要がある。 では、日本企業でその見極めは進んでいるのだろうか。小山氏は「まだなかなか進み切れていない」とみる。「『これは標準化して良かった』『これは駄目だった』といったトライアンドエラーはある程度しなければならないと考えています」 ITベンダーが伴走型支援として、標準化した方がよい業務とそうでない業務をユーザー企業に積極的に助言すれば、こうした試行錯誤は減らせるのではないかと小山氏は指摘する。 AIエージェントの登場で、Fi",
+      "description": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。"
+    },
+    "japan-1c7a5acd6a67": {
+      "id": "japan-1c7a5acd6a67",
+      "kind": "japan",
+      "title": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+      "source": "ITmedia AI＋",
+      "published": "2026-11-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003499/10013076/2048",
+      "ogTitle": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "ogDescription": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。",
+      "excerpt": "11月、米国で身近なサービスの障害が立て続けに起きた。12日には米Microsoftの「Microsoft 365」で障害が発生し、「Outlook」でメールにアクセスしにくくなるなど、影響は最長約24時間に及んだ。13日には米連邦航空局（FAA）が全国規模の地上待機措置を発令した。週が明けた16日には、総資産で米銀最大手のJPMorgan Chaseで取引の処理が遅れた。 メール、空の便、銀行取引。身近なサービスで数日のうちに支障が相次いだ。「大規模なサイバー攻撃ではないか」と疑う声が出るのは自然だろう。ルビオ国務長官は一連の障害が互いに無関係だと強調した。 代わりに取り沙汰されたのが、もう1つの説明である。AIが脆弱（ぜいじゃく）性を次々と見つけるようになり、企業が修正プログラム（パッチ）の適用を急いだ結果として、システムが壊れたというものだ。 3件のいきさつはそれぞれ異なり、緊急パッチが原因だと当事者が認めたものはない。ただ、一連の報道で浮かび上がったのは、修正を急ぐ企業がパッチの適用前にどこまで安全性を確かめられるかという問題だ。 パッチ適用の速さと品質の両立は、現場の頑張りに任せておける問題ではなくなった。どのテストを残し、誰が止める判断を下すのかを、緊急事態が起きる前に経営が決めておく必要がある。 本稿では、米国の障害報道を入り口に、パッチを受け取った企業が業務を守りながら本番環境に適用するまでの工程を整理したい。5月の連載記事では、 AIが見つけた脆弱性を「直す側」の体制を取り上げた 。今回はその先、直されたものを「入れる側」の話である。 議論の前提として、当事者が何を語っているかを確認しておこう。Microsoftの障害通知によると、ネットワークの保守・更新に伴う通信量の変化で潜在的な不具合が表面化し、メール基盤「Exchange Online」への接続に支障が出た。利用者への影響は米東部時間の12日午前11時20分から13日午前11時10分まで続いた。Microsoftは、サイバー攻撃やAIの関与を否定している。 FAAの地上待機措置について、ダフィー運輸長官は17日付の米運輸省の発表で、新たに設置したルーターからネットワークにデータが流れ込み、過負荷になったと説明した。根本原因は、この時点でまだ特定できていないという。英Reutersによると、このルーターの交換は、銅線から光ファイバーへの切り替え作業の一環だった。 JPMorgan Chaseについては、内部システムに影響したソフトウェアの不具合で取引処理が遅れたと、米メディア「NBC News」が報じている。いずれの当事者も、AIが見つけた脆弱性への緊急パッチを原因に挙げてはいない。 では、なぜ緊急パッチが取り沙汰されたのか。Reutersが伝えたのは、急ぎのパッチ適用が障害の一因になっている可能性が高いという専門家の見方と、企業のパッチが時に「システムの働きに短期的な混乱を生んでいる」というルビオ長官の発言である。 米Bloombergによれば、クレイトン国家情報長官は協調的な攻撃の兆候はないとした上で、3件とは別の、自身が所管する機関で起きた障害について、10月下旬にAIの助けで見つかったPHPの欠陥への対応を急いだことが背景にあると述べた。 また米メディア「The Washington Sun」は、銀行幹部と米国家安全保障局（NSA）の当局者が、AIの発見した脆弱性への性急な対応が一部の障害につながったと、非公開の場で議員に説明したと報じている。 こうした議論の背景に",
+      "description": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。"
+    },
+    "japan-7a04eb8a4b55": {
+      "id": "japan-7a04eb8a4b55",
+      "kind": "japan",
+      "title": "「まだPRで疲弊してるの？」 1日3万の変更をさばくAnthropicが明かす、差し戻し40％減のコードレビュー術",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news027.html",
+      "source": "＠IT",
+      "published": "2026-11-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2611/30/cover_news027.jpg",
+      "ogTitle": "「まだPRで疲弊してるの？」 1日3万の変更をさばくAnthropicが明かす、差し戻し40％減のコードレビュー術",
+      "ogDescription": "Anthropicは、同社の「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。",
+      "excerpt": "Anthropicは、同社の「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 Anthropicは2026年10月15日（米国時間）、同社のAIコーディングエージェント「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。以下、ブログ記事の内容を要約する。 Claude Codeの開発では、コードの約90％をClaudeが記述している。エージェントがコードを大量に生成する中で、同チームは、リバート（差し戻し）やインシデントを増やさない範囲で人的レビュー時間を最小限に抑える最適化を進めている。 2026年6～9月にClaude Codeのコードベースにマージされたプルリクエスト（PR）の数は2倍以上に増えた一方、リバートが必要になったPRの割合は40％以上低下した。Claude Codeチームは、コードを読む作業の大半を機械に移行し、人間の時間と注意力をリスクの高い判断に集中させるとともに、ミスを迅速に元に戻す仕組みに重点的に投資したと説明している。 AIエージェントがコードを書くと、変更の数は急増する。Anthropicのモノレポでは、1日に取り込まれる変更が、2026年5月の約2500件から、9月には3万件超に増加した（ 参考 ）。Claude Code自体のリポジトリも同様の圧力にさらされている。このペースで変更が増える中では、人間が手作業で1行ずつコードをレビューするのは、不可能ではないにしても極めて困難だという。 コードレビューには、「リリース前に問題を見つけること」「チーム全体でコードベースに対する理解を共有すること」という2つの役割がある。Anthropicは、今や問題は「人間がコードを読んだかどうか」ではなく、「コード変更で何がうまくいかなくなり得るか」「自動と人手のどちらのチェックがそれを捕捉すべきか」だとの認識を示す。 こうした観点から、Claude Codeチームではレビューの在り方が見直された。レビューは従来、開発者がPRを作成した後のプロセスの最終関門だったが、現在では、文章作成中のスペルチェッカーのように、継続している。大半の変更は、人間が確認する前に少なくとも1回はClaudeによってレビューされ、修正されている。これにより、人間の注意力はより高度な精査に振り向けられている。 Claude Codeチームは、人間の時間と注意力を希少な資源と位置付けている。この時間には、レビューに費やす時間と、不良コードが引き起こす不具合の修正に費やす時間の両方が含まれる。 同チームの目標は、Claude Codeのリポジトリ（CLI《コマンドラインインタフェース》とデスクトップ、Web、モバイルアプリを含む）におけるPRの大半が、リバートやインシデントを増やすことなく、最大1人の人間（作成者本人でもよい）の関与のみでマージされるようにすることだ。 同チームは目標を管理するために、PR当たりの人間による承認数（中央値と95パーセンタイル値）、人間によるコメント数、PRが人間による処理を待つ時間を追跡し、ガードレールとしてリバート率とインシデント率を監視している。両者が上昇すれば、人間の時間は節約されておらず、別の場所に移っただけということになる。 典型的なコード変更は、エンジニアの手元のマシン（またはSlack上のCla",
+      "description": "Anthropicは、同社の「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。"
+    },
+    "japan-0da77c206b5d": {
+      "id": "japan-0da77c206b5d",
+      "kind": "japan",
+      "title": "ベンダー丸投げの「江戸の情シス」は淘汰される AI時代に捨てるべき17の古い常識",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news015.html",
+      "source": "＠IT",
+      "published": "2026-11-29T22:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2611/30/cover_news015.jpg",
+      "ogTitle": "ベンダー丸投げの「江戸の情シス」は淘汰される AI時代に捨てるべき17の古い常識",
+      "ogDescription": "システムを調達し、構築し、安定稼働させるという情報システム部門の役割だった時代は終わりつつある。AIがビジネスの前提を変える中、情シスは何を担い、企業はどのような組織に変わるべきなのか。Gartnerが発表した17のマインドセットから、2027年に向けて捨てるべき古い常識と新たな企業像を探る。",
+      "excerpt": "システムを調達し、構築し、安定稼働させるという情報システム部門の役割だった時代は終わりつつある。AIがビジネスの前提を変える中、情シスは何を担い、企業はどのような組織に変わるべきなのか。Gartnerが発表した17のマインドセットから、2027年に向けて捨てるべき古い常識と新たな企業像を探る。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 AIによってITやビジネスの前提が大きく変わる中、企業は従来の組織や業務の在り方を見直す必要に迫られている。業務部門が要件を決め、情報システム部門がベンダーに発注してシステムを構築・運用する。こうした従来型のシステム構築は、もはや「江戸時代のやり方」になりつつあるという。 ガートナージャパン（以下、Gartner）は2026年11月25日、2027年に向けて企業と個人が獲得すべき17のマインドセットを発表した。同社は、AIなどの新しいテクノロジーを既存の業務や組織に追加するだけでは、時代の変化に対応できないと指摘する。必要なのは、これまでの常識や成功体験、意思決定の基準そのものを見直すことだ。 今回示された17項目のうち、情報システム部門の役割やセキュリティ、AIエージェントの活用、企業の競争力に関わるポイントを見ていこう。 まず求められるのは、従来のIT部門や外部ベンダーに依存した体制からの脱却だ。Gartnerは、外部パートナーとの協業の在り方や情報システム部門の役割、セキュリティの位置付けなどを見直す必要があるとしている。 システムの企画、設計、構築、運用を外部ベンダーに任せ切りにするのではなく、パートナーと一緒に実践しながら自社の能力を獲得する必要がある。外部の技術や知見を活用すること自体は問題ではない。重要なのは、自社が意思決定の主導権を持ち、必要に応じてシステムを変更・改善し、成功した取り組みを他の部門にも展開できる状態にすることだ。 業務部門が要件を出し、情報システム部門がシステムを調達・構築・運用する従来型の役割分担を見直す必要がある。情報システム部門は、システムの維持管理を担うだけでなく、経営者、事業部門、現場、AI・IT人材を横断し、事業変革を推進する「産業革命オフィス」へと発展すべきだとしている。事業部門も成果に責任を持ち、経営者、IT部門、現場が一体となって変革を進めることが求められる。 セキュリティを情報システム部門だけが担う専門業務として扱うのではなく、事業や顧客、データ、人、AIを守る経営機能として捉え直す必要がある。 AIの利用拡大によって企業が守るべき対象やリスクが変化する中、セキュリティを従来の情報システム防御の延長として考えるだけでは不十分だ。経営者や事業部門も関与し、ビジネスを守るための防衛体制を構築するとともに、新たな脅威に対応する能力を継続的に高めなければならない。 個人にも意識の転換が求められる。定型作業をAIやロボットに任せ、自ら考え、意思（Will）や判断基準を言葉で表現する能力を高める必要がある。AIを単に使いこなすだけでなく、実践や挑戦を通じて判断力、AIを動かす能力、たん力を身に付け、自ら成果を生み出すクリエーターへと変わることが求められる。 AIやロボットの導入は、単なる人件費削減や省力化のためではない。危険な作業や単純作業、従業員の負担を減らし、人がより高い能力を発揮できる環境を整えることが重要だ。従業員が自ら考え、判断し、挑戦できる組織へと変える必要がある。 次に、業務の進め方や意思決定、投資の考え方を変える必要がある。特",
+      "description": "システムを調達し、構築し、安定稼働させるという情報システム部門の役割だった時代は終わりつつある。AIがビジネスの前提を変える中、情シスは何を担い、企業はどのような組織に変わるべきなのか。Gartnerが発表した17のマインドセットから、2027年に向けて捨てるべき古い常識と新たな企業像を探る。"
+    },
+    "japan-b8a0b2930e1d": {
+      "id": "japan-b8a0b2930e1d",
+      "kind": "japan",
+      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+      "source": "ITmedia AI＋",
+      "published": "2026-11-29T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2611/30/2000003515/10013132/2048",
+      "ogTitle": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "ogDescription": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
+      "excerpt": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。 2025年5月22日に一般提供が始まった「Claude Code」。その生みの親であるBoris Cherny（ボリス・チェルニー）氏は、「Claude Opus 4.5」がリリースされた2025年11月24日頃からコードの手書きをやめ、2025年末には「直近30日間で出した259本のプルリクエストは全てClaude Codeで書いた」と明かしている。 2026年4月には「GitHub」のCTOが、2025年12月後半からエージェント型の開発が急増したとして、基盤の増強が必要だと表明した。 2025年2月のリリース直後からClaude Codeを検証・発信してきたソフトウェアエンジニアのOikon氏は、「AIネイティブな企業では、コーディングはほぼAIがやっているのが実情です」と語る。 Claude Codeの開発チームはコードの約90％（2026年10月時点）を、Anthropic全体でもマージされるコードの約80％（2026年7月時点）をAIが書いているという。 開発の量も拡大している。Anthropicで1日にマージされるコード変更は2026年5月には1日平均約2500件だったが、2026年9月9日には1日で3万401件に達した。「人間がコードを細かく見るというフェーズはすでに終わったと言えます」（Oikon氏） Oikon氏は2025年12月の時点で、ソフトウェアのアップデートにいずれ人間が追いつけなくなると予測していたという。根拠はClaude Codeの変更履歴だ。1回のアップデートに含まれる変更は、2025年12月19日のv2.0.74では14件だったが、2026年10月14日のv2.1.299では190件に増えた。 AnthropicはAIネイティブな先進例ではあるが、Oikon氏は他の多くのソフトウェアに関しても「アップデートの全てを人間が把握するのは困難になるでしょう」と見通す。 コーディングをエージェントが担うようになると、次に直面するのがプルリクエストのレビューだ。エージェントが大量に上げた変更内容を人間が確認する負荷が高まるためだが、レビューもエージェントによってある程度は自動化が進むだろうとOikon氏は語る。 その次にボトルネックになるのがCI（コードを変更するたびにテストなどを自動で実行する仕組み）だ。Anthropic社内では、CIジョブが6カ月で25倍に増えたという。セキュリティの面でも脆弱（ぜいじゃく）性が次々に発見されており、対応にはコーディングエージェントをうまく使う必要がある。 コーディングの自動化は、エンジニア以外の職種にも広がっている。Anthropicによると、Claude Codeでコードを書くタスクの成功率はマネジメントや法務、営業、ヘルスケア、教育、科学といった職種でも、ソフトウェアや数学系の職種とほぼ同じ傾向を示している。 象徴的なのが、2026年2月ごろにAnthropicが開催したハッカソンだ。上位入賞者5人のうち4人は本業がエンジニアではなかった。顔触れは弁護士、心臓専門医、道路・インフラ担当者、電子音楽家で、",
+      "description": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。"
+    },
+    "trending-f6c3adbf52c7": {
+      "id": "trending-f6c3adbf52c7",
+      "kind": "trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "published": "2026-11-30T01:55:45.438Z",
+      "metrics": {
+        "stars": 28667,
+        "starsToday": 1221,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+      "ogTitle": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "ogDescription": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ide...",
+      "excerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (608 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. claude-bughunter is a drop-in skill bundle for the Claude Code skills system . Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope. All triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name. Option A — install as a Claude Code plugin (recommended). From inside Claude Code: All 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/ . A HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command an",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-11-30T01:55:45.438Z",
+      "metrics": {
+        "stars": 329927,
+        "starsToday": 826,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/c59a798de2d7c2116c755aef05f670da8710e07534cdccc44f4c56f0e64874ab/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "trending-11418a0ccfe2": {
+      "id": "trending-11418a0ccfe2",
+      "kind": "trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "GitHub Trending",
+      "published": "2026-11-30T01:55:45.438Z",
+      "metrics": {
+        "stars": 9207,
+        "starsToday": 715,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/94d3c3ec15bf3202c3d7c129e7048100e6685d2d6e6b175fefd96fdeeb68c6bc/mjmirza/app-store-compliance",
+      "ogTitle": "GitHub - mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "ogDescription": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked dead...",
+      "excerpt": "Catch App Store and Google Play rejection causes before the reviewer does. A reference and a pre-submission guard for iOS and Android apps that is plain about what a scan can prove and what still needs a person. It does not guarantee approval. Read it as a website at mjmirza.github.io/app-store-compliance . If this saves you even one rejection, leave a star, fork it, and follow along. That is the whole ask. Star this repo | Fork it | Follow on GitHub | Follow on X | next8n.com Pick one row. The time shown is for that first step. The two commands. Needs git and bash. The first downloads this playbook. The second scans your app. Nothing is installed and nothing in your app is changed. Replace only /path/to/your/app , with the folder that holds your Xcode project or your Android app. Keep the quotes, they keep a folder name with a space in it whole. To get the path without typing it, drag the folder from Finder or your file manager into the terminal window. A small project scans in about a second, a large one can take up to a minute, and the guard prints the time it took. Findings print first, critical ones on top, each with the file and line that triggered it when there is one. The last lines tell you where you stand. A rejection costs a week. You submit, you wait days in review, you get a one line rejection, you guess at the fix, you resubmit, you wait again. This playbook turns that loop into a check you run before you ever submit. If it saves you one rejection, it has paid f",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2026-11-30T01:55:45.438Z",
+      "metrics": {
+        "stars": 213004,
+        "starsToday": 655,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "ogDescription": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Pst. Hey, you, join our stargazers :) Firecrawl Local scrapes, crawls and maps from your own machine without a database, queue or container, and it reaches Firecrawl Cloud when your AI agents need search or Alexandria. It installs from crates.io. You need Rust and a C compiler, which on macOS means xcode-select --install and on Debian or Ubuntu means build-essential . If you don't have Rust, Firecrawl Cloud runs the same scrape with nothing to build and no signup. Scrape a page and print its markdown. Crawl a site and save one markdown file per page. Pages that need JavaScript render in the Chrome or Chromium already on your machine, and PDFs and Office documents are parsed locally too. Without a browser, static pages still work and a page that needed one comes back with a warning. init finds Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI and Codex on your machine and adds Firecrawl Local to each one as an MCP server. It backs up every config file first, and the MCP server itself needs Node.js 22 or newer. Restart your AI tool afterwards. Its scrape, crawl, map and batch scrape tools run on your machine, and the other Firecrawl tools go to Firecrawl Cloud. serve answers the Firecrawl v2 API on port 3002, so code written for Firecrawl runs against it unchanged and",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript"
+    },
+    "trending-5dd922e14c0c": {
+      "id": "trending-5dd922e14c0c",
+      "kind": "trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub Trending",
+      "published": "2026-11-30T01:55:45.438Z",
+      "metrics": {
+        "stars": 68219,
+        "starsToday": 622,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/38955bb3a194261908d58894e08e8a46ec172e1c54847245cb2fe23f0a1bb404/HKUDS/CLI-Anything",
+      "ogTitle": "GitHub - HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "ogDescription": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything",
+      "excerpt": "Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs. Want to add your own? Open a PR — the hub updates instantly. 🎬 See Demos : Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI] : Join us ! Sign up to build a new CLI harness — once reviewed and merged, you'll gain access as one of our community contributors! Wish CLI-Anything supported a specific software or service? Submit a wishlist request ! One Command Line : Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch Thanks to all invaluable efforts from the community! More updates continuously on the way everyday.. 2026-05-30 🧭 Hermes skill proposed (#320), adding a CLI-Anything orchestration skill with installer scripts and HARNESS fallback guidance. 🗺️ ArcGIS Pro was proposed for the public registry (#318) as a Windows/ArcPy CLI for cartography, geoprocessing, feature editing, and live-Pro MCP workflows. 2026-05-27 🔧 CLI-Hub registry date updates now handle python -m pip install commands (#312), improving package-date detection for registry automation. 2026-05-23 📝 Obsidian Agent CL",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python"
+    },
+    "usage-41eabae11c1049a0": {
+      "id": "usage-41eabae11c1049a0",
+      "kind": "usage",
+      "title": "ソフトウェアファクトリーと信頼",
+      "url": "https://tech.every.tv/entry/2026/11/28/090000",
+      "source": "hatena",
+      "host": "tech.every.tv",
+      "language": "ja",
+      "publishedAt": "2026-11-28T09:00:00+09:00",
+      "published": "2026-11-28T09:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-11-30T01:55:45.438Z",
+        "hb": 141
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-11-30T01:55:45.438Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに エブリーでCTOをしている今井( @imakei_ )です。 この記事は every Tech Blog Advent Calendar 2026 の 1 日目の記事です。 7月に、開発部長陣と続けてきたAIブログリレーの最終回として、 エブリーがこれからどうAIファーストになっていくか を書きました。そこで挙げた方向の1つ目は、個人の「使ってみる」を組織の「運用する」へ引き上げることでした。 この記事ではそれから今までの取り組みと、来期に力を入れて進める「ソフトウェアファクトリー」について書きます。前半ではソフトウェアファクトリーがなぜ大事なのかをCTOの立場から整理し、後半ではエージェントを信頼して任せるための前提として、セキュリティの考え方を取り上げます。 TokenMaxxingを追いかけてきた エブリーではClaudeを全社に導入し、個人のAI活用から組織のAI活用へ軸足を移そうとしています。連載の AI活用をどう評価するか の回では評価の指標をTokenMaxxing（使う）、TokenOptimization（使いこなす）、アウトカムの順にフェーズで乗り換えていく考え方を書きました。 ここまでは、その最初のフェーズであるTokenMaxxingを追いかけてきました。まずは一人ひとりがAIを使う量を増やし、使うことを当たり前にする段階です。 一方で、個人で進め",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.every.tv/entry/2026/11/28/090000",
+        "source": "hatena",
+        "count": 141
+      }
+    },
+    "usage-e7383245b47966e6": {
+      "id": "usage-e7383245b47966e6",
+      "kind": "usage",
+      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-11-28T14:31:28+09:00",
+      "published": "2026-11-28T14:31:28+09:00",
+      "metrics": {
+        "observedAt": "2026-11-30T01:55:45.438Z",
+        "hb": 1,
+        "likes": 23,
+        "saves": 19
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-11-29T01:15:10.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに ダイエットアプリを入れては消す、を何度も繰り返してきました。 理由はいつも同じで、 体重計に乗るのがつらくなるから です。 昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。 そこで、 体重を一切記録しないダイエットアプリ を自分で作ってみました。 記録するのは「摂取カロリー」だけ アプリを開くと、画面いっぱいに「なりたい理想の姿」の写真が出る 食事はカメラで撮るだけで、AI がカロリーを推定して自動で記録する プログラミングは初心者なので、コードは AI(Claude Code)に日本語でお願いしながら作りました。 この記事では、できあがったものと、作る中で「へえ」と思った技術の話をまとめます。 完成したアプリはこちら(無料・登録不要) 作ったもの 「パシャカロ」という名前の Web アプリ(PWA)です。スマホのホーム画面に追加すると、普通のアプリのように全画面で動きます。 左から、トップ画面・カメラ・記録された直後の画面です。 なぜ「体重を記録しない」のか 体重管理アプリは世の中にたくさんあります。でも体重は、水分や塩分で 1 日に 1kg くらい平気で動きます。 がんばった翌日に増えていると、それだけでやる気がなくなります。 一方で、摂取カロリーは 自分の行動そのもの です。 「今日は目標の 1,800kcal ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "admin2026",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+        "source": "hatena",
+        "count": 1
+      }
+    },
+    "usage-2041022f1c5039b2": {
+      "id": "usage-2041022f1c5039b2",
+      "kind": "usage",
+      "title": "VS Code 1.148：エージェント専用の Dev Container と Sandbox profiles。「隔離」の3種類を使い分ける",
+      "url": "https://qiita.com/shahin0809/items/05a6c7431ee7e5b6e520",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-11-26T00:19:26+09:00",
+      "published": "2026-11-26T00:19:26+09:00",
+      "metrics": {
+        "observedAt": "2026-11-30T01:55:45.438Z",
+        "hb": 0,
+        "likes": 9,
+        "saves": 10
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-11-29T01:15:10.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！VSCode/GitHubオタクのMicrosoft Student Ambassador/Github Copilot User Group Japan運営のロホマン シャヒンです！ この記事が少しでも参考になったら、 ぜひいいね・共有 をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ 2026年11月25日に VS Code 1.148 がリリースされました。リリースノートの冒頭には、こんな一文があります。 Give a task its own Dev Container, and reclaim disk space from old worktrees without switching windows. （出典: Visual Studio Code 1.148 ） 「タスクごとに、専用の Dev Container を渡す」。これが今回の記事のテーマです。 エージェントにコマンドを自由に打たせたいけど、自分の PC でそのまま動かすのは、ちょっと怖いですよね。かといって、承認ダイアログを毎回押していたら、エージェントに任せる意味が薄くなります。 1.148 では、この悩みに効きそうな機能が2つ入りました。どちらも Experimental です。 Create Dev Conta",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809"
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 6774,
+      "downloads": 211843,
+      "createdAt": "2026-11-17T00:26:57.000Z",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "pipeline_tag": "text-generation",
+      "likes": 868,
+      "downloads": 554366,
+      "createdAt": "2026-11-24T16:32:20.000Z",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1754,
+      "downloads": 3926671,
+      "createdAt": "2026-11-20T13:09:48.000Z",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Qiita article absent from bounded list responses; no per-item request",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

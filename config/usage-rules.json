@@ -97,7 +97,7 @@
     "youtu.be"
   ],
   "state_retention_days": 14,
-  "excerpt_max_chars": 600,
+  "excerpt_max_chars": 1500,
   "date_only_earliest_hours": -14,
   "date_only_latest_hours": 36,
   "collection": {

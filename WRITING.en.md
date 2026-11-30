@@ -19,7 +19,7 @@ Items with `kind: "usage"` belong in `articles` with category `usage`. The colle
 
 Article and ranking `summary` fields contain 2–3 sentences and 80–600 characters. Explain what happened or what the repository does, with concrete details and any conditions supported by raw. Do not invent background, benefits or a recommendation. Preserve attribution, such as `ITmedia reports` or `According to the project`.
 
-For usage articles, use only raw `excerpt` as evidence for the summary. In 2–3 sentences, state who used which AI, what they did and what happened, with attribution such as `The author reports`. Do not retrieve the full article or infer results from its title or reaction counts. If the excerpt does not support the required facts, report the ID and reason. Do not add `impact` to usage articles.
+For usage articles, use only raw `excerpt` as evidence for the summary. In 2–3 sentences, state who used which AI, what they did and what happened, with attribution such as `The author reports`. Do not retrieve the full article or infer results from its title or reaction counts. If the excerpt does not state the AI used or the outcome, leave that part out and summarize only what the excerpt does say (what the author writes about). Never stop writing or drop the article for this reason. Do not add `impact` to usage articles.
 
 `impact` is optional, at most 200 characters, and only for Claude Code or Codex articles. Use it for a concrete operational change supported by raw, such as a command, setting, permission or migration requirement. Omit it when it would merely repeat the summary.
 

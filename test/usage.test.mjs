@@ -210,7 +210,7 @@ test('state separates pending from seen, retains first qualification and emits n
   for (const item of first.items) {
     assert.match(item.id, /^usage-[a-f0-9]+$/);
     assert.equal(item.kind, 'usage');
-    assert.ok([...item.excerpt].length <= 600);
+    assert.ok([...item.excerpt].length <= usageRules.excerpt_max_chars);
     assert.equal(Object.hasOwn(item, 'body'), false);
   }
   const second = updateUsageState({ state: first.state, candidates: many.map(c => ({ ...c, metrics: { ...c.metrics, observedAt: '2026-11-27T03:00:00Z' } })), now: '2026-11-27T03:00:00Z' });

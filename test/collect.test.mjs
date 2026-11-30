@@ -6,6 +6,7 @@ import { mkdtemp, mkdir, readFile, writeFile, rm } from 'node:fs/promises';
 import { collect, createFetcher, USER_AGENT } from '../scripts/collect.mjs';
 import { deduplicateSelection, normalizeUrl } from '../scripts/lib/selection.mjs';
 import { parsePageMetadata, parseRss } from '../scripts/lib/parsers.mjs';
+import { usageRules } from '../scripts/lib/usage.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const FIXTURES = path.join(ROOT, 'fixtures');
@@ -184,7 +185,7 @@ test('usage integration bootstraps other sections, selects once and never publis
   const usage = result.selected.map(id => result.items[id]).filter(item => item.kind === 'usage');
   assert.deepEqual(usage.map(item => item.url), [fresh.url]);
   assert.equal(usage[0].route, 'A');
-  assert.ok([...usage[0].excerpt].length <= 600);
+  assert.ok([...usage[0].excerpt].length <= usageRules.excerpt_max_chars);
   assert.equal(usage[0].body, undefined);
   assert.doesNotMatch(await readFile(path.join(out, 'state', 'usage.json'), 'utf8'), /<pre>|<p>/);
 });

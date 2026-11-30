@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": "hn-5e3b6c9f20fc",
+      "category": "tools",
+      "headline": "Google Antigravity、カスタムエージェントのトークン当たり枠消費が4倍との報告",
+      "summary": "GitHubの報告者によると、Antigravity CLI 1.5.17では、同じカスタムエージェントとモデル、プロンプトで、Geminiの週間枠と5時間枠のトークン当たり消費量が1.5.16の4倍になった。標準エージェントでは両版の消費率は同じだったという。"
+    },
+    {
+      "id": "hn-090d8ba26feb",
+      "category": "industry",
+      "headline": "Andrew Curran、Anthropicの暗号解析研究成果を報告",
+      "summary": "Andrew Curranは、Anthropicの理論暗号解析の成果が11月17日にMIT CSAILの招待制会合で発表されたと投稿した。会合の予定表にあった成果に関するパネル名が変更されたほか、21人からなるCryptography Incident Review Groupが発足したと伝えている。"
+    },
+    {
+      "id": "hn-cc1729875938",
+      "category": "industry",
+      "headline": "Claudeと準惑星候補を発見したと筆者が報告",
+      "summary": "ClaudeのFable 5.2が軌道計算コードのバグを見つけ、修正後に過去の望遠鏡画像から天体を確認できたと筆者が報告した。2013〜2019年の13枚と2025年の観測から12年間の軌道を追跡し、直径を約590kmと推定している。形状は未確認で、準惑星の候補としている。"
+    },
+    {
+      "id": "japan-b127433010e7",
+      "category": "japan",
+      "headline": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "summary": "ITmediaは、AI時代のERPと業務標準化について矢野経済研究所の小山博子氏に聞いた。同氏は、経費精算や固定資産管理は標準化が適する一方、製造業の原価計算や生産計画などを標準に合わせると企業固有の強みを失う可能性があると指摘している。"
+    },
+    {
+      "id": "japan-1c7a5acd6a67",
+      "category": "japan",
+      "headline": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "summary": "ITmediaは、米国で相次いだサービス障害を題材に、企業の緊急パッチ適用を論じた。Microsoft、FAA、JPMorgan Chaseの3件について、当事者はいずれもAIが見つけた脆弱性への緊急パッチを原因に挙げていないと整理している。適用前に残すテストや中止の判断者を、経営が事前に決める必要があると述べている。"
+    },
+    {
+      "id": "japan-7a04eb8a4b55",
+      "category": "claude-code",
+      "headline": "「まだPRで疲弊してるの？」 1日3万の変更をさばくAnthropicが明かす、差し戻し40％減のコードレビュー術",
+      "summary": "＠ITは、Claude Codeチームのコードレビュー手法を紹介した。Anthropicによると、2026年6〜9月にマージしたPRは2倍以上に増え、リバートが必要なPRの割合は40％以上低下した。大半の変更を人間の確認前にClaudeがレビューし、人はリスクの高い判断に集中する運用だという。"
+    },
+    {
+      "id": "japan-0da77c206b5d",
+      "category": "japan",
+      "headline": "ベンダー丸投げの「江戸の情シス」は淘汰される AI時代に捨てるべき17の古い常識",
+      "summary": "＠ITによると、Gartnerは11月25日、2027年に向けて企業と個人が獲得すべき17のマインドセットを発表した。同社は、外部パートナーと実践しながら自社の能力を獲得し、意思決定の主導権を持つ必要があると指摘している。情報システム部門の役割やセキュリティの位置付けも見直すべきだとしている。"
+    },
+    {
+      "id": "japan-b8a0b2930e1d",
+      "category": "claude-code",
+      "headline": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "summary": "ITmediaは、Claude Codeなどの普及に伴うエンジニアの役割の変化をOikon氏に聞いた。同氏は、コード生成が増えるとレビューの負荷が高まり、その自動化が進んだ先でCIがボトルネックになると説明している。同記事によると、Anthropic社内のCIジョブは6カ月で25倍に増えた。"
+    },
+    {
+      "id": "usage-41eabae11c1049a0",
+      "category": "usage",
+      "headline": "ソフトウェアファクトリーと信頼",
+      "summary": "エブリーCTOの今井氏は、Claudeを全社に導入し、個人のAI活用から組織での運用へ移ろうとしていると報告している。これまで利用量を増やすTokenMaxxingを追い、来期に力を入れるソフトウェアファクトリーと、エージェントを信頼して任せるためのセキュリティの考え方を述べている。"
+    },
+    {
+      "id": "usage-e7383245b47966e6",
+      "category": "usage",
+      "headline": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "summary": "筆者は、Claude Codeに日本語でコード作成を依頼し、体重を記録しないWebアプリのパシャカロを作ったと報告している。食事の写真からAIが摂取カロリーを推定して自動記録するPWAで、無料かつ登録不要としている。"
+    },
+    {
+      "id": "usage-2041022f1c5039b2",
+      "category": "usage",
+      "headline": "VS Code 1.148：エージェント専用の Dev Container と Sandbox profiles。「隔離」の3種類を使い分ける",
+      "summary": "筆者のロホマン シャヒン氏は、2026年11月25日に公開されたVS Code 1.148について、タスクごとに専用のDev Containerを渡す機能を取り上げている。エージェントにコマンドを実行させる際の環境と承認の負担を題材に、関連する2機能はいずれも実験段階だと説明している。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "Sachin SharmaによるClaude Code向けのバグ探索と外部レッドチーム作業用スキル集である。プロジェクトによると、85のスキルと16のスラッシュコマンド、24種類の脆弱性に関する681件の公開報告パターンを収録する。"
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "obraのSuperpowersは、組み合わせ可能なスキルを基にしたコーディングエージェント向け開発手法である。要件の整理から実装計画、TDD、サブエージェントによる作業とレビューまでを扱う。"
+    },
+    {
+      "id": "trending-11418a0ccfe2",
+      "summary": "mjmirzaのApp StoreとGoogle Playへの申請前チェック用ツールと資料集である。プロジェクトによると、128件の却下パターンと修正策を収録するが、審査通過を保証するものではないとしている。"
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "firecrawlのWebデータ取得ツールである。プロジェクトによると、Firecrawl Localは手元の端末でページの取得や巡回、PDFやOffice文書の解析を行い、検索などではFirecrawl Cloudに接続する。"
+    },
+    {
+      "id": "trending-5dd922e14c0c",
+      "summary": "HKUDSのCLI-Anythingは、AIエージェントがソフトウェアを扱うためのCLIを生成するプロジェクトである。CLI-Hubでコミュニティ製CLIの閲覧、導入、管理ができる。"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": "hn-5e3b6c9f20fc",
+      "category": "tools",
+      "headline": "Antigravity CLI users report fourfold quota use with custom agents",
+      "summary": "A GitHub issue reports that Antigravity CLI 1.5.17 consumes four times as much Gemini weekly and five-hour quota per token as 1.5.16 when using a custom agent through ACP. The reporter says the comparison used the same agent, model and prompt, while default-agent quota consumption was unchanged."
+    },
+    {
+      "id": "hn-090d8ba26feb",
+      "category": "industry",
+      "headline": "Andrew Curran reports Anthropic results in theoretical cryptanalysis",
+      "summary": "Andrew Curran claims Anthropic presented theoretical cryptanalysis results at an invitation-only Lattice Frontier Workshop at MIT CSAIL on November 17. He says a scheduled panel on the Anthropic results was subsequently relabeled as a discussion. Curran also reports the formation of a 21-member Cryptography Incident Review Group whose site carried a notice of a forthcoming statement."
+    },
+    {
+      "id": "hn-cc1729875938",
+      "category": "industry",
+      "headline": "Author reports finding a dwarf planet candidate with Claude",
+      "summary": "The author reports finding a dwarf planet candidate in Rubin Observatory's 2025 data with Claude, then locating 13 archival images from 2013 to 2019 after Fable 5.2 identified an orbit-code bug. The account estimates the object's diameter at about 590 km and says one orbit fits the 12-year track to within 0.08 arcseconds. Its shape remains uncertain, so the author describes it as a candidate for dwarf planet status."
+    },
+    {
+      "id": "japan-b127433010e7",
+      "category": "japan",
+      "headline": "Yano Research discusses Fit to Standard's limits and ERP's role in the AI era",
+      "summary": "ITmedia interviews a Yano Research Institute analyst about the limits of aligning business processes with standard ERP functions. The analyst says expense settlement and fixed-asset management can suit standardization, while manufacturing cost calculations and production planning may contain company-specific strengths. The institute expects ERP purchases and migrations intended to support AI agents to contribute to market growth in 2026."
+    },
+    {
+      "id": "japan-1c7a5acd6a67",
+      "category": "japan",
+      "headline": "Emergency patches in the AI era: three things companies need to decide in advance",
+      "summary": "ITmedia examines emergency patch deployment following November disruptions at Microsoft 365, the FAA and JPMorgan Chase. The article stresses that none of the affected parties identified emergency patches for AI-discovered vulnerabilities as the cause, and Microsoft denied AI involvement. It argues that management needs to decide in advance which tests to retain and who can halt deployment."
+    },
+    {
+      "id": "japan-7a04eb8a4b55",
+      "category": "claude-code",
+      "headline": "PR fatigue? Anthropic handles 30,000 daily changes and explains reviews that cut revert rates 40%",
+      "summary": "ITmedia reports on Anthropic's account of code review in the Claude Code team, where Claude writes about 90% of the code. According to that account, merged PR volume more than doubled from June to September 2026 while the proportion requiring reverts fell by more than 40%. The team says it moved much of the code reading to machines, focused human attention on high-risk decisions and invested in quickly reversing mistakes."
+    },
+    {
+      "id": "japan-0da77c206b5d",
+      "category": "japan",
+      "headline": "Vendor-reliant, Edo-era IT faces elimination: 17 old assumptions to drop in the AI era",
+      "summary": "ITmedia reports that Gartner Japan has announced 17 mindsets for companies and individuals to adopt toward 2027. Gartner argues that companies need to build their own capabilities alongside external partners and retain control over decisions and system improvements. It also calls for IT departments to coordinate business transformation and for security to be treated as a management responsibility."
+    },
+    {
+      "id": "japan-b8a0b2930e1d",
+      "category": "claude-code",
+      "headline": "Is programming still fun? How Claude Code changes engineers' roles and ways to survive",
+      "summary": "ITmedia examines how coding agents are changing engineers' work, drawing on comments from software engineer Oikon and Anthropic's reported usage. Oikon says AI handles most coding at AI-native companies and that the volume of agent-generated changes increases the burden on PR review. The article reports that Anthropic's CI jobs increased 25-fold over six months."
+    },
+    {
+      "id": "usage-41eabae11c1049a0",
+      "category": "usage",
+      "headline": "The software factory and trust",
+      "summary": "The author, every's CTO, reports that the company has introduced Claude across the organization and is shifting from individual AI use toward organizational operation. The author says the company has so far focused on TokenMaxxing, increasing how much staff use AI, and describes a framework for later shifting evaluation to TokenOptimization and outcomes. The article also discusses software factories and security as a prerequisite for trusting agents with work."
+    },
+    {
+      "id": "usage-e7383245b47966e6",
+      "category": "usage",
+      "headline": "A beginner tries building a diet app as a personal project",
+      "summary": "The author reports building a diet app by asking Claude Code for help in Japanese despite being a programming beginner. The resulting PWA, パシャカロ, records calorie intake without tracking body weight and uses AI to estimate and log calories from meal photos. The author says it is free, requires no registration and can run full-screen when added to a phone's home screen."
+    },
+    {
+      "id": "usage-2041022f1c5039b2",
+      "category": "usage",
+      "headline": "VS Code 1.148: agent-only Dev Containers, Sandbox profiles and choosing among three types of isolation",
+      "summary": "The author discusses giving each task its own Dev Container in VS Code 1.148, released on November 25, 2026. The article raises concerns about running agents directly on a personal computer and the burden of repeated approval prompts. The author says the release includes two relevant experimental features."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "Sachin Sharma's Claude-BugHunter is a Claude Code skill bundle for bug hunting and external red-team work. According to the project, it includes 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 core vulnerability classes, along with Burp MCP integration."
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "obra/superpowers provides a software development workflow for coding agents built around composable skills. The project describes a process of clarifying requirements, reviewing a design, preparing an implementation plan and using subagents with tests and code review."
+    },
+    {
+      "id": "trending-11418a0ccfe2",
+      "summary": "mjmirza/app-store-compliance provides a reference and pre-submission checker for iOS and Android apps. The project lists 128 documented rejection patterns and fixes, plus privacy manifest and Data safety checks, while explicitly stating that it does not guarantee store approval."
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "firecrawl/firecrawl contains Firecrawl Local, a self-hosted server and SDKs for its services. According to the project, the local tool scrapes, crawls and maps on the user's machine, uses installed Chrome or Chromium for JavaScript pages, and sends search and Alexandria requests to Firecrawl Cloud."
+    },
+    {
+      "id": "trending-5dd922e14c0c",
+      "summary": "HKUDS/CLI-Anything develops command-line interfaces for AI agents to operate software. The project provides CLI-Hub for browsing, installing and managing community-built CLIs, and shows agents using generated interfaces for artifacts such as CAD builds, 3D scenes and diagrams."
+    }
+  ]
+}

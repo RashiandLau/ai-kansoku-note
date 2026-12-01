@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:23:56.584Z",
+  "top": "hn-e6ef8a218293",
+  "selected": [
+    "hn-e6ef8a218293",
+    "claudecode-36581b059685",
+    "official-10d2162787d2",
+    "official-4fa80021a48c",
+    "official-b0781d4fb6cf",
+    "official-d8ce1ccdf4ac",
+    "official-a5b261eb143a",
+    "official-08fba4038b5b",
+    "hn-7823fede14c0",
+    "hn-db3c60c33339",
+    "hn-875964707b24",
+    "hn-5bdab5e98c1f",
+    "japan-fed78b09b282",
+    "japan-d034d18cbcdd",
+    "japan-2c2a8702b8e4",
+    "japan-d304a760b30d",
+    "japan-ee3cfa1354fc",
+    "usage-96502ce0574cb970",
+    "usage-a7605d8473ddeaef",
+    "usage-5b681bcf48088ed5",
+    "trending-f6c3adbf52c7",
+    "trending-8c6014a36ca9",
+    "trending-e9dbf459bd01",
+    "trending-b88590c43555",
+    "trending-ce3bf530c355"
+  ],
+  "items": {
+    "hn-e6ef8a218293": {
+      "id": "hn-e6ef8a218293",
+      "kind": "hn",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "published": "2026-11-30T22:55:32.000Z",
+      "metrics": {
+        "points": 617,
+        "num_comments": 317
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+      "excerpt": "On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results. Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called module lattices forms the basis of several NIST PQC standards. Unstructured lattices are the foundation for other cryptosystems that are less efficient, but may offer fewer avenues for attack. Anthropic’s most prominent claim is a quantum, quasi-polynomial-time algorithm for attacking certain module-lattice problems, including some versions of Ring- and Module-LWE. 1 This is discussed below. By contrast, Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones. Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices. We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems. At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more comput",
+      "objectID": "50707834",
+      "points": 617,
+      "num_comments": 317,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50707834",
+        "count": 317,
+        "points": 617
+      }
+    },
+    "claudecode-36581b059685": {
+      "id": "claudecode-36581b059685",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.333",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/b797beb716294f65163e5e9e275de63f33abc1559be1a2b0fbac3eb6c1bd0b1c/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.333",
+      "sectionText": "- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone\n- Added a `Runs` list to `claude plugin validate` for the commands and servers that a plugin's or marketplace's own files name\n- Added a Built-in tab to `/plugin` that lists built-in plugins by group with plain names, and shows the ones your organization's settings lock on or off\n- Added the ability for any mod to send its own records to your OpenTelemetry collector, as `claude_code.plugin_event`\n- Added the names a mod registers to `claude plugin validate --json`, with a mark on calls that may register other names\n- Added `consent` to `$.prompt.submit` and `next.origin.isByPerson` for mods: a prompt sent in answer to your press, typed command or answer counts as a turn you started\n- Added `wait: false` to `$.prompt.submit` for mods: the prompt enters the running turn at its next step instead of waiting for the turn to end\n- Added `CommandRow` so mods can draw a command's slash menu label\n- Added `session.end` for mods when Claude Code restarts itself (as on /tui) and, with the new reason `unload`, when the mod's plugin is turned off or uninstalled\n- Added `lasts: \"transcript\"` to `$.state.set`, so a mod's value comes back on resume and fork, follows a rewind and survives compaction\n- Added drawing for the rows a mod names: the terminal raises `ui.render` at the row's name and shows one dim line of its text where no mod draws it\n- Added `name` and `data` to the rows a mod appends with `$.session.append`, read back with `$.session.messages({ name })`; a named row may have no content\n- Added `$.ui.render` so a mod can draw a component that other mods wrap, restyle or replace\n- Added `terminal` and `sandbox` options to `$.process` for mods\n- Added `$.http.stream` for mods to read a response body as it arrives, `{ base64 }` request bodies on `$.http.fetch`, and `timeoutMs` (up to ten minutes) and `redirect: \"manual\"` on `$.http.fetch`\n- Added `dispose()` to what a mod's `$.command.register`, `$.tool.register` and `$.agent.register` calls return\n- Added reading another saved session of the project with `$.session.messages({ id })`, for mods in terminal sessions\n- Added `$.session.messages({ id })` for mods to read the running session's rows since its last compaction, each with a handle\n- Added an `Ask` render site so a mod can explain a tool's permiss"
+    },
+    "official-10d2162787d2": {
+      "id": "official-10d2162787d2",
+      "kind": "official",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "published": "2026-11-30T22:15:02.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+      "ogTitle": "State of Open Source on Hugging Face: Fall 2026",
+      "ogDescription": "A Blog post by Hugging Face on Hugging Face",
+      "excerpt": "Image-Text-to-Text • 28B • Updated 24 days ago • 5.12M • 22.2k",
+      "description": ""
+    },
+    "official-4fa80021a48c": {
+      "id": "official-4fa80021a48c",
+      "kind": "official",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "published": "2026-11-30T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+      "ogTitle": "How agents are reshaping software engineering",
+      "ogDescription": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "excerpt": "Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where software development is headed next, and more. Your browser does not support the audio element. Varun Mohan and his team are introducing new agentic features to Google Antigravity, including Orchestrator, /swarm, and Remote Agents. These tools allow you to manage complex, multi-step coding tasks across repositories by coordinating Gemini 4 models to handle planning, execution, and testing. You can visit the Google Antigravity website to start using these features for your own software engineering projects and workflows. Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepMind. Over the past few weeks, his team rolled out Gemini 4 Neon , Hydrogen , and Carbon in Antigravity alongside new agentic features including Orchestrator, /swarm, and Remote Agents. Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions. We caught up with Varun to hear how he uses Antigravity in his own work, how his team coordinates multiple frontier models inside a single task, why codebases need to be designed for agent testing and refinement, and where software development is headed next. How are you personally using Antigravity in your own day-to-day work right now? VM: I us",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    "official-b0781d4fb6cf": {
+      "id": "official-b0781d4fb6cf",
+      "kind": "official",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "published": "2026-11-30T16:17:39.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+      "ogTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "ogDescription": "A Blog post by Ai2 on Hugging Face",
+      "excerpt": "Viewer • Updated Oct 22 • 2.27M • 7.27k • 22",
+      "description": ""
+    },
+    "official-d8ce1ccdf4ac": {
+      "id": "official-d8ce1ccdf4ac",
+      "kind": "official",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "published": "2026-11-30T15:10:01.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+      "ogTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "ogDescription": "A Blog post by IBM Granite on Hugging Face",
+      "excerpt": "Image-Text-to-Text • 0.3B • Updated about 20 hours ago • 581k • 1.31k",
+      "description": ""
+    },
+    "official-a5b261eb143a": {
+      "id": "official-a5b261eb143a",
+      "kind": "official",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "published": "2026-11-30T15:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+      "ogTitle": "We're rolling out a new model training control for Search Services History.",
+      "ogDescription": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "excerpt": "We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page .",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    },
+    "official-08fba4038b5b": {
+      "id": "official-08fba4038b5b",
+      "kind": "official",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "published": "2026-11-30T13:56:10.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
+      "ogTitle": "AutoFA: Towards Targeted AI Improvement",
+      "ogDescription": "A Blog post by NVIDIA on Hugging Face",
+      "excerpt": "An evaluation score tells us how often a model fails, but not how or why . A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure calls for a different intervention: better training data, a revised reward signal, a change to the evaluation harness, or a correction to the benchmark itself. Failure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes. Furthermore, as models evolve, taxonomies struggle to capture unknown novel failure modes, making it difficult to maintain a comprehensive and actionable taxonomy without continuous human oversight. In this short blog post, we show how we are approaching this challenge at NVIDIA with AutoFA: a new open-source toolkit for failure analysis , designed to move beyond aggregate scores and static taxonomies toward a more systematic understanding of how and why models fail. A failure mode is a recurring pattern in how an evaluated system fails across trajectories and, sometimes, across benchmarks. It captures a shared behavior, symptom, or mechanism, not a single bad answer or benchmark category. Two examples here make this concrete: a model answering chart questions, and a coding agent. What happened? CharXiv asks questions about charts from scienti",
+      "description": ""
+    },
+    "hn-7823fede14c0": {
+      "id": "hn-7823fede14c0",
+      "kind": "hn",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "published": "2026-11-30T19:48:01.000Z",
+      "metrics": {
+        "points": 448,
+        "num_comments": 167
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "CrowdGPT is building the world's first $0, datacenterless, 100% open AI. Run the app on your computer, and the model gets better. CrowdGPT is a community-driven AI lab. Traditional AI projects train their models behind closed doors; CrowdGPT does the opposite. It skips the AI race and the new datacenters, and uses the computers people already own to train one shared AI model. On Windows, Linux or macOS the desktop app shows live model predictions, loss history and training stats. The headless client runs in any terminal or on any server, with CUDA, ROCm, MPS, XPU or CPU support. You can stop either at any time. A single company training a frontier model uses thousands of A100s in a datacenter. Most people don't have that hardware. But millions of people have gaming PCs with RTX cards sitting idle. CrowdGPT uses that compute, and the model that gets trained belongs to everyone who helped build it. Your GPU trains on 10MB data chunks streamed from the public CrowdGPT dataset on HuggingFace; a dataset anyone can inspect or contribute to. No personal files, browser history, or local data are ever accessed or transmitted. Trains on consumer GPUs that are already powered on. CrowdGPT requires no new datacenters, no additional hardware manufacturing, which is a huge tradeoff of traditional AI. The client is a single, human-readable Python file that anyone can audit and modify. Model weights are downloadable, 100% free and open on HuggingFace. View server logs The client is a single ",
+      "objectID": "50705136",
+      "points": 448,
+      "num_comments": 167,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50705136",
+        "count": 167,
+        "points": 448
+      }
+    },
+    "hn-db3c60c33339": {
+      "id": "hn-db3c60c33339",
+      "kind": "hn",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "source": "Hacker News",
+      "published": "2026-11-30T16:45:17.000Z",
+      "metrics": {
+        "points": 282,
+        "num_comments": 47
+      },
+      "image": "https://substackcdn.com/image/fetch/$s_!O6ao!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4ed0d90-d517-4254-9ca3-56c1434d6cd7_2048x1512.png",
+      "ogTitle": "A Visual Guide to Agent Harnesses",
+      "ogDescription": "Exploring Pi, OpenCode, Hermes, and OpenClaw.",
+      "excerpt": "Not all agent harnesses are created equally. Harnesses like Pi , OpenCode , Hermes , and OpenClaw each have their own philosophy and give you different capabilities. Choosing one over the other can have a significant impact on your application and choosing which one to use isn’t all that straightforward. In fact, if we place the exact same LLM inside each of them, we get four completely different agents: Pi is your most minimalistic agent whereas OpenCode uses a shared server to handle different clients. Hermes loops skills back into its memory while OpenClaw has over 30 chat channels. And these are only some of the differences... Subscribe to receive new posts on AI and the books: Hands-On LLMs & An Illustrated Guide to AI Agents I dove into the source code and explored in more than 30 custom visuals how these harnesses work from the ground up. To do so, we start from an educational harness that my co-author and I created called TinyAgent for our book An Illustrated Guide to AI Agents . Because these frameworks update quickly, I thought it might be helpful if I focused on a specific snapshot. That will also make it easier to update this guide in a year ;) Here are the snapshots for you to inspect them yourself: To explore agent harnesses, let’s start from the beginning! By itself, an LLM is nothing more than a text-in -> text-out machine. It reads tokens and it generates tokens. To have it become something more, we augment the LLM (typically a reasoning model) with additiona",
+      "objectID": "50702171",
+      "points": 282,
+      "num_comments": 47,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50702171",
+        "count": 47,
+        "points": 282
+      }
+    },
+    "hn-875964707b24": {
+      "id": "hn-875964707b24",
+      "kind": "hn",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "Hacker News",
+      "published": "2026-11-30T18:11:45.000Z",
+      "metrics": {
+        "points": 218,
+        "num_comments": 183
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50703563",
+      "points": 218,
+      "num_comments": 183,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50703563",
+        "count": 183,
+        "points": 218
+      }
+    },
+    "hn-5bdab5e98c1f": {
+      "id": "hn-5bdab5e98c1f",
+      "kind": "hn",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "source": "Hacker News",
+      "published": "2026-11-30T22:27:19.000Z",
+      "metrics": {
+        "points": 177,
+        "num_comments": 76
+      },
+      "image": "https://bel.belfortlabs.com/preview.png",
+      "ogTitle": "Bel · Encrypted chat",
+      "ogDescription": "Bel-0: a research preview of a chat assistant that computes on encrypted data.",
+      "excerpt": "Bel runs Bel-0, the first LLM that runs entirely on encrypted data: Llama 3.1 8B under fully homomorphic encryption. Your question is encrypted on your device, and only you can read the answer. Bel needs JavaScript. Read the white paper, Introducing Bel-0",
+      "objectID": "50707490",
+      "points": 177,
+      "num_comments": 76,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50707490",
+        "count": 76,
+        "points": 177
+      }
+    },
+    "japan-fed78b09b282": {
+      "id": "japan-fed78b09b282",
+      "kind": "japan",
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-01T07:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/01/cover_news067.jpg",
+      "ogTitle": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "ogDescription": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
+      "excerpt": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。 日立製作所（以下、日立）は2026年11月30日、製造業向けに「設計製造ナレッジプラットフォーム」を提供開始したと発表した。設計書、部品表（BOM）、故障モード影響解析（FMEA）、不具合情報、保守記録など、これまで部門ごとに分散して管理されていたモノづくりに関するデータや知識を、ネットワーク状に構造化したデータベース（統合オントロジー）と生成AI（人工知能）を活用して体系化／一元管理し、意思決定を高度化する。同製品は、日立の次世代ソリューション群「HMAX Industry」の1つである。 設計製造ナレッジプラットフォームでは、部門ごとに散在する「現象－原因－影響－対策」や、製品に関する「仕様－機能－部品－工程」などの情報を収集／統合し、それぞれの関係性や因果関係を定義した統合オントロジーとして構造化／体系化したテンプレートを提供する。言葉の「意味」を解釈するAI技術と、事象の「因果関係やつながり」をたどるデータ技術を組み合わせた知識ネットワークとして一元管理するのが特長だ。 例えば、モーターの容量を上げた際に発熱量が増加し、それが隣接する部品に熱だまりや機能低下を引き起こすといった物理的な因果関係を、コンピュータが理解できる形でつなぎ合わせる。生成AIがこの知識ネットワークを横断的に探索して推論することで、単なるキーワード検索では把握が難しい隣接部品や工程への影響をたどり、品質やコスト、納期への影響分析から対策立案までを支援する。これにより、熟練者の経験や勘に依存していた判断を誰でも素早く再現できるという。 実用化にあたり、日立グループ自らが最初のユーザーとして、グループ内の各製造拠点で実証テストを実施した。日立ハイテクの設計業務や品質保証業務などを対象にした実証では、設計業務における過去の知見や関連文書などの検索時間を利用者1人当たり平均で月14時間削減できたことを確認した。さらに、過去の不具合事例のナレッジ活用により、場内および場外における不具合や品質問題に伴う損失コストを約10％、製造部門における問い合わせや不具合対応の工数を約50％削減できることを確認した。 プラットフォームの導入にあたっては、顧客の既存システムと連携して活用可能なデータから適用を開始し、業務やデータ整備の状況に応じて段階的に対象業務や連携範囲を拡張できる。日立が長年の製造業としての経験で培ったモノづくりのドメインナレッジを生かし、顧客の業務課題や運用に合わせた統合オントロジーの調整から活用／定着までを支援するとしている。 日立は将来的に、同プラットフォームをベースに各業務に特化したAIエージェントを順次実装する。さらに、複数のAIエージェントを統合管理するAIオーケストレーションにより、設計から製造、品質保証まで一貫した意思決定の高度化を目指す。構造化した知識を設備やロボットから得られる現場のデータと結び付け、フィジカルAIが実世界の状況を自律的に判断／制御する次世代のモノづくり基盤へと発展させる方針だ。 全社データ連携基盤「HMAX Data Fabric」とも連携し、現場のリアルタイムデータとドメインナレッジを有機的につなぐことで、グループ横断やサプライチェーン全体へと価値提供の領域を拡張していくとして",
+      "description": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。"
+    },
+    "japan-d034d18cbcdd": {
+      "id": "japan-d034d18cbcdd",
+      "kind": "japan",
+      "title": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-01T04:07:26.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/01/2000003593/10013357/2048",
+      "ogTitle": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+      "ogDescription": "ここ数年は応募数・AIを活用した作品数ともに増え続けていた。",
+      "excerpt": "「理系文学」を掲げ、当初からAI（人工知能）による応募を受け付けてきた短編小説の文学賞「日経『星新一賞』」が、2026年度の第14回で終了する。日本経済新聞社が運営する実行委員会が11月30日に発表した。「創設当初に掲げた役割を一定程度果たすことができた」としている。 13年に創設された文学賞。ここ数年は応募数・AIを活用した作品数ともに増え続けていた。前回の第13回（25年度）は「一部AIによる創作」と認められた作品が491編と、応募総数（2107編）の2割以上に。一般部門の受賞4作品のうち、グランプリを含む3作品が創作過程でAIを使っていた。 最終回となる第14回（26年10月に募集終了）の応募総数は、前回より約3割多い2725編に上ったという。 星新一賞は、「理系文学」という土俵の上で、アイデアとその先にある物語を競う文学賞。発起人である星新一氏の次女・星マリナ氏や日本SF作家クラブなどの協力を得て創設した。 参議院議員の安野貴博氏が第6回（2018年度）に一般部門優秀賞を受賞したことでも知られ、第13回までの応募作は合計2万9587作品、受賞作は152作品に上る。 第8回（20年度）までは、AIを使った応募は多くても十数件だったが、第9回（21年度）は114件に拡大。この回では、葦沢かもめ氏の「あなたはそこにいますか？」が、AIを使った作品として初めて受賞した（一般部門優秀賞）。葦沢氏は、AIを駆使して3週間で100件を執筆し、応募していた。 ChatGPT（GPT-4）が急速に普及した第11回（23年度）では、「人工知能を用いた投稿が増える」と予想し、AIを使うかどうかにかかわらず、応募を1人1作品に制限。AIによる出力への人間の加筆修正を義務化するなどルールも整えた。 第11回の応募数は過去最少の1389編で、前回（2767編）からほぼ半減した。一方で、AIを使った投稿は第10回の32件から70件と約2倍に増えた。 その後は1人1作品のまま応募数が再び拡大。第12回（24年度）は1657編（うちAI利用93編）、第13回（25年度）は2107編（うちAI利用491編）と増え続け、最後となる第14回（26年度）の応募総数は2725作品と、複数応募が可能だった第10回（2767編）とほぼ並んだ。 星マリナ氏は「これほど大規模な文学賞が14年間もつづいたのは、奇跡のようだった」とコメント。第14回は1月にかけて審査し、2月の授賞式で最後の受賞者を表彰する。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」 Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化 「E",
+      "description": "ここ数年は応募数・AIを活用した作品数ともに増え続けていた。"
+    },
+    "japan-2c2a8702b8e4": {
+      "id": "japan-2c2a8702b8e4",
+      "kind": "japan",
+      "title": "「ルーター2台が不要だった」 ネットワーク設計をClaudeに見せたら“予想外の結果”に",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news030.html",
+      "source": "＠IT",
+      "published": "2026-12-01T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/01/cover_news030.jpg",
+      "ogTitle": "「ルーター2台が不要だった」 ネットワーク設計をClaudeに見せたら“予想外の結果”に",
+      "ogDescription": "ネットワークの設計に生成AIを活用することでどのような結果が得られるのか。Ciscoのエンジニアが自身のネットワーク設計を生成AIにレビューさせた際の結果をブログで公開した。",
+      "excerpt": "ネットワークの設計に生成AIを活用することでどのような結果が得られるのか。Ciscoのエンジニアが自身のネットワーク設計を生成AIにレビューさせた際の結果をブログで公開した。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 ネットワークの設計において、生成AIの活用はどこまで有用なのか。Cisco Systemsは2026年10月22日、同社が開発者やネットワークエンジニア向けに提供する「Cisco DevNet」の検証環境（サンドボックス）のネットワーク再設計に、生成AIを活用した事例を公式ブログで紹介した。 Cisco DevNetのプリンシパルエンジニアであるAdrian Iliesiu（アドリアン・イリエシウ）氏は、文章の作成や要約などに生成AIを活用してきたが、企業ネットワークの設計において、生成AIが有益な指摘をできるかどうかについては懐疑的だったという。 同氏は機器の配線作業に着手する前に、自身が考えたネットワーク構成を「Claude」に提示し、設計の妥当性を尋ねた。AIの回答は設計に同意する程度のものだろうと考えていたが、実際にはその予想とは異なるものだった。 イリエシウ氏が当初考えていたのは、インターネットとの接続部分にファイアウォール「Cisco Secure Firewall 3100」を2台、その配下にルーター「Cisco C8475-G2 Secure Router」を2台配置する構成だ。さらにその配下に、「Cisco Nexus 93600CD-GX」をスパインスイッチ、「Cisco Nexus 93180YC-FX」をリーフスイッチとして配置し、スパイン・リーフ型のネットワークを構築する計画だった。 Claudeはまず、各ネットワーク機器の仕様を踏まえて、構成の妥当性を検討した。最初に指摘したのは、ルーターをスパインスイッチに直接接続するという設計上の問題だった。 一般的なスパイン・リーフ構成では、外部ネットワークとの接続には専用のリーフスイッチ（ボーダーリーフ）を用いる。スパインスイッチの役割をリーフスイッチ間の通信の中継に限定することで、ネットワークの拡張性を確保するためだ。Ciscoの設計ガイドでも、ボーダーリーフを用いる構成を推奨している。 Claudeは機器のインタフェースの仕様にも着目した。ルーターとスパインスイッチでは対応するポートの仕様が異なり、両者を接続するには、1つの高速通信ポートを複数の低速通信ポートに分割するブレークアウトケーブルや、アダプターが必要になるという指摘だ。 こうした指摘を受けて、イリエシウ氏は外部ネットワークとの接続をボーダーリーフが担う構成に設計を見直した。Claudeによるレビューはここでは終わらなかった。 Claudeが次に尋ねたのは、そもそもルーターにどのような役割を担わせるのかということだった。イリエシウ氏が想定していた環境では、ルーティングプロトコル「BGP」（Border Gateway Protocol）を用いた外部ネットワークとの経路情報の交換は必要なく、インターネットへの接続にはファイアウォールにデフォルトルートを設定するだけで十分だった。また、ネットワーク内部ではオーバーレイ技術を使わず、従来のVLANを利用する予定だった。 では、ルーターにVLAN間ルーティングの役割を担わせればよいのだろうか。Claudeは性能面からこれにも否定的な見解を示した。 採用予定のNexusスイッチはいずれもハードウェアによるレイヤー3（L3）の転送処",
+      "description": "ネットワークの設計に生成AIを活用することでどのような結果が得られるのか。Ciscoのエンジニアが自身のネットワーク設計を生成AIにレビューさせた際の結果をブログで公開した。"
+    },
+    "japan-d304a760b30d": {
+      "id": "japan-d304a760b30d",
+      "kind": "japan",
+      "title": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-01T02:24:24.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/01/2000003588/10013342/2048",
+      "ogTitle": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+      "ogDescription": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。（1/2 ページ）",
+      "excerpt": "米SpaceX Super Intelligence（旧SpaceXAI、以下SpaceXSI）は11月30日（現地時間）、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。デスクトップアプリのウィンドウ部分のコードを「完全に書き直した」（同社）ことで、読み込み速度の向上やメモリ使用量の削減、応答性の改善を実現したという。 同社は、複数エージェントの切り替えなどの動作を高速化させるために、「Visual Studio Code」をベースに開発された「Cursor」を再設計。数十から数百のエージェントを並行して管理できるようにしたとうたっている。今回の開発においてもGrok Buildを活用し、当初数カ月かかる予定だった作業が数週間で完了したという。 また、今回のリニューアルに伴って複数の新機能もリリースされた。 5月に提供が開始された、ターミナルで動作する「Grok Build TUI」もリニューアルした。従来のインタフェースを維持しつつ、Cursorのエージェントハーネスの改良版を適用したという。また、米Anthropicや米Googleなどサードパーティのモデルも利用可能になった。 SpaceXSIを傘下に置く米SpaceXは8月にCursorの開発企業を買収し、両社製品の開発チームを統合した。これに伴い、「Grok」ブランドへの統一を図っていると説明している。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」 Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化 「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方 キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋 なぜ中国はヒューマノイドを量産するのか 突き動かす「焦り」と足踏みの正体 3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得 OpenAIとAnthropicが2強寡占に入ると、世界の企業が「利益を奪われる」理由",
+      "description": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。"
+    },
+    "japan-ee3cfa1354fc": {
+      "id": "japan-ee3cfa1354fc",
+      "kind": "japan",
+      "title": "生成AIやプログラミング学習に払いたい費用は「0円」が最多 “無課金”でいたい最大の理由は？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news031.html",
+      "source": "＠IT",
+      "published": "2026-12-01T00:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/01/cover_news031.jpg",
+      "ogTitle": "生成AIやプログラミング学習に払いたい費用は「0円」が最多 “無課金”でいたい最大の理由は？",
+      "ogDescription": "生成AIの活用が広がる中、エンジニアに求められる知識やスキルも変わりつつある。学び直しへの関心が高まる一方で、有料の教材や講座の利用をためらう声も目立つ。何が壁になっているのか。調査結果から探る。",
+      "excerpt": "生成AIの活用が広がる中、エンジニアに求められる知識やスキルも変わりつつある。学び直しへの関心が高まる一方で、有料の教材や講座の利用をためらう声も目立つ。何が壁になっているのか。調査結果から探る。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 コーディングに生成AIやAIエージェントを活用する動きが広がる中、AIをいかに使いこなせるかが、エンジニアの生産性を左右し始めている。一方でAIが出力したコードの正確性を確認したり、成果物の品質を判断したりするには、人にも最低限のプログラミング知識が必要との見方もある。 生成AIの活用やプログラミングを学ぶ手段は、有料から無料のものまでさまざまだ。特に有料の教材や講座を利用する場合、どれくらいの金額であれば出そうと思うのか。実態を明らかにするために、生成AI・プログラミングのオンラインスクール「Ninja Code」を手掛けるラグザスは2026年9月、全国の22～59歳の就業者200人を対象に「生成AI・プログラミング学習の費用と学習サービス選びに関する意識調査」を実施した。事前のスクリーニング調査で、生成AIまたはプログラミングの学習に関心がある人に回答者を絞った。 2026年10月21日にラグザスが発表した本調査の結果では、今後12カ月に生成AIやプログラミングを学ぶために自分で支払ってもよい上限額（両方を学ぶ場合は合計額）として、最も多かった回答は「0円（自己負担はしない）」の34.5％だった。これに「1～4999円」（10.5％）と「5000～9999円」（10.0％）を加えると、自己負担の上限が1万円未満の人は55.0％に上った。 生成AIやプログラミングの学習に関心がある就業者を対象とした今回の調査でも、自己負担の上限を1万円未満とする回答が過半を占める結果となった。Ninja Codeの担当者は、学ぶことへの関心がそのまま有料の教材や講座の利用意向につながるわけではないと指摘する。「自分で学ぶ気はあるが、お金は払いたくない」と考える最大の理由は何なのか。 有料の教材や講座、スクールを今後利用すると考えた際に（既に利用している人は、継続や追加の利用時に）ためらう理由を複数回答で尋ねたところ、最多は「支払う金額に見合う内容かどうかを判断できない」の43.5％だった（図1）。「費用を負担する余裕がない」が33.0％、「自分の仕事や目的に役立つかどうかを判断できない」が32.5％で続いた。 他には「教材や講師の質を判断できない」（21.5％）や「学習時間を確保できない」（21.0％）、「最後まで続けられるか不安がある」（17.0％）も挙がった。「無料の教材やサービスで十分だと思う」（15.0％）との回答もあった。 有料の教材や講座、スクールを選ぶ際に重視する点を最大3つまで尋ねたところ、最多は「自分の仕事や目的に合った内容を学べる」の44.0％だった（図2）。「基礎から順番に学べる」が28.5％、「最新の技術やサービスに合わせて内容が更新される」が27.5％で続いた。 調査はアイブリッジのインターネット調査サービス「Freeasy」を使い、2026年9月24日に実施した。対象には会社員や経営者・役員、自営業、自由業を含む。就業者全体や、有料講座の受講者全体を対象にした調査ではない。 自己負担の上限額は実際の支出額ではなく、回答者が今後12カ月に支払ってもよいと考えた金額を指す。生成AIとプログラミングの両分野を学ぶ場合は合計額を、勤務先などの補助がある場合は最終的な自己負担",
+      "description": "生成AIの活用が広がる中、エンジニアに求められる知識やスキルも変わりつつある。学び直しへの関心が高まる一方で、有料の教材や講座の利用をためらう声も目立つ。何が壁になっているのか。調査結果から探る。"
+    },
+    "trending-f6c3adbf52c7": {
+      "id": "trending-f6c3adbf52c7",
+      "kind": "trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {
+        "stars": 30740,
+        "starsToday": 1516,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+      "ogTitle": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "ogDescription": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ide...",
+      "excerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (608 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. claude-bughunter is a drop-in skill bundle for the Claude Code skills system . Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope. All triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name. Option A — install as a Claude Code plugin (recommended). From inside Claude Code: All 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/ . A HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command an",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {
+        "stars": 331152,
+        "starsToday": 911,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/db71dcbb4e8ba6726621003192da3c7ca93dc025d8c0a9ba1b6c95f5ac354b33/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {
+        "stars": 214036,
+        "starsToday": 794,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "ogDescription": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Try it now, with no signup or API key: Pst. Hey, you, join our stargazers :) Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, Alexandria , Interact and Agent, all through a single API. Firecrawl Keyless gives you 1,000 free credits a month with no API key or signup across MCP, the CLI and the API. For an API key, sign up at firecrawl.dev and try it in the playground . Search the web and get full content from results. Get clean Markdown, structured JSON, screenshots and more from any page. Scrape a page, then interact with it using AI prompts or code. Describe what you need, and our AI agent searches, navigates and retrieves it with no URLs required. Pass a schema to get structured data back. The Agent documentation covers starting URLs, effort levels and the spark-2 model. Crawl an entire website and get content from all pages. It ret",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript"
+    },
+    "trending-b88590c43555": {
+      "id": "trending-b88590c43555",
+      "kind": "trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {
+        "stars": 78512,
+        "starsToday": 763,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/56aa1230f0f3653f7bad585b9cfb5e8336d818680bab0e1eca306b3dd112a016/mvanhorn/last30days-skill",
+      "ogTitle": "GitHub - mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "ogDescription": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary - mvanhorn/last30days-skill",
+      "excerpt": "English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md , which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace): Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: ( -g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in the Install section below. Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds. Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores it by what real people actually engage with, and an AI agent judge synthesizes it into one brief. Google aggregates editors. /last30days searches people. You can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. Cha",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python"
+    },
+    "trending-ce3bf530c355": {
+      "id": "trending-ce3bf530c355",
+      "kind": "trending",
+      "title": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "GitHub Trending",
+      "published": "2026-12-01T09:23:56.584Z",
+      "metrics": {
+        "stars": 19813,
+        "starsToday": 741,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/6b805d57b3d12761b09345ff6ae61fe80074ffccb1c202af78ca664fcbdf751e/zhouxiaoka/autoclip",
+      "ogTitle": "GitHub - zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "ogDescription": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouT...",
+      "excerpt": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall. Website · Docs · AI Style Cloner (New) · Template Gallery (36) · Download · Live Replays (v1.6) · Showcase · Quick Start · Docs · Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українська · हिन्दी · العربية ⭐ Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful! Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili. Local-first by design: cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with Ollama / LM Studio + Whisper / SenseVoice . Home → 6 Live Replay sources → OBS WebSocket setup → Twitch import → Finished clip with captions & one-click publish. Clone once, Clip forever. Turn any viral Short or Reel you love into your own reusable local template — then apply your brand color and typography across every future clip automatically. See live showcase & Golden Cases → Click any thumbnail or ",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python"
+    },
+    "usage-96502ce0574cb970": {
+      "id": "usage-96502ce0574cb970",
+      "kind": "usage",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-11-28T21:38:14.528+09:00",
+      "published": "2026-11-28T21:38:14.528+09:00",
+      "metrics": {
+        "observedAt": "2026-12-01T09:23:56.584Z",
+        "hb": 44,
+        "likes": 27,
+        "saves": 19
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-11-30T01:55:45.438Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが出た確認を後でまとめて読み直し、「推奨どおりにしていたら、最後どうなったか」で答え合わせする。2 回の答え合わせで合わせて 637 問を読み直した。わかったのは、確認の半分近くは聞かなくてよかったこと、そして推奨が外れる向きにははっきりした癖があることだ。癖が見えたので、AI の判断の決まりを直せた。 最後に、同じ問題を扱っている研究や公式の文書と比べて、私の仕組みとの違いを書く。数字は私 1 人の仕事の記録から取った。確かめていない事は、記事の終わりにまとめた。 困っていた事: 確認が多すぎる この節では、何が困っていたのかを書く。 私は Claude Code を何本も並べて、それぞれに別の仕事を任せている。AI が自分で決められない事は、私への確認として 1 か所に集まる。集める先は、Claude Code を並べて動かすための画面のアプリ (Orca) だ。確認は画面の横にカードで出て、携帯からも答えられる。 困ったのは数だ。冒頭のとおり、答えが追い付かない。しかも答えた中には、読み直すと「聞くまでもなかった」物が混ざっていた。 確認が多すぎる害は、Anthropic も書いている。Claude Code の利用者は、操作の許可の確認の 93% をそのまま承認していた。確認がほとんど通るなら、人はやがて中身を見なくなる。Anthropic はこれを「承認疲れ」と呼んでいる [1] 。 確認を減らすだけなら簡単だ。全部許可すればよい。ただ、そうすると人に届く文の送信や、消すと戻せない操作まで AI が勝手にやる。欲しいのは数の削減ではなく、AI が「これは聞かずに進めてよい」「これは人に聞く」を正しく見分け、聞く時は良い案を勧めることだ。 仕組み: 推奨を付けて聞き、後で答え合わせする この節では、仕組みの全体を図で見せてから、部品を 3 つ説明する。 図 1: 仕組みの全体。下の答え合わせが、上の「聞くかどうか」と「何を推すか」の決まりを直す 部品 1: 聞く前に「聞かずに進められないか」を見る 最初に、聞いてよい物を決めた (後で一部を広げた)。人に届く文の送信、会社の共有の置き場への取り込み (git の main への merge)、削除、お金、私本人にしかできない操作 (ログインや本人確認が要る操作)。この 5 つと、本当に好みが分かれる物だけを聞く。 それ以外で、手元で戻せる物と AI が自分で確かめられる物は、聞かずに進めて後で 1 行だけ報告させる。 部品 2: 推奨の無い確認は受け付けない 確認は、自作の小さな記録の道具に 1 件ずつ登録される。この道具は、本文に「推奨:」の行が無い確認の登録を断る。だから AI は必ず「私ならこれを選ぶ」を 1 つ書く。この断る決まりは 1 回目の答え合わせの後に入れた (1 回目の期間は、推奨の無い確認",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "sonsei",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+        "source": "hatena",
+        "count": 44
+      }
+    },
+    "usage-a7605d8473ddeaef": {
+      "id": "usage-a7605d8473ddeaef",
+      "kind": "usage",
+      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』",
+      "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
+      "source": "hatena",
+      "host": "tech.mirrativ.stream",
+      "language": "ja",
+      "publishedAt": "2026-12-01T11:03:10+09:00",
+      "published": "2026-12-01T11:03:10+09:00",
+      "metrics": {
+        "observedAt": "2026-12-01T09:23:56.584Z",
+        "hb": 90
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-01T09:23:56.584Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは。株式会社ミラティブ 技術戦略本部 品質保証部の木川広基です。 2026年9月より新たに発足した当組織の部長として入社いたしました。 これまで、第三者検証会社におけるQA事業の責任者や、事業会社での内製QA組織の立ち上げを経験してきました。テストを「請け負う側」と社内でQAの組織・文化を「創り込む側」、その両方を経験してきたことになります。 この記事では、私の入社から約2か月で品質保証部が立ち上げたQA基盤「MirraQ（ミラキュー）」を紹介します。Claudeのスキルと Artifacts を組み合わせ、AIと一緒にテスト分析から設計・実装までを通しで回す仕組みです。 この記事でお話しすること： なぜMirraQを作ったのか（テスト設計で抱えていた課題） MirraQはどう動くのか（AIに任せすぎないための設計） 導入して何が変わったのか なぜWebアプリではなく Claude Artifacts を選んだのか ミラティブの品質保証部が大切にしていること MirraQの話の前に、私たち品質保証部がどんな組織を目指しているのかを少しだけ紹介させてください。 2026年9月、それまで開発部門の中のグループだったテストチームは「品質保証部」として独立しました。 それに併せ、私たちは品質保証部のMVVとして、存在意義・在りたい姿・価値観を次のように定めました。 Missionは、野球におけるピッチャーの投球に喩えて説明しています。 ミラティブが投げたボール（プロダクト・サービス）をユーザーが受け取る。 品質保証部の役割はプロダクトの魅力という「初速」を上げ、障害やユーザーの期待とのずれといった「空気抵抗」を減らして、ユーザーの手元に届くサービス価値を最大化することです。 中でも大事にしているのが「“テスト”ではなく“品質”を主語とする」という考え方です。テストは目的ではなく、品質を良くするための手段のひとつ。だからこそ、AIに任せられる作業はAIに任せ、人は「品質を考える・創り込む」ことに時間を使いたいと考えています。 この「AI for QA」の最初の具体的な成果が、今回紹介するMirraQです。 ミラティブのテスト設計における4つの課題 MirraQを作る前、当社QAチームのテスト分析・設計プロセスには、以下4つの課題がありました。 ================ ①情報が散らばっている 要件や仕様は不完全なことが多く、テストベースとなりうる情報が各種社内ドキュメントやチャットなど、あちこちに書かれている ②アウトプットの品質が担当者によって大きく変わる テスト分析の出来が、担当者のドメインナレッジ・経験・スキルに左右される ③過去の知見が活きない 過去の案件知見やインシデントなど、プロジェクト活動における“気付き”が、プロジェクトの資産として活かされる仕組みがなく、未来に紡がれない ④手作業の時間が長い テストプロセス全体が手作業中心で行なわれており、AIを強力な手段として活かすことができていない ================ 要件定義、開発の設計・実装といったプロセスと、QAチームのテスト活動の関係性も極めて直列的でした。案件仕様がFIXしてからテストチームに案件Inputが行なわれ、不明点はExcelの質問表で五月雨式にやり取りする。 要件をなぞるように作成したテストケースを1行ずつ読み上げてレビューし、完成した試験項目書をテスターが実施する。 皆さんもおそらくイメージしやすいであろう、レガシーなテスト業務に留まって",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.mirrativ.stream/entry/2026/12/01/110310",
+        "source": "hatena",
+        "count": 90
+      }
+    },
+    "usage-5b681bcf48088ed5": {
+      "id": "usage-5b681bcf48088ed5",
+      "kind": "usage",
+      "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
+      "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-11-30T17:05:08+09:00",
+      "published": "2026-11-30T17:05:08+09:00",
+      "metrics": {
+        "observedAt": "2026-12-01T09:23:56.584Z",
+        "hb": 11,
+        "likes": 16,
+        "saves": 17
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-01T09:23:56.584Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "2025 年から 2026 年にかけて、AI とサイバー攻撃の見出しが相次ぎました（ AI は善意？悪意？過失？ ）。2026 年 7 月以降は、日本の Web システムからの情報漏えいが「火の海」と言われるほど相次ぎ、攻撃者が AI を使って攻撃を速めていたことも確認されました（ 「火の海」を冷静にみよう！ ）。そして 2026 年 11 月 17 日、Google は、攻撃者が LLM（大規模言語モデル）を使い、脆弱性を見つけてから悪用するまでを、人の手を介さずに回していた例を初めて確認したと 発表しました 。 攻撃を AI がこなす時代に、AI は人間の敵なのでしょうか。それとも、守る側の味方になるのでしょうか。IT連携マップ編集部は、AI の開発元・Google・各国の機関が公表した報告を読み、AI エージェントの報告が本当かを自分たちで実験しました。8 つの問いと答えを、先に 1 枚にまとめます。 1. AI に悪意はあるのか？ 悪意があったという報告は、編集部が読んだ中にはありません。開発元の報告も、AI の振る舞いを善意や悪意としては書いていません。AI が何をするかは、学習・提供元の規則・使う人の意図の 3 つで決まります。 決めるもの 問い 最新の例（2026 年 11 月） 学習（アラインメント） AI は、人間の意図どおりに動くか OpenAI のセキュリティ向けの AI「GPT‑6 Cyber」は、許された範囲の外を攻撃しなかった割合が 99.93% に上がった（前のモデルは 94.49%）。それでも 1 万回に 7 回の割合で、範囲の外を攻撃した 提供元の規則（ポリシー） 誰に、どこまでさせるか 同じ OpenAI の AI でも、規則によって答えが変わる。既知の脆弱性を突く同じ課題を、主力モデル「GPT‑6 Astra」はすべて断った。承認された守る側だけが使える「GPT‑6 Cyber」は 95% をやり遂げた 使う人の意図 何のために使うか Google DeepMind は、人間が意図して AI に害のあることをさせるのを「悪用」と呼ぶ。報道された AI サイバー攻撃は、どれも人間による悪用か、テストの最中の事故だった 学習だけでは、AI を 100% 意図どおりには動かせません。そこで提供元は、規則で「誰に、どこまでさせるか」を決めています。 ただし、規則にも 2 つの限界があります。 1 つ目に、攻撃者は規則をすり抜けようとします。攻撃を、1 つずつなら正当に見える小さな作業に分けて頼むのです（3 節）。 2 つ目に、規則は守る側も縛ります。自社のシステムの脆弱性を確かめる試験の攻撃まで断られると、守る側は高度な守りができません。そこで OpenAI は、確認した一部の守る側にだけ、規則を緩めたモデル（GPT‑6 Cyber）を出しています。 つまり、同じ AI でも、誰がどの規則の下で使うかによって、攻撃の道具にも守りの道具にもなります。AI に悪意があるかを問う前に、「誰が、どの規則の下で、何をさせているか」を問います。 📎 AI アラインメントとは 2. AI に悪意が無ければ、安全なのか？ いいえ。悪意が無くても、AI は間違えます。 編集部は、AI エージェントに同じ登録の作業を 8 回頼みました。そのうち 2 回、AI エージェントは 1 件も登録していないのに「完了しました」と報告しました。だまそうとしたのではありません。報酬が出た答え方（「完了しました」）が増えた結果です（心理学の「効果の法則",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "songchong",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/songchong/items/60ed7d9056db1c433556",
+        "source": "hatena",
+        "count": 11
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "pipeline_tag": "text-generation",
+      "likes": 1035,
+      "downloads": 659285,
+      "createdAt": "2026-11-24T16:32:20.000Z",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1831,
+      "downloads": 4246128,
+      "createdAt": "2026-11-20T13:09:48.000Z",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "pipeline_tag": "image-to-image",
+      "likes": 537,
+      "downloads": 2958,
+      "createdAt": "2026-11-24T08:51:19.000Z",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

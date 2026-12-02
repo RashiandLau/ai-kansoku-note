@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T16:06:15.826Z",
+  "top": "hn-0cc8ad6c16bc",
+  "selected": [
+    "hn-0cc8ad6c16bc",
+    "claudecode-a76b54a72f47",
+    "codex-b6b696f15133",
+    "official-b63be8ae138d",
+    "official-8d911eb36001",
+    "official-02aec8b53abe",
+    "official-0578a492dd71",
+    "official-167cc122864d",
+    "hn-d7fc64141297",
+    "hn-96fba965dd9d",
+    "hn-dd05f6b63cb6",
+    "hn-0cf6ad0d8f69",
+    "hn-ab8aa3015f9c",
+    "japan-53f136230ac6",
+    "japan-9cd036290b11",
+    "japan-071d5e86550b",
+    "usage-a3047f876759b843",
+    "usage-a423c96416227f26",
+    "usage-4002e5dff7de7357",
+    "trending-f6c3adbf52c7",
+    "trending-8c6014a36ca9",
+    "trending-e9dbf459bd01",
+    "trending-9c939c7199af",
+    "trending-ce3bf530c355"
+  ],
+  "items": {
+    "hn-0cc8ad6c16bc": {
+      "id": "hn-0cc8ad6c16bc",
+      "kind": "hn",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "published": "2026-12-01T17:52:30.000Z",
+      "metrics": {
+        "points": 1678,
+        "num_comments": 657
+      },
+      "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "ogTitle": "Introducing Amazon Ergo",
+      "ogDescription": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "excerpt": "AA score † (independently run public leaderboard) Bars start at zero and end at 80. # is Ergo’s rank among the models shown. † Result from an independently run public leaderboard. Unmarked: our runs. FMR-Bench, pass@1, 0 to 100. Higher is better. Best among open-weights models … and in the mix with the frontier Ergo and closed-weights models Ergo Open weights Closed, current generation Closed, previous generation Higher scores are better. The metric is under each benchmark name. Bold: best open-weights score in each row. Closed-weights models are shown for reference. † (gray italic): result from an independently run public leaderboard. Unmarked cells: our runs. AI SWE (FMR-Bench). Lower is better. 50% faster and 10% lower cost vs Kimi K3.1 Pro one prompt, 31 words · move generation matches the standard perft counts exactly · no human input Ergo wrote the rules engine and the board: legal-move highlighting, castling, en passant, promotion, check, checkmate, stalemate, and the repetition, fifty-move, and insufficient-material draws, plus a scoresheet and a computer opponent at several levels.",
+      "objectID": "50718402",
+      "points": 1678,
+      "num_comments": 657,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50718402",
+        "count": 657,
+        "points": 1678
+      }
+    },
+    "claudecode-a76b54a72f47": {
+      "id": "claudecode-a76b54a72f47",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.334",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/5979162f07ddbc8ce8b8b9cd46a8d67b6427750ab45a511d029a455db991738b/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.334",
+      "sectionText": "- Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\n- Windows: Added `/desktop` and `claude --desktop` on Arm computers\n- Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets\n- Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages\n- Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start\n- Added `cacheWrite5m`, `cacheWrite1h` and, for Haiku 5.5, `longPrompt` to `modelPricing`, and `cache_write_5m`, `cache_write_1h`, `long_prompt` to gateway `pricing.overrides`; old keys still work\n- Added folder-level REVIEW.md support to `/code-review`: local reviews also follow REVIEW.md files in folders above a committed change\n- Gateway: Added `claude gateway --config <file> --check config` to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres\n- Fixed requests failing with thinking turned off on models that don't accept turning it off: Claude Code now resends without that setting, so the model may think on those requests\n- Fixed sessions with an mTLS client certificate switching to expired or unusable certificate files on disk after a single temporary HTTP 400 certificate error\n- Fixed worktrees starting from the wrong branch or local HEAD after Claude moved into another repository, and with `--worktree` in some bare repositories whose default branch isn't `main`\n- Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had\n- Fixed a plugin's SessionStart hook being skipped in terminal and background sessions when the plugin finished loading after the session started; a mod on that event can now hear it twice\n- Fixed plugins enabled through `--settings` or user settings not loading on the second start of a new machine, including resumed and background sessions\n- Fixed sessions stuck behind a gateway that rewrites API errors: an unknown 400 or 422 is silently resent, then without earlier thinking; `CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE=1` turns it off\n- Fixed needless auto-compaction, or a false \"Prompt is too long\" error, after a response hit the output token limit before it wrote any text\n- Fixed a session failing on every request after Claude called a tool with an input that is not an object\n- Fixed most cases of Claude Code exiting when a session holds a message it can't display: that message now shows a placeholder\n- Fixed `/context` drawing the compact buffer as used space when auto-compact is off\n- Fixed `/ide` and auto-connect not finding the editor on Linux hosts with no `ps` installed\n- Fixed the computer use permissions panel: it now updates as you grant each permission, names your terminal, a"
+    },
+    "codex-b6b696f15133": {
+      "id": "codex-b6b696f15133",
+      "kind": "codex",
+      "title": "Codex 0.173.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "source": "Codex",
+      "published": "2026-12-02T02:16:28.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/1ab2534dcc5a5d083bba0547f367715e07b0988838f8d31cbeb3ec008a3b21c0/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.173.0",
+      "body": "## New Features\n\n- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)\n- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577)\n- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)\n- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831)\n- Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690)\n- Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824)\n\n## Bug Fixes\n\n- Open sidebar previews refresh when files change on disk, even when an editor replaces the file on save. (#62583)\n- Pasting an image path creates a private copy, so the attachment survives moving or deleting the original before sending. (#62687)\n- The Agents overview refreshes Cloud thread names, status, and unread indicators when another client makes changes. (#62858)\n- The task mention picker now fuzzy-matches the titles you see and keeps recent threads in the results. (#62691)\n- Running threads pick up updated approval requirements and Guardian policies when you reload configuration, sign in, or sign out. (#62585, #62614)\n- Codex can report why the server rejected a WebSocket request, including when it was too large, even if the upload stalls or fails. (#62749, #62771)\n\n## Documentation\n\n- The TUI style guide shows how to pair a keyboard shortcut with its action and style hints such as `esc close`. (#62560)\n\n## Chores\n\n- Smaller npm packages reduce the download size when installing or updating Codex. (#62643)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.172.0...rust-v0.173.0\n\n- #62525 Reuse the parsed bundled model catalog @jif-oai\n- #62532 Avoid cloning the `PostToolUse` hook payload @jif-oai\n- #62534 Add built-in namespace guidance and budget tool description prefixes @tz-openai\n- #62537 Respect app-server turn admission for agent mailbox wakes @jif-oai\n- #62540 Borrow user input in extension turn contexts @jif-oai\n- #62547 Prevent remote app-server shutdown from hanging on a full queue @jif-oai\n- #62550 Render multiline Mermaid flowchart edge labels @etraut-openai\n- #62552 Enable MCP connection sharing by default @charliemarsh-oai\n- #62554 Render `\\widetilde` in terminal Markdown math @etraut-openai\n- #62557 Preserve process state across concurrent unified exec updates @jif-oai\n- #62558 Stage ICU data for mksnapshot in rusty_v8 builds @charliemarsh-oai\n- #62559 Reject overflowing rollout budget charges before posting @tz-openai\n- #62560 Document how to render TUI shortcut labels @fcoury-oai\n- #"
+    },
+    "official-b63be8ae138d": {
+      "id": "official-b63be8ae138d",
+      "kind": "official",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "published": "2026-12-02T15:59:23.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+      "ogTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "ogDescription": "A Blog post by Ai2 on Hugging Face",
+      "excerpt": "MolmoWeb2 Models • 9 items • Updated 20 minutes ago",
+      "description": ""
+    },
+    "official-8d911eb36001": {
+      "id": "official-8d911eb36001",
+      "kind": "official",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "published": "2026-12-02T15:06:47.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+      "ogTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "ogDescription": "A Blog post by ServiceNow-AI on Hugging Face",
+      "excerpt": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages , English and 8 others. This article describes language-specific challenges for voice agents, the changes we made to EVA’s data and metrics to evaluate them, examples of the errors it surfaces, and results for six voice agent systems. Some voice agent challenges are language-agnostic, such as calling the correct tools and managing turn-taking. Others, however, depend on the language being spoken and do not come up in English-only evaluation. Our multilingual release targets three categories of these language-specific challenges: Entity recognition. Letters, digits, dates and phone numbers are pronounced differently in each language, and some pronunciations overlap. In Japanese, for example, the letter Q and the digit 9 can both be read as kyū. Callers may spell n",
+      "description": ""
+    },
+    "official-02aec8b53abe": {
+      "id": "official-02aec8b53abe",
+      "kind": "official",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Bringing dots to more people in ChatGPT",
+      "ogDescription": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "excerpt": "Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life, your dot will: Save you money by catching an unexpected increase in your internet bill and look for a better deal. Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve. Keep an eye out for apartments across websites that match your budget and preferences. Spot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts. Help you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows. At work, that same proactive help means your dot can: Find a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal. Flag a bug that could disrupt your launch and help fix it before your announcement goes out. Keep your sales pipe",
+      "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    "official-0578a492dd71": {
+      "id": "official-0578a492dd71",
+      "kind": "official",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "published": "2026-12-01T16:30:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "ogDescription": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "excerpt": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider. Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace . This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust. Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock. Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks. AWS engineering teams are using Codex to build internal tools and keep code changes moving through review. Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications and test their defenses. GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use. For example, JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing. The bank’s security team aims to move faster from spotting a potential weakness to evaluating a response. The team decides what changes to make. To help teams get started with Dayb",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    "official-167cc122864d": {
+      "id": "official-167cc122864d",
+      "kind": "official",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "published": "2026-12-01T15:50:26.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+      "ogTitle": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "ogDescription": "A Blog post by IBM Research on Hugging Face",
+      "excerpt": "Text Generation • 117B • Updated Aug 26, 2025 • 2.16M • 5.45k",
+      "description": ""
+    },
+    "hn-d7fc64141297": {
+      "id": "hn-d7fc64141297",
+      "kind": "hn",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "Hacker News",
+      "published": "2026-12-01T16:27:59.000Z",
+      "metrics": {
+        "points": 439,
+        "num_comments": 197
+      },
+      "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "ogTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "ogDescription": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+      "excerpt": "Across 30 days of coding-agent traffic (October 24 to November 22, 2026), 23.1% of the total Claude bill across Claude Code, OpenCode, Codex, Pi, and Kilo went to rebuilding prompt caches that had expired while the developer was away. On GPT models across the same tools and window, the figure was 9.3%. On breaks longer than 30 minutes, both families lose roughly the same share of the bill (7.8% on Claude, 8.5% on GPT), because both caches are gone. On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%. One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that happens on 81% of Opus 5.5 pauses in that window. Both labs charge the same per-token cache multipliers on their current models. The split comes from the default TTL: To see why a timer changes the economics of a coding agent, look at how a single session runs. On turn one, the agent sends the system prompt, tool definitions, and your first message. On turn twenty, it sends all of that again plus nineteen turns of tool outputs and diffs. Without prompt caching, every turn pays full input price on the entire growing prefix. With caching, you pay 1.25x once to write new tokens into cache, and 0.05x to read the cached prefix on every subsequent turn. In production, that brings Claude coding bills down to 16.7% of list price (83% saved). While the agent is looping on its own (running tests and editing fil",
+      "objectID": "50717029",
+      "points": 439,
+      "num_comments": 197,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50717029",
+        "count": 197,
+        "points": 439
+      }
+    },
+    "hn-96fba965dd9d": {
+      "id": "hn-96fba965dd9d",
+      "kind": "hn",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "published": "2026-12-02T08:41:23.000Z",
+      "metrics": {
+        "points": 429,
+        "num_comments": 90
+      },
+      "image": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
+      "ogTitle": "CellGemma",
+      "ogDescription": "CellGemma is an open biological foundation model by Google DeepMind that accelerates cancer research by predicting how human cells react to diverse treatments.",
+      "excerpt": "Built on the Gemma 4 E4B architecture, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly and affordably, directly on a single modern workstation GPU.",
+      "objectID": "50726701",
+      "points": 429,
+      "num_comments": 90,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50726701",
+        "count": 90,
+        "points": 429
+      }
+    },
+    "hn-dd05f6b63cb6": {
+      "id": "hn-dd05f6b63cb6",
+      "kind": "hn",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "published": "2026-12-02T01:56:11.000Z",
+      "metrics": {
+        "points": 367,
+        "num_comments": 177
+      },
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "ogTitle": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "ogDescription": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn’t render SVGs, so the models there can’t spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) [IMAGE] The text here doesn't fit the pill, fix it [IMAGE 2], [IMAGE 3] Also these Here’s the full transcript , exported from AI Studio as Markdown because I couldn’t find a way to share a session that didn’t require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers—I’ve checked and they are all correct. I like that it included red rimu tree fruit",
+      "objectID": "50724017",
+      "points": 367,
+      "num_comments": 177,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50724017",
+        "count": 177,
+        "points": 367
+      }
+    },
+    "hn-0cf6ad0d8f69": {
+      "id": "hn-0cf6ad0d8f69",
+      "kind": "hn",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "published": "2026-12-02T14:34:39.000Z",
+      "metrics": {
+        "points": 273,
+        "num_comments": 346
+      },
+      "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+      "ogTitle": "Objections to \"AI\" - Eugen Rochko",
+      "ogDescription": "A document to save me time arguing about this.",
+      "excerpt": "This is a living document of my personal objections to using (and consuming) \"AI\". Whenever I talk about \"AI\", I use quotation marks because it is simply the term currently in use by \"AI\" companies to market their product as something more than it is. The actual target of this document is the technology of Large Language Models. To give a bit of context about myself, I have a B.Sc. in Computer Science with a minor in Philosophy. I took an elective on neural networks and built my own Markov chain bots for fun. I started programming when I was 12. I spent a decade building and leading Mastodon, prior to stepping down in 2025. I'm also a photographer, but over the years I have dabbled in painting, music, and writing. I divide my objections in three broad categories:",
+      "objectID": "50729515",
+      "points": 273,
+      "num_comments": 346,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50729515",
+        "count": 346,
+        "points": 273
+      }
+    },
+    "hn-ab8aa3015f9c": {
+      "id": "hn-ab8aa3015f9c",
+      "kind": "hn",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "Hacker News",
+      "published": "2026-12-02T11:52:13.000Z",
+      "metrics": {
+        "points": 224,
+        "num_comments": 202
+      },
+      "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+      "ogTitle": "The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev's blog",
+      "ogDescription": "For every AI workflow we define, the next model makes it useless.",
+      "excerpt": "For every AI workflow we define, the next model makes it useless. What’s worse: most of us keep clinging to the outdated workflows for months after they’ve outlived their usefulness. Remember how everyone was excited about AI code completion? How about prompt engineering? Harness engineering? Spec-driven development? Loop engineering? Software factory? Dark factory? They are all dead because of the bitter lesson . To summarize it: no matter what \"domain knowledge\", \"harness\", or \"workflow\" you try to integrate above your AI model, it will be outshone by just a larger, smarter model. This happened in chess when the program that beat Kasparov in 1997 won with massive, deep search, not with the human understanding of chess that most researchers had spent years encoding. And it keeps happening to us today. That’s why whenever somebody tries to build yet another factory or a really constraining skill, I roll my eyes since modern models perform worse with these tools. There are even benchmark runs showing that: Dan Luu tried 26 testing instructions and a few popular testing skills on agents implementing Zstd , and plain \"no additional instructions\" did well above average while the popular skills underperformed; Kun Chen measured that asking agents to do TDD makes them worse . On DeepSWE, near-bare mini-swe-agent did as well as or better than Claude Code and Codex CLI. Every time I discuss outdated and over-engineered AI workflows, I find it useful to remember what problem the workf",
+      "objectID": "50727922",
+      "points": 224,
+      "num_comments": 202,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50727922",
+        "count": 202,
+        "points": 224
+      }
+    },
+    "japan-53f136230ac6": {
+      "id": "japan-53f136230ac6",
+      "kind": "japan",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-02T08:30:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/01/cover_news074.jpg",
+      "ogTitle": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "ogDescription": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
+      "excerpt": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 Anthropicは2026年11月24日（米国時間）、「Claude」と「Claude Code」でMCP（Model Context Protocol）サーバの幾つか新機能が利用できるようになったと発表した。 発表されたのは、MCPサーバがツール（Claudeが実行できるアクション）に加えてスキル（ユーザーや組織ごとのドメイン知識）も提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがClaudeと連携し、より長時間のインタラクティブな作業を可能にする「Tasks」「Elicitation」機能の正式版などだ。 Anthropicは2024年に、データを保持するシステムとAIエージェントを接続するための標準として、MCPを発表した。MCPはエージェント間のメッセージングとオーケストレーションの基盤となっている。 Anthropicによると、今回のアップデートにより、ClaudeはMCPサーバと連携して別のエージェントと協働できるようになったという。MCPサーバから学習したり、作業を任せたり、入力データやファイルをやりとりしたりといったことが可能となる。 MCPサーバのツール名や説明は、そのサーバで何ができるかを示すが、特定のユースケースへの対処方法までは示さない。Skills over MCPを使うと、サーバはツールに加えてスキルを公開でき、Claudeはより長いマルチステップの作業をこなせるようになる。スキルには、ベストプラクティス、段階的なワークフロー、ユーザーのアカウントや組織に合わせたプレイブックなどを盛り込める。組織内で利用するスキルを中央のレジストリに集約し、エージェントに配布するといった仕組みも構築可能になる。 Claudeは、コンテキストの消費を抑えるために、スキルを必要なときにだけ読み込む。スキルはサーバとともに更新されるので、開発者はツールとガイダンスをまとめてリリースでき、ユーザーは別途何もインストールする必要がない。 AnthropicのパートナーによるSkills over MCPの活用例には、次のようなものがある。 Skills over MCPは、ClaudeとClaude Codeでパブリックβ版として提供されている。「Pro」「Max」「Ultra」の各プランではデフォルトで有効になっており、「Team」プランでは管理者が有効にすると利用できる。「Enterprise」プランにも近く対応する予定だ。 MCPサーバはTasks機能とElicitation機能によってバックグラウンド処理やユーザーへの確認に対応できるようになった。これにより、AIエージェントが長時間を要する重要な本番業務を支援できるという。 Tasksは、ツール呼び出しが完了するまでClaudeの待機時間をなくす機能だ。これにより、MCPサーバは時間のかかる処理やエージェントループ全体を実行でき、その間Claudeは作業を続け、準備が整ったら、サーバの実行結果を受け取れる。ZoomInfoで",
+      "description": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。"
+    },
+    "japan-9cd036290b11": {
+      "id": "japan-9cd036290b11",
+      "kind": "japan",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-02T08:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/02/cover_news040.jpg",
+      "ogTitle": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "ogDescription": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。",
+      "excerpt": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 API（アプリケーションプログラミングインタフェース）管理ツールを手掛けるKongは2026年11月19日、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能群「Kong AI Management」を拡充したと発表した。 今回のアップデートは、企業のAIアーキテクチャが個別のAIモデルへのリクエストからAIエージェント主導のワークフローへ移行する中、AIシステム間の通信を検出、保護、統制、監視し、コストを管理する機能を強化するものだ。 新たにAIコスト管理機能「AI Cost Management」とAI可観測性機能「Advanced AI Observability」を導入した他、AIリソース管理機能「Kong AI Registry」や認証情報管理機能「Kong Token Vault」、AIエージェントのID管理機能「Kong Identity」、AIゲートウェイ「Kong AI Gateway」を強化した。 初期の生成AIインフラは、アプリケーションから大規模言語モデル（LLM）へプロンプトを送信する構成を前提としていた。これにエージェント型AIでは、単一のタスク実行のために複数のAIモデルやMCP（Model Context Protocol）サーバ、API、ツール、企業データ、他のAIエージェントと連携し、ユーザーに代わって処理を実行することが多い。 こうしたシステム間の通信では、ID管理や認可、セキュリティ、信頼性、可観測性、コスト管理への対応が求められる。AIゲートウェイが制御ポイントとなる一方、企業にはAIシステムを支える広範な連携や相互作用を可視化し、統制する仕組みが必要となる。 「Kong AI Management」の拡充で提供する新機能および強化機能は以下の通りだ。 AIモデル、AIエージェント、MCPサーバ、ツールなどのAI機能を、統制されたインベントリとして一元管理する。企業はAIシステムが検出・利用できるリソースを定義し、管理・統制できるようになる。 AIモデルやMCPを介した通信に対応する新機能を追加し、AIトラフィックの実行時管理を強化した。ポリシー適用やAIコスト管理を含む機能拡張により、AIシステム間の通信を管理する。 人、アプリケーション、AIエージェントに一貫したID管理を提供する。ユーザーに代わって実行される操作も対象とし、AIおよびAPIトラフィック全体で「誰が、または何が操作を実行しているのか」を把握可能にすることで、IDに基づく認可制御を実現する。 AIエージェント自体に接続先システムの認証情報を保持させず、実行時に認可された認証情報を仲介する。認証情報の増加や分散を抑制し、IDに基づく認可やポリシー適用を支援する。 AIの利用状況とコストを、チーム、ユーザー、アプリケーション、AIエージェント、業務活動ごとに把握する。予算設定や利用状況の追跡に加え、部門別の利用実績の可視化（ショーバック）や費用配賦（チャージバック）に対応する。キャッシュ、圧縮、推論処理の制御、モデルルーティングなどを用いてコスト削減の機会を特定し、削減効果を測定でき",
+      "description": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。"
+    },
+    "japan-071d5e86550b": {
+      "id": "japan-071d5e86550b",
+      "kind": "japan",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-02T07:56:09.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/02/2000003644/10013523/2048",
+      "ogTitle": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "ogDescription": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。（1/2 ページ）",
+      "excerpt": "米NVIDIAは12月1日（現地時間）、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」や、エージェント向けの高効率モデル「Nemotron 4 Super」、同社初の意思決定モデル「Nemotron 3.5 Decision」など新たなオープンモデルを複数発表した。 NVIDIAはこれらのモデルや周辺ツールにより、ソフトウェアや金融、ロボティクス、ヘルスケアなどの分野で「米国の技術的リーダーシップを推進する」としている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末 参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋 AIに「人間性」や「道徳」は宿るか、東大・國吉氏が語るフィジカルAIの未来 日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！ キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは 今年の新語大賞は「ギュられる」 例文：私の仕事もギュられそうだ NVIDIAのGPU、レンタル価格が最大40％下落 AI半導体「供給過剰」なぜ起きた？",
+      "description": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。"
+    },
+    "trending-f6c3adbf52c7": {
+      "id": "trending-f6c3adbf52c7",
+      "kind": "trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {
+        "stars": 32745,
+        "starsToday": 1593,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+      "ogTitle": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "ogDescription": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ide...",
+      "excerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. claude-bughunter is a drop-in skill bundle for the Claude Code skills system . Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope. All triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name. Option A — install as a Claude Code plugin (recommended). From inside Claude Code: All 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/ . A HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command an",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {
+        "stars": 331154,
+        "starsToday": 975,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/2598ba51ef57c98f124ba59af2c8984e4fd028a0e0a8c5f5b2b2dfea8955c4d7/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {
+        "stars": 215063,
+        "starsToday": 842,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "ogDescription": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Try it now, with no signup or API key: Pst. Hey, you, join our stargazers :) Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, Alexandria , Interact and Agent, all through a single API. Firecrawl Keyless gives you 1,000 free credits a month with no API key or signup across MCP, the CLI and the API. For an API key, sign up at firecrawl.dev and try it in the playground . Search the web and get full content from results. Get clean Markdown, structured JSON, screenshots and more from any page. Scrape a page, then interact with it using AI prompts or code. Describe what you need, and our AI agent searches, navigates and retrieves it with no URLs required. Pass a schema to get structured data back. The Agent documentation covers starting URLs, effort levels and the spark-2 model. Crawl an entire website and get content from all pages. It ret",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript"
+    },
+    "trending-9c939c7199af": {
+      "id": "trending-9c939c7199af",
+      "kind": "trending",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "GitHub Trending",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {
+        "stars": 77668,
+        "starsToday": 807,
+        "language": "HTML"
+      },
+      "image": "https://opengraph.githubassets.com/b989f0ded738fee112402951bc73a70e382331a792cfb40a92d7615567e45158/cathrynlavery/diagram-design",
+      "ogTitle": "GitHub - cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "ogDescription": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. - cathrynlavery/diag...",
+      "excerpt": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop. Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing npx skills add cathrynlavery/diagram-design Ask your agent in plain words: The agent picks the type, states its plan, and writes one .html file you can open by double-clicking. Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp: In Claude Code, the plugin marketplace gets you updates and the slash commands: Official builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. PRIVACY.md lists what the skill sends over the network. After installing, run /plugin , open Marketplaces , select diagram-design , and choose Enable auto-update . Claude Code disables auto-update by default for third-party marketplaces; after this toggle, it refreshes the marketplace and installed plugin in the background after startup. Run /reload-plugins when prompted, or let the next session load the update. Claude Desktop's skill upload rejects a ZIP with more than 200 files, so the full skills/diagram-design/ tree cannot be imported as-is. From a checkout, build a bounded ZIP: That writes dist/diagram-design-claude-skill.zip (gitignored). In Claude Desktop, open Customize → Skil",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML"
+    },
+    "trending-ce3bf530c355": {
+      "id": "trending-ce3bf530c355",
+      "kind": "trending",
+      "title": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "GitHub Trending",
+      "published": "2026-12-02T16:06:15.826Z",
+      "metrics": {
+        "stars": 20803,
+        "starsToday": 793,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/dc677a94d74de303fbba374a702ffefebb503961255f7d4467f1e9a62dc95017/zhouxiaoka/autoclip",
+      "ogTitle": "GitHub - zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "ogDescription": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouT...",
+      "excerpt": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall. Website · Docs · AI Style Cloner (New) · Template Gallery (36) · Download · Live Replays (v1.6) · Showcase · Quick Start · Docs · Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українська · हिन्दी · العربية ⭐ Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful! Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili. Local-first by design: cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with Ollama / LM Studio + Whisper / SenseVoice . Home → 6 Live Replay sources → OBS WebSocket setup → Twitch import → Finished clip with captions & one-click publish. Clone once, Clip forever. Turn any viral Short or Reel you love into your own reusable local template — then apply your brand color and typography across every future clip automatically. See live showcase & Golden Cases → Click any thumbnail or ",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python"
+    },
+    "usage-a3047f876759b843": {
+      "id": "usage-a3047f876759b843",
+      "kind": "usage",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-11-30T15:47:29.729+09:00",
+      "published": "2026-11-30T15:47:29.729+09:00",
+      "metrics": {
+        "observedAt": "2026-12-02T16:06:15.826Z",
+        "hb": 16,
+        "likes": 40,
+        "saves": 19
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-01T09:23:56.584Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStack AI を使い、共通のクライアントでイベントを受け取れるようにしました。TanStack AI は2026年10月に v1 が公開され [1] 、AG-UI 対応のクライアントを安定版として選べるようになりました。 AG-UI の役割 AG-UI（Agent-User Interaction Protocol）は、エージェントと画面をつなぐためのオープンな仕様です。CopilotKit が LangChain や CrewAI と組んだことから生まれ [2] 、いまも CopilotKit のチームが各フレームワークと協力して開発しています。ツールやデータとの接続を受け持つ MCP、エージェント同士の連携を受け持つ A2A と並べると、AG-UI はエージェントと利用者の画面の間を受け持ちます。 エージェントをつなぐ3つの仕様 画面はランタイムに RunAgentInput という入力を1つ送り、ランタイムはイベントを1件ずつ順に返します [3] 。検索ツールを1回呼んで答える実行なら、イベントは次の順に届きます。 RUN_STARTED threadId: t1 runId: r1 TOOL_CALL_START toolCallId: c1 toolCallName: search TOOL_CALL_ARGS toolCallId: c1 delta: {\"query\":\"出張規程\"} TOOL_CALL_END toolCallId: c1 TOOL_CALL_RESULT messageId: m1 toolCallId: c1 content: 出張規程 第3条 … TEXT_MESSAGE_START messageId: m2 role: assistant TEXT_MESSAGE_CONTENT messageId: m2 delta: 規程によると、 TEXT_MESSAGE_END messageId: m2 RUN_FINISHED threadId: t1 runId: r1 outcome: success ツールの呼び出しも回答の本文も START で開いて END で閉じます。開いたものはすべて RUN_FINISHED の前に閉じる決まりです。 最後の RUN_FINISHED が実行の終了を知らせる合図で [3:1] 、失敗したときは代わりに RUN_ERROR が届きます。承認待ちも RUN_FINISHED で表します [4] 。ランタイムは承認が必要なところで実行をいったん終え、画面は利用者の回答を添えて次の実行を始めます。仕様ではこれを中断（interrupt）と再開（resume）と呼びます。 仕様が決めているのは、入力とイベントの形、イベントの順序、ストリームの終わり方です。イベントの運び方（トランスポート）は HTTP と SSE の組み合わせが標準で、WebSocket などの独自の運び方も仕様の規則を守れば使えます [5] 。Microsoft Agent Framework、Google ADK",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "tsuboi",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/chot/articles/agui-between-agent-and-ui",
+        "source": "hatena",
+        "count": 16
+      }
+    },
+    "usage-a423c96416227f26": {
+      "id": "usage-a423c96416227f26",
+      "kind": "usage",
+      "title": "軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた",
+      "url": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-01T22:36:52+09:00",
+      "published": "2026-12-01T22:36:52+09:00",
+      "metrics": {
+        "observedAt": "2026-12-02T16:06:15.826Z",
+        "hb": 137,
+        "likes": 6,
+        "saves": 4
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-02T16:06:15.826Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Springer から 2026 年に Handbook of Military Sciences という本が出ています。全50章、オープンアクセスで、ライセンスは CC BY 4.0 です。この本を Claude に全章読ませて、SOC や CSIRT、脅威分析、セキュリティ組織の運営で使える Claude のスキルを9本作りました。できたものは GitHub に置いています。 私は元陸上自衛隊の幹部で、いまはセキュリティエンジニアとして働いています。現職のころに戦術を学んだとき、戦術と戦略をつなぐ作戦術（operational art）についても学びました。そういう経歴もあって、軍事科学の話はどうしても気になります。この本をセキュリティの仕事に生かせないかと考えたのが、今回の出発点です。 この記事では、元にした本と書いた人たち、50章を9本にどう分けたか、9本で何ができるか、作る途中で気をつけたこと、それからライセンスの扱いについて書きます。 元にした本と、書いた人たち 編者 Handbook of Military Sciences （Springer Nature Switzerland、2026年）の編者は、Anders McD Sookermany です。ノルウェー国防大学校（Norwegian Defence University College）の指揮幕僚課程で教える将校で、ノルウェー警察大学校の准教授も兼ねています。オスロ大学で教育哲学の博士号を、ノルウェー・スポーツ科学大学でスポーツ哲学の修士号を取っていて、空軍の幕僚課程も修了しています。これまでに、指揮幕僚課程の研究開発の責任者や、国防大学校の軍事学修士課程のプログラム責任者を務めました。国際軍事科学学会（International Society of Military Sciences、ISMS）の会長を務めたこともあります。 現役の軍人でありながら、哲学と教育の研究者でもある人です。この本の第1章（軍事科学という分野）と第2章（軍事科学の哲学）も、この人が書いています。 執筆陣 50の章は、各分野の研究者が分担して書いています。著者の所属は、各国の国防大学校や士官学校、一般の大学、国防省の研究機関などです。章の冒頭にある所属を数えると、少なくとも14か国にわたっていました。多いのはオランダ、米国、カナダで、ほかにノルウェー、デンマーク、ドイツ、オーストラリア、スウェーデン、イスラエル、ベルギー、スイス、英国、ルーマニア、アルゼンチンの所属があります。軍の内側にいる研究者と、外から軍を研究している研究者の両方が書いているのが、この本の特徴です。 本の中身 軍事科学は、戦争や作戦だけを扱う分野ではありません。軍という組織と、そこで働く人、軍と社会や国家との関係までを、歴史学、政治学、心理学、社会学、経済学、哲学などの方法で研究する分野です。第1章では、この分野を12の部に分ける構想が示されています。そのうち、このバージョンで章があるのは次の9つの部です。 部 章 ざっくり言うと 軍事科学の哲学 第1–2章 軍事科学とはどんな分野か。自然科学、社会科学、人文学がどう関わり、知識をどう正当化するか 作戦 第3–10章 作戦術、海・空・サイバー・統合作戦、インテリジェンス、非正規戦、小規模な軍の作戦術 軍事史 第11–14章 過去の軍をどう研究するか。新しい軍事史、軍事理論との関係、集団の記憶とアイデンティティ 軍と社会 第15–22章 政軍関係（文民統制）、大衆文化、女性兵士",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "01rabbit",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
+        "source": "hatena",
+        "count": 137
+      }
+    },
+    "usage-4002e5dff7de7357": {
+      "id": "usage-4002e5dff7de7357",
+      "kind": "usage",
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-02T07:42:35.141+09:00",
+      "published": "2026-12-02T07:42:35.141+09:00",
+      "metrics": {
+        "observedAt": "2026-12-02T16:06:15.826Z",
+        "hb": 42,
+        "likes": 29,
+        "saves": 12
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-02T16:06:15.826Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 https://zenn.dev/koukyosyumei/articles/645ac48f0b9789 さて、今回はNoCompilerに、2つの機械語プログラムの機能等価性（Functional Equivalence）を形式検証する機能を追加し、AIエージェントにコンパイラが生成した機械語を直接最適化させてみた、という話です。 LLVMやGCCといったコンパイラは非常に高度な最適化を行います。しかし、 -O3 などの積極的な最適化オプションを指定したとしても、生成された機械語が特定のアプリケーションやハードウェアにとって最適であるとは限りません。実際、暗号処理やデジタル信号処理などの分野では、現在でも人間が直接アセンブリを書いて最適化することがあります。 とはいえ、普通の人間（少なくとも自分）にとって、コンパイラが生成した機械語を読み解き、それをさらに高速な命令列に書き換えるという作業はなかなか厳しいものがあります。一方、AIエージェントであれば、こうした機械語レベルでの最適化もできるのではないでしょうか？また、その最適化の正しさを形式検証によって保証することはできないのでしょうか？ これが、今回NoCompilerに機能等価性検証を導入したモチベーションです。 https://github.com/h5i-dev/NoCompiler 実際に、TensorFlow Lite Microやlibfixmath、ESP-DSPなどの組み込みシステム向けライブラリに含まれる関数について実験したところ、 -O3 でコンパイルされた機械語と比較して、最大で約66%の推定CPUサイクル数の削減ができました。また、最適化前後の機械語の等価性についてはLean 4で形式証明しています。 この記事では、NoCompilerが機械語レベルでの機能等価性をどのように定義し、検証しているのか、そして実際にAIエージェントによってどのような最適化ができたのかを紹介します。 2. コンパイラによる最適化を超えることはできるのか？ 通常、ソフトウェアの開発では、人間が高級言語でプログラムを記述し、コンパイラがそれを機械語へと変換します。その過程で、コンパイラは定数畳み込み、ループ展開、命令選択、レジスタ割り当て、命令スケジューリングなどの最適化を行います。 しかし、汎用コンパイラにはコンパイル時間や最適化手法の汎用性などの制約があります。また、特定のアプリケーションにおける入力値の範囲や数学的な性質、対象となるハードウェアの特性などを十分に活用できるとは限りません。 例えば、ある関数の入力値が64ビット整数として表現されていても、実際のアプリケーションでは、 0\\leq x<2^{16} という条件が常に成立しているかもしれません。このような条件を利用することで、一般の64ビット整数については正しくない数式変換が可能になる場合があります。 AIエージェントであれば、元のソースコードやコンパイラが生成した機械語、アプリケーション固有の制約などを考慮しながら、様々な命令列を試すことができます。そこで、通常のコンパイル処理の後に、AIエージェ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "koukyosyumei",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+        "source": "hatena",
+        "count": 42
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Amazon-FMR/Ergo",
+      "pipeline_tag": "text-generation",
+      "likes": 1287,
+      "downloads": 3035,
+      "createdAt": "2026-11-23T19:59:25.000Z",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1143,
+      "downloads": 5610,
+      "createdAt": "2026-11-25T03:40:42.000Z",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "pipeline_tag": "text-generation",
+      "likes": 1020,
+      "downloads": 881090,
+      "createdAt": "2026-11-24T16:32:20.000Z",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "ok",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

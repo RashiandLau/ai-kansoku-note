@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "id": "hn-0cc8ad6c16bc",
+      "category": "models",
+      "headline": "Amazon、ソフトウェア開発向けオープンウェイトモデルErgoを紹介",
+      "summary": "Amazonはソフトウェア開発とエージェントの作業を対象とするオープンウェイトモデルErgoを紹介した。同社は、比較したモデルに対する速度とコストの優位性を示している。"
+    },
+    {
+      "id": "claudecode-a76b54a72f47",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.334、モデル選択に検索欄を追加",
+      "summary": "Claude Code 2.1.334は、候補が25モデルを超える場合に/modelへ検索欄を追加した。モデル名とIDを検索でき、WindowsのArm端末では/desktopとclaude --desktopにも対応した。"
+    },
+    {
+      "id": "codex-b6b696f15133",
+      "category": "codex",
+      "headline": "Codex 0.173.0、MCP接続の共有を既定で有効化",
+      "summary": "Codex 0.173.0はMCP接続を既定で共有するようになった。同期コマンドとMCPツールのフックでonFailureをblockに設定すると、失敗したPreToolUseチェックで実行を止められる。"
+    },
+    {
+      "id": "official-b63be8ae138d",
+      "category": "models",
+      "headline": "Ai2、視覚型WebエージェントMolmoWeb 2を紹介",
+      "summary": "Ai2は、強化学習を使ったオープンな視覚型WebエージェントMolmoWeb 2を紹介した。Hugging Faceの掲載情報には、関連するMolmoWeb2モデルのコレクションが示されている。"
+    },
+    {
+      "id": "official-8d911eb36001",
+      "category": "tools",
+      "headline": "ServiceNow-AI、EVA-Benchの多言語拡張を公開",
+      "summary": "ServiceNow-AIは音声エージェント評価のEVA-Benchを多言語へ拡張した。EVA-Multilingualは英語を含む9言語で213の企業向けシナリオを扱い、言語固有の認識上の課題を評価する。"
+    },
+    {
+      "id": "official-02aec8b53abe",
+      "category": "tools",
+      "headline": "OpenAI、ChatGPT Plusでdotsを世界向けに提供",
+      "summary": "OpenAIは、能動的に作業を支援するdotsをChatGPT Plusで世界向けに提供すると発表した。Pro、Business Standard、Business Premiumでも利用でき、ChatGPT Enterpriseでは既定で有効になっている。"
+    },
+    {
+      "id": "official-0578a492dd71",
+      "category": "industry",
+      "headline": "OpenAIとAWS、BedrockでのCyberモデル提供を拡大",
+      "summary": "OpenAIとAWSは、Amazon BedrockでのCyberモデルの提供や対象顧客向けクレジット、共同技術支援で協業を拡大した。OpenAIによると、対象のAWS顧客はDaybreak Red経由でGPT-6 Cyberを利用できる。"
+    },
+    {
+      "id": "official-167cc122864d",
+      "category": "tools",
+      "headline": "IBM Research、CUGAの設定に関するVAKRAの知見を紹介",
+      "summary": "IBM Researchは、VAKRAから得た知見をCUGAの設定に生かすハーネス設計の記事を公開した。rawに収録された抜粋は関連モデルの一覧表示で、具体的な設定内容は示していない。"
+    },
+    {
+      "id": "hn-d7fc64141297",
+      "category": "industry",
+      "headline": "調査記事、ClaudeとGPTのプロンプトキャッシュ費用を比較",
+      "summary": "Requestyの記事は30日間のコーディングエージェント通信を分析した。5～30分の中断でキャッシュ再構築に費やした請求額の割合はClaudeで15.2％、GPTで0.8％だったと報告している。"
+    },
+    {
+      "id": "hn-96fba965dd9d",
+      "category": "models",
+      "headline": "Google DeepMind、細胞応答を予測するCellGemmaを紹介",
+      "summary": "Google DeepMindのCellGemmaは、ヒト細胞がさまざまな処置にどう反応するかを予測する生物学向け基盤モデルである。Gemma 4 E4Bを基にしており、単一の最新ワークステーションGPUで仮想スクリーニングを実行できるという。"
+    },
+    {
+      "id": "hn-dd05f6b63cb6",
+      "category": "tools",
+      "headline": "記事、コードで生成するAI画像の編集性を論じる",
+      "summary": "ある記事は、テキスト出力モデルがコードで作る2D画像の編集性を論じた。筆者はGemini 4 NeonをAI Studioで試し、画像をコードとして定義すれば後から変更しやすいと述べている。"
+    },
+    {
+      "id": "hn-0cf6ad0d8f69",
+      "category": "industry",
+      "headline": "Mastodon元開発者、LLM利用への異論を文書化",
+      "summary": "Mastodonの開発を長年率いた筆者が、LLMの利用と消費への個人的な異論をまとめた文書を公開した。筆者はこの文書を継続的に更新するものとして位置付けている。"
+    },
+    {
+      "id": "hn-ab8aa3015f9c",
+      "category": "industry",
+      "headline": "記事、AIワークフローの陳腐化を主張",
+      "summary": "ある記事の筆者は、モデルが進歩すると定義済みのAIワークフローが役立たなくなると主張した。コード補完やプロンプト設計などを例に挙げ、モデル側の能力拡大を重視している。"
+    },
+    {
+      "id": "japan-53f136230ac6",
+      "category": "japan",
+      "headline": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "summary": "ITmediaによると、AnthropicはClaudeとClaude Codeで使えるMCPサーバの機能を追加した。Skills over MCPはパブリックβ版で、TasksとElicitationは正式版として提供する。"
+    },
+    {
+      "id": "japan-9cd036290b11",
+      "category": "japan",
+      "headline": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "summary": "@ITによると、KongはKong KonnectのAI管理機能を拡充した。AIのコスト管理と可観測性を追加し、リソース、認証情報、エージェントID、ゲートウェイの管理機能を強化した。"
+    },
+    {
+      "id": "japan-071d5e86550b",
+      "category": "japan",
+      "headline": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "summary": "ITmediaによると、NVIDIAは医療・生物学向けのCodonFM 5Bなど複数のオープンモデルを発表した。エージェント向けNemotron 4 Superと意思決定モデルNemotron 3.5 Decisionも含まれる。"
+    },
+    {
+      "id": "usage-a3047f876759b843",
+      "category": "usage",
+      "headline": "エージェントと画面の間に AG-UI を推す理由",
+      "summary": "筆者は、複数のランタイムと画面の通信をAG-UIに揃えたと報告している。受信側にTanStack AIを使い、共通のクライアントでイベントを受け取れるようにした。"
+    },
+    {
+      "id": "usage-a423c96416227f26",
+      "category": "usage",
+      "headline": "軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた",
+      "summary": "筆者はClaudeに軍事科学のハンドブック全50章を読ませ、SOCやCSIRTなどで使うスキルを9本作ったと報告している。作成したスキルはGitHubに置いたという。"
+    },
+    {
+      "id": "usage-4002e5dff7de7357",
+      "category": "usage",
+      "headline": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "summary": "筆者はNoCompilerに機能等価性の検証を加え、AIエージェントに機械語を最適化させたと報告している。組み込み向け関数では-O3で生成した機械語に比べ推定CPUサイクル数を最大約66％削減し、等価性をLean 4で証明したという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "elementalsoulsのClaude-BugHunterは、Claude Code向けの脆弱性調査スキル集である。85のスキルと16のコマンドを含み、作者はSachin Sharmaである。"
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "obraのsuperpowersは、コーディングエージェント向けのスキルと開発手順のセットである。仕様の確認、実装計画、テストを含む作業の流れを定めている。"
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "firecrawlのFirecrawlは、エージェントがWebを検索・取得し、情報源にアクセスするための基盤である。リポジトリにはローカル版、セルフホスト版、SDKのコードがある。"
+    },
+    {
+      "id": "trending-9c939c7199af",
+      "summary": "cathrynlaveryのdiagram-designは、エージェントがHTMLとSVGの単一ファイルで図を作るスキルである。54種類の図に対応し、Claude CodeやCodexなどで使える。"
+    },
+    {
+      "id": "trending-ce3bf530c355",
+      "summary": "zhouxiaokaのAutoClipは、長い動画から短い動画を作るローカル中心のオープンソースツールである。字幕や表紙を生成し、AIエージェント向けMCPも備える。"
+    }
+  ]
+}

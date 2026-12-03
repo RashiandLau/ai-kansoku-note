@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "id": "hn-0cc8ad6c16bc",
+      "category": "models",
+      "headline": "Amazon introduces Ergo open-weights model for software engineering",
+      "summary": "Amazon describes Ergo as an open-weights model for software engineering and agent workflows. The company reports speed and cost comparisons with other models, while its published benchmark chart distinguishes its own runs from an independent leaderboard."
+    },
+    {
+      "id": "claudecode-a76b54a72f47",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.334 adds search to long model lists",
+      "summary": "Claude Code 2.1.334 adds a search box to /model when the list exceeds 25 models, matching names and IDs. The release also adds /desktop and claude --desktop support on Windows Arm computers."
+    },
+    {
+      "id": "codex-b6b696f15133",
+      "category": "codex",
+      "headline": "Codex 0.173.0 shares MCP connections by default",
+      "summary": "Codex 0.173.0 shares MCP connections by default and supports older local servers that require initialize first. Supported synchronous command and MCP hooks can block a tool when a PreToolUse check fails."
+    },
+    {
+      "id": "official-b63be8ae138d",
+      "category": "models",
+      "headline": "Ai2 introduces MolmoWeb 2 visual web agents",
+      "summary": "Ai2 introduces MolmoWeb 2 as open visual web agents developed with reinforcement learning. The Hugging Face record also points to a collection of nine MolmoWeb2 model entries."
+    },
+    {
+      "id": "official-8d911eb36001",
+      "category": "tools",
+      "headline": "ServiceNow-AI extends EVA-Bench across nine languages",
+      "summary": "ServiceNow-AI released EVA-Multilingual, an extension of its voice agent benchmark covering 213 enterprise scenarios in nine languages. The project says the tests address language-specific issues such as recognizing spoken letters and digits."
+    },
+    {
+      "id": "official-02aec8b53abe",
+      "category": "tools",
+      "headline": "OpenAI expands dots to ChatGPT Plus worldwide",
+      "summary": "OpenAI says dots are available to ChatGPT Plus users worldwide. They are also available on Pro, Business Standard and Business Premium plans, and are enabled by default on ChatGPT Enterprise."
+    },
+    {
+      "id": "official-0578a492dd71",
+      "category": "industry",
+      "headline": "OpenAI and AWS expand Cyber model access on Bedrock",
+      "summary": "OpenAI and AWS expanded their work on Cyber models in Amazon Bedrock, credits for eligible customers and joint engineering support. OpenAI says eligible AWS customers can access GPT-6 Cyber through Daybreak Red."
+    },
+    {
+      "id": "official-167cc122864d",
+      "category": "tools",
+      "headline": "IBM Research discusses VAKRA lessons for CUGA configuration",
+      "summary": "IBM Research published an article about applying lessons from VAKRA to CUGA configuration. The collected excerpt contains a related model listing and does not describe specific configuration steps."
+    },
+    {
+      "id": "hn-d7fc64141297",
+      "category": "industry",
+      "headline": "Analysis compares Claude and GPT prompt cache costs",
+      "summary": "A Requesty analysis examines 30 days of coding agent traffic. It reports that cache rebuilding after breaks of five to 30 minutes accounted for 15.2% of Claude billing and 0.8% of GPT billing in its sample."
+    },
+    {
+      "id": "hn-96fba965dd9d",
+      "category": "models",
+      "headline": "Google DeepMind presents CellGemma for cell response prediction",
+      "summary": "Google DeepMind describes CellGemma as an open biological foundation model for predicting how human cells respond to treatments. Built on Gemma 4 E4B, it can run virtual screens on a single modern workstation GPU, according to the project."
+    },
+    {
+      "id": "hn-dd05f6b63cb6",
+      "category": "tools",
+      "headline": "Writer examines editable illustrations generated as code",
+      "summary": "An article argues that text output models can make two-dimensional illustrations defined in code. Its author tried Gemini 4 Neon in AI Studio and says code-based images can be edited again after generation."
+    },
+    {
+      "id": "hn-0cf6ad0d8f69",
+      "category": "industry",
+      "headline": "Former Mastodon leader publishes objections to LLM use",
+      "summary": "A former Mastodon leader published a living document of personal objections to using and consuming large language models. The author frames the piece as a way to record recurring arguments about the technology."
+    },
+    {
+      "id": "hn-ab8aa3015f9c",
+      "category": "industry",
+      "headline": "Essay argues AI workflows can become obsolete as models improve",
+      "summary": "An essay argues that more capable models can overtake workflows built around earlier models. Its author cites code completion, prompt engineering and other approaches as examples of practices that may lose value."
+    },
+    {
+      "id": "japan-53f136230ac6",
+      "category": "japan",
+      "headline": "Anthropic adds MCP server skills for Claude and Claude Code",
+      "summary": "ITmedia reports that Anthropic added MCP server features for Claude and Claude Code. Skills over MCP is in public beta, while Tasks and Elicitation are generally available, according to the report."
+    },
+    {
+      "id": "japan-9cd036290b11",
+      "category": "japan",
+      "headline": "Kong expands AI management features in Kong Konnect",
+      "summary": "A Japanese report says Kong expanded the AI management features of Kong Konnect. It added cost management and observability tools and strengthened registry, credential, agent identity and gateway functions."
+    },
+    {
+      "id": "japan-071d5e86550b",
+      "category": "japan",
+      "headline": "NVIDIA announces CodonFM 5B and Nemotron models",
+      "summary": "ITmedia reports that NVIDIA announced several open models, including CodonFM 5B for biological research. The lineup also includes Nemotron 4 Super for agents and Nemotron 3.5 Decision, described as its first decision model."
+    },
+    {
+      "id": "usage-a3047f876759b843",
+      "category": "usage",
+      "headline": "Why the author recommends AG-UI between agents and interfaces",
+      "summary": "The author reports standardizing communication between agents across multiple runtimes and user interfaces on AG-UI. They used TanStack AI on the receiving side so a common client could receive events."
+    },
+    {
+      "id": "usage-a423c96416227f26",
+      "category": "usage",
+      "headline": "Author turns a 50-chapter military science handbook into nine Claude skills",
+      "summary": "The author reports having Claude read all 50 chapters of a military science handbook and creating nine skills for SOC, CSIRT and related security work. The author says the resulting skills were placed on GitHub."
+    },
+    {
+      "id": "usage-4002e5dff7de7357",
+      "category": "usage",
+      "headline": "Author uses an AI agent to optimize machine code and proves equivalence in Lean 4",
+      "summary": "The author reports adding functional equivalence verification to NoCompiler and using an AI agent to optimize machine code. On embedded library functions, the reported estimated CPU cycle reduction reached about 66% versus -O3 output, with equivalence proved in Lean 4."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "Claude-BugHunter by elementalsouls is a Claude Code skill bundle for bug hunting and external red-team work. Its description lists 85 skills and 16 commands, and names Sachin Sharma as its creator."
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "Superpowers by obra is a set of skills and development practices for coding agents. Its documented workflow covers clarifying a specification, planning implementation and using tests during development."
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "Firecrawl connects agents to web content and other information sources. Its repository contains code for Firecrawl Local, a self-hosted server and SDKs for the available services."
+    },
+    {
+      "id": "trending-9c939c7199af",
+      "summary": "Diagram-design by cathrynlavery is an agent skill for producing diagrams as self-contained HTML and SVG files. The project describes 54 diagram types and support for hosts including Claude Code and Codex."
+    },
+    {
+      "id": "trending-ce3bf530c355",
+      "summary": "AutoClip by zhouxiaoka is an open-source tool for making short clips from longer videos on a local machine. It can add captions and covers and includes an MCP server for AI agents."
+    }
+  ]
+}

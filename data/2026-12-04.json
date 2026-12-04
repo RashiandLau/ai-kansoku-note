@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "id": "hn-b4caaa5207b3",
+      "category": "oss",
+      "headline": "AI攻撃連鎖の構造を扱う資料が公開",
+      "summary": "AI攻撃の連鎖を扱う資料が公開された。収集データに本文や説明はなく、具体的な分析内容は確認できない。"
+    },
+    {
+      "id": "claudecode-c7a922cb1379",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.336、組織管理のフック設定に対応",
+      "summary": "AnthropicのEnterprise Admin Consoleで管理する組織の設定に、保存済みのフックとステータス行を適用できるようになった。Amazon Bedrockなどの接続先にベースURLを設定する機能も追加された。"
+    },
+    {
+      "id": "claudecode-af774b7b2936",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.335、有料プラン向けにMCP追加コマンドを導入",
+      "summary": "有料プラン向けに、リモートMCPサーバーをclaude.aiコネクターとして登録する `claude mcp add --web` が追加された。複数のスラッシュコマンドの引数にはTab補完も加わった。"
+    },
+    {
+      "id": "official-75e5dd0c4a7c",
+      "category": "tools",
+      "headline": "Gemini API、会話中のシステム指示とツール変更にプレビュー対応",
+      "summary": "GoogleはGemini APIのInteractions APIで、会話の途中にシステム指示やツールを変更できるプレビュー機能を公開した。従来の会話履歴のプロンプトキャッシュを維持できるとしている。"
+    },
+    {
+      "id": "official-c86dc9c84cf7",
+      "category": "models",
+      "headline": "Ai2、視覚言語モデルMolmo 3の3D理解を紹介",
+      "summary": "Ai2は視覚言語モデルMolmo 3の3D理解とグラウンディングを扱う記事を公開した。収集データには本文がなく、性能や提供条件の詳細は確認できない。"
+    },
+    {
+      "id": "official-4cb875fa8c03",
+      "category": "tools",
+      "headline": "IntuitとOpenAI、業務フローの脆弱性を調べるNightFalconを構築",
+      "summary": "IntuitとOpenAIは、サービスやリポジトリをまたぐ業務ルールと権限を調べるNightFalconを構築した。Intuitによると、検出結果の87％は確認された脆弱性で、修正された。"
+    },
+    {
+      "id": "official-3a538bff3816",
+      "category": "tools",
+      "headline": "Google、Geminiの年末利用傾向を3テーマで紹介",
+      "summary": "Googleは米国のGeminiアプリの集計済み匿名化データを基に、年末の利用傾向を紹介した。贈り物探し、旅行計画、料理の材料の代替案が主なテーマだとしている。"
+    },
+    {
+      "id": "official-945434b71ed2",
+      "category": "industry",
+      "headline": "OpenAI、モデルのアラインメント測定に用いる3手法を説明",
+      "summary": "OpenAIはアラインメントの測定方法として、固定された評価、訓練・提供中の監視、AIエージェントによる敵対的な監査を説明した。未知の状況への一般化には限界があるとしている。"
+    },
+    {
+      "id": "official-3e66faa090f5",
+      "category": "industry",
+      "headline": "Pillsbury、過去の法律業務にAIでアクセスする構想を紹介",
+      "summary": "法律事務所PillsburyはChatGPT Enterpriseを利用している。同社のAI責任者は、過去の類似案件の契約条項を探して比較し、弁護士の判断に役立てる構想を説明した。"
+    },
+    {
+      "id": "hn-30db554b6557",
+      "category": "models",
+      "headline": "OpenEuroLLM、オープンモデルPrelude 9Bを公開",
+      "summary": "OpenEuroLLMはテキスト専用のベースモデルPrelude 9Bを公開した。学習データ、設定、コード、評価結果などもApache 2.0で公開し、指示追従版は今後の予定としている。"
+    },
+    {
+      "id": "hn-8bde97dc580b",
+      "category": "oss",
+      "headline": "脳信号をQwenに入力し、想起した文の再現を試行",
+      "summary": "公開済みの脳記録を小型アダプターでQwen2.5-7Bに入力する試みが公開された。著者によると、100件中21件で頭の中で発した文を完全に再現した。埋め込み電極を使った記録が必要だという。"
+    },
+    {
+      "id": "japan-212ce016706c",
+      "category": "japan",
+      "headline": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "summary": "ITmediaによると、OpenAIは常時稼働エージェントdotsをPlus、Pro、Business、Enterpriseの利用者に提供する。PlusとProでは対応地域の18歳以上が対象で、欧州、スイス、英国でも提供を始めたという。"
+    },
+    {
+      "id": "japan-3ad8bc0984bc",
+      "category": "japan",
+      "headline": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+      "summary": "@ITによると、安川電機は双腕AIロボットMOTOMAN NEXT-NHC10DEの販売を始めた。計15軸と内蔵カメラ、トルクセンサーを備え、組立や梱包などを想定している。"
+    },
+    {
+      "id": "japan-c4d30de812a6",
+      "category": "japan",
+      "headline": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+      "summary": "ITmediaによると、OpenAIはSpaceXと新契約を結び、Grok Buildへのモデル提供を継続する。従来の終了方針を撤回し、Astraを含むGPT-6系も提供するという。"
+    },
+    {
+      "id": "japan-023bc17309a3",
+      "category": "japan",
+      "headline": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
+      "summary": "ITmediaによると、GoogleはGemini 4 Argonのサポートを終了する。12月15日以降にAPIで指定するとGemini 4 Carbonへ自動転送され、より速い回答を求める場合はNeonの明示指定を勧めている。"
+    },
+    {
+      "id": "japan-8e90aa882823",
+      "category": "japan",
+      "headline": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "summary": "ITmediaは、ブカレスト大学などの研究者が専門職21人に聞き取り、生成AIが仕事の時間配分に与える影響を調べた研究を紹介した。個人の作業時間は短縮されても、新ツールの検証が時間的負担になる例もあったという。"
+    },
+    {
+      "id": "usage-e6a0eb20d3c654cf",
+      "category": "usage",
+      "headline": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "summary": "筆者は、1Passwordの研究チームがClaude Opus 4.8とGPT 5.5を用いて脆弱性の修正パッチを検証したと報告している。6080回の生成結果のうち、完全な修正は平均26.0％だったという。"
+    },
+    {
+      "id": "usage-e3114e01c5db1da9",
+      "category": "usage",
+      "headline": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+      "summary": "筆者はCodexやClaude Codeで使う作業手順をSKILL.mdへ移し、必要時にMCPリソースとして取得する構成を作ったと報告している。共通のAGENTS.mdを短くし、複数のエージェントで同じ手順を読めるようにしたという。"
+    },
+    {
+      "id": "usage-f3ad822f0356de9b",
+      "category": "usage",
+      "headline": "補助的な質問で意思決定モデルを最適化する手法を紹介",
+      "summary": "筆者は意思決定モデル向けの最適化器SideQuestionsを紹介している。追加の有用な質問を特定する方法で、DSPy向けの既存のReAnchorとは異なる調整方法として説明している。"
+    },
+    {
+      "id": "usage-e06cd0f57deffd53",
+      "category": "usage",
+      "headline": "Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」",
+      "summary": "筆者はClaude Codeの公式機能を使い、CLAUDE.mdで毎回読む内容と必要時に読む内容を分けたと報告している。例では起動時の指示が4.1kトークンから663トークンになったという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "Sachin Sharmaが作成したClaude Code向けのバグ調査スキル集である。脆弱性の分類ごとのスキルとコマンドを収める。"
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "FirecrawlチームのWeb検索とページ取得をエージェントに提供するツール群である。リポジトリにはローカル版とセルフホスト版、SDKが含まれる。"
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "obraが公開するコーディングエージェント向けのスキルと開発手順の枠組みである。仕様作成から実装までの作業方法を定める。"
+    },
+    {
+      "id": "trending-9c939c7199af",
+      "summary": "Cathryn Laveryが公開する、コーディングエージェントで図を作るスキルである。単一のHTMLとSVGファイルに図を出力する。"
+    },
+    {
+      "id": "trending-ce3bf530c355",
+      "summary": "zhouxiaokaが公開するローカル中心のAI動画切り抜きツールである。長い動画から短い動画を作り、字幕や表紙を生成する。"
+    }
+  ]
+}

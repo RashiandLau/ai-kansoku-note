@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "id": "hn-b4caaa5207b3",
+      "category": "oss",
+      "headline": "Anatomy of an AI Kill Chain examines the structure of AI attacks",
+      "summary": "A resource titled Anatomy of an AI Kill Chain was posted to Hacker News. The collected record contains no article text or description, so its specific analysis is unavailable."
+    },
+    {
+      "id": "claudecode-c7a922cb1379",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.336 adds managed organization hooks and status line",
+      "summary": "Claude Code 2.1.336 adds hooks and a status line to settings applied from organizations managed in Anthropic’s Enterprise Admin Console. It also adds base URL support for Amazon Bedrock and several other managed connections."
+    },
+    {
+      "id": "claudecode-af774b7b2936",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.335 adds terminal command for remote MCP connectors",
+      "summary": "Claude Code 2.1.335 adds `claude mcp add --web` for paid plans to register a remote MCP server as a claude.ai connector from the terminal. Several slash command arguments also gain Tab completion."
+    },
+    {
+      "id": "official-75e5dd0c4a7c",
+      "category": "tools",
+      "headline": "Gemini API previews system instruction and tool changes mid-conversation",
+      "summary": "Google says the Gemini API Interactions API now supports changing system instructions and tools during a conversation in preview. The company says earlier conversation turns can remain in the prompt cache."
+    },
+    {
+      "id": "official-c86dc9c84cf7",
+      "category": "models",
+      "headline": "Ai2 describes 3D understanding in its Molmo 3 vision-language model",
+      "summary": "Ai2 published a post describing 3D understanding and grounding in its Molmo 3 vision-language model. The collected record has no article body, so it does not establish performance or release details."
+    },
+    {
+      "id": "official-4cb875fa8c03",
+      "category": "tools",
+      "headline": "Intuit and OpenAI build NightFalcon to review workflow security",
+      "summary": "Intuit and OpenAI built NightFalcon to review business rules and permissions across services and repositories. Intuit reports that 87% of its findings were confirmed vulnerabilities that were fixed."
+    },
+    {
+      "id": "official-3a538bff3816",
+      "category": "tools",
+      "headline": "Google identifies three holiday uses of the Gemini app",
+      "summary": "Google examined aggregate, de-identified Gemini app data from the past month in the United States. It identified holiday gift shopping, travel planning and last-minute cooking substitutions as three themes."
+    },
+    {
+      "id": "official-945434b71ed2",
+      "category": "industry",
+      "headline": "OpenAI outlines three approaches to measuring model alignment",
+      "summary": "OpenAI outlined static evaluations, monitoring during training and deployment, and adversarial auditing with AI agents as three approaches to alignment measurement. It says each approach has limits in how well it applies to unfamiliar situations."
+    },
+    {
+      "id": "official-3e66faa090f5",
+      "category": "industry",
+      "headline": "Pillsbury explores AI access to its prior legal work",
+      "summary": "Law firm Pillsbury uses ChatGPT Enterprise. Its chief AI officer described a goal of finding and comparing provisions from comparable prior matters to support lawyers’ decisions."
+    },
+    {
+      "id": "hn-30db554b6557",
+      "category": "models",
+      "headline": "OpenEuroLLM releases open Prelude 9B base model",
+      "summary": "OpenEuroLLM released Prelude 9B, a dense text-only base model. It also released training data, configuration, code and evaluation results under Apache 2.0, while an instruction-tuned version remains pending."
+    },
+    {
+      "id": "hn-8bde97dc580b",
+      "category": "oss",
+      "headline": "Project maps recorded brain signals into Qwen to recover imagined sentences",
+      "summary": "A project mapped previously recorded brain signals into Qwen2.5-7B through a small adapter. Its author reports exact recovery of imagined sentences in 21 of 100 tests, using data recorded with implanted electrodes."
+    },
+    {
+      "id": "japan-212ce016706c",
+      "category": "japan",
+      "headline": "OpenAI expands dots agent access to Plus subscribers",
+      "summary": "ITmedia reports that OpenAI expanded access to its continuously running dots agent to Plus, Pro, Business and Enterprise users. Its guidance limits Plus and Pro access to adults in supported regions, which now include Europe, Switzerland and the United Kingdom."
+    },
+    {
+      "id": "japan-3ad8bc0984bc",
+      "category": "japan",
+      "headline": "Yaskawa begins selling camera-equipped dual-arm AI robot",
+      "summary": "According to @IT, Yaskawa began selling the MOTOMAN NEXT-NHC10DE dual-arm AI robot. It has 15 axes, a built-in camera and torque sensors, and is intended for tasks such as assembly and packing."
+    },
+    {
+      "id": "japan-c4d30de812a6",
+      "category": "japan",
+      "headline": "OpenAI continues model supply to SpaceX-owned Grok Build",
+      "summary": "ITmedia reports that OpenAI signed a new agreement with SpaceX to continue supplying models to Grok Build. The company reversed an earlier termination plan, and the agreement includes access to Astra and other GPT-6 family models."
+    },
+    {
+      "id": "japan-023bc17309a3",
+      "category": "japan",
+      "headline": "Google to redirect Gemini 4 Argon API requests to Carbon",
+      "summary": "ITmedia reports that Google will end support for Gemini 4 Argon. From December 15, API requests naming Argon will be redirected to Gemini 4 Carbon, while Google recommends explicitly selecting Neon for faster responses."
+    },
+    {
+      "id": "japan-8e90aa882823",
+      "category": "japan",
+      "headline": "Study examines how generative AI changes work time",
+      "summary": "ITmedia describes a study by University of Bucharest researchers and others based on interviews with 21 professionals. The study found that AI could shorten individually controlled tasks while testing new tools could create additional time costs."
+    },
+    {
+      "id": "usage-e6a0eb20d3c654cf",
+      "category": "usage",
+      "headline": "1Password study finds defects in many AI-generated patches",
+      "summary": "The author reports that a 1Password research team tested vulnerability patches generated with Claude Opus 4.8 and GPT 5.5. Across 6,080 valid patch generations, the team found that 26.0% were complete fixes on average."
+    },
+    {
+      "id": "usage-e3114e01c5db1da9",
+      "category": "usage",
+      "headline": "Author moves shared agent procedures into MCP-accessible skills",
+      "summary": "The author reports moving procedures used by Codex and Claude Code into SKILL.md files fetched as MCP resources when needed. The approach shortened a shared AGENTS.md and lets different agents read the same procedures."
+    },
+    {
+      "id": "usage-f3ad822f0356de9b",
+      "category": "usage",
+      "headline": "Optimizing Decision Models by Asking Side Questions",
+      "summary": "The author introduces SideQuestions, an optimizer for decision models that identifies additional useful questions. The post describes it alongside ReAnchor, which adjusts thresholds, weights and cuts in DSPy programs."
+    },
+    {
+      "id": "usage-e06cd0f57deffd53",
+      "category": "usage",
+      "headline": "Author reduces CLAUDE.md startup instructions with Claude Code features",
+      "summary": "The author reports using Claude Code features to separate instructions read at startup from those needed only for specific tasks. In the example, startup instructions fell from 4.1k tokens to 663 tokens."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f6c3adbf52c7",
+      "summary": "Claude-BugHunter is a Claude Code skill bundle by Sachin Sharma for bug hunting and authorized red-team work. It contains skills and commands organized around vulnerability classes."
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "Firecrawl provides web search and page retrieval for agents. Its repository contains code for a local version and a self-hosted server, as well as SDKs."
+    },
+    {
+      "id": "trending-8c6014a36ca9",
+      "summary": "Superpowers is obra’s framework of skills and software development procedures for coding agents. It describes a workflow from specifying a task through implementation."
+    },
+    {
+      "id": "trending-9c939c7199af",
+      "summary": "Diagram Design is an agent skill by Cathryn Lavery for creating diagrams. It outputs a self-contained HTML and SVG file and supports multiple coding agents."
+    },
+    {
+      "id": "trending-ce3bf530c355",
+      "summary": "AutoClip is a local-first AI video clipping tool published by zhouxiaoka. It turns long videos into short clips and can generate captions and covers."
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:26:33.506Z",
+  "top": "hn-98356b0beb3c",
+  "selected": [
+    "hn-98356b0beb3c",
+    "claudecode-6b5323aaea82",
+    "codex-50a7e58e4243",
+    "official-7dd96501f27b",
+    "official-4d233fcb8e86",
+    "official-d5586bff1aad",
+    "official-5eca8860eaeb",
+    "official-75e5dd0c4a7c",
+    "official-d6b6a32a1b44",
+    "hn-ba6e84b552ff",
+    "hn-0c179031d1f4",
+    "hn-2520017ce5d2",
+    "hn-445447988611",
+    "hn-a01aee818330",
+    "hn-c95369e8183e",
+    "japan-5ff8b8fa0273",
+    "japan-9dc0315c6ad6",
+    "japan-8711f53ce12e",
+    "japan-d678b8d9b3f0",
+    "japan-349546b5f6d2",
+    "usage-2c746df3850813f0",
+    "usage-5d90dac3195596e5",
+    "usage-4961bb898a652829",
+    "usage-f90e006c12f35347",
+    "trending-637c99109af3",
+    "trending-626a5e4fcb23",
+    "trending-379642deb53f",
+    "trending-5ee6f9a3bff2",
+    "trending-3aa32745f514"
+  ],
+  "items": {
+    "hn-98356b0beb3c": {
+      "id": "hn-98356b0beb3c",
+      "kind": "hn",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "published": "2026-12-04T16:00:11.000Z",
+      "metrics": {
+        "points": 778,
+        "num_comments": 548
+      },
+      "image": "",
+      "ogTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "ogDescription": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩",
+      "excerpt": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1 , namely elliptic curve cryptography (ECC) 2 3 . This discovery is separate from the galactic quantum attack 4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA 5 . I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves 6 . This weakness can no longer be kept secret due to LLMs having demonstrated the ability to reproduce it, which makes the risk of continued public use of 256-bit curves outweigh its surveillance benefits to the agencies. Unfortunately, 256-bit curves, Curve25519 in particular, are/were the default in Chrome, Firefox, WireGuard, Signal, WhatsApp and everywhere for a long time. The implication of this theory is that Five Eyes could have the capability to perform targeted decryption on captured internet traffic 7 . It’s most interesting to look at what haven’t been affected by the Recent Discovery. The NSA advisory says: Enabling PQC settings where available; otherwise configure to the strongest approved classical options. See the Appendix for CNSA 1.0-approved algorithms. 8 CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET. Released in 2015, it’s ancient. Somehow the cryptographic bombshell didn’t hurt these alg",
+      "objectID": "50762585",
+      "points": 778,
+      "num_comments": 548,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50762585",
+        "count": 548,
+        "points": 778
+      }
+    },
+    "claudecode-6b5323aaea82": {
+      "id": "claudecode-6b5323aaea82",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.337",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/3f3c28bad840d77e075e70d554f6c08c0d1cc1d5a8b6f6157d7dc42d92da9770/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.337",
+      "sectionText": "- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation\n- Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it\n- Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow\n- Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode\n- Fixed a long pasted `!` command running twice after pasting it again to expand it\n- Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off\n- Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start\n- Fixed worktree sessions and subagents refusing commands that name a path or branch such as `tests/eval` or `x/source`\n- Fixed `/loop` and other session-only scheduled tasks running twice after forking a session that is still open\n- Self-hosted runner: Fixed a resumed session getting no branch when git refuses its pushed branch under `--push-outcome-on-release`, unless the local branch has unpushed commits\n- Fixed empty Remote Control sessions staying in the session list after Claude Code was killed before the first prompt\n- Fixed session names splitting Persian, Urdu or Hindi words and joined emoji at a zero-width joiner or non-joiner\n- Fixed cloud and self-hosted sessions telling Claude a workflow was lost after a restart, when it could be resumed without rerunning its finished agents\n- Fixed an in-process teammate's spinner showing the lead's effort, and its compaction between turns running at the lead's effort, when the teammate has its own level\n- Fixed `/diff` showing \"No diff content\" instead of file changes when git's `color.ui` or `color.diff` is `always`\n- Fixed voice dictation staying on while the external editor (Ctrl+G) was open or Claude Code was suspended (Ctrl+Z)\n- Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name or a bare `*`, and the resume command printed at exit being refused for some lists (regression in 2.1.333)\n- Fixed cloud sessions at a usage limit sending a refused request for every new notification\n- Fixed background sessions attached from Terminal.app triggering a macOS prompt to co"
+    },
+    "codex-50a7e58e4243": {
+      "id": "codex-50a7e58e4243",
+      "kind": "codex",
+      "title": "Codex 0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "source": "Codex",
+      "published": "2026-12-04T02:05:06.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/8b7dcf7b1832a682e933eb23563f4d32ec101269e6701d75372d81e07d99aa69/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.174.0",
+      "body": "## New Features\n\n- Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)\n- Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)\n- Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)\n- Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)\n- Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807)\n- `/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)\n\n## Bug Fixes\n\n- After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932, #63599)\n- Read-only chats retain their restrictions across repeated resumes. Linux and Windows sandboxes also enforce filesystem restrictions when the same directory is reachable through a symlink or junction. (#64829, #64415, #64416)\n- `codex exec` honors configured approvals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. (#63515)\n- Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. (#63523, #64753)\n- Multiline pastes keep their line breaks and indentation in terminals that send pasted text as keystrokes, preventing a pasted newline from submitting the prompt early. (#63785)\n- Arabic and Hebrew text mixed with code, URLs, or numbers displays in the correct reading order in transcripts and resume previews. Copying preserves the original text. (#63844, #63845)\n\n## Documentation\n\n- The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients. (#64814)\n- The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results. (#63708)\n\n## Chores\n\n- Remote plugin installs and updates verify the digest and signature of signed archives before extracting files. (#63487, #63489)\n- Restoring long chats batches history pages and terminal writes, reducing repe"
+    },
+    "official-7dd96501f27b": {
+      "id": "official-7dd96501f27b",
+      "kind": "official",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "published": "2026-12-04T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Expanding AI access for California’s public servants",
+      "ogDescription": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "excerpt": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota , linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina ⁠ (opens in a new window) , the state t",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    "official-4d233fcb8e86": {
+      "id": "official-4d233fcb8e86",
+      "kind": "official",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "published": "2026-12-04T15:30:06.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "ogTitle": "Ash: a leading Physical AI model built for the edge",
+      "ogDescription": "A Blog post by Multiverse Computing on Hugging Face",
+      "excerpt": "Robotics • 2B • Updated about 1 hour ago • 4",
+      "description": ""
+    },
+    "official-d5586bff1aad": {
+      "id": "official-d5586bff1aad",
+      "kind": "official",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "published": "2026-12-04T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Sierra completes 3 months of work in 2 days with Codex",
+      "ogDescription": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. To get an end-to-end cloud agent running with Codex Of the team using Pinecone within 3 months of launch To build role-based access control vs. an estimated 3 months without Codex Sierra ⁠ (opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work. Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it. Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers. Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents. The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    "official-5eca8860eaeb": {
+      "id": "official-5eca8860eaeb",
+      "kind": "official",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "published": "2026-12-04T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "ogTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "ogDescription": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "excerpt": "Image-Text-to-Text • 57B • Updated about 22 hours ago • 33.5k • 4.34k",
+      "description": ""
+    },
+    "official-75e5dd0c4a7c": {
+      "id": "official-75e5dd0c4a7c",
+      "kind": "official",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "published": "2026-12-03T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "ogTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "ogDescription": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "excerpt": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Your browser does not support the audio element. Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs. Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache. Developers have commonly relied on two workarounds: The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached. To send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache: Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction . Rules that cover different topics remain in effect together. When a ne",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache."
+    },
+    "official-d6b6a32a1b44": {
+      "id": "official-d6b6a32a1b44",
+      "kind": "official",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "published": "2026-12-03T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.width-1300.png",
+      "ogTitle": "The latest AI news we announced in November 2026",
+      "ogDescription": "Here are Google’s latest AI updates from November 2026",
+      "excerpt": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen. Your browser does not support the audio element. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news. Here’s a look back at some of our AI announcements from November. This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with A",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026"
+    },
+    "hn-ba6e84b552ff": {
+      "id": "hn-ba6e84b552ff",
+      "kind": "hn",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "published": "2026-12-04T07:24:44.000Z",
+      "metrics": {
+        "points": 489,
+        "num_comments": 345
+      },
+      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+      "ogTitle": "Intellectual Debt After Generative AI | NOEMA",
+      "ogDescription": "Who bears the cost when people and institutions stop cultivating real expertise?",
+      "excerpt": "Who bears the cost when people and institutions stop cultivating real expertise? James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, was like going into debt , what Cunningham called “technical debt.” If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immature code, problematic enough to bring entire engineering teams to a standstill as they worked out the bugs. Technical debt would become common parlance for inelegant code. But Cunningham recognized the benefits of such debts, too; although rushed code can be sloppy, it also lets developers gather feedback so that later iterations meet users’ needs. For Cunningham, the thing owed in technical debt was understanding, and repayment meant folding those learnings back into the code. This approach to programming would go on to be called agile software development, a now common engineering philosophy that Cunningham pioneered . Cunningham took inspiration for his coding explanation from George Lakof",
+      "objectID": "50757517",
+      "points": 489,
+      "num_comments": 345,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50757517",
+        "count": 345,
+        "points": 489
+      }
+    },
+    "hn-0c179031d1f4": {
+      "id": "hn-0c179031d1f4",
+      "kind": "hn",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "published": "2026-12-04T18:03:19.000Z",
+      "metrics": {
+        "points": 311,
+        "num_comments": 176
+      },
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+      "ogTitle": "Is Anyone at Anthropic Listening?",
+      "ogDescription": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
+      "excerpt": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot David Kuszmar is a lead AI researcher at media research lab Gazzetta and an independent cybersecurity researcher. In Times Square, Anthropic ads loomed large on the day of its initial public offering in November.",
+      "objectID": "50764475",
+      "points": 311,
+      "num_comments": 176,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50764475",
+        "count": 176,
+        "points": 311
+      }
+    },
+    "hn-2520017ce5d2": {
+      "id": "hn-2520017ce5d2",
+      "kind": "hn",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "published": "2026-12-04T09:34:13.000Z",
+      "metrics": {
+        "points": 299,
+        "num_comments": 141
+      },
+      "image": "",
+      "ogTitle": "An OS with no threads - The Actor Model",
+      "ogDescription": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency. Long the bane of our existence, concurrency bugs are hard to find, hard to analyze, and very easy to make. Over the past 50+ years, we’ve invented many schemes to completely avoid this class of bugs, and many of them revolve around eliminating shared state. One such model is the actor model, which originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger. The unit of concurrency here is (unsurprisingly) an “actor”. Each actor operates independently, has its own mailbox, and can send messages to other actors, but cannot share data any other way. The actor model is often associated with Erlang, although the Erlang designers weren’t explicitly drawing on this paper as a reference. But it did show that large scale systems could work in an actor style of concurrency.",
+      "excerpt": "If you read my last post , you know that I&rsquo;m making my own OS, DbgOS . If you haven&rsquo;t read that, the short version is that I&rsquo;m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency. Long the bane of our existence, concurrency bugs are hard to find, hard to analyze, and very easy to make. Over the past 50+ years, we&rsquo;ve invented many schemes to completely avoid this class of bugs, and many of them revolve around eliminating shared state. One such model is the actor model , which originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger. The unit of concurrency here is (unsurprisingly) an &ldquo;actor&rdquo;. Each actor operates independently, has its own mailbox, and can send messages to other actors, but cannot share data any other way. The actor model is often associated with Erlang , although the Erlang designers weren&rsquo;t explicitly drawing on this paper as a reference. But it did show that large scale systems could work in an actor style of concurrency. I really like the idea of completely avoiding shared state. Message passing always felt like a much easier way to think about large scale systems. I can think about a single actor and the messages it sends and receives in isolation, without thinking about any other part of the system. A user types on the keyboard, and a keyb",
+      "objectID": "50758542",
+      "points": 299,
+      "num_comments": 141,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50758542",
+        "count": 141,
+        "points": 299
+      }
+    },
+    "hn-445447988611": {
+      "id": "hn-445447988611",
+      "kind": "hn",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "published": "2026-12-05T00:32:42.000Z",
+      "metrics": {
+        "points": 155,
+        "num_comments": 60
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "Notes on mathematics and puzzles.",
+      "excerpt": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a &ldquo; new way to work with AI &rdquo; that &ldquo; should change the way you work &rdquo;, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it. Over the past couple of months, I&rsquo;ve received periodic updates that I open mostly to mark as read and move on. But today, I was legitimately surprised by my dot for the first time. At 4:00pm on December 4, 2026, it sent me the following: I found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table . I checked all 200,028 pairs: every word has weight 15, and the minimum distance is 12. Patch to Drake Stapleton’s 630-word seed , in hex: Remove: A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2 Add: EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2 Wait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic? What compute did you use? It clarified that it had set up the search without explicit prompting, using its hosted compute. Yes. You hadn&rsquo;t asked me to search for this code. I knew you worked on constant-weight codes, so I took Drake Stapleton&rsquo;s published 630-",
+      "objectID": "50768834",
+      "points": 155,
+      "num_comments": 60,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50768834",
+        "count": 60,
+        "points": 155
+      }
+    },
+    "hn-a01aee818330": {
+      "id": "hn-a01aee818330",
+      "kind": "hn",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "published": "2026-12-04T19:32:35.000Z",
+      "metrics": {
+        "points": 144,
+        "num_comments": 69
+      },
+      "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+      "ogTitle": "Measuring model capabilities for pacing the frontier",
+      "ogDescription": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "excerpt": "By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic . Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time , going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone. Labs rarely share this kind of data, and Jakub’s article is a valuable contribution. I’m eager to collaborate on shared measures for pacing, and I’m responding in kind by sharing Anthropic’s pretraining loss curve below. Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight. In this article, I’ll expand on the advantages and disadvantages of loss as a metric for helping us avoid it. Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text. Importantly, it does not depend on the second stage of training, reinforcement learning (RL). The RL stage teaches models how to, among other things, solve science problems, write code, and be helpful, honest, and harmless AI assistants. Loss is an excellent research tool—for example, it can be used to forecast the strength of a model after its pretraining. But as the basis for a limit it has three drawbacks, which a complete pacing regime wou",
+      "objectID": "50765700",
+      "points": 144,
+      "num_comments": 69,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50765700",
+        "count": 69,
+        "points": 144
+      }
+    },
+    "hn-c95369e8183e": {
+      "id": "hn-c95369e8183e",
+      "kind": "hn",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "published": "2026-12-04T19:33:25.000Z",
+      "metrics": {
+        "points": 105,
+        "num_comments": 35
+      },
+      "image": "https://opengraph.githubassets.com/7571ada0f1cd3e7687649515d8f61b199771122cb25acf4a504a1a1cbaa0cd0a/needlestack/lest-c64",
+      "ogTitle": "GitHub - needlestack/lest-c64: LEST: a first-person 3D game for the Commodore 64 (pre-release)",
+      "ogDescription": "LEST: a first-person 3D game for the Commodore 64 (pre-release) - needlestack/lest-c64",
+      "excerpt": "A new 3D game for the Commodore 64 \"He drove out the man, and at the east of the garden he placed cherubim and a flaming sword that turned every way…\" ▶ Watch the trailer · Play it in your browser Can an unmodified C64 run a first-person 3D game at full resolution with a decent frame rate? That was the question. And the answer turned out to be: better than I expected. There have been many 3D games for the C64, even up to including a port of DOOM. However they all tend to have poor frame rate (under 10 fps) and often very blocky graphics. My goal was to see if the C64 could produce something smoother and clearer. And it turned out, it can. Lots and lots of tricks were used to make it possible: And oh so much more. Aggressive profiling and optimizing, pass after pass, taking advantage of every simplifying rule of our game format, using every 6502 programming trick, precalculating as much math as possible, aligning tables in memory... you name it, it's in there. You can play it online right now at: https://needlestack.github.io/lest-c64/ That plays the cartridge. Add ?disk to the address to play the disk image instead (with its 1541 load times), or ?dvorak for the Dvorak build (see Building). Or if you prefer, you can use VICE with the disk image lest-c64.d64 in this repository, or the cartridge image lest-c64.crt (see below). Be sure to use x64sc and enable true drive emulation under peripherals: the fast loader runs its own code inside the 1541, so it needs a real (or truly em",
+      "objectID": "50765708",
+      "points": 105,
+      "num_comments": 35,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50765708",
+        "count": 35,
+        "points": 105
+      }
+    },
+    "japan-5ff8b8fa0273": {
+      "id": "japan-5ff8b8fa0273",
+      "kind": "japan",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-04T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/05/2000003746/10013846/2048",
+      "ogTitle": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "ogDescription": "ローソンはロボットを使用して調理したラーメンを販売する。",
+      "excerpt": "ローソンがロボット（「鍋さばきロボ」）を使用して調理したラーメンを販売する。スマートフォンや店内端末、レジでの注文を受けてからロボットが加熱調理し、「出来立て」を提供するという。 12月3日から順次、江東潮見一丁目店、横浜樽町三丁目店、海老名中央店の3店舗限定で販売する。 今回発売するのは「鍋さばき！醤油ラーメン」「鍋さばき！チャーシュー味噌野菜ラーメン」など5種。商品名の「鍋さばき！」は鍋さばきロボを使用したことを「楽しんでいただくため」だという。 使用するのはTechMagic（東京都江東区）が開発した調理ロボット「I-Robo 2」。かき混ぜや加熱、鍋の洗浄といった一連の動作を自動化し、「熟練のレシピを再現する」とうたっている。 TechMagicのWebサイトによれば、I-Robo 2は同社が蓄積したレシピデータを学習させたAIを使用している。導入企業は、食材や分量、工程を登録するとAIが自動でレシピを生成するサービスを活用するという。なお、ローソンがこのサービスを使用したかは不明。 ローソンは2025年7月から鍋さばきロボを一部店舗で実証。現在すでにチャーハンや焼きそばなど計16品を販売している。 同社は今後も、店内厨房のノウハウとテクノロジーを組み合わせ「おいしさと生産性向上を追求」するとしている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」 ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し” 始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？ データセンターで“爆もうけ” 住友電工・古河電工・フジクラが上期「過去最高益」 決算比較で分かった“稼ぎ方” OpenAI次世代モデルは「宇宙で最も賢い存在」に？ サム・アルトマンが予測する“2027年に起きること” 雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう 「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "ローソンはロボットを使用して調理したラーメンを販売する。"
+    },
+    "japan-9dc0315c6ad6": {
+      "id": "japan-9dc0315c6ad6",
+      "kind": "japan",
+      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
+      "source": "＠IT",
+      "published": "2026-12-04T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/05/cover_news003.jpg",
+      "ogTitle": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 生成AIの実装フェーズが深まる中、データ基盤の新たなキーワードとして浮上する「オントロジー」の定義や、ベテランの暗黙知をAIで継承する実践知、さらには「AIエンジニア」という職種の在り方まで、技術と組織のアップデートが急務となっています。 一方で現場に目を向けると、10年越しで塗り替わったプログラミング言語の勢力図や、今なお残る「COBOL」や「Internet Explorer」といったレガシーシステムの保守、進まない「Windows 11」移行など、長年の技術的負債への対応も依然として重い課題です。最先端のAI活用とレガシー環境の清算という、2つの大きな波に向き合うエンジニアたちのリアルな関心が浮き彫りになりました。 本稿では2026年11月16～22日に＠ITで公開された記事の中から、特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 AIの書いたSQLがエラーなく動いても、「売上」の定義を取り違えれば、欲しい数字は得られない。こうした業務上の意味を共有する仕組みとして注目されるのが「オントロジー」だ。何を定義し、どこまで実行するのか。従来の考え方と各社の製品を比べ、開発者の視点で整理する。 JetBrainsは、開発者エコシステムの現状を調査した年次レポートの最新版を発表した。プログラミング言語のシェアにおける10年間の変動や、AIの活用状況、雇用などを分析している。 ITインフラの構築や運用は、本当に出社しなければできないのでしょうか。ITインフラ業務の実態を踏まえて、テレワークでできること、できないことを整理し、それでも企業が出社を求めるのはなぜなのかを考えます。 PHPの重大な脆弱性「php2shell」は、実は2024年の段階で問題の兆候が見つかっていました。それでも修正は進まず、約2年後に重大な脅威として表面化しました。その背景にあったのは何でしょうか。AIが脆弱性を見つける速度を高める今、問題を修正できない組織は何を失うのでしょうか。 レガシーシステムの移行では「現行踏襲」が重視されるが、長年稼働してきたシステムに不具合が潜んでいたらどうすべきか。従来は見つからなかった不具合もAIによって発見できるようになる中、修正するか、そのまま移行するか。どのような観点が必要か。 Webマーケティング支援などを展開する未知と、PCの処分や買い取りを手掛ける電脳マーケットは、企業におけるPC入れ替えと旧PCの取り扱いについての調査結果を発表した。Windows 11移行が約9割で進む一方、過半数が旧PCを社内に保有し、売却は3.0％にとどまる実態が判明した。 生成AIやAIエージェントの普及で、コードを書く作業の多くをAIが担い始めた。一方で、IT人材の不足は解消していない。では、企業はいま、どのようなエンジニアを求めているのだろうか。 「IEモード」に依存するシステムの刷新は容易ではない。業務を止めずに、セキュリティリスクを抑えながら使い続けるには、どのような方法があるのだろうか。実証実験で確認した技術と運用のポイントを紹介する。 システム移行は成功した。それなのに、半年後の小さな改修が進まない――。レガシーモダナイゼーションでは、移行を終えることだけを目標にすると、その後の保守・改修で問題が生じかねない。AIを活用し続けられるシステムにするための「AI Ready」の5つの条件と、移行",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-8711f53ce12e": {
+      "id": "japan-8711f53ce12e",
+      "kind": "japan",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-04T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/05/2000003747/10013850/2048",
+      "ogTitle": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "ogDescription": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。（1/2 ページ）",
+      "excerpt": "米AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。 Claudeのサポートページによれば、Apple WatchでClaudeを利用するには、watchOS 26以降のApple Watchと、最新バージョンのClaudeがインストールされたペアリング済みのiPhoneが必要。 Apple Watch版のClaudeを起動すると、新規セッションを開始するか、過去の会話を選択できる。会話を開始し、音声で話しかけると、Claudeも音声で対応する。 設定では使用するモデル、Claudeの声色、Claudeが使用する言語、応答速度を変更できる。 Apple Watch版のClaudeでも、iPhone版と同様、位置情報、カレンダー、リマインダーを読み取り可能。読み取りを許可するかどうかはiPhone版Claudeの設定に準拠する。メッセージの送信などClaudeが外部のツールを使用する場合はユーザーに承認を求めるカードが表示される。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」 ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し” 始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？ データセンターで“爆もうけ” 住友電工・古河電工・フジクラが上期「過去最高益」 決算比較で分かった“稼ぎ方” OpenAI次世代モデルは「宇宙で最も賢い存在」に？ サム・アルトマンが予測する“2027年に起きること” 雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう 「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。"
+    },
+    "japan-d678b8d9b3f0": {
+      "id": "japan-d678b8d9b3f0",
+      "kind": "japan",
+      "title": "AI実装で「内製か、外部か」に迷ったら？ 3つの問いで方針を固める判断シート",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news049.html",
+      "source": "＠IT",
+      "published": "2026-12-04T08:30:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/04/cover_news049.jpg",
+      "ogTitle": "AI実装で「内製か、外部か」に迷ったら？ 3つの問いで方針を固める判断シート",
+      "ogDescription": "ゴムマリは、AI実装を内製するか、外部に委託するかを判断し、稟議に向けて方針と理由を整理するのを支援するExcelシートを無料公開した。どのような内容なのか。",
+      "excerpt": "ゴムマリは、AI実装を内製するか、外部に委託するかを判断し、稟議に向けて方針と理由を整理するのを支援するExcelシートを無料公開した。どのような内容なのか。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 AIを業務に実装する体制を検討する際、企業は実装者を社内で持つ「内製」にするか、外部に頼むかを決めることになる。最初の成果が必要な時期や、実装人材の採用および育成の可否、対象業務の数、今後の継続性といった自社の条件によって、採用すべき方針は変わる。 内製を選ぶ場合、企業は大手企業と競合してでも経験者を採用するのか、未経験者を育成するのかの判断が必要になると、AIエージェントの導入や開発支援を手掛けるゴムマリは指摘する。外部に頼む場合も、実装した仕組みだけではなく、社内で運用・改修するための手順やノウハウが残るかどうかを、契約前に確かめておく必要がある。 ゴムマリは2026年11月29日、自社の条件に合ったAI実装体制を選び、その根拠を社内で説明するための「Microsoft Excel」（以下、Excel）ファイルを無料で公開した。3つの問いに自社の状況を記入すると、体制の方針の大半が決まり、稟議（りんぎ）に記載する方針と理由まで整理できる。シートの具体的な内容とは、どのようなものなのか。 「AI実装を内製にするか外に頼むかの判断シート」と題するこのExcelファイルは、「この資料の見方」「判断シート」「外部に頼むときに確かめること」の3つのシートで構成されている（図）。中核となる判断シートでは、「いつまでに最初の成果が必要か（時期）」「AIを業務に実装する人を採用できるのか、もしくは育てられるのか（人材）」「対象の業務はいくつあるのか、今後も生まれ続けるのかどうか（業務量）」という3つの問いに、自社の答えを記入する。 判断シートは3つの問いそれぞれについて、内製が向く場合と、外部のFDE（Forward Deployed Engineer：依頼企業の現場に入り込み、AIを業務に実装して本番の業務まで届ける外部エンジニア）に頼む場合の条件を示す。自社の状況とそれぞれの条件を見比べて、「内製寄り」「外部寄り」「どちらとも言えない」のいずれかを選ぶ仕組みだ。 時期と人材、業務量の3つとも内製寄りなら内製、3つとも外部寄りなら外部が合理的だと判断する。答えが分かれた場合や「どちらとも言えない」が含まれる場合は、「外部で始めて、内製で引き取る」という2段階の進め方も選べる。具体的には、最初の数業務を外部のFDEに実装してもらい、社内に残されたノウハウや手順を基に、社内の担当者が運用や他の業務への展開を引き取る。 「稟議に書く方針」の欄で方針を選び、理由に3つの答えを写せば、そのまま稟議の判断材料になる。 外部に頼む方針（外部で始めて内製で引き取る方針を含む）を選んだ場合は、「外部に頼むときに確かめること」のシートを使い、見積もりや提案書、要件の取り決めに次の3点が盛り込まれているかどうかを確認する。1つ目は、実装した業務と、それによって削減できた時間を実測値で示せること。2つ目は、納品後に現場が自力で運用できる仕組みやツール、手順が残されること。3つ目は、業務の分解方法や検証手順、運用の形といったノウハウを文書化して納品物に含めることだ。 シートは、ゴムマリのWebサイトの 資料ダウンロードページ で、会社名と氏名、メールアドレスを入力して送信すると無料でダウンロードできる。 Copyright &copy; ITmedia",
+      "description": "ゴムマリは、AI実装を内製するか、外部に委託するかを判断し、稟議に向けて方針と理由を整理するのを支援するExcelシートを無料公開した。どのような内容なのか。"
+    },
+    "japan-349546b5f6d2": {
+      "id": "japan-349546b5f6d2",
+      "kind": "japan",
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-04T07:36:58.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/04/2000003731/10013823/2048",
+      "ogTitle": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "ogDescription": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。（1/2 ページ）",
+      "excerpt": "中国Alibaba Cloudは12月4日（現地時間）、新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。性能は同社の「Qwen3.8-27B」を上回り、約3倍のサイズの「Qwen3.8-Flash-Next」と同等だとうたっている。 Alibaba Cloudは11月に「Qwen4」シリーズを発表し、フラグシップモデルとして「Qwen4-Max」のプレビュー版を同社サービス上で提供していた。今回発表したQwen4-35B-A3Bは同シリーズ第2弾のモデルとなる。 同社はQwen4シリーズの特徴として、エージェントとして長時間稼働する性能やトークン効率の向上を挙げており、Qwen4-35B-A3Bも専門的なタスクにおけるエージェント性能や長文ドキュメントの分析などで優れるとしている。 同社が公開したベンチマークスコアでは、コーディングやナレッジワークにおいて約3倍のサイズのQwen3.8-Flash-Nextに匹敵する性能を発揮したという。 モデルの性能評価を手掛ける米Artificial Analysisは、同社ベンチマークの総合指標においてQwen4-35B-A3Bが1500億パラメータ未満のモデルで最も性能が高い（25ポイント）と評価した一方、Alibaba Cloudが「同等性能」とうたうQwen3.8-Flash-Next（28ポイント）より3ポイント低いとしている。 Alibaba CloudのAPIでの利用価格は100万トークン当たり入力0.06ドル、出力0.36ドル。Qwen3.8-27B（同0.5ドル、3ドル）より安価のため、Artificial AnalysisはQwen4 35B A3Bのタスク当たりのコストがQwen3.8 27Bの約6分の1だと評価している。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」 ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し” 始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？ データセンターで“爆もうけ” 住友電工・古河電工・フジクラが上期「過去最高益」 決算比較で分かった“稼ぎ方” OpenAI次世代モデルは「宇宙で最も賢い存在」に？ サム・アルトマンが予測する“2027年に起きること” 雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう 「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {
+        "stars": 339597,
+        "starsToday": 694,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/83b0deda7e1f2d3ce866f1801851a187b17516bb909403b93a48ea850be7e6a7/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas & Andrew Hunt, The Pragmatic Programmer The Problem . The most common failure mode in software development is misalignment. You think the dev ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-626a5e4fcb23": {
+      "id": "trending-626a5e4fcb23",
+      "kind": "trending",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "source": "GitHub Trending",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {
+        "stars": 125156,
+        "starsToday": 215,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/909213664/8cfc671d-b54b-400e-beab-8ef0bbf39aa1",
+      "ogTitle": "GitHub - TauricResearch/TradingAgents: TradingAgents: Towards Agentic Finance Research",
+      "ogDescription": "TradingAgents: Towards Agentic Finance Research. Contribute to TauricResearch/TradingAgents development by creating an account on GitHub.",
+      "excerpt": "English | Deutsch | Español | français | 日本語 | 한국어 | Português | Русский | 中文 Or with npm: npm i -g @tauric/tradingagents Start your agentic finance research with Tauric! With another provider, /login adds a Tauric API key for filings, statements and news. See docs/models.md . Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of sources follows. Shift+Tab switches to plan mode, where the agent proposes a research plan first. The main agent plans the research, reads what the question needs with its data tools, and works the numbers with its compute tools. For depth, it briefs specialist agents, each in its own context: For a known kind of research it follows a skill: You can add your own agents and skills as Markdown files ( docs/usage.md ). TradingAgents researches and answers; it does not place trades. To report an issue or open a pull request, see CONTRIBUTING.md ; to report a security problem, SECURITY.md .",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript"
+    },
+    "trending-379642deb53f": {
+      "id": "trending-379642deb53f",
+      "kind": "trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {
+        "stars": 60634,
+        "starsToday": 158,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/86e530738a501a4d95b45d4bedc8a96157626a9ff29a05639b75312777c09b64/ChromeDevTools/chrome-devtools-mcp",
+      "ogTitle": "GitHub - ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+      "ogDescription": "Chrome DevTools for coding agents. Contribute to ChromeDevTools/chrome-devtools-mcp development by creating an account on GitHub.",
+      "excerpt": "Chrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI . Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. Tool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles chrome-devtools-mcp exposes content of the browser instance to the MCP clients allowing them to inspect, debug, and modify any data in the browser or DevTools. Avoid sharing sensitive or personal information that you don't want to share with MCP clients. chrome-devtools-mcp officially supports Google Chrome and Chrome for Testing only. Other Chromium-based browsers may work, but this is not guaranteed, and you may encounter unexpected behavior. Use at your own discretion. We are committed to providing fixes and support for the latest version of Extended Stable Chrome . Performance tools may send trace URLs to the Google CrUX API to fetch real-user experience data. This helps provide a holistic performance picture by presenting field data alongside lab data. This data is collected by the Chrome User Experience Report (CrUX) . To disable this, run with the --no-performance-crux flag. Google collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve ",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript"
+    },
+    "trending-5ee6f9a3bff2": {
+      "id": "trending-5ee6f9a3bff2",
+      "kind": "trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {
+        "stars": 31396,
+        "starsToday": 66,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5",
+      "ogTitle": "GitHub - Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "ogDescription": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. - Infisical/infisical",
+      "excerpt": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and block commits that add new ones. Issue, track, and renew X.509 certificates from internal or external CAs, and sign software artifacts. Keep cryptographic keys in Infisical and use them through the API, so your applications never hold the keys. Manage and secure access to critical infrastructure like databases and servers with policy-based controls, approvals, and full session visibility. Give AI agents access to the APIs they call, like LLM providers, GitHub, and Slack, without ever handing them a real credential. Capabilities that span every Infisical product. Check out the Quickstart Guides To set up and run Infisical locally, make sure you have Git and Docker installed on your system. Once running, create an account at http://localhost:80 . Contributing? Check out our guide to see how to get started . With the Infisical CLI ,",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-05T02:26:33.506Z",
+      "metrics": {
+        "stars": 7218,
+        "starsToday": 28,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/a68b1bcc3c0938d6684da8e20862ac29d4bbe85e6ab76abe1f8bdacad26731b4/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "\"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Skip the Docker setup — run autonomous red-team engagements right from your browser. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the core management plane (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra, …) come up on demand — the orchestrator spawns them via ops_start(\"ad\") etc. The terminal CLI is the OSS operator interface; the hosted web console is part of Decepticon Cloud . → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start of the current line. Use /queue to review waiting messages before /new . /new preserves saved conversations and terminal scrollback; it does not create another engagement or change target authorization. /plan and /new take no arguments. The new shortcuts and slash conveniences above describe current main , including unreleased changes. A so",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "usage-2c746df3850813f0": {
+      "id": "usage-2c746df3850813f0",
+      "kind": "usage",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-04T00:00:40.096+09:00",
+      "published": "2026-12-04T00:00:40.096+09:00",
+      "metrics": {
+        "observedAt": "2026-12-05T02:26:33.506Z",
+        "hb": 123,
+        "likes": 22,
+        "saves": 4
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-05T02:26:33.506Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プロジェクトのディレクション、開発補助、新規プロジェクトの提案、組織運営、育成、社内R&D等の社内プロジェクトの推進など多岐にわたります。 2024年4月に松尾研究所に入社してから私は常にAIを活用しながら業務を行ってきたわけなのですが、特にこの一年で私の仕事でのAI活用は大きく変わりました。1年前はChatGPTと壁打ちするのがAI活用のほぼすべてでしたが、今はコーディングや情報収集はもちろん、タスク管理や資料作成も、AIエージェントをメインに据えて進めています。 この記事では、私自身の業務がこの1年AIでどう変わったかを時系列で振り返ります。その上で、仕事の中で消えていったもの、濃くなったものを整理し、これから大切にしたいことを書きます。 ! 【Excuse】 弊社Slackにはtimesチャンネル文化があり、本ブログで添付しているSlackメッセージは私のtimesでつぶやかれたものがほとんどです。 2026年の変化を時系列で振り返る 2025年は基本的に生成AIを壁打ちとして利用することが大半でした。生成AIの進化や機能の拡充がされていくとともに、私のAI活用が少しずつ「壁打ち」から「成果物の作成」に移っていきました。 1, 2月：AIをチームの議論に入れる 論文執筆のブレストや業務のアイディア出しにChatGPTのGroup Chatを使い始めました。Zoomで話しながら同じ画面でGPTと壁打ちでき、他の人がLLMにどう問いを投げているかが見えるのが興味深くかつ会話のコンテキストを共有できることで認知コストが下がるのも良い体験でした。 3〜6月：業務の一部をAIエージェントに代替する この辺りで、コードだけではなく調査系の業務や情報の構造化等にコーディングAIの仕組みが使えることを理解していきました。業務に関連するコンテキスト情報をフォルダに配置し、AIエージェントを起動させて適宜情報を参照した上で業務を遂行させてみると、Markdownベースの情報整理などは自分の満足する結果が出せるようになっていました。 5月には、Andrej Karpathyの LLM Wiki の考え方に感銘を受け、新規プロジェクト提案やプロジェクト推進にLLM Wikiを使い始めました。ChatGPTのGroup Chatのメリットを複数人のAIエージェント活用でも享受でき、コンテキストとスキルを共有して複数人で作業することで生産性が圧倒的に上がることを確かめられました。 6月ごろにはAIエージェントの使いこなしができるようになり、Claude CodeとCodexの違いを意識して使い分けるようになっていました(以下は2026年6月時点での評価)。 ただ、この頃からAI活用に対する引っかかりも感じていました。 AIで作れる量は確実に増えている一方で、AIの出力をそのまま人に渡すと受け取った側がレビューに時間を使うことになります。自分の手で磨き上げる工程を手放すことで、自分の成長が止まるのではないかという不安もありました。 この引っかかりが、後で書く「これから大切にしたいこと」の出発点になっています。 7〜9月：開発を任せて、私は判断に回る 夏には、 とある分析コン",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "valon",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/mkj/articles/deaf2850ac7e69",
+        "source": "hatena",
+        "count": 123
+      }
+    },
+    "usage-5d90dac3195596e5": {
+      "id": "usage-5d90dac3195596e5",
+      "kind": "usage",
+      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-03T17:17:22.017+09:00",
+      "published": "2026-12-03T17:17:22.017+09:00",
+      "metrics": {
+        "observedAt": "2026-12-05T02:26:33.506Z",
+        "hb": 37,
+        "likes": 44,
+        "saves": 27
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-05T02:26:33.506Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。エディタやターミナルでエージェントと 1 問 1 答のチャットを繰り返すか、Antigravity の /goal のようにゴールを渡してテストが通るまで自律ループで走らせるかです。どちらも 1 つの機能やバグを片付けるには便利ですが、プロダクトのバックログを丸ごと進めようとすると限界が来ます。エージェントが 1 体しかいなければ、一度に 1 つの仕事しか進まないからです。 その次の段階が スウォーム開発 （swarm development）です。同じリポジトリに対して複数のコーディングエージェントをチームとして並行に動かし、まとめ役が仕事を分け、ワーカーが別々のブランチで機能を実装し、レビュー役やテスト役がマージ前に品質を確かめます。1 体のエージェントが何をしているかコンソールを眺めて待つ代わりに、多数のエージェントを率いるための意思決定に集中し、高い生産性のまま自分のフロー状態（flow state）を保てます。言ってみれば、自分だけの「パーソナル・ソフトウェアファクトリー（personal software factory）」を持つような感覚です。 Google Antigravity （コマンドラインツールの名前から agy と略して呼ばれます）は、デスクトップアプリ、ターミナル CLI、IDE 拡張として使える Google のエージェント型コーディング環境です。単体エージェントの自律ループに加えて、1 行のコマンドでまとめ役と名前付きのワーカーたちを立ち上げる /swarm コマンドが最初から組み込まれています。 この記事（前編）では、「なぜチャットからループ、そしてスウォームへと開発スタイルが移っているのか」「スウォーム開発で解決したい 6 つの課題」「Antigravity の /swarm の仕組みと得意・不得意」を解説します。 後編 では、本来は数分〜数時間のタスク向けである /swarm に 92 件の issue を渡して 12 時間走らせたベンチマークと、開発効率を引き上げるオープンソースのスキル集 agy swarm playbook を紹介します。 チャットからスウォームへ 私がスウォーム開発を始めるきっかけになったのは、 Live AI Concierge という音声コンシェルジュアプリの開発でした。Python と Google のエージェント開発フレームワーク ADK（Agent Development Kit）、そして双方向の音声ストリーミング API である Gemini Live API で作るアプリで、声やテキストで話しかけると音声で返答し、天気・Web 検索・地図・経路案内などのツール実行結果を画面のカードとして表示します。 リアルタイムの双方向音声、7 種類のカード UI、47 項目の要件と 12 枚の画面仕様が絡み合うため、1 回のチャットでは到底作りきれません。このアプリをコーディングエージェントと一緒に作っていく中で、自分の時間がどこで奪われているかが浮き彫りになり、私の開発スタイルは次の 3 つ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "kazunori279",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+        "source": "hatena",
+        "count": 37
+      }
+    },
+    "usage-4961bb898a652829": {
+      "id": "usage-4961bb898a652829",
+      "kind": "usage",
+      "title": "How to dehumanize AI chatbots",
+      "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+      "source": "hn",
+      "host": "www.machinesociety.ai",
+      "language": "en",
+      "publishedAt": "2026-12-01T22:22:39+00:00",
+      "published": "2026-12-01T22:22:39+00:00",
+      "metrics": {
+        "observedAt": "2026-12-05T02:26:33.506Z",
+        "hb": 0,
+        "hnPoints": 30,
+        "hnComments": 83
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-05T02:26:33.506Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "How to dehumanize AI chatbots It’s only human to feel that AI chatbots have minds, thoughts, and even feelings. It’s an illusion. Here’s the cure. Dec 01, 2026 10 9 3 Share SILICON VALLEY, CALIF., (DECEMBER 1, 2026) — I first warned about what we now call the “Attachment Economy” in 2018. In a Fast Company piece called “ The case against teaching kids to be polite to Alexa ,” I argued that kids chatting with Amazon Echo devices presented a teachable moment. I warned that in insisting that kids say “please” and “thank you” to Alexa, “we may be accidentally creating a lifelong intuition in children that software has feelings that can be hurt, that it’s an intelligent being to be respected—or even an authority to be obeyed.” (I miss the days when I could use an em dash without being accused of having AI write for me.) More than half of U.S. adults either believe sentient AI already exists or aren’t sure (17% and 38%, respectively), according to the Sentience Institute’s 2024 Artificial Intelligence, Morality, and Sentience survey . That’s a problem. Falsely believing AI is sentient can feed delusions and unhealthy dependence, lead people to trade away time, money, and real relationships for systems with no interests of their own, and muddle public debate with nonexistent problems like AI rights. We can’t cure the AI-pilled masses of their delusions, but we can inoculate ourselves. One of the best ways to do that is to instruct chatbots to stop presenting themselves as persons. A",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Machine Society",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50721908",
+        "source": "hn",
+        "count": 83,
+        "points": 30
+      }
+    },
+    "usage-f90e006c12f35347": {
+      "id": "usage-f90e006c12f35347",
+      "kind": "usage",
+      "title": "【デンソー超え】Opus5.5が世界2位精度のQRコードスキャナーを作った【個人開発】",
+      "url": "https://qiita.com/yangon/items/25584d343d0345b95dbb",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-11-30T08:47:09+09:00",
+      "published": "2026-11-30T08:47:09+09:00",
+      "metrics": {
+        "observedAt": "2026-12-05T02:26:33.506Z",
+        "hb": 1,
+        "likes": 16,
+        "saves": 12
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-01T09:23:56.584Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "1位精度はこちら デンソー技術の6倍の距離でQRコードを認識できました。ぜひ試してみてください。もはや軍事技術笑 Android: QRQR - QR Code® Reader（Google Play） デモ: https://github30.github.io/opus55-qr-scan/ （スマホで開いて「スキャンを開始」を押すだけ。インストール不要・画像は端末の外に出ません） ソース: https://github.com/GitHub30/opus55-qr-scan 「DENSO WAVE レベルの超高速・高精度で、極小の QR コードを読めるライブラリを作って。ZXing などと比較して」 AI（Claude Opus 5.5 / Claude Code）にこう頼んだところから始まった個人開発の記録です。最終的に、こういうものができました。 C++17 で ゼロから書いた QR コード / Micro QR コードのデコーダ（外部依存なし） 合成画像 2,005 枚・実写 1,232 シンボルのベンチマークで、 ZXing（zxing-cpp）・ZBar・OpenCV・WeChat QR すべてを認識率で上回った 1 モジュール 1.25 ピクセル の極小 QR を 98.3% 読む（比較した他ライブラリは 全部 0% ） それを WebAssembly にして、 Lighthouse 全項目 100 点 の PWA としてブラウザで動かした 先に正直に書いておくと、比較対象は オープンソースのライブラリ です。本家 DENSO WAVE のエンジンや Scandit・Dynamsoft などの商用 SDK とは比較できていません（入手・実行できないため）。また、すべての条件で勝っているわけではなく、 負けている条件もあります 。それも後半で全部出します。 結果から見せます 精度と速度 左上ほど「速くて正確」です。 デコーダ 合成: 認識率 合成: 平均時間 実写: 認識率 実写: 平均時間 qrscan （normal） 95.5% 1.78 ms 87.6% 25.0 ms qrscan （fast） 91.8% 0.83 ms 79.4% 7.1 ms zxing-cpp 3.2 84.1% 0.89 ms 79.6% 10.2 ms WeChat QR（OpenCV） 80.9% 144 ms 30.0% 1,260 ms ZBar 70.7% 13.7 ms 32.1% 153 ms OpenCV QRCodeDetector 12.3% 18.3 ms 50.5% 528 ms 合成: 15 カテゴリ 2,005 枚（極小・ぼけ・ノイズ・低コントラスト・射影・照明ムラ・JPEG・汚れ・曲面・高バージョン・Micro QR・反転/鏡像・複数・HD フレーム・コードなし） 実写: BoofCV が公開している QR 実写データセット（536 枚・1,232 シンボル） 単一スレッド、Intel Xeon 2.1GHz、Python から各ライブラリを呼んだ時間。誤認識（間違った内容を返す）は 全ライブラリ 0 件 極小コード：ここが一番の見どころ px/モジュール qrscan zxing-cpp WeChat ZBar 1.10 53.3% 0% 0% 0% 1.25 98.3% 0% 0% 0% 1.50 100% 56.7% 45.0% 10.0% 2.00 100% 95.0% 98.3% 60.0% 1 モジュー",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "yangon",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/25584d343d0345b95dbb",
+        "source": "hatena",
+        "count": 1
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 4338,
+      "downloads": 33535,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "pipeline_tag": "text-generation",
+      "likes": 2247,
+      "downloads": 17772,
+      "createdAt": "2026-11-23T19:59:25.000Z",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1817,
+      "downloads": 23118,
+      "createdAt": "2026-11-25T03:40:42.000Z",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    }
+  ],
+  "usageSources": {
+    "zenn": "missing",
+    "qiita": "ok",
+    "hatenaIt": "ok",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:zenn",
+      "message": "Usage request timed out",
+      "status": "missing"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "id": "hn-98356b0beb3c",
+      "category": "industry",
+      "headline": "An author questions whether AI rediscovered an older cryptographic attack",
+      "summary": "The author discusses the NSA’s announcement about a recent discovery affecting elliptic curve cryptography. The suggestion that AI reproduced a weakness previously known to the agency is presented as the author’s speculation, not an established finding."
+    },
+    {
+      "id": "claudecode-6b5323aaea82",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.337 adds plugin installs from Git addresses",
+      "summary": "Claude Code 2.1.337 adds terminal plugin installation from a Git address. Its changelog also says running skills can move to the background in Desktop, cloud and Remote Control sessions, except with third-party providers."
+    },
+    {
+      "id": "codex-50a7e58e4243",
+      "category": "codex",
+      "headline": "Codex 0.174.0 starts Cloud chats from the terminal",
+      "summary": "Codex 0.174.0 adds codex --cloud to start a Cloud chat and codex resume --cloud to reopen one. The release also improves recovery after a Cloud disconnect, preserving drafts and delaying queued messages until history catches up."
+    },
+    {
+      "id": "official-7dd96501f27b",
+      "category": "industry",
+      "headline": "OpenAI expands ChatGPT Enterprise access for California agencies",
+      "summary": "OpenAI announced a statewide agreement with California to make its tools available to state and local government employees. Eligible agencies can obtain ChatGPT Enterprise without a monthly per-user platform fee and with a 50% discount on usage."
+    },
+    {
+      "id": "official-4d233fcb8e86",
+      "category": "models",
+      "headline": "Multiverse Computing introduces Ash, an edge robotics model",
+      "summary": "Multiverse Computing presents Ash as a Physical AI model built for edge use. The raw listing identifies it as a 2B robotics model but does not provide detailed performance results or access terms."
+    },
+    {
+      "id": "official-d5586bff1aad",
+      "category": "codex",
+      "headline": "Sierra uses Codex to build its internal AI platform",
+      "summary": "According to OpenAI’s case study, Sierra used Codex to build its internal platform Pinecone and handle employee tasks within it. The account says more than 90% of Sierra employees were using the platform three months after its internal launch."
+    },
+    {
+      "id": "official-5eca8860eaeb",
+      "category": "models",
+      "headline": "Qwen 4 highlights on-device image and text processing",
+      "summary": "A Hugging Face post introduces Qwen 4 with an on-device focus. The raw listing identifies a 57B image-text-to-text model, without providing further implementation details in the recorded excerpt."
+    },
+    {
+      "id": "official-75e5dd0c4a7c",
+      "category": "tools",
+      "headline": "Gemini API adds mid-conversation instruction changes in preview",
+      "summary": "Google says the Gemini API’s Interactions API now allows system instructions and tools to change during a conversation in preview. Developers can add a system_input step while preserving earlier turns in the prompt cache, according to the announcement."
+    },
+    {
+      "id": "official-d6b6a32a1b44",
+      "category": "industry",
+      "headline": "Google recaps its November 2026 AI announcements",
+      "summary": "Google published a roundup of its November 2026 AI announcements. It highlights the Gemini 4 Neon, Carbon and Hydrogen models, along with real-time world generation in Genie 4."
+    },
+    {
+      "id": "hn-ba6e84b552ff",
+      "category": "industry",
+      "headline": "Essay examines intellectual debt after generative AI",
+      "summary": "James O’Sullivan of University College Cork examines the cost of people and institutions cultivating less expertise as generative AI spreads. His essay uses the idea of technical debt to discuss how understanding may need to be rebuilt later."
+    },
+    {
+      "id": "hn-0c179031d1f4",
+      "category": "industry",
+      "headline": "Researcher reports older jailbreak exploits still affect Claude",
+      "summary": "AI researcher David Kuszmar reports that older jailbreak methods still affect Claude. The article says Anthropic appears unresponsive to existing vulnerability reports; the raw record does not include independent verification."
+    },
+    {
+      "id": "hn-2520017ce5d2",
+      "category": "oss",
+      "headline": "DbgOS author explores an actor model without threads",
+      "summary": "The author of DbgOS, an operating system being built in Rust, describes a concurrency design based on actors. Each actor has a mailbox and communicates by messages rather than sharing state, according to the post."
+    },
+    {
+      "id": "hn-445447988611",
+      "category": "tools",
+      "headline": "Author says OpenAI Dot found a larger constant-weight code",
+      "summary": "An author reports that OpenAI Dot initiated a search without a specific request and returned a 633-word constant-weight code candidate, three words above a cited table. The post says it checked all 200,028 pairs; these results are the author’s account."
+    },
+    {
+      "id": "hn-a01aee818330",
+      "category": "industry",
+      "headline": "Anthropic researcher examines pretraining loss as a pacing measure",
+      "summary": "Anthropic’s Jared Kaplan published the company’s pretraining loss curve while discussing measures for pacing AI development. He argues that loss is useful for research but has drawbacks as the sole basis for a development limit."
+    },
+    {
+      "id": "hn-c95369e8183e",
+      "category": "oss",
+      "headline": "Developer builds a C64 first-person 3D game with an LLM",
+      "summary": "A developer reports using an LLM to write a first-person 3D game for the Commodore 64 in assembly language. The project account describes repeated profiling and optimization to improve rendering speed."
+    },
+    {
+      "id": "japan-5ff8b8fa0273",
+      "category": "japan",
+      "headline": "Lawson sells robot-cooked ramen at three stores",
+      "summary": "A Japanese report says Lawson is selling ramen prepared by a robot inside its stores. Customers order by smartphone, and the service is limited to three locations."
+    },
+    {
+      "id": "japan-9dc0315c6ad6",
+      "category": "japan",
+      "headline": "Atmark IT ranks articles on technical debt and AI use",
+      "summary": "Atmark IT published a ranking of ten articles that drew reader attention. The selection includes pieces concerning older COBOL systems, lingering Internet Explorer issues and AI use."
+    },
+    {
+      "id": "japan-8711f53ce12e",
+      "category": "japan",
+      "headline": "Claude adds Apple Watch voice conversations across all plans",
+      "summary": "ITmedia reports that Anthropic’s Claude now supports voice conversations on Apple Watch. The feature is available on every plan, including the free plan, according to the report."
+    },
+    {
+      "id": "japan-d678b8d9b3f0",
+      "category": "japan",
+      "headline": "Gomumari releases a worksheet for AI build-or-buy decisions",
+      "summary": "A Japanese report says Gomumari released a free Excel worksheet for deciding whether to build an AI implementation internally or outsource it. The sheet is intended to organize the chosen approach and its rationale for internal approval."
+    },
+    {
+      "id": "japan-349546b5f6d2",
+      "category": "japan",
+      "headline": "Alibaba Cloud publishes Qwen4-35B-A3B weights under Apache 2.0",
+      "summary": "A Japanese report says Alibaba Cloud published the Qwen4-35B-A3B model weights under the Apache 2.0 license. The company claims performance comparable to Qwen3.8-Flash-Next at about one-third the size."
+    },
+    {
+      "id": "usage-2c746df3850813f0",
+      "category": "usage",
+      "headline": "How AI changed my work as a data science manager over the past year",
+      "summary": "A data science manager at Matsuo Institute reports moving from mostly brainstorming with ChatGPT to using AI agents for coding, research, task management and document creation. The author reviews that shift in their work over the past year."
+    },
+    {
+      "id": "usage-5d90dac3195596e5",
+      "category": "usage",
+      "headline": "Getting started with agent swarm development in Antigravity: why swarm and what /swarm can do",
+      "summary": "Author Kazunori Sato explains how Antigravity’s /swarm assigns work to multiple coding agents. The excerpt describes a test app run with four workers and a replay in the Swarm UI of 15 posts over 15 minutes."
+    },
+    {
+      "id": "usage-4961bb898a652829",
+      "category": "usage",
+      "headline": "How to stop treating AI chatbots as human beings",
+      "summary": "The author argues that people can mistakenly attribute minds and feelings to AI chatbots. The excerpt proposes instructing chatbots to stop presenting themselves as persons as one way to counter that impression."
+    },
+    {
+      "id": "usage-f90e006c12f35347",
+      "category": "usage",
+      "headline": "Opus 5.5 builds a QR code scanner claimed to rank second worldwide in accuracy",
+      "summary": "The author reports using Claude Opus 5.5 and Claude Code to build a QR and Micro QR decoder. In the reported benchmarks it exceeded several open-source libraries in recognition rate, while the author says commercial SDKs were not tested."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-637c99109af3",
+      "summary": "Matt Pocock’s skills repository contains agent skills he uses for engineering work. The project describes them as small, adaptable and composable."
+    },
+    {
+      "id": "trending-626a5e4fcb23",
+      "summary": "TauricResearch’s TradingAgents researches financial questions using data tools and specialist agents. It cites figures in its answers and says it does not place trades."
+    },
+    {
+      "id": "trending-379642deb53f",
+      "summary": "ChromeDevTools provides an MCP server and CLI that let coding agents control and inspect a live Chrome browser. The project exposes browser and DevTools capabilities for automation and debugging."
+    },
+    {
+      "id": "trending-5ee6f9a3bff2",
+      "summary": "Infisical is an open-source platform for managing secrets, certificates, cryptographic keys and AI agent access. It also supports versioning, rotation and detection of committed secrets."
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurity’s Decepticon is an autonomous agent for red-team engagements. Its project description says operators use a terminal CLI and launch specialist workloads when needed."
+    }
+  ]
+}

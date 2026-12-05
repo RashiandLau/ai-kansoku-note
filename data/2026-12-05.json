@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "id": "hn-98356b0beb3c",
+      "category": "industry",
+      "headline": "AIによる暗号攻撃の再発見を巡る推測が浮上",
+      "summary": "筆者は、NSAが公表した楕円曲線暗号に関する最近の発見について、既知の弱点をAIが再発見した可能性を論じている。NSAが以前から把握していたという見方は筆者の推測であり、確認済みの事実ではない。"
+    },
+    {
+      "id": "claudecode-6b5323aaea82",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.337、Gitアドレスからのプラグイン導入に対応",
+      "summary": "Claude Code 2.1.337では、端末の /plugin install にGitアドレスを渡してプラグインを導入できるようになった。Desktopなどでは実行中のスキルをバックグラウンドに移せる機能も追加された。"
+    },
+    {
+      "id": "codex-50a7e58e4243",
+      "category": "codex",
+      "headline": "Codex 0.174.0、端末からCloudチャットを開始可能に",
+      "summary": "Codex 0.174.0では codex --cloud でCloudチャットを開始し、codex resume --cloud で再開できる。Cloud切断後の返信回復や下書きの保持も修正され、履歴の同期前に保留中のメッセージを送らない。"
+    },
+    {
+      "id": "official-7dd96501f27b",
+      "category": "industry",
+      "headline": "OpenAI、カリフォルニア州の公務員向けAI提供で提携",
+      "summary": "OpenAIはカリフォルニア州との州全体の契約を発表した。対象となる州・地方機関は、ユーザー当たりの月額プラットフォーム料金なしでChatGPT Enterpriseを利用でき、利用料金は50％割引となる。"
+    },
+    {
+      "id": "official-4d233fcb8e86",
+      "category": "models",
+      "headline": "Multiverse Computing、エッジ向けロボットモデルAshを紹介",
+      "summary": "Multiverse Computingは、エッジでの利用を想定したPhysical AIモデルAshを紹介した。rawの記録ではロボティクス向けの2Bモデルとされるが、性能や利用条件の詳細は示されていない。"
+    },
+    {
+      "id": "official-d5586bff1aad",
+      "category": "codex",
+      "headline": "Sierra、Codexで社内AI基盤Pineconeを構築",
+      "summary": "OpenAIの事例によると、SierraはCodexを使って社内AI基盤Pineconeを構築し、従業員の業務にも利用した。公開後3カ月で社内の90％超が利用したと同社は説明している。"
+    },
+    {
+      "id": "official-5eca8860eaeb",
+      "category": "models",
+      "headline": "Qwen 4、端末上での利用を掲げる画像・テキストモデルを紹介",
+      "summary": "Hugging Faceに掲載されたQwen 4の紹介は、端末上での利用を掲げている。rawの一覧では画像とテキストを入力してテキストを出力する57Bモデルとして表示されている。"
+    },
+    {
+      "id": "official-75e5dd0c4a7c",
+      "category": "tools",
+      "headline": "Gemini API、会話途中のシステム指示とツール変更に対応",
+      "summary": "GoogleはGemini APIのInteractions APIで、会話途中にシステム指示やツールを変更する機能をプレビュー提供した。以前のターンをキャッシュに残したまま system_input を追加できるという。"
+    },
+    {
+      "id": "official-d6b6a32a1b44",
+      "category": "industry",
+      "headline": "Google、11月のAI発表をまとめて公開",
+      "summary": "Googleは2026年11月のAI関連発表を振り返る記事を公開した。Gemini 4 Neon、Carbon、Hydrogenの発表に加え、Genie 4のリアルタイム世界生成などを取り上げている。"
+    },
+    {
+      "id": "hn-ba6e84b552ff",
+      "category": "industry",
+      "headline": "生成AIの普及で専門知識の蓄積が減る懸念を論考",
+      "summary": "University College CorkのJames O’Sullivanは、生成AIの利用によって人や組織が専門知識を育てなくなる場合の負担を論じている。技術的負債の概念を手掛かりに、理解を後から補う必要性を検討する論考である。"
+    },
+    {
+      "id": "hn-0c179031d1f4",
+      "category": "industry",
+      "headline": "研究者、Claudeに既存の脱獄手法が通じると報告",
+      "summary": "AI研究者のDavid Kuszmarは、Claudeに既存の脱獄手法が通じると報告している。記事はAnthropicが報告済みの脆弱性に十分対応していないように見えると述べているが、rawには独立した検証結果はない。"
+    },
+    {
+      "id": "hn-2520017ce5d2",
+      "category": "oss",
+      "headline": "DbgOSの作者、スレッドを使わないActor Model設計を解説",
+      "summary": "Rustで独自OSのDbgOSを開発する筆者が、並行処理にActor Modelを使う設計を説明した。各actorは個別のmailboxを持ち、共有状態ではなくメッセージで通信する構成を検討している。"
+    },
+    {
+      "id": "hn-445447988611",
+      "category": "tools",
+      "headline": "OpenAI Dotが定重量符号の探索結果を報告したと筆者が記述",
+      "summary": "筆者は、OpenAI Dotが依頼していない定重量符号の探索を行い、既存の表より3語多い633語の候補を示したと報告した。投稿には組み合わせの検査結果も記されているが、成果は筆者の報告に基づく。"
+    },
+    {
+      "id": "hn-a01aee818330",
+      "category": "industry",
+      "headline": "Anthropic幹部、モデル能力の測定指標として事前学習損失を検討",
+      "summary": "AnthropicのJared Kaplanは、AI開発の進行を管理する指標として事前学習損失を論じ、同社の損失曲線を公開した。損失だけを制限の基準にする場合の欠点も挙げている。"
+    },
+    {
+      "id": "hn-c95369e8183e",
+      "category": "oss",
+      "headline": "LLMを使ってC64向け一人称3Dゲームを制作",
+      "summary": "開発者はLLMを使い、Commodore 64向けの一人称3Dゲームをアセンブリ言語で制作したと報告している。投稿では、描画速度を改善するための反復的な計測と最適化を説明している。"
+    },
+    {
+      "id": "japan-5ff8b8fa0273",
+      "category": "japan",
+      "headline": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "summary": "ローソンは、ロボットが店内で調理するラーメンを販売する。スマートフォンで注文する方式で、提供店舗は3店に限られると記事は伝えている。"
+    },
+    {
+      "id": "japan-9dc0315c6ad6",
+      "category": "japan",
+      "headline": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "summary": "＠ITは、公開記事から注目を集めた10本をランキング形式で紹介した。COBOLやInternet Explorerに関わる技術的負債とAI活用を扱う記事が含まれる。"
+    },
+    {
+      "id": "japan-8711f53ce12e",
+      "category": "japan",
+      "headline": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "summary": "ITmediaによると、AnthropicのClaudeがApple Watchでの音声対話に対応した。無料プランを含め、すべてのプランで利用できるという。"
+    },
+    {
+      "id": "japan-d678b8d9b3f0",
+      "category": "japan",
+      "headline": "AI実装で「内製か、外部か」に迷ったら？ 3つの問いで方針を固める判断シート",
+      "summary": "ゴムマリは、AI実装を内製するか外部委託するかを判断するためのExcelシートを無料公開した。方針と理由を整理し、稟議に備える用途を想定していると記事は伝えている。"
+    },
+    {
+      "id": "japan-349546b5f6d2",
+      "category": "japan",
+      "headline": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "summary": "Alibaba CloudはQwen4-35B-A3BのウェイトをApache 2.0ライセンスで公開した。Qwen3.8-Flash-Nextの約3分の1のサイズで同等の性能をうたうと記事は伝えている。"
+    },
+    {
+      "id": "usage-2c746df3850813f0",
+      "category": "usage",
+      "headline": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "summary": "松尾研究所のデータサイエンスマネージャーである筆者は、ChatGPTとの壁打ち中心だった仕事がAIエージェントによるコーディング、調査、タスク管理、資料作成へ広がったと報告している。業務の変化を時系列で振り返る記事である。"
+    },
+    {
+      "id": "usage-5d90dac3195596e5",
+      "category": "usage",
+      "headline": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+      "summary": "筆者の佐藤一憲は、Antigravityの /swarm で複数のコーディングエージェントに仕事を分ける方法を解説している。テスト用アプリで4体のworkerを動かし、15分間の15件の投稿をSwarm UIで再生した例を示す。"
+    },
+    {
+      "id": "usage-4961bb898a652829",
+      "category": "usage",
+      "headline": "AIチャットボットを人間のように見ないための方法",
+      "summary": "筆者は、AIチャットボットに心や感情があると感じることを錯覚と捉え、その対策を論じている。チャットボットが人格を持つかのように振る舞わないよう指示する方法を挙げている。"
+    },
+    {
+      "id": "usage-f90e006c12f35347",
+      "category": "usage",
+      "headline": "【デンソー超え】Opus5.5が世界2位精度のQRコードスキャナーを作った【個人開発】",
+      "summary": "筆者はClaude Opus 5.5とClaude Codeを使い、QRコードとMicro QRコードのデコーダを開発したと報告している。公開したベンチマークでは複数のオープンソースライブラリを認識率で上回ったが、商用SDKとは比較していないという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-637c99109af3",
+      "summary": "mattpocock/skillsは、Matt Pocockが日々の開発に使うエージェント向けスキル集である。小さく組み合わせ可能なスキルを公開している。"
+    },
+    {
+      "id": "trending-626a5e4fcb23",
+      "summary": "TauricResearch/TradingAgentsは、資料やニュースを調べて金融リサーチの質問に答えるエージェントである。回答中の数値に出典を付け、取引の発注は行わない。"
+    },
+    {
+      "id": "trending-379642deb53f",
+      "summary": "ChromeDevTools/chrome-devtools-mcpは、コーディングエージェントがChromeの画面やDevToolsを操作・調査するためのMCPサーバーとCLIである。"
+    },
+    {
+      "id": "trending-5ee6f9a3bff2",
+      "summary": "Infisicalは、シークレット、証明書、暗号鍵やAIエージェントのアクセスを管理するオープンソース基盤である。認証情報の保管やローテーションを支援する。"
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurity/Decepticonは、レッドチーム演習向けの自律型エージェントである。CLIから演習を進め、必要に応じて専用の作業負荷を起動する構成である。"
+    }
+  ]
+}

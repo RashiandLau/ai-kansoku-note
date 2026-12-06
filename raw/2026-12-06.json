@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T01:41:06.732Z",
+  "top": "hn-4dc1b7a8c050",
+  "selected": [
+    "hn-4dc1b7a8c050",
+    "official-4f74d0be6288",
+    "official-7dd96501f27b",
+    "official-4d233fcb8e86",
+    "hn-ff9b767423a0",
+    "hn-2e057679f49f",
+    "hn-01c4e190d50b",
+    "hn-6f826dc815f6",
+    "japan-106553dba535",
+    "japan-5ff8b8fa0273",
+    "japan-9dc0315c6ad6",
+    "japan-8711f53ce12e",
+    "usage-4975077404c87cf6",
+    "usage-9b84470d368066d3",
+    "usage-e0ff494950ad06f8",
+    "trending-f9df08c201fd",
+    "trending-637c99109af3",
+    "trending-89be4e220d9f",
+    "trending-5ee6f9a3bff2",
+    "trending-9d67ce648f6a"
+  ],
+  "items": {
+    "hn-4dc1b7a8c050": {
+      "id": "hn-4dc1b7a8c050",
+      "kind": "hn",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "published": "2026-12-05T17:22:31.000Z",
+      "metrics": {
+        "points": 889,
+        "num_comments": 651
+      },
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "ogTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "ogDescription": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement . We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography . AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier. We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: syste",
+      "objectID": "50775641",
+      "points": 889,
+      "num_comments": 651,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50775641",
+        "count": 651,
+        "points": 889
+      }
+    },
+    "official-4f74d0be6288": {
+      "id": "official-4f74d0be6288",
+      "kind": "official",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "published": "2026-12-05T09:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "ogDescription": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement ⁠ (opens in a new window) . We strongly support the government’s call ⁠ (opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography ⁠ (opens in a new window) . AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier. We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses ea",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
+    "official-7dd96501f27b": {
+      "id": "official-7dd96501f27b",
+      "kind": "official",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "published": "2026-12-04T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Expanding AI access for California’s public servants",
+      "ogDescription": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "excerpt": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota , linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina ⁠ (opens in a new window) , the state t",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    "official-4d233fcb8e86": {
+      "id": "official-4d233fcb8e86",
+      "kind": "official",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "published": "2026-12-04T15:30:06.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "ogTitle": "Ash: a leading Physical AI model built for the edge",
+      "ogDescription": "A Blog post by Multiverse Computing on Hugging Face",
+      "excerpt": "Robotics • 2B • Updated 1 day ago • 6 • 6",
+      "description": ""
+    },
+    "hn-ff9b767423a0": {
+      "id": "hn-ff9b767423a0",
+      "kind": "hn",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "published": "2026-12-05T15:38:36.000Z",
+      "metrics": {
+        "points": 324,
+        "num_comments": 119
+      },
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "ogTitle": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+      "ogDescription": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.",
+      "excerpt": "Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Hello . Let's build something! Our document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it. What's the most likely attack chain, how do I confirm it in our logs, and what do I fix first? A service that fetches user-supplied URLs is an SSRF surface by design. On EC2 the only secrets reachable from inside the box are the role credentials in the metadata service, so the chain almost certainly ends at 169.254.169.254. The team will expect their egress allowlist to have stopped this, and it wouldn't have: metadata traffic is link-local and never crosses the NIC, and if the allowlist resolves domains at build time, rebinding flips the answer at fetch time. I want the current IMDSv2 defaults before I answer, and I should check whether GuardDuty would have flagged the credential use, because if it didn't, they have a detection gap beyond this one service. The chain they most likely used has four steps. To confirm it in your logs, run this against CloudTrail. Sessions assumed through the preview role but originating outside your VPC are the smoking gun: Also check the preview service's own logs for any fetch whose connected IP landed",
+      "objectID": "50774578",
+      "points": 324,
+      "num_comments": 119,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50774578",
+        "count": 119,
+        "points": 324
+      }
+    },
+    "hn-2e057679f49f": {
+      "id": "hn-2e057679f49f",
+      "kind": "hn",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News",
+      "published": "2026-12-05T20:43:01.000Z",
+      "metrics": {
+        "points": 273,
+        "num_comments": 182
+      },
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+      "ogTitle": "Anthropic is not living up to its ideals — LessWrong",
+      "ogDescription": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+      "excerpt": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comms is slimy; and about what it might look like if they were living up to their own ideals. It includes embedded video clips to drive the point home, and I don't know how to add those here, so I'll mostly leave this as a linkpost. Below are some excerpts around the main arguments: Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train , they can race more safely than the competition . Is it moral to build a technology that threatens everyone’s life, if you think you can do the job safer than the competition? Does it change the moral equation if you get paid billions of dollars along the way? I don’t have a confident answer about what the right thing to do is under these dire circumstances. But I am confident of this: if you wish to take the responsibility of building superintelligence onto your own shoulders, it comes with an even greater responsibility to do everything in your power to change the circumstances. When asked by Anderson Cooper in September, “Do you earnestly believe that AI could kill all humans?”, Dario changed the topic to insisting that Jacob Coxon (who had recently resigned) wasn’t primarily expressing concerns about Dario’s organization (a claim disavowed by Coxon almost imme",
+      "objectID": "50777628",
+      "points": 273,
+      "num_comments": 182,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50777628",
+        "count": 182,
+        "points": 273
+      }
+    },
+    "hn-01c4e190d50b": {
+      "id": "hn-01c4e190d50b",
+      "kind": "hn",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:20:56.000Z",
+      "metrics": {
+        "points": 154,
+        "num_comments": 50
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50777949",
+      "points": 154,
+      "num_comments": 50,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50777949",
+        "count": 50,
+        "points": 154
+      }
+    },
+    "hn-6f826dc815f6": {
+      "id": "hn-6f826dc815f6",
+      "kind": "hn",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "published": "2026-12-05T14:23:49.000Z",
+      "metrics": {
+        "points": 110,
+        "num_comments": 45
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50773867",
+      "points": 110,
+      "num_comments": 45,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50773867",
+        "count": 45,
+        "points": 110
+      }
+    },
+    "japan-106553dba535": {
+      "id": "japan-106553dba535",
+      "kind": "japan",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-05T22:42:25.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/06/2000003749/10013856/2048",
+      "ogTitle": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "ogDescription": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "excerpt": "米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと 共同声明 で 明らかに した。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を 勧告 した際に言及したのは、この発見という。両社は「一般市民にとって差し迫った脅威ではない」とする一方で、ほかの研究機関も同様の発見をし得るとして、PQCへの移行を急ぐよう呼び掛けた。両社自身も、自社システムの移行を2027年上半期に前倒しするとしている。 NSAは声明で、先端AIモデルが暗号技術に「重大な脅威を与えている」とし、政府機関やベンダーにPQCへの移行を直ちに加速するよう勧告した。同日、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、Meta、OpenAI、Oracleの米9社が、この勧告を強く支持する 共同声明 を発表した。その後、仮想通貨がAIによるサイバー攻撃に対して脆弱になるとの懸念が広がり、 仮想通貨の価格が急落 していた。 今回の声明によると、両社の研究者は「ここ数カ月」の間に、それぞれ別々に弱点を発見した。弱点は「基礎となる数学にあり、以前から存在していた」もので、米国立標準技術研究所（NIST）のPQC標準には影響せず、「一般市民にとって差し迫った脅威ではない」としている。両社は発見後すぐに米政府に報告し、何をいつ公表するかについて緊密に協議してきたという。 声明は「AIは急速に進歩しており、研究機関は米国のラボだけではない」と指摘し、「われわれも、ほかの誰もが、NSAが示した手順を踏むことでこうした課題に対処できる」と述べた。両社は、PQCへの移行を加速するという政府の呼び掛けを強く支持すると表明した。PQCの新しい標準は異なる数学原理に基づいており、今回見つかった弱点は当てはまらないとしている。 その上で両社は、自社システムで使う暗号技術のPQCへの移行完了時期を「数年先」から2027年上半期へと大幅に前倒しし、重要なシステムについてはさらに早期に移行を完了させるとしている。具体的な移行対象は明らかにしていない。なお、今回の弱点は、 Anthropicが最近公開した格子暗号に関する論文 とは無関係という。 両社は、モデルを公開する前に暗号に関する能力をテストし、何ができるかを把握しているという。弱点を早く見つければ、防御する側が対策を講じる時間を確保できるからだ。声明は、こうしたテストについて「暗号技術における最良の慣行だ。システムは、破ろうとする試みに繰り返し耐えることで信頼を得る」と説明する。さらに、チューリング賞を受賞した暗号学者のシャフィ・ゴールドワッサー氏が 12月4日の米Fortuneへの寄稿 で指摘したように、正当な研究を遅らせても敵対者が同様の発見をするのは防げないとしている。 両社は、研究結果へのアクセスを制限し、最も高性能なモデル周辺のセキュリティを強化したという。研究の手法や正確な発見時期は公表していない。また、広く使われている暗号技術への新たな攻撃の開発にモデルが手を貸さないよう、商用モデルと社内モデルの安全対策を強化していると説明した。声明は、どの暗号方式に弱点があったのかや、仮想通貨への影響には触れていない。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia NEWSに関連する情報をお探しであ",
+      "description": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。"
+    },
+    "japan-5ff8b8fa0273": {
+      "id": "japan-5ff8b8fa0273",
+      "kind": "japan",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-04T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/05/2000003746/10013846/2048",
+      "ogTitle": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "ogDescription": "ローソンはロボットを使用して調理したラーメンを販売する。",
+      "excerpt": "ローソンがロボット（「鍋さばきロボ」）を使用して調理したラーメンを販売する。スマートフォンや店内端末、レジでの注文を受けてからロボットが加熱調理し、「出来立て」を提供するという。 12月3日から順次、江東潮見一丁目店、横浜樽町三丁目店、海老名中央店の3店舗限定で販売する。 今回発売するのは「鍋さばき！醤油ラーメン」「鍋さばき！チャーシュー味噌野菜ラーメン」など5種。商品名の「鍋さばき！」は鍋さばきロボを使用したことを「楽しんでいただくため」だという。 使用するのはTechMagic（東京都江東区）が開発した調理ロボット「I-Robo 2」。かき混ぜや加熱、鍋の洗浄といった一連の動作を自動化し、「熟練のレシピを再現する」とうたっている。 TechMagicのWebサイトによれば、I-Robo 2は同社が蓄積したレシピデータを学習させたAIを使用している。導入企業は、食材や分量、工程を登録するとAIが自動でレシピを生成するサービスを活用するという。なお、ローソンがこのサービスを使用したかは不明。 ローソンは2025年7月から鍋さばきロボを一部店舗で実証。現在すでにチャーハンや焼きそばなど計16品を販売している。 同社は今後も、店内厨房のノウハウとテクノロジーを組み合わせ「おいしさと生産性向上を追求」するとしている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？ AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し” 富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」 OpenAI次世代モデルは「宇宙で最も賢い存在」に？ サム・アルトマンが予測する“2027年に起きること” AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！ 雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう 「AI社員」が作った資料、人の書類よりチェックが甘くなる？ ボストン大・BCGが管理職800人で実験 ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "description": "ローソンはロボットを使用して調理したラーメンを販売する。"
+    },
+    "japan-9dc0315c6ad6": {
+      "id": "japan-9dc0315c6ad6",
+      "kind": "japan",
+      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
+      "source": "＠IT",
+      "published": "2026-12-04T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/05/cover_news003.jpg",
+      "ogTitle": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 生成AIの実装フェーズが深まる中、データ基盤の新たなキーワードとして浮上する「オントロジー」の定義や、ベテランの暗黙知をAIで継承する実践知、さらには「AIエンジニア」という職種の在り方まで、技術と組織のアップデートが急務となっています。 一方で現場に目を向けると、10年越しで塗り替わったプログラミング言語の勢力図や、今なお残る「COBOL」や「Internet Explorer」といったレガシーシステムの保守、進まない「Windows 11」移行など、長年の技術的負債への対応も依然として重い課題です。最先端のAI活用とレガシー環境の清算という、2つの大きな波に向き合うエンジニアたちのリアルな関心が浮き彫りになりました。 本稿では2026年11月16～22日に＠ITで公開された記事の中から、特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 AIの書いたSQLがエラーなく動いても、「売上」の定義を取り違えれば、欲しい数字は得られない。こうした業務上の意味を共有する仕組みとして注目されるのが「オントロジー」だ。何を定義し、どこまで実行するのか。従来の考え方と各社の製品を比べ、開発者の視点で整理する。 JetBrainsは、開発者エコシステムの現状を調査した年次レポートの最新版を発表した。プログラミング言語のシェアにおける10年間の変動や、AIの活用状況、雇用などを分析している。 ITインフラの構築や運用は、本当に出社しなければできないのでしょうか。ITインフラ業務の実態を踏まえて、テレワークでできること、できないことを整理し、それでも企業が出社を求めるのはなぜなのかを考えます。 PHPの重大な脆弱性「php2shell」は、実は2024年の段階で問題の兆候が見つかっていました。それでも修正は進まず、約2年後に重大な脅威として表面化しました。その背景にあったのは何でしょうか。AIが脆弱性を見つける速度を高める今、問題を修正できない組織は何を失うのでしょうか。 レガシーシステムの移行では「現行踏襲」が重視されるが、長年稼働してきたシステムに不具合が潜んでいたらどうすべきか。従来は見つからなかった不具合もAIによって発見できるようになる中、修正するか、そのまま移行するか。どのような観点が必要か。 Webマーケティング支援などを展開する未知と、PCの処分や買い取りを手掛ける電脳マーケットは、企業におけるPC入れ替えと旧PCの取り扱いについての調査結果を発表した。Windows 11移行が約9割で進む一方、過半数が旧PCを社内に保有し、売却は3.0％にとどまる実態が判明した。 生成AIやAIエージェントの普及で、コードを書く作業の多くをAIが担い始めた。一方で、IT人材の不足は解消していない。では、企業はいま、どのようなエンジニアを求めているのだろうか。 「IEモード」に依存するシステムの刷新は容易ではない。業務を止めずに、セキュリティリスクを抑えながら使い続けるには、どのような方法があるのだろうか。実証実験で確認した技術と運用のポイントを紹介する。 システム移行は成功した。それなのに、半年後の小さな改修が進まない――。レガシーモダナイゼーションでは、移行を終えることだけを目標にすると、その後の保守・改修で問題が生じかねない。AIを活用し続けられるシステムにするための「AI Ready」の5つの条件と、移行",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-8711f53ce12e": {
+      "id": "japan-8711f53ce12e",
+      "kind": "japan",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-04T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/05/2000003747/10013850/2048",
+      "ogTitle": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "ogDescription": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。（1/2 ページ）",
+      "excerpt": "米AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。 Claudeのサポートページによれば、Apple WatchでClaudeを利用するには、watchOS 26以降のApple Watchと、最新バージョンのClaudeがインストールされたペアリング済みのiPhoneが必要。 Apple Watch版のClaudeを起動すると、新規セッションを開始するか、過去の会話を選択できる。会話を開始し、音声で話しかけると、Claudeも音声で対応する。 設定では使用するモデル、Claudeの声色、Claudeが使用する言語、応答速度を変更できる。 Apple Watch版のClaudeでも、iPhone版と同様、位置情報、カレンダー、リマインダーを読み取り可能。読み取りを許可するかどうかはiPhone版Claudeの設定に準拠する。メッセージの送信などClaudeが外部のツールを使用する場合はユーザーに承認を求めるカードが表示される。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？ AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由 ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し” 富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」 OpenAI次世代モデルは「宇宙で最も賢い存在」に？ サム・アルトマンが予測する“2027年に起きること” AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！ 雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ 「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう 「AI社員」が作った資料、人の書類よりチェックが甘くなる？ ボストン大・BCGが管理職800人で実験 ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。"
+    },
+    "trending-f9df08c201fd": {
+      "id": "trending-f9df08c201fd",
+      "kind": "trending",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source": "GitHub Trending",
+      "published": "2026-12-06T01:41:06.732Z",
+      "metrics": {
+        "stars": 134858,
+        "starsToday": 1600,
+        "language": ""
+      },
+      "image": "https://opengraph.githubassets.com/fae5046ded806f5c2718ee64f9919b5a681f557fe5bbdc07889bbae89f1393e8/VoltAgent/awesome-design-md",
+      "ogTitle": "GitHub - VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "ogDescription": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. - VoltAgent/awesome-design-md",
+      "excerpt": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands how your UI should look. Markdown is the format LLMs read best, so there's nothing to parse or configure. This repo provides ready-to-use DESIGN.md files extracted from real websites. You can request a DESIGN.md for specific website, including private requests delivered exclusively to you. Ranked #150 globally on GitHub. A community resource used by developers, designers, and vibecoders. A Saturday series — DESIGN.md files extracted from the web of the 1990s. Drop one in and tell your AI agent to build a period-accurate vintage UI. Every file follows the Stitch DESIGN.md format with extended sections: See CONTRIBUTING.md for guidelines. Before opening a PR, please open an issue first to discuss your idea and get feedback from maintainers. This repository is a curated collection of design system documents extracted from public websites. All DESIGN.md files are provided \"as is\" without warranty. T",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": ""
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-06T01:41:06.732Z",
+      "metrics": {
+        "stars": 340520,
+        "starsToday": 1125,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/b0ee411492978e6b3a674865d5e2bcfac953bc70dd479bf7b6ba5045a97accbd/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas & Andrew Hunt, The Pragmatic Programmer The Problem . The most common failure mode in software development is misalignment. You think the dev ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-89be4e220d9f": {
+      "id": "trending-89be4e220d9f",
+      "kind": "trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending",
+      "published": "2026-12-06T01:41:06.732Z",
+      "metrics": {
+        "stars": 52036,
+        "starsToday": 804,
+        "language": "C++"
+      },
+      "image": "https://opengraph.githubassets.com/c17d41e967c7e20870888af254e2b03f7b145a21487776c88641e88e703bc9b0/Niko1221/Strata",
+      "ogTitle": "GitHub - Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "ogDescription": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. - Niko1221/Strata",
+      "excerpt": "Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend ISTA-DASLab first , then Unsloth and other providers, where a compatible model fits. Unsloth: UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. Compare sizes, memory needs and compatibility . The number in the name is the RAM the pack is made for. Hy4-Flash packs on Hugging Face Unsloth: UD-Q4_K_XL, UD-Q6_K_XL, Q8_0. These are the currently documented packs for this model. Ornith AI (MIT): Q4_K_M, Q5_K_M, Q6_K, Q8_0. The same architecture and engine path as Qwen3.6-35B-A3B. Catalog entry from eSPiYa's patch. Model guide and compatibility · Ornith sizes and setup SQ-20 is made for a 24 GiB graphics card, SQ-15 for 16 GiB and SQ-10 for 12 GiB. A 4 GiB card is enough to start. Strata packs on Hugging Face · GSQ-RCO GGUF file · Unsloth GGUF files Not sure what fits? Choose a model for your computer . Download Strata for Windows, Linux or Mac → Install the app, choose a model, and start chatting. There is one installer for each system. On first start the app downloads the engine for your graphics card. Help with the installer . Files: Strata-0.2.28-windows-x64-setup.exe · Strata-0.2.28-linux-x86_64.AppIm",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++"
+    },
+    "trending-5ee6f9a3bff2": {
+      "id": "trending-5ee6f9a3bff2",
+      "kind": "trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "published": "2026-12-06T01:41:06.732Z",
+      "metrics": {
+        "stars": 31987,
+        "starsToday": 499,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5",
+      "ogTitle": "GitHub - Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "ogDescription": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. - Infisical/infisical",
+      "excerpt": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and block commits that add new ones. Issue, track, and renew X.509 certificates from internal or external CAs, and sign software artifacts. Keep cryptographic keys in Infisical and use them through the API, so your applications never hold the keys. Manage and secure access to critical infrastructure like databases and servers with policy-based controls, approvals, and full session visibility. Give AI agents access to the APIs they call, like LLM providers, GitHub, and Slack, without ever handing them a real credential. Capabilities that span every Infisical product. Check out the Quickstart Guides To set up and run Infisical locally, make sure you have Git and Docker installed on your system. Once running, create an account at http://localhost:80 . Contributing? Check out our guide to see how to get started . With the Infisical CLI ,",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript"
+    },
+    "trending-9d67ce648f6a": {
+      "id": "trending-9d67ce648f6a",
+      "kind": "trending",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub Trending",
+      "published": "2026-12-06T01:41:06.732Z",
+      "metrics": {
+        "stars": 77312,
+        "starsToday": 397,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/4dcb32f3c23bdf73366309e31f7f178f98a0bf5b8750d5144fcb9f1175750892/Alishahryar1/free-claude-code",
+      "ogTitle": "GitHub - Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "ogDescription": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native brows...",
+      "excerpt": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Free-tier availability and limits are controlled by each provider and may change. A native Codex session in FCC's browser UI. When prompted, choose at least one coding agent and optionally enable RTK + Headroom token optimization for supported agents. Open Free Claude Code from your desktop or Start menu. Open Free Claude Code from your desktop or Applications folder. FCC opens the Admin UI after starting. On Windows and macOS, use the tray or menu-bar icon to open Admin, restart, or quit. When using fcc-server , keep its terminal open. To protect the local proxy with a bearer token, enable Proxy Authentication in Admin. Other clients and SDKs can call FCC directly. See Use The API Directly . Select an FCC model from Claude Code's native /model picker. Optional: add an ordered Fallback Models list under Model Config . It applies to every connected client. A failed request may reach and consume usage from more than one provider before succeeding. Provider modals support numbered API keys. Use Add key , remove rows, or drag their handles to reorder them. FCC uses key 1. For another API endpoint, open Providers → Custom providers → Add provider . Enter its API base URL, optional keys, and API format. Leave Model IDs empty to discover models automatically, or enter one upstream model ID per",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python"
+    },
+    "usage-4975077404c87cf6": {
+      "id": "usage-4975077404c87cf6",
+      "kind": "usage",
+      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-05T07:15:26.803+09:00",
+      "published": "2026-12-05T07:15:26.803+09:00",
+      "metrics": {
+        "observedAt": "2026-12-06T01:41:06.732Z",
+        "hb": 54,
+        "likes": 34,
+        "saves": 7
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-06T01:41:06.732Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ https://duckdb.org/ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon Redshift にも組み込み、分散処理版の DuckDB Scales とあわせて、DuckDB が AWS 分析基盤のユニバーサルエンジン（標準エンジン）になることが確定しました。 エンタープライズ案件では Snowflake を利用することが非常に多いのですが、もっぱら会社のプロジェクトでは DuckDB を利用することが増えています。実務で DuckDB をガッツリ使っているなかで、今回の re:Invent の発表を見てこれはあの記事の“2026年最新版”を今まさに書くべきタイミングだと思いました。 今からちょうど4年前、2022年のアドベントカレンダーでよしそくんが書いた以下の記事があります。 👉 S3+Athenaで作る低コスト時系列データレイク（仮想通貨botter Advent Calendar 2022） 「RDS は高くてスキーマ管理が地獄だから、S3 に日付パーティションでぶち込んで Athena でクエリしよう。これで 50+ のデータソースを月数ドル〜20ドルで回せる。データは力、力はパワーです」という記事です。 多くの人が「あれ、AIエージェント時代、アルゴリズムだけではなくデータの量が今後勝負を分けるんじゃない？」とうっすら思うなかで、この記事の価値を改めて評価する次第です。 今年のマケデコ Advent Calendar でも、2日目・昨日（4日目）と続けて Decisions APIを使って非構造化データから特徴量・シグナルを量産する素晴らしい検証記事が出ています。こうした作ったAI特徴量(AI分析ログ)をどこに貯め、どう混ぜるかという受け皿の話としても、データレイクの重要性は4年前よりはるかに高まっています。 そんなわけで、この記事では、2022年→2026年で何が変わったのかを踏まえつつ、データレイクの重要性の変化と今後の活用方法を整理できればと思います(実はこれ僕の本職です)。 生成AIの判断ログを貯めよう 2022年の記事では「50+のデータソースから毎日データを同期している」「過去データの手に入らないデータがあるから、つぶさに集めている人が断然優位」と書いていました。これは生成AI時代にさらにいま実感しているひとが多いのではないかと思います。 駄犬さんのこういう決算シーズンの分析結果を集積するアプローチを見ていると、生成AIに何をリアルタイムに判断させたかというデータが今後非常に重要になっていくことが想像つくと思います。 https://x.com/daken_in_market/status/2126181060665049483 ヘッジファンドがデータハントでオルタナティブデータをかき集めているという話は有名ですが、さらにいうと、オルタナティブデータ + 生成AIの判断ログを保存していく必要が今後はあります。これ、エンタープライズではこの用途だとClickHouseもかなり強力なのですが、個人だと S3 + DuckDB で日付パーティションが一番楽です。 2026",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "gamella",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/gamella/articles/4b5cdb7db100fc",
+        "source": "hatena",
+        "count": 54
+      }
+    },
+    "usage-9b84470d368066d3": {
+      "id": "usage-9b84470d368066d3",
+      "kind": "usage",
+      "title": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
+      "url": "https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-11-30T00:56:15+09:00",
+      "published": "2026-11-30T00:56:15+09:00",
+      "metrics": {
+        "observedAt": "2026-12-06T01:41:06.732Z",
+        "hb": 0,
+        "likes": 11,
+        "saves": 11
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-01T09:23:56.584Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに AIでコードを書く時間が短くなったとき、私たちは何をもって「開発が速くなった」と判断しているのでしょうか。 その数字から、ソフトウェアエンジニアの役割まで小さくなったと判断できるのでしょうか。 AIに渡す仕様を詳しく書けば、生成されるコードの品質が上がるという話もよく見かけます。そこで注目されているのが、仕様駆動開発（Spec-Driven Development、SDD）です。仕様を計画や実装の判断に使う考え方で、OpenSpecやSpec Kitなどのツールがその実践を支援しています。 1 2 ただ、実装前に要件を整理し、期待する振る舞いを明確にすることは、AIが登場する前から行われてきました。 前の記事 では、過去の工学的な知識がAI開発の中で再び注目される動きを「Great Rollback」と呼びました。今回は、その続きとして品質とコストを考えます。 仕様によって品質が上がるのか。そして、そのために増えた作業まで含めても、開発全体は効率化されているのか。 この2つは分けて考えたいところです。 仕様を書くと、どのくらい品質が上がるのか Googleの研究者は2026年、AIエージェントによるテスト生成に、契約条件を整理する工程を加えた実験を報告しました。対象はGoogle社内で過去に発生した90件のバグです。 3 修正済みコードから既存のテストを取り除き、次の2つの方法でテストを生成します。 通常の方法：コードから直接テストを生成する 契約条件を使う方法：事前条件、事後条件、未定義の動作を整理してからテストを生成する その後、過去のバグを再導入し、生成されたテストで検出できるかを調べます。 図は論文の報告値をもとに作成しました。1回では36.9%から41.1%、最大5回では53.4%から63.2%です。5回は独立したテスト生成であり、1つのテストを繰り返し修正した結果ではありません。 最大5回の条件では9.8ポイントの差があり、統計的にも有意でした（ p = 0.0352 ）。1回の場合の差は、有意水準に達していません（ p = 0.3075 ）。分岐カバレッジも2.5ポイント上がっています。 3 注目したいのは、テスト生成の前に振る舞いを整理するという、具体的な工程の効果です。製品仕様を詳しく書いてから機能を実装するSDD全般の効果を調べた実験ではありません。 検出率が上がっても、効率が上がったとは限らない この実験では、トークン消費量が全体で38%増えています。一方、最大5回のバグ検出率は、通常の方法に対して相対的に約18%上昇しました。 単純に両者の比率を比べると、トークン消費量の伸びは検出率の伸びを上回っています。ただし、この比較だけで費用対効果が悪いとは判断できません。検出したバグの重要度も、実際の料金も、後から修正する際の工数も分からないためです。 たとえば、追加で検出できたバグが重大な障害につながるものであれば、計算資源を多く使う価値は十分にあります。逆に、同じ予算を通常のテスト生成や別の検証方法に使うほうがよい場合もあるでしょう。 この研究では、同じトークン予算での比較結果までは示されていません。品質を優先するのか、予算の中で検出できるバグを増やすのかによって、選ぶ方法も変わります。 仕様が存在することと、仕様が機能すること Brenn Hillが2026年に発表した別の研究では、119のOSSリポジトリにある88,052件のプルリクエスト（PR）を分析しています。 4 条件をそろえるための傾向スコアマッチング後",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "figueiredoluiz"
+    },
+    "usage-e0ff494950ad06f8": {
+      "id": "usage-e0ff494950ad06f8",
+      "kind": "usage",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-01T10:00:22.979+09:00",
+      "published": "2026-12-01T10:00:22.979+09:00",
+      "metrics": {
+        "observedAt": "2026-12-06T01:41:06.732Z",
+        "hb": 5,
+        "likes": 68,
+        "saves": 29
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-02T16:06:15.826Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "初めまして。 Contreaという医療系スタートアップでテックリードをしている 河野 と申します。 最近エディターを herdr から Orca に乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「 Orca Bots 」に最近ハマってます。 Orca Botsとは Orca Botsは「 役割・記憶を持った常駐AIエージェント 」です。 「名前、目的、記憶、自動実行の設定」を各自で持っており、Botごとに選んだエージェントがBotごとのフォルダ（環境）の中で動作します。 各フォルダには、下記のファイルが置かれてます。 SOUL.md - Botの説明・役割 MEMORY.md - やりとりで記憶を保存する媒体 Orca Botsでは MEMORY.md ファイルがBotごとのフォルダにあるため、Bot内で自己改善評価サイクルを形成でき、次回の動作から適用させることができます。 Botを動かす時には、会話での動作の他にも、スケジュールでの起動やWebhook起因での起動も行えます。 他の自律AIエージェントとの違い このような常駐AIエージェントは、他にも Muse 、 Claude Duet 、 dots 、 Grok Bot などがあります。 主な違い 向いている用途 動く場所 チームで1つのBotを持てるか Meta Muse 日常の用事 クラウド上 公式に記載なし Claude Duet 仕事まわりの用事 クラウド上 公式に記載なし OpenAI dots プロジェクト案件 クラウド上（手元のPC接続は任意） 個人用は持ち主だけが指示（企業が用意するdotsは一部の企業で試験中） Grok Bot 営業・サポート・経理や運用（チーム向け） 米国のクラウドPC（手元のPCは許可時のみ） できる（Team以上） Orca Bots 担当を決めた仕事 自分のPC・常時起動マシン Slackなどから頼める 自分が作ってみたOrca Botsたち Orca Botsが出ていくつか試したので実際に使っているBotくんたちを紹介しようと思います。 1. 今日の行動スケジュール作成くん 営業日の9時に届く朝のまとめの画面（デモのデータ） タスク過多なのもあり、前日の進捗と今日のタスクを洗い出すのにかなり時間がかかってます。 なので、営業日の9時に 「前回までの進捗を含めた上で、今日何をしたらいいか」のスケジュールHTML を出してもらっています。 スケジュールの項目には、目的・やり方・SlackのURL・対象のPRなど補足情報をつけるようにしており、Slack・GitHubはMCPやコネクタなどでつないで動的に取得してます。 参考の作り方 Bot作成時のチャット文章 営業日の朝9時に、私がその日やるべきタスクを棚卸しして、このチャットに出して。 土日祝を挟んだときは、休みの間の分も読んで前営業日にやったことを出して。祝日は動かないで（祝日は内閣府の祝日の一覧で判定して）。 見るもの：Orcaのワークスペース（エージェントがやったこと）、GitHubのプルリクエスト、タスク管理ツールのタスク（担当と期日）、カレンダー（MTG）、Slack（返信漏れと約束） 出してほしいもの： * 前営業日にやったこと * 今日やるべきこと（ゴールまで） * 期日があるもののリマインド * MTG、Slackの返信漏れ、タスクの起票漏れ、",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "teru2teru",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/contrea/articles/8f46067b3071da",
+        "source": "hatena",
+        "count": 5
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 5228,
+      "downloads": 63617,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "pipeline_tag": "text-generation",
+      "likes": 2377,
+      "downloads": 20274,
+      "createdAt": "2026-11-23T19:59:25.000Z",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1834,
+      "downloads": 7423061,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Qiita article absent from bounded list responses; no per-item request",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "cross_site_canonical_original_publication_unverified",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

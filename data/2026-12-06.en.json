@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "id": "hn-4dc1b7a8c050",
+      "category": "industry",
+      "headline": "Anthropic and OpenAI report weaknesses in internet cryptography",
+      "summary": "Anthropic and OpenAI say their researchers separately found weaknesses in some cryptography while testing unreleased models. The companies say the findings do not affect NIST post-quantum standards and pose no immediate threat to the public."
+    },
+    {
+      "id": "official-4f74d0be6288",
+      "category": "industry",
+      "headline": "OpenAI and Anthropic advance post-quantum migration after findings",
+      "summary": "OpenAI and Anthropic say they reported mathematical weaknesses in some internet cryptography to the US government. They plan to move their own systems to post-quantum cryptography by the first half of 2027, with critical systems earlier."
+    },
+    {
+      "id": "official-7dd96501f27b",
+      "category": "industry",
+      "headline": "OpenAI offers ChatGPT Enterprise to California public agencies",
+      "summary": "OpenAI announced a statewide agreement with California covering eligible state and local agencies. It says ChatGPT Enterprise will have no monthly platform fee per user and a 50% discount on usage."
+    },
+    {
+      "id": "official-4d233fcb8e86",
+      "category": "models",
+      "headline": "Multiverse Computing introduces Ash for edge robotics",
+      "summary": "Multiverse Computing describes Ash as a Physical AI model built for the edge in a Hugging Face post. The raw listing labels it a 2B robotics model but provides no further performance or access details."
+    },
+    {
+      "id": "hn-ff9b767423a0",
+      "category": "tools",
+      "headline": "Mistral presents Vibe coding agent for large codebases",
+      "summary": "Mistral presents Vibe as an agent for long tasks that works with a user’s knowledge and tools. Its page includes an example examining how credentials could be taken from an EC2 document preview service and how to check the incident."
+    },
+    {
+      "id": "hn-2e057679f49f",
+      "category": "industry",
+      "headline": "Essay challenges Anthropic over its stated AI principles",
+      "summary": "The author argues that Anthropic is not acting consistently with views expressed by its leaders. The essay questions the responsibility of companies that acknowledge risks from superintelligence while continuing its development."
+    },
+    {
+      "id": "hn-01c4e190d50b",
+      "category": "industry",
+      "headline": "Article alleges Brazilian bill over fake AI doctors on YouTube",
+      "summary": "A Hacker News listing links to an article whose headline says Brazil is billing Google over fake AI doctors on YouTube. The raw record contains no article text, so the basis and amount of any bill are unavailable."
+    },
+    {
+      "id": "hn-6f826dc815f6",
+      "category": "industry",
+      "headline": "Paper addresses AI-driven scams and consumer vulnerability",
+      "summary": "A Hacker News listing points to a paper titled AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment. The raw record has no abstract or article text, so its methods and conclusions are unavailable."
+    },
+    {
+      "id": "japan-106553dba535",
+      "category": "japan",
+      "headline": "Anthropic and OpenAI say cryptography findings pose no immediate threat",
+      "summary": "ITmedia reports that Anthropic and OpenAI found weaknesses in cryptography while testing unreleased AI models and informed the US government. The companies say there is no immediate threat to the public and plan to finish migrating their systems to post-quantum cryptography in the first half of 2027."
+    },
+    {
+      "id": "japan-5ff8b8fa0273",
+      "category": "japan",
+      "headline": "Lawson sells robot-cooked ramen at three stores",
+      "summary": "ITmedia reports that Lawson is selling ramen cooked by TechMagic’s I-Robo 2 robot at three stores. The robot heats dishes after customers order, with five varieties including soy sauce ramen."
+    },
+    {
+      "id": "japan-9dc0315c6ad6",
+      "category": "japan",
+      "headline": "At IT ranks articles on AI and legacy technology",
+      "summary": "At IT presents ten articles published from November 16 to 22, 2026, ranked by readership and response. Its selection covers AI use and maintenance of legacy systems including COBOL and Internet Explorer."
+    },
+    {
+      "id": "japan-8711f53ce12e",
+      "category": "japan",
+      "headline": "Claude adds voice conversations on Apple Watch for all plans",
+      "summary": "ITmedia reports that Claude now supports voice conversations on Apple Watch, including on the free plan. The feature requires watchOS 26 or later and a paired iPhone with the latest Claude app."
+    },
+    {
+      "id": "usage-4975077404c87cf6",
+      "category": "usage",
+      "headline": "Author explains a low-cost time-series lake using DuckDB and S3",
+      "summary": "The author describes using S3 and DuckDB to store AI-generated features and decision logs in a time-series data lake. Drawing on their own work with DuckDB, they discuss how to retain and use the resulting data."
+    },
+    {
+      "id": "usage-9b84470d368066d3",
+      "category": "usage",
+      "headline": "Author examines whether specifications improve AI development quality",
+      "summary": "The author discusses research on AI agent test generation with a step to define contract conditions first. They report that bug detection over five independent generations rose from 53.4% to 63.2%, while token consumption rose 38%."
+    },
+    {
+      "id": "usage-e0ff494950ad06f8",
+      "category": "usage",
+      "headline": "Author builds several bots with Orca Bots",
+      "summary": "The author reports building several persistent AI agents with Orca Bots for work. One bot reviews previous progress and current tasks on business mornings, then produces a schedule in HTML."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f9df08c201fd",
+      "summary": "VoltAgent maintains a collection of DESIGN.md files based on design systems from existing sites. Coding agents can read the files to generate interfaces that follow the documented patterns and rules."
+    },
+    {
+      "id": "trending-637c99109af3",
+      "summary": "Matt Pocock shares a collection of small agent skills from his own development workflow. The project says the skills can be adapted and combined across different models."
+    },
+    {
+      "id": "trending-89be4e220d9f",
+      "summary": "Niko1221 offers Strata, an app and inference engine for running AI models locally on Windows, Linux and Mac. Its project page describes support for Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "id": "trending-5ee6f9a3bff2",
+      "summary": "Infisical is an open-source platform for managing secrets, certificates, privileged access and AI agent access. It also describes controls for giving agents access to APIs without handing them real credentials."
+    },
+    {
+      "id": "trending-9d67ce648f6a",
+      "summary": "Free Claude Code is an independent open-source project that connects several coding agents to model providers. Its documentation says free-tier availability and limits depend on each provider and may change."
+    }
+  ]
+}

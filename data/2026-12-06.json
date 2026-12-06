@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "id": "hn-4dc1b7a8c050",
+      "category": "industry",
+      "headline": "AnthropicとOpenAI、暗号技術の弱点発見を共同発表",
+      "summary": "AnthropicとOpenAIは、未公開モデルの試験中にインターネットを守る暗号技術の一部で弱点を別々に発見したと発表した。両社によると、NISTの耐量子暗号標準には影響せず、公衆への差し迫った脅威ではない。"
+    },
+    {
+      "id": "official-4f74d0be6288",
+      "category": "industry",
+      "headline": "OpenAIとAnthropic、暗号の弱点を米政府に報告",
+      "summary": "OpenAIとAnthropicは、暗号技術の基礎となる数学に以前からある弱点を見つけ、米政府に報告したと述べた。両社は自社システムの耐量子暗号への移行を2027年上半期へ前倒しするとしている。"
+    },
+    {
+      "id": "official-7dd96501f27b",
+      "category": "industry",
+      "headline": "OpenAI、カリフォルニア州の公務員向けAI提供で提携",
+      "summary": "OpenAIはカリフォルニア州との州全体の契約を発表した。対象となる州・地方機関は、ユーザー当たりの月額プラットフォーム料金なしでChatGPT Enterpriseを利用でき、利用料金は50％割引となる。"
+    },
+    {
+      "id": "official-4d233fcb8e86",
+      "category": "models",
+      "headline": "Multiverse Computing、エッジ向けモデルAshを紹介",
+      "summary": "Multiverse Computingは、エッジ向けPhysical AIモデルAshをHugging Faceで紹介した。rawの記録ではロボティクス向けの2Bモデルと表示されているが、性能や利用条件の詳細は示されていない。"
+    },
+    {
+      "id": "hn-ff9b767423a0",
+      "category": "tools",
+      "headline": "Mistral Vibe、大規模コードベース向けエージェントを紹介",
+      "summary": "Mistralは長期の作業や知識、ツールを扱うコーディングエージェントVibeを紹介している。掲載された例では、EC2上の文書プレビューサービスで認証情報が取得されたという報告について、攻撃経路と確認方法を検討している。"
+    },
+    {
+      "id": "hn-2e057679f49f",
+      "category": "industry",
+      "headline": "Anthropicの方針と行動の整合性を問う論考",
+      "summary": "筆者は、Anthropicの行動が経営陣の示す見解に沿っていないと論じている。超知能の危険性を認めながら開発を進める企業の責任を問い、自身の評価として見解を述べている。"
+    },
+    {
+      "id": "hn-01c4e190d50b",
+      "category": "industry",
+      "headline": "ブラジルとGoogle、YouTubeの偽AI医師を巡る記事",
+      "summary": "Hacker Newsに、ブラジルがYouTube上の偽AI医師を巡ってGoogleに請求するという見出しの記事が掲載された。rawには記事本文や請求の内容がなく、経緯や金額は確認できない。"
+    },
+    {
+      "id": "hn-6f826dc815f6",
+      "category": "industry",
+      "headline": "AIを使った詐欺と消費者の脆弱性を扱う論文",
+      "summary": "Hacker Newsには、AIを使った詐欺経済と説得に関する知識、消費者の脆弱性を扱う論文が掲載された。rawに本文や要旨はなく、論文の調査方法や結論は確認できない。"
+    },
+    {
+      "id": "japan-106553dba535",
+      "category": "japan",
+      "headline": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "summary": "ITmediaによると、AnthropicとOpenAIは未公開モデルの試験中に暗号技術の弱点を発見し、米政府に報告した。両社は一般市民への差し迫った脅威ではないとし、耐量子暗号への自社システムの移行を2027年上半期へ前倒しする。"
+    },
+    {
+      "id": "japan-5ff8b8fa0273",
+      "category": "japan",
+      "headline": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "summary": "ITmediaによると、ローソンはTechMagicの調理ロボットI-Robo 2を使ったラーメンを3店舗で販売する。注文後にロボットが加熱調理し、醤油ラーメンなど5種類を提供する。"
+    },
+    {
+      "id": "japan-9dc0315c6ad6",
+      "category": "japan",
+      "headline": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+      "summary": "＠ITは2026年11月16～22日に公開した記事のうち、アクセスや反響を基に注目記事10本を紹介した。AI活用のほか、COBOLやInternet Explorerなどレガシー環境の保守に関する記事を取り上げている。"
+    },
+    {
+      "id": "japan-8711f53ce12e",
+      "category": "japan",
+      "headline": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "summary": "ITmediaによると、ClaudeはApple Watchでの音声対話に対応し、無料プランを含む全プランで利用できる。watchOS 26以降の端末と、最新版Claudeを入れたペアリング済みiPhoneが必要である。"
+    },
+    {
+      "id": "usage-4975077404c87cf6",
+      "category": "usage",
+      "headline": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+      "summary": "筆者は、AI特徴量や生成AIの判断ログを蓄える方法として、S3とDuckDBを使う時系列データレイクを解説している。企業でのDuckDB利用が増えているという自身の経験を踏まえ、データの保存と活用を論じている。"
+    },
+    {
+      "id": "usage-9b84470d368066d3",
+      "category": "usage",
+      "headline": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
+      "summary": "筆者は、AIエージェントによるテスト生成に契約条件の整理を加えた研究を紹介している。最大5回の生成ではバグ検出率が53.4％から63.2％に上がった一方、トークン消費量は38％増えたと報告している。"
+    },
+    {
+      "id": "usage-e0ff494950ad06f8",
+      "category": "usage",
+      "headline": "Orca Botsが便利すぎたので色々作ってみた",
+      "summary": "筆者はOrca Botsで複数の常駐AIエージェントを作り、業務に使っていると報告している。営業日の朝に前回までの進捗と当日のタスクを整理し、スケジュールをHTMLで出すBotを紹介している。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-f9df08c201fd",
+      "summary": "VoltAgentのDESIGN.md集は、既存サイトのデザインパターンやルールをまとめ、AIコーディングエージェントが一貫したUIを作るための資料を提供する。"
+    },
+    {
+      "id": "trending-637c99109af3",
+      "summary": "mattpocockのリポジトリは、日常のソフトウェア開発に使う小さなエージェント向けスキルをまとめている。"
+    },
+    {
+      "id": "trending-89be4e220d9f",
+      "summary": "Niko1221のStrataは、Windows、Linux、MacでローカルにAIモデルを動かすためのアプリと推論エンジンである。"
+    },
+    {
+      "id": "trending-5ee6f9a3bff2",
+      "summary": "Infisicalはシークレット、証明書、特権アクセス、AIエージェントのAPIアクセスを管理するオープンソースの基盤である。"
+    },
+    {
+      "id": "trending-9d67ce648f6a",
+      "summary": "free-claude-codeは複数のコーディングエージェントを各種プロバイダーに接続する独立したオープンソースのツールである。無料枠の利用条件はプロバイダーごとに異なる。"
+    }
+  ]
+}

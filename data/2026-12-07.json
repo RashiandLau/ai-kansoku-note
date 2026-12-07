@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {"id":"hn-a433a1cb678b","category":"tools","headline":"LLM生成UIに見られる装飾の癖と抑え方を解説","summary":"筆者は、LLMが作るUIには不要な視差スクロールや発光する装飾、ぼかしが入りやすいと指摘する。画面の要素が利用者の位置や次の操作を理解する助けになるかを確認する方法を示している。"},
+    {"id":"hn-9d0b38f89731","category":"tools","headline":"エージェントの記憶にイベントログ検索を使う設計を提案","summary":"筆者らは、エージェントが自身のイベントログにSQLクエリや検索を実行する方式が、主要な記憶ベンチマークで専用システムと同等以上だったと報告する。情報を事前に圧縮せず、検索時に必要な文脈を取り出す設計を提案している。"},
+    {"id":"hn-0bd986effd75","category":"claude-code","headline":"Claude Codeのフィードバック下書きにトークンを使う既定動作を指摘","summary":"投稿者は、Claude CodeがAnthropic向けのフィードバック下書きを予告なく作成し、利用者のトークンを消費すると主張している。rawに記録されたのは投稿文であり、適用範囲や消費量の詳細は示されていない。"},
+    {"id":"hn-31b53a897dbe","category":"industry","headline":"NSAがAIを使う暗号研究への制限を検討との見出し","summary":"Hacker Newsには、NSAがAIを使った暗号研究への制限を検討しているとする見出しが掲載された。rawに記事本文や要旨はなく、検討の内容や決定の有無は確認できない。"},
+    {"id":"japan-c2206fe350d9","category":"japan","headline":"歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」","summary":"ITmediaによると、歌手のAdoさんは生成AIで制作したファンアートの投稿を控えるようXで求めた。他の制作者のイラストやアニメをAIに入力して作った画像やGIFの投稿も控えてほしいとしている。"},
+    {"id":"japan-df20b87487bb","category":"japan","headline":"“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも","summary":"＠ITが紹介したOmdiaの調査では、ソブリンAIをうたうベンダーの28％がソブリン性を裏付ける証拠を開示していない。調査対象の契約の8割は、ネットワークの耐障害性をベンダーの責任範囲外としていた。"},
+    {"id":"japan-15c531ed2d86","category":"japan","headline":"最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果","summary":"＠ITによると、OpenAIはCOBOLやFortranなど学習リソースの少ない言語でモデルのコーディング能力を測る二つの評価を公開した。COBOLのプログラムを別言語へ移す評価では、GPT-6.1 Solの正解率が97.9％だったとしている。"},
+    {"id":"japan-01a11369b0b1","category":"japan","headline":"AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？","summary":"＠ITによると、みんなの銀行の開発を担うゼロバンク・デザインファクトリーは、LLMへのアクセスを一元管理する基盤を整備している。利用量とコストの把握、上限設定、監査ログの管理などに取り組んでいる。"},
+    {"id":"usage-d93228069f6a29d8","category":"usage","headline":"AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた","summary":"筆者は、OpenAIとAnthropicが公表した暗号解析の発見と耐量子暗号への移行前倒しについて、関連する声明を整理している。両社は未公開モデルの試験中にそれぞれ弱点を見つけ、自社システムの移行時期を2027年上半期に前倒しすると述べたという。"},
+    {"id":"usage-284d8529c10f42c2","category":"usage","headline":"仕様書を、AI が読める形にした：取得・整形・振り分けの設計","summary":"筆者は社内wikiの仕様書をローカルのMarkdownに取り込み、Claude Codeが探索しやすい形に整えたと報告している。AIが書かれていない内容を補って答えることがあり、取得・整形・振り分けの設計を説明している。"},
+    {"id":"usage-a589910bee441a57","category":"usage","headline":"LLMのおとりサーバー網で観測したアクセスを報告","summary":"筆者らは、不正利用の調査のためLiteLLM、Ollama、vLLMを模したおとりサーバー網を構築したと報告している。公開後の4週間で1万1312のIPから42万6832件のリクエストを記録したという。"},
+    {"id":"usage-77bbcd90758c7e79","category":"usage","headline":"Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件","summary":"筆者はMicrosoft Copilotに調査結果をHTMLに整理させ、表や図で確認しやすくしていると報告している。さらに採用・見送りのボタンや料金の計算、文章の編集機能を付ける使い方を紹介している。"}
+  ],
+  "ranking": [
+    {"id":"trending-16afb8cfe07e","summary":"RinDigのicm-architectは、作業や問題を番号付きフォルダーとMarkdownファイルで構成するICMワークスペースへ整理するエージェントスキルである。"},
+    {"id":"trending-89be4e220d9f","summary":"Niko1221のStrataは、Windows、Linux、MacでローカルのAIモデルを動かすアプリと推論エンジンである。Intel、AMD、Nvidia、Appleのハードウェアへの対応を掲げる。"},
+    {"id":"trending-5ee6f9a3bff2","summary":"Infisicalは、シークレット、証明書、鍵、特権アクセス、AIエージェントのAPIアクセスを管理するオープンソースのセキュリティ基盤である。"},
+    {"id":"trending-1970f2aab6a8","summary":"Unslothは、LLMと拡散モデルをローカルで実行・学習するためのデスクトップアプリ、Web UI、コードベースのツールを提供する。"},
+    {"id":"trending-379642deb53f","summary":"ChromeDevToolsのchrome-devtools-mcpは、コーディングエージェントからChromeの実行画面を操作・調査するためのMCPサーバーとCLIである。"}
+  ]
+}

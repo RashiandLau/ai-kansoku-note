@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:45:03.079Z",
+  "top": "hn-1f700d41f830",
+  "selected": [
+    "hn-1f700d41f830",
+    "claudecode-fe7c20ba2bca",
+    "official-e247d10d1448",
+    "official-d46886757902",
+    "japan-ae6b4747f37e",
+    "japan-f58cb37d00a4",
+    "japan-8bbd657513ce",
+    "japan-a57abe1b87bd",
+    "japan-6a5a2f087ed3",
+    "usage-004bea035768a685",
+    "usage-15bc96aca9d6fe57",
+    "usage-9b8fdf5b08b2d495",
+    "trending-89be4e220d9f",
+    "trending-16afb8cfe07e",
+    "trending-0241e600b90d",
+    "trending-26de699d3e5c",
+    "trending-3aa32745f514"
+  ],
+  "items": {
+    "hn-1f700d41f830": {
+      "id": "hn-1f700d41f830",
+      "kind": "hn",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News",
+      "published": "2026-12-07T15:39:06.000Z",
+      "metrics": {
+        "points": 275,
+        "num_comments": 258
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Is AI \"Skill\" Irrelevant? 275 points by nonethewiser 12 hours ago | past | favorite | 259 comments Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability. help cbfrench 9 hours ago | next [–] I might be a good candidate to answer this question: I am entirely outside of tech (I’m an Anglican priest), but over the past ten days, I’ve been using AI to build an online version of the Missal that we use in our liturgy. (For those who are interested, we use the Anglican Missal, which is an English translation of the Roman Rite circa 1940s, so it’s extremely niche, and there are few good resources available for it, hence the project.) On its su",
+      "objectID": "50796504",
+      "points": 275,
+      "num_comments": 258,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "count": 258,
+        "points": 275
+      }
+    },
+    "claudecode-fe7c20ba2bca": {
+      "id": "claudecode-fe7c20ba2bca",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.339",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/244f561a97f12b7476217309e6f27a953992fb5889138f96221ce8623b1c0a7a/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.339",
+      "sectionText": "- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update\n- Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them\n- Fixed Edit rewriting every line ending in files that mix CRLF and LF\n- Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it\n- Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage\n- Fixed `/btw` after a break making your next message pay for the whole conversation again; it now follows `promptCacheTtl`, not `subagentPromptCacheTtl`\n- Fixed recurring scheduled tasks skipping a run after a resume or restart, and firing extra times on `*/11` and `*/55` minute schedules\n- Fixed conversations not being saved on encrypted Linux home folders when the project path is long\n- Fixed text that you paste, dictate or type in Japanese, Chinese or Korean at a permission prompt being lost: it now goes to your message\n- Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in `claude setup-token`: pressed twice, they now cancel or exit\n- Fixed more menus, lists and forms ignoring keys and clicks just after they open, and background sessions on Windows doing the same\n- Fixed a multi-line paste being sent line by line when a slow connection interrupts it\n- Fixed Page Up skipping messages in a fullscreen session reopened after a compaction\n- Fixed the mouse wheel scrolling lists and panels that the pointer isn't over in fullscreen\n- Fixed a middle click pasting twice in fullscreen in the VS Code and JetBrains terminals on Linux\n- Fixed Ctrl+B not moving a command to the background when pressed in the command's first seconds\n- Fixed usage limit warnings that came too early on phones, and that "
+    },
+    "official-e247d10d1448": {
+      "id": "official-e247d10d1448",
+      "kind": "official",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "published": "2026-12-07T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png",
+      "ogTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "ogDescription": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "excerpt": "Google’s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open. Group Product Manager, Founder of GenAI Intensive Product Marketing Lead, AI Agents Your browser does not support the audio element. We're teaming up with Kaggle to launch the 5-Day AI Evaluation Intensive, a free course running January 25 to 29, 2027. Designed by our researchers and engineers, it helps developers build rigorous, repeatable tests to evaluate AI agents across any model, framework, or tech stack. Visit our website to sign up and start testing your agents effectively. We're teaming up with Kaggle to launch a free five-day course that teaches creators how to test their artificial intelligence tools. Each day features written guides, podcasts, hands-on practice, and live video sessions led by our engineers. This training helps developers measure real performance and catch mistakes before anyone else sees them. You can sign up for the free sessions on our website today. More than 2 million learners have joined our 5-Day AI Intensive courses with Kaggle. Now we’re launching a new course on the question every team asks after shipping an AI agent: Does it actually work? The 5-Day AI Evaluation Intensive runs January 25 to 29, 2027, at no cost. The course is for developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation. Created by Google researchers and engineers with the teams behind public K",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+    },
+    "official-d46886757902": {
+      "id": "official-d46886757902",
+      "kind": "official",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "published": "2026-12-07T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+      "ogTitle": "Harness Adapters for All, Now!",
+      "ogDescription": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "excerpt": "6.68M • Updated 6 days ago • 104k • 76",
+      "description": ""
+    },
+    "japan-ae6b4747f37e": {
+      "id": "japan-ae6b4747f37e",
+      "kind": "japan",
+      "title": "AIによる「COBOL→Java」の変換は本当に正確なのか？ “失敗”も明かした「現新比較」レポート",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news022.html",
+      "source": "＠IT",
+      "published": "2026-12-08T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/08/cover_news022.jpg",
+      "ogTitle": "AIによる「COBOL→Java」の変換は本当に正確なのか？ “失敗”も明かした「現新比較」レポート",
+      "ogDescription": "エイチビーラボジャパンは、COBOLプログラムをAIでJavaに変換した検証レポートの無償提供を開始した。現行COBOLプログラムとの現新比較で検出した差異や原因、検証の限界まで、測定データを交えて解説している。",
+      "excerpt": "エイチビーラボジャパンは、COBOLプログラムをAIでJavaに変換した検証レポートの無償提供を開始した。現行COBOLプログラムとの現新比較で検出した差異や原因、検証の限界まで、測定データを交えて解説している。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 基幹システムの刷新を検討する企業にとって、AIによるCOBOLプログラムからJavaプログラムへの移行は選択肢の一つとなる。ただし「AIによる変換結果を実際にどう突き合わせて検証するのか」「新システムは現行システムと同じ処理結果を出せるのかどうか」という疑問が残る。品質のばらつきや、AIが人の確認を経ずに判断を下してしまうことに懸念を抱く企業もある。 こうした中、レガシーマイグレーションやAI開発を手掛けるエイチビーラボジャパンは、AIを活用したマイグレーションツール「M-Forge」を用いて、COBOLプログラムからJavaプログラムへの移行の社内検証を実施。その結果を基に、PDF（全27ページ）の「技術検証レポート」をまとめ、2026年11月27日に無料提供を開始した。 今回の技術検証レポートはM-Forgeを用いた検証をまとめたものだが、AIを活用したレガシーマイグレーションを検討する企業にとっても、変換結果の検証方法や品質評価の考え方を知る参考になる可能性がある。どのような内容が記載されているのか。 この技術検証レポートは、Amazon Web Services（AWS）がソースコードを公開している、メインフレームでのクレジットカード業務サンプル「CardDemo」を題材に、M-Forgeを社内で検証した記録だ。検証では、CardDemoに含まれるCOBOLのバッチジョブ4本をM-ForgeでJavaに変換した。 検証の設計に当たっては、（1）変換結果の判定基準を実行前に確定し、結果を見てから変更しない、（2）各変換試行の結果を現行COBOLプログラムの出力と突き合わせる、（3）想定通りにいかなかった結果や検証の限界も含めて公開する、という3つの方針を定めた。その上で、変換結果と現行COBOLプログラムの出力を突き合わせる現新比較で差異を検出し、原因の特定からプロセスの改善に至るまでの過程を測定データと共に同レポートにまとめた。 技術検証レポートは、エイチビーラボジャパンの 資料ダウンロードページ のフォームから無償で入手できる。同社の モダナイゼーションサービスページのフォーム から、お問い合わせ内容欄に「技術検証レポート希望」と記入して申し込む方法もある。 Copyright &copy; ITmedia, Inc. All Rights Reserved. AIに「絶対するな」は通じない、Anthropicが明かすClaude Code使いこなし術まとめ 5大コーディングエージェントを検証 バイブコーディング時代のリスクと対策 “応用情報が消える”って本当？ 「生成AIパスポート」って何？ IT資格の今を読む 「光ファイバーはもう古い」「2035年宇宙の旅」 実運用へ向かうデータセンター新技術 ＠ITのメールマガジンは、 もちろん、すべて無料です。ぜひメールマガジンをご購読ください。 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "エイチビーラボジャパンは、COBOLプログラムをAIでJavaに変換した検証レポートの無償提供を開始した。現行COBOLプログラムとの現新比較で検出した差異や原因、検証の限界まで、測定データを交えて解説している。"
+    },
+    "japan-f58cb37d00a4": {
+      "id": "japan-f58cb37d00a4",
+      "kind": "japan",
+      "title": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news023.html",
+      "source": "＠IT",
+      "published": "2026-12-08T03:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/08/cover_news023.jpg",
+      "ogTitle": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
+      "ogDescription": "Google Cloudは公式ブログで、安全な「自己進化型AIシステム」に関する記事を公開した。厳格なガバナンス下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャの特徴、狙い、仕組みを概説している。",
+      "excerpt": "Google Cloudは公式ブログで、安全な「自己進化型AIシステム」に関する記事を公開した。厳格なガバナンス下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャの特徴、狙い、仕組みを概説している。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 Google Cloudは2026年10月22日（米国時間）に公式ブログで、安全な自己進化型AIシステムに関するシリーズ記事の第1弾を公開した。厳格なガバナンスの下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャ「Project Chrysalis」（コードネーム）の特徴、狙い、仕組みを概説している。 さらに、このアーキテクチャを実装したインタラクティブなアプリケーションによるデモシミュレーションの結果も報告している。ブラックフライデーの障害を模したシミュレーションにおいて、最初の緩和措置までにかかる時間を15～45分から1.8秒に短縮し、HTTP 5xxエラーの発生率を72.7～80.0％から0.0％に低減したという。 Google Cloudは、企業のクラウドプラットフォームが数百万の同時ユーザーにサービスを提供する規模に拡大するにつれて、密結合のマイクロサービスが、静的なランブック（手順書）やしきい値アラートでは予測できない連鎖的な障害を引き起こすようになったと指摘する。 ブラックフライデーのフラッシュセール（短い時間限定で行われる大幅な値引きセール）のような高トラフィックのイベントでは、SRE（サイト信頼性エンジニア）はノイズの多いテレメトリーを数秒で診断しなければならない。それができなければ、1分当たり数百万ドルもの損失につながりかねない障害に見舞われる。 生成AIは、コード作成やログ要約を効率化したが、AIエージェントは依然として、本番環境の障害を確実に修復することに苦戦している。従来のAIエージェントは、システムプロンプトと事前登録されたツールが固定された状態でデプロイ（展開）されるからだ。 Google Cloudは、「オンコール担当のエンジニアが必要としているのは、以下の能力を備え、ガバナンスの効いた自己進化型AIシステムだ」と主張する。 キャッシュ層とデータベース（DB）層にまたがる根本原因をリアルタイムで特定する。 障害を緩和するツールを合成、検証、マウントし、稼働中のサーバのミドルウェアに適用する。 各アクションの限界貢献度を算出し、効果的な修正と有害な反射的対応を切り分ける。 暗号署名された運用ルールをセマンティックメモリに抽出し、同じ障害が再発する可能性を下げる。 人間の承認を経て、メモリ上のマルチエージェント階層を再構成し、将来のトラフィック急増に備える。 Google Cloudは、自己進化型AIのアーキテクチャは、従来のエージェントと異なり、状況に応じたツールを実行時に合成し、全ての介入の影響を評価して、将来のインシデントに向けて検証済みのガードレールを明文化するとまとめている。 Google Cloudは、従来の静的なプレイブック（手順書）や助言型コパイロットが限界を迎える典型的な例として、ブラックフライデーにおけるキャッシュスタンピード（キャッシュエントリが取り消され、大量のリクエストがバックエンドに押し寄せることで発生する過負荷、遅延、ダウンなどのトラブル※）による連鎖的障害を取り上げて以下のように説明している。 ※参考： ASP.NET Core でのキャッシュの概要 | Microsoft ",
+      "description": "Google Cloudは公式ブログで、安全な「自己進化型AIシステム」に関する記事を公開した。厳格なガバナンス下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャの特徴、狙い、仕組みを概説している。"
+    },
+    "japan-8bbd657513ce": {
+      "id": "japan-8bbd657513ce",
+      "kind": "japan",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-08T03:19:32.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003819/10014019/2048",
+      "ogTitle": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "ogDescription": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
+      "excerpt": "米Anthropicのダリオ・アモデイCEOは12月6日（現地時間）、 Xへの投稿 で、中国を含む世界規模でのAI開発の一時停止が、各国の順守状況を検証できる形で実現するのであれば、賛成する考えを示した。ただし、その実現や長期にわたる維持の可能性は極めて低いとし、より現実的な選択肢として、世界的にAI開発のペースを落とすことを改めて提案した。 アモデイ氏は、 9月に公開したエッセイ 「We Must Pace the Frontier」と、 11月に公開したその続編 での主張を改めて説明する形で投稿した。Anthropic単独、あるいは米AI業界だけで開発を一時停止すべきではないとの立場は変わっていない。 具体的には、民主主義国では強力な法規制でAI開発のペースを抑え、中国に対してはAI向け半導体の輸出規制やモデル蒸留の取り締まり、AI開発企業のセキュリティ強化などで開発を減速させる。また、生物兵器など特に危険な軍事目的でのAI利用の禁止については、国際的な合意を目指す。こうした施策を組み合わせることで、AIの安全性やアライメントの研究を進めるための1～2年、あるいはそれ以上の猶予を確保できる可能性があるとした。 アモデイ氏は同日の 別の長文投稿 で、Anthropicの安全規制への姿勢を巡る批判にも反論した。米非営利シンクタンクInstitute for Law & AIのAI政策・法学研究者、チャーリー・ブロック氏は11月30日、アモデイ氏のエッセイを評価する一方、Anthropicが行っているロビー活動は、政府の監督を極力受けずにAI開発を加速させようとするものだと Xで批判 した。エッセイの提案に沿った強力な連邦法案を作り、Anthropicが支持するかどうかを公に表明するよう求めた。 これに対しアモデイ氏は、リスク評価や試験・監査の義務化、外部評価者の受け入れ、AIの再帰的自己改善（RSI）を減速させるための待機期間の設定、安全対策が不十分な場合に開発を制限する仕組みなど、エッセイで提案した規制をAnthropicとして支持すると改めて明言した。 過去のロビー活動については、政治的な制約の中で成立可能な最も強力な規制の実現を目指してきたと説明。一方、数カ月前に流出した同社作成の連邦法案の文書については、州独自の規制を制限する範囲が広すぎたことなどを誤りと認め、最終的な責任は自分にあると述べた。 アモデイ氏は11月下旬にも、AIに人間の意思決定権の一部を委ねるべきだと同氏が考えているとする米メディアの報道に反論している。今回の投稿の最後では、今後数カ月はAI関連の立法を巡る動きが活発になるとし、州と連邦の双方で強力な安全規制の実現に向け、自ら積極的に関与していく考えを示した。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 楽天グループ、24時間体制でダークウェブ監視中 「会員情報ダークウェブで販売か」報道にコメント 「GitHub Copilot」導入企業、ITエンジニア新規採用が2",
+      "description": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
+    },
+    "japan-a57abe1b87bd": {
+      "id": "japan-a57abe1b87bd",
+      "kind": "japan",
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-08T02:47:55.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/08/2000003814/10014006/2048",
+      "ogTitle": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "ogDescription": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。（1/2 ページ）",
+      "excerpt": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は12月7日（現地時間、以下同）、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。証明の詳細は近日中に公開するとしている。 ABC予想は、整数の足し算と掛け算の関係を扱う予想で、1985年に提起された。これが成り立つと、整数に関する他の多くの問題を解く手掛かりになるとされている。数学者の望月新一氏が「宇宙際タイヒミューラー理論」により解決したとする論文を発表している一方、一部には証明に問題があると指摘する研究者もいる。 アルポーゲ氏によると、ABC予想以外にも数学の難問に関して複数の成果を得たという。問題の背景にある「正しい定義」（the right definition）の発見が鍵だったと主張している。 アルポーゲ氏は11月20日にも、Claudeを活用し、数学の未解決問題「リーマン予想」を証明したと主張していた。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？ 「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法 富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明 日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように 歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 “自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 数百ページの調査資料を「数分でパワポ化」 矢野経済が「レポート1400冊をAI化」したワケ",
+      "description": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。"
+    },
+    "japan-6a5a2f087ed3": {
+      "id": "japan-6a5a2f087ed3",
+      "kind": "japan",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-08T01:42:11.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003811/10013998/2048",
+      "ogTitle": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "ogDescription": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "excerpt": "この記事は新野淳一氏のブログ「Publickey」に掲載された「 OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 」（2026年12月8日掲載）を、ITmedia NEWS編集部で一部編集し、転載したものです。 米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「 ChatGPTforce 」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIのAIエージェントに対してSalesforceがリアルタイムな顧客コンテキストの情報を提供し、ビジネスワークフローの実行を可能にするなど、人間がSalesforceの画面を開かずにAIエージェントから顧客の動向を聞いたり、見積もり作成などの作業を指示したりすることが可能になります。 公開されたデモ動画では、出勤途中のビジネスパーソンがまるで人間の同僚と話しているようにOpenAIのパーソナルエージェントであるdotsと会話します。 dotsは顧客企業に動きがあったこと、顧客は価格を気にしており、午後1時のミーティングまでに再見積もりを要求している、と報告します。 dotsはその後、別の担当者に見積もりを承認してもらうなど、人間のアシスタントとして自律的にワークフローを回していく様子が動画で描かれます。 SalesforceはすでにClaudeとの統合による「Claudeforce」、マイクロソフトのCopilotとの統合による「Copilotforce」を発表済みで、今回のOpenAIとの「ChatGPTforce」によって主要なAIエージェントとの統合をすべて果たしたと言えます。 参考： ClaudeにSalesforceを統合した「Claudeforce」、AnthropicとSalesforceが発表。Claudeから営業データ分析や顧客対応を実現 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 楽天グループ、24時間体制でダークウェブ監視中 「会員情報ダークウェブで販売か」報道にコメント 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析 松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中 Cygames「ウマ娘」「グラブル」などメンテで緊急停止 サーバ管理会社への不正アクセスで 月間7万人利用の人気アプリなのに、毎月赤字――SNSバズで請求額100倍超、家系ラーメンアプリ開発者が直面した現実 カゴヤの電源障害、一部顧客のデータ消失 「復旧は困難」「今後の対応を検討」 SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半 SaaS管理「applog」に不正アクセス 連携サービスのID・パスやAPIキ",
+      "description": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。"
+    },
+    "trending-89be4e220d9f": {
+      "id": "trending-89be4e220d9f",
+      "kind": "trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {
+        "stars": 56732,
+        "starsToday": 2852,
+        "language": "C++"
+      },
+      "image": "https://opengraph.githubassets.com/7a706c7693db26c4c463b1f45a8275b4fd7089eb1ed0c02a0677c6f5a1dc5669/Niko1221/Strata",
+      "ogTitle": "GitHub - Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "ogDescription": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. - Niko1221/Strata",
+      "excerpt": "Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend ISTA-DASLab first , then Unsloth and other providers, where a compatible model fits. Unsloth: UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. Compare sizes, memory needs and compatibility . The number in the name is the RAM the pack is made for. Hy4-Flash packs on Hugging Face Unsloth: UD-Q4_K_XL, UD-Q6_K_XL, Q8_0. These are the currently documented packs for this model. Ornith AI (MIT): Q4_K_M, Q5_K_M, Q6_K, Q8_0. The same architecture and engine path as Qwen3.6-35B-A3B. Catalog entry from eSPiYa's patch. Model guide and compatibility · Ornith sizes and setup SQ-20 is made for a 24 GiB graphics card, SQ-15 for 16 GiB and SQ-10 for 12 GiB. A 4 GiB card is enough to start. Strata packs on Hugging Face · GSQ-RCO GGUF file · Unsloth GGUF files Not sure what fits? Choose a model for your computer . Download Strata for Windows, Linux or Mac → Install the app, choose a model, and start chatting. There is one installer for each system. On first start the app downloads the engine for your graphics card. Help with the installer . Files: Strata-0.2.29-windows-x64-setup.exe · Strata-0.2.29-linux-x86_64.AppIm",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++"
+    },
+    "trending-16afb8cfe07e": {
+      "id": "trending-16afb8cfe07e",
+      "kind": "trending",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {
+        "stars": 9245,
+        "starsToday": 1293,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/6ed41d6d1d302c4c47fad7c33edb88408a54aac9eb8f211ed31d1f2ff855e451/RinDig/icm-architect",
+      "ogTitle": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "ogDescription": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one - RinDig/icm-architect",
+      "excerpt": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. Every ICM is built from three primitives: a sequence (numbered steps, each one's output the next one's input), a shelf (a folder of same-shaped files), and a catalog (a small file that points down). The forms are recipes over them: Pipeline , Record library , Knowledge bundle (including one built from transcripts and research, with every quote checked against its source), Context map , and System map . They nest. Every step ends at a check (a person, a script, or a small model) so a wrong turn is caught before the next step amplifies it. Every result is validated with the walk test : an agent with no memory must orient, act, and report status from the files alone. The workspaces it builds are plain folders and markdown with AGENTS.md as the e",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python"
+    },
+    "trending-0241e600b90d": {
+      "id": "trending-0241e600b90d",
+      "kind": "trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {
+        "stars": 12128,
+        "starsToday": 1026,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/19a21695bb9af9da1136abcea645a02dce7f038d7038b8e9b8fc6c0676634b52/magnitudedev/magnitude",
+      "ogTitle": "GitHub - magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "ogDescription": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. - magnitudedev/magnitude",
+      "excerpt": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Setting up a server? Install the CLI only: For more info, see CLI only . For Docker container installs, see Docker . Most large open models today are ultra sparse MoEs: they are split into hundreds of small parts called experts, and only ~5% activate for each token. Magnitude spreads the model into tiers (GPU VRAM holds the shared layers and most used experts, system RAM holds the next tier of frequently used experts, and your NVMe SSD holds the rest). On every token, Magnitude predicts and prefetches upcoming experts up from SSD to RAM to VRAM before the GPU needs them. Other engines ship one-size-fits-all kernels, because tuning each model for each chip by hand would take forever. Magnitude tunes kernels automatically on your actual chip when you download a model, pairs each model with its best speculative decoding drafter, and predicts and prefetches streamed experts off RAM and SSD ahead of time. See the full benchmarks. Any Apple Silicon, NVIDIA, AMD, or Intel GPU, or nothing but a CPU, on macOS, Linux, or Windows (desktop app, headless CLI, or Docker).",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust"
+    },
+    "trending-26de699d3e5c": {
+      "id": "trending-26de699d3e5c",
+      "kind": "trending",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "source": "GitHub Trending",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {
+        "stars": 105793,
+        "starsToday": 712,
+        "language": "JavaScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1211139949/3452b694-f45d-465c-9ef4-9632ea5582c9",
+      "ogTitle": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "ogDescription": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cu...",
+      "excerpt": "Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs See what the community is creating—and imagine what you could make next. Live demos · Get started · Scenario guide · Community · 简体中文 · 日本語 · 한국어 ❤️ Partners & sponsors: Devin · OpenLux One sentence. Your repo, mapped. Watch the 60-second tour: map a whole repository, put the findings on your architecture diagram, walk through a real PR, and export it as video. Try the interactive examples ↗ · Inspect a demo PR walkthrough ↗ Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. Then continue: “Add authentication”, “Highlight the cache-miss path”, or “Switch to the light theme”. No repository is required: start with a description, or ask your agent to read a repository for a source-backed architecture diagram. Choose your agent · Installation details and update checks · Create and check diagrams with your agent Not every answer is one diagram. Ask you",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-08T06:45:03.079Z",
+      "metrics": {
+        "stars": 8724,
+        "starsToday": 684,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/60b6926c174eb3206fed48e09449b8dcf56ceabd1d06191fd09fe355288ee58b/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start of the current line. Use /queue to review waiting messages before /new . /new preserves saved conversations and terminal scrollback; it does not create another engagement or change target authorization. /plan and /new take no arguments. The ne",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "usage-004bea035768a685": {
+      "id": "usage-004bea035768a685",
+      "kind": "usage",
+      "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
+      "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-06T00:38:33.404+09:00",
+      "published": "2026-12-06T00:38:33.404+09:00",
+      "metrics": {
+        "observedAt": "2026-12-08T06:45:03.079Z",
+        "hb": 32,
+        "likes": 12,
+        "saves": 5
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-07T01:52:05.607Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（以下、Neon）、実装・独立レビュー・テストを Claude（Claude Opus 5.5 / Claude Fable 5.2）に分担して 4 つの子 Issue を進めた結果、実装前に確定した動作確認チェックリストに対する初回実装の一致率は 97.6%（164/168 個）に達した。 動作確認後の修正 PR も、すべての子 Issue で 2 本に収まった。 本記事では、この開発プロセスの全体像、検証で設けたルールと結果、さらに精度を高めるために進めているコードベース側の取り組み、そして今回使ったスキル集（ agent-skills ）を紹介する。 モチベーション AI コーディングエージェントは単発のコード生成には強い一方、複数の PR にまたがる機能開発では「仕様の解釈違い」「既存機能への思わぬ影響」「狭い範囲のテストだけ流して完了とする報告」が起きることがある。 人間がすべての差分を一行ずつ追えば防げるが、それではエージェントを使う利点が薄れる。かといって要件だけ渡して丸投げすると、後から手戻りが膨らむ。 そこで、 受け入れ要件を原則固定し、設計と動作確認チェックリストを事前に AI と人間で入念に固めたうえで、実装からブラウザでの動作確認までをプロセス化してエージェントに回す 仕組みを検証した。 設計から振り返りまでの 4 段階プロセス 1 つの Issue（または Epic の子 Issue）を、設計・実装・動作確認・振り返りの 4 段階で進める。 前の段階で作った成果物（設計書、動作確認チェックリスト、進捗表）を次の段階のエージェントが引き継ぎ、振り返りで手順や規則を直して次の子 Issue に反映する。 全体の流れ（概要図） 分岐と PR ごとの検査ゲート（詳細図） 分岐や人間が判断する箇所を含めた全体像は次のとおりである。PR ごとの手順は、その下のシーケンス図に示す。 全体図（設計〜実装〜振り返りの詳細フロー） 各ノードには担当（ [エージェント] / [人間] / [人間 + エージェント] ）を明記し、色で区別している（青：エージェント担当、橙：人間担当、紫：人間とエージェントの共同作業）。 PR ごとの実装では、実装エージェントとはコンテキストを共有しないレビューエージェントに差分と狙いだけを渡し、指摘を直したうえで CI と同じ検査をスクリプトで実行する。 必須の検査が最新コミットで通っていない場合はゲートスクリプトで push を止める。 大型 Epic の 4 つの子 Issue での検証 Web SaaS の大型 Epic に含まれる子 Issue 群を題材に、プロセスと評価の記録が揃っている 4 つの子 Issue を対象として検証した。なお、プロダクトの具体的な機能名や業務仕様は伏せている。 品質を落とさないための 4 つの運用ルール 検証にあたり、次の 4 つを運用の軸にした。 1. Issue の内容と受け入れ要件は原則変えない 設計や実装の途中で技術的な制約や状態遷移の破綻が判明した場合に限り調整するが、基本は最初に決めた受け入れ要件を変えない。 実際、ある子 Iss",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "hukusuke",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+        "source": "hatena",
+        "count": 32
+      }
+    },
+    "usage-15bc96aca9d6fe57": {
+      "id": "usage-15bc96aca9d6fe57",
+      "kind": "usage",
+      "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った",
+      "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-03T22:00:21+09:00",
+      "published": "2026-12-03T22:00:21+09:00",
+      "metrics": {
+        "observedAt": "2026-12-08T06:45:03.079Z",
+        "hb": 148,
+        "likes": 21,
+        "saves": 13
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-08T06:45:03.079Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは、アンフィールド（ @bway5c ）です! 普段は マックンさん の AI Trade Lab で研鑽を積んでいます。 この記事は「 botter／AI投資 Advent Calendar 2026 」の7日目の記事です。 個人で米国株のデイトレードの「勝てる戦略」を探す研究をしていて、その探索を AI に回させ続ける仕組みの紹介になります。 はじめに 売買の戦略づくりは、「いつ買って、いつ売るか」のルール（以下、売買ルール）を考え、過去の値動きで試し（バックテスト）、結果を見て次のルールを考える、という繰り返しです。 この繰り返しは、人が手を止めればそこで止まります。 この繰り返しを、ルールを考える AI、ルールを採点するプログラム、結果を振り返る AI の3つに分けて任せ、人が寝ている間も、考える・試す・振り返るを回し続けるループを作りました。 人に残る仕事は、調べたいことと仮説を AI に伝えることと、ループが見つけてきたルールが本番の相場でも通用するかを見守ることです。 この記事では、ループの仕組み、放っておいても回り続ける仕掛け、架空の例でのデモ、間違ったルールを持ち帰らないための守り、リポジトリの構成の順に説明します。 実際に見つかったルールの中身は載せず、デモに出る銘柄・ルール・数字はすべて架空です。 記事中の GIF は架空のデータで作ったモックで、実際の画面を録画したものではありません。 ループは下の図のように、考える AI がルールを出し、事前チェックで明らかにダメなものを落とし、残りを採点して記録し、振り返る AI の教訓を次の依頼に戻す、という流れを1周として回ります。 ループの仕組み 考える AI・採点プログラム・振り返る AI の3役で回す ループは、ルールを考える AI、ルールを採点するプログラム、結果から教訓を書く AI の3役で回ります。 ルールを考える側が採点もすると、自分のルールに都合よく採点の基準を動かせてしまうので、採点だけはプログラムに固定しました。 考える AI はプログラムを書かず、決められた書式の JSON でルールだけを出します。 たとえば次の JSON は、「前日の高値を、普段より多い取引量（出来高）を伴って上に抜けたら買い、その日の取引終了時に売る」という架空のルールです。 { \"parent\" : \"a1b2c3d4e5\" , \"entry\" : { \"kind\" : \"breakout\" , \"level\" : \"prev_high\" , \"max_trades\" : 1 }, \"filters\" : [{ \"kind\" : \"volume_ratio\" , \"min\" : 1.5 }], \"exit\" : { \"kind\" : \"close\" }, \"why\" : \"出来高を伴って前日高値を抜けた日は、引けまで流れが続きやすい\" } 書式を JSON に決めておくと、書式の崩れたルールは採点の前に機械的に弾けるので、採点プログラムには正しい書式のルールだけが届きます。 研究は、調べたいことを AI に伝えるだけで始まる このループでは、1つの仮説を調べる単位を「研究」と呼びます。 人は Claude Code に調べたいことと仮説を伝えるだけで、研究の設定ファイルと、最初に決めておく合格条件の文書は AI が書きます。 設定ファイルには、対象の銘柄、使うデータ、どの AI を使うか、広く探すか1つのルールを深掘りするかが入ります。 考える AI がルールの条件に使えるデータ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Koba_Anfield",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
+        "source": "hatena",
+        "count": 148
+      }
+    },
+    "usage-9b8fdf5b08b2d495": {
+      "id": "usage-9b8fdf5b08b2d495",
+      "kind": "usage",
+      "title": "ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building)",
+      "url": "https://qiita.com/uehaj/items/8fec0c0f5488007fffea",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-02T17:49:17+09:00",
+      "published": "2026-12-02T17:49:17+09:00",
+      "metrics": {
+        "observedAt": "2026-12-08T06:45:03.079Z",
+        "hb": 94,
+        "likes": 11,
+        "saves": 6
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-08T06:45:03.079Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "NTTテクノクロス の上原です。 この記事は NTTテクノクロス Advent Calendar 2026 （シリーズ2）、7日目の記事です。 🟥 はじめに 当社では社内向けのソフトウェアファクトリー「CollabFactory Forge」を開発し、評価を開始しました。開発したのは、GitLabなどにイシューを登録すると、自動的にサーバ側で実装し、MR（マージリクエスト。GitHubのPRにあたる、変更の取り込み依頼）を出し、レビューを経て取り込みまで面倒を見る仕組みです。 この開発を通じて、作る前には見えなかったことを多く経験することができたので、本記事で知見を共有させていただきたいと思います。 まずは、ソフトウェアファクトリーのありうる設計方針と、当システムで選んだアーキテクチャを説明します。そのあとで、得られた知見を「14の教訓・判断」として整理しましたので、順に見ていきます。 🟥 ソフトウェアファクトリーの分類学（私論） この記事では、AIエージェントで開発を自動で、もしくは人間の承認をはさんでサーバサイドで回す仕組みを広義のソフトウェアファクトリーと呼びます。そのアーキテクチャには、大きく2つの方向性があると思っていて、ここではその2つを「 エージェンティックCI/CD 」と「 常駐エージェントチーム型 」と呼びます。エージェンティックCI/CDは、狭義のソフトウェアファクトリーでもあります。この分類は、主にこの記事の中だけの呼び方です。 エージェンティックCI/CD（狭義のソフトウェアファクトリー）： CI/CDの延長・拡張です。 イシュー、計画、実装、レビュー、マージという決まった工程を、決まった順に流れます。AIは各工程を受け持ち、人は計画とマージで承認します。状態はイシューとMRに残り、CIとレビューで関所ごとに確かめます。監査・再現・引き継ぎがしやすい型です。 SuperPlane がこちらに寄っています。 常駐エージェントチーム型： 常駐する自律ボットがチームを組み、仕事を分担して進めます。この典型が SpaceXAI 社（旧xAI）のローレン・タン氏がいくつかの講演で言及している、同社のGrok Botを活用した社内システムです。「チーフ・オブ・スタッフ」役のボットを上に置き、受信箱、経費、採用、バグ修正といった持ち場ごとに専門ボットを並べる使い方を紹介しています。 2つの型の間には、両方の性格をもつものもあります。たとえば Warp の Oz では、親エージェントが子エージェントを動かし、ローカルとクラウドの両方で走らせながら、実行を中央で監督します。同じ Warp でも、新しい Warp Factories は工程と人の承認を決めて流す作りで、エージェンティックCI/CD寄りです。図の帯の上の位置は、公開情報にもとづく目安です。 CollabFactory Forge は、エージェンティックCI/CDの側にあります。この記事の教訓も、ほとんどはこちらの側から見たものです。以下、単に「ソフトウェアファクトリー」や「ファクトリー」と書くときは、狭義のほうを指します。 ここでアーキテクチャ分類を示した理由は、「ソフトウェアファクトリー」と呼ばれる概念が一定の定まったものではないという理解を共有するためです。特に、ソフトウェアファクトリーは製品を販売する企業によるマーケット用語として使われることもあり、そのことを理由に不要論や反発を受ける場合も見うけられます。 筆者の立場は、「ソフトウェアファクトリー」の定義や呼び方にはこだ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "uehaj",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/uehaj/items/8fec0c0f5488007fffea",
+        "source": "hatena",
+        "count": 94
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 6589,
+      "downloads": 133411,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2529,
+      "downloads": 14430809,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2750,
+      "downloads": 28491,
+      "createdAt": "2026-11-25T03:40:42.000Z",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

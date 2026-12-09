@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {"id":"hn-ec6fc739f664","category":"industry","headline":"Donald KnuthのClaudeに関する講演を筆者が紹介","summary":"Donald Knuthは年次のクリスマス講演で、ClaudeとThe Art of Computer Programmingを題材にした。筆者は講演を視聴し、Knuthの著作や講演について述べている。"},
+    {"id":"claudecode-72e9d6b8c7fb","category":"claude-code","headline":"Claude Code 2.1.340、組織のeffort level固定に対応","summary":"Claude Code 2.1.340では、管理設定にlockedEffortLevelが加わり、管理者が組織のeffort levelを固定できる。Vertex AIを使いEnterprise Admin Consoleで管理する組織向けに、/loginでのGoogleサインインも追加された。","impact":"管理者はmanaged settingsのlockedEffortLevelで組織のeffort levelを固定できる。"},
+    {"id":"codex-ef941f27734b","category":"codex","headline":"Codex 0.175.0、スクリプトからCloudタスクを実行可能に","summary":"Codex 0.175.0では、codex exec --cloudでスクリプトからCloudタスクを実行し、既存スレッドを再開して結果をJSONでストリームできる。/diffはサブディレクトリからでも作業ツリー全体の変更を表示する。","impact":"従来のcodex cloudとcodex applyは削除され、非対話のCloud実行にはcodex exec --cloudを使う。"},
+    {"id":"official-4816f202c85e","category":"models","headline":"Ai2、科学論文と特許の検索向け埋め込みSPECTER3を紹介","summary":"Ai2はSPECTER3を、科学文献の検索と特許の検索に向けた埋め込みとして紹介した。rawに記録された紹介文には、性能や利用条件の詳細は示されていない。"},
+    {"id":"official-ed1489c8631c","category":"industry","headline":"OpenAI、重大な脆弱性への対応でCodexを活用","summary":"OpenAIは研究者、開発者、セキュリティ事業者と協力し、重大な脆弱性の公開前に修正を準備していると説明した。同社によると、Codexとモデルを使って製品への影響を追跡し、パッチ前の防御策を試している。"},
+    {"id":"official-8930167b6213","category":"tools","headline":"Google検索、Nano Banana 3による画像生成と編集を提供開始","summary":"Googleは画像モデルNano Banana 3をGoogle検索で世界向けに順次提供し始めた。同社によると、画像の段階的な編集や透過背景に対応し、検索欄やGoogle Lensから画像を作成、編集できる。"},
+    {"id":"official-c876d96cc3a8","category":"tools","headline":"Google AnalyticsのAsk Advisor、Geminiで実績を対話分析","summary":"GoogleはGoogle AnalyticsのAsk Advisorを、Geminiの機能を使った対話型の分析機能として紹介した。収益やコンバージョンの変化について質問を重ねられ、英語のプロパティ向けにベータ版を提供している。"},
+    {"id":"official-6e720a665ec5","category":"industry","headline":"Perplexity、製品開発とセキュリティ調査にCodexなどを利用","summary":"OpenAIによると、PerplexityはComputerでGPT-6 AstraやGPT-6 Solを含むモデルを組み合わせている。同社の開発チームはCodexとGPT-6モデルをソフトウェア開発に使い、Daybreakでシステムのセキュリティ問題を探している。"},
+    {"id":"official-9d9823e93f22","category":"industry","headline":"Millennium、複数年契約でChatGPTとCodexへのアクセス拡大","summary":"MillenniumとOpenAIは複数年契約を通じ、ChatGPT、Codex、OpenAIの専門知識へのアクセスを拡大する。OpenAIの応用AIエンジニアは、Millenniumの技術部門や事業部門との協業を続ける。"},
+    {"id":"hn-c4edf539eef4","category":"industry","headline":"OpenRouter、2026年のAI利用状況をトークンデータで分析","summary":"OpenRouterは3100兆トークンのデータを基に、2026年のAI利用状況を分析した。同社によると、11月末の週には250兆トークンを処理し、エージェント用APIキーが11月のトークンの79%を送信した。"},
+    {"id":"hn-46a1a1054e10","category":"models","headline":"開発者がQwen4 35B A3Bのローカル利用を試す","summary":"筆者はQwen4 35B A3Bをローカル環境で試し、その体験を記した。普段はVS CodeとCopilotを使っており、ローカルモデルの利用をフロンティアモデルと比較している。"},
+    {"id":"hn-c065b1239f22","category":"industry","headline":"暗号研究でのLLM利用制限に研究者が懸念を表明","summary":"筆者は、暗号研究でのLLM利用を制限する動きについて論じた。安全上の懸念は認めつつ、通常の学術的な暗号研究まで利用を制限することに反対している。"},
+    {"id":"hn-a0bc238f53fc","category":"tools","headline":"GitHub、各ターンでモデルを選ぶCopilot Fusionを提供","summary":"GitHubによると、Copilot Fusionはコーディングタスクの各ターンでモデル、作業手順、推論の強さを選ぶ。利用者はStandard、High、Maxから選べ、すべてのCopilotプランで一般提供されている。"},
+    {"id":"japan-59e582118d0e","category":"japan","headline":"すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も","summary":"ITmediaによると、Uravationは生成AIの社内利用ルールを整える資料を無料公開した。規定テンプレートや利用申請書に加え、AIエージェントの接続状況を管理する台帳を収録する。"},
+    {"id":"japan-3b606fe8bb4a","category":"japan","headline":"Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応","summary":"ITmediaによると、Googleは画像モデルNano Banana 3を発表した。画像をレイヤーに分けて編集でき、透過背景やSVG出力にも対応するが、利用できる機能はサービスによって異なる。"},
+    {"id":"japan-956dc49c1965","category":"japan","headline":"ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析","summary":"ITmediaは、ハーバード大学の研究者が655社の作業履歴を分析した研究を紹介した。研究ではAIによるコード作成の増加と、レビュー能力が成果や雇用に与える影響を検討している。"},
+    {"id":"japan-411c7cd4e395","category":"japan","headline":"企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析","summary":"ITmediaは、JetBrainsのエンジニア404人について、AIエージェントのトークン消費量とコミット数の関係を調べた研究を紹介した。トークン消費が2倍でも、コミット数で測った成果の増加は約1割にとどまるという。"},
+    {"id":"usage-983139f59dab6f54","category":"usage","headline":"JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか","summary":"NTTドコモビジネスの筆者は、AI時代にエンジニアリングマネージャーとして行っていることを紹介している。繰り返す雑務をエージェントに任せることや、チームの仕組みを作ることを挙げている。"},
+    {"id":"usage-85d422467459da6f","category":"usage","headline":"AI 駆動開発における継続的品質保証と QA 民主化","summary":"Autestの筆者は、AIが実装を担う開発では人手によるQAが進行を妨げると論じている。継続的品質保証、DevQaOps、チーム全体でQAに関わる考え方を紹介している。"},
+    {"id":"usage-12f0d5a58b985acc","category":"usage","headline":"超人的なAIの説得力を筆者が懸念する理由","summary":"筆者のLinchは、AIによる操作や社会的影響力が人間の水準を超える可能性について論じている。誤った信念を広めたり、人々の選好を固定したりする危険を挙げ、対策が必要だと主張している。"},
+    {"id":"usage-5259461b58de2dab","category":"usage","headline":"Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」","summary":"筆者はClaude Projectsの複数プロジェクトで指示とskillをそろえるため、projects-coreを作ったと述べている。設定の手作業が増えたことを受け、同期の仕組みをプラグインと設定リポジトリのひな形として切り出した。"}
+  ],
+  "ranking": [
+    {"id":"trending-16afb8cfe07e","summary":"RinDigのicm-architectは、工程やアイデアをフォルダー構造で表すICMワークスペースに整理するエージェント用skillである。"},
+    {"id":"trending-0241e600b90d","summary":"magnitudedevのmagnitudeは、モデルをGPU、RAM、SSDに分散して動かすオープンソースの推論エンジンである。"},
+    {"id":"trending-3aa32745f514","summary":"BitterSecurityのDecepticonは、レッドチーム向けの自律型ハッキングエージェントである。ターミナルやブラウザーなどを一つの作業画面にまとめる。"},
+    {"id":"trending-9808a458e52f","summary":"jesdga95のbasaltは、NVIDIA Blackwell向けのローカルLLM推論エンジンである。VRAMに収まらない部分をシステムRAMに置ける。"},
+    {"id":"trending-3113b966f947","summary":"jackwenerのOpenCLIは、ログイン済みのChromeでウェブサイトをCLIから操作するためのツールである。組み込みのサイトアダプターも備える。"}
+  ]
+}

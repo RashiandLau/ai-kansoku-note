@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T04:46:57.400Z",
+  "top": "hn-ec6fc739f664",
+  "selected": [
+    "hn-ec6fc739f664",
+    "claudecode-72e9d6b8c7fb",
+    "codex-ef941f27734b",
+    "official-4816f202c85e",
+    "official-ed1489c8631c",
+    "official-8930167b6213",
+    "official-c876d96cc3a8",
+    "official-6e720a665ec5",
+    "official-9d9823e93f22",
+    "hn-c4edf539eef4",
+    "hn-46a1a1054e10",
+    "hn-c065b1239f22",
+    "hn-a0bc238f53fc",
+    "japan-59e582118d0e",
+    "japan-3b606fe8bb4a",
+    "japan-956dc49c1965",
+    "japan-411c7cd4e395",
+    "usage-983139f59dab6f54",
+    "usage-85d422467459da6f",
+    "usage-12f0d5a58b985acc",
+    "usage-5259461b58de2dab",
+    "trending-16afb8cfe07e",
+    "trending-0241e600b90d",
+    "trending-3aa32745f514",
+    "trending-9808a458e52f",
+    "trending-3113b966f947"
+  ],
+  "items": {
+    "hn-ec6fc739f664": {
+      "id": "hn-ec6fc739f664",
+      "kind": "hn",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "published": "2026-12-08T14:48:53.000Z",
+      "metrics": {
+        "points": 747,
+        "num_comments": 520
+      },
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+      "ogTitle": "Donald Knuth, Near The End — LessWrong",
+      "ogDescription": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+      "excerpt": "Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” . I’ve watched a few of these lectures — honestly without understanding much. I have the same hubris as almost everyone else who owns his books: I plan to read them, honestly I do, but after a few pages, my eyes grow heavy. I’ll do an exercise or two, and promise to pick it up again, when I have more time. It’s Don’s curse, I think, to have so few peers who can truly understand him, but it must be a blessing to have so many who truly want to. Anyway, I enjoy his books for their incidental humor, and his Christmas Lectures for the jokes. His gestures and stutter are a little more tentative, a little wilder, to my eyes. I think Knuth has had more people nervously watching him age than George R.R. Martin . He’s been working on TAOCP since 1962 (with an infamous but productive yak-shaving sidequest to invent open source digital typesetting along the way), but has yet to start on volumes five, six, or seven. But rather than being mocked by angry fans, he is loved by us all, as though Martin had denied himself every pleasure, and locked himself away for the last decade or so, researching in intricate detail the economies of Westeros to give us finally (as Knuth describes his books every year) the perfect Christmas gift. The talk started with a classic Knuth bit where he baited the audience as to which Claude, exactly, he was go",
+      "objectID": "50809071",
+      "points": 747,
+      "num_comments": 520,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50809071",
+        "count": 520,
+        "points": 747
+      }
+    },
+    "claudecode-72e9d6b8c7fb": {
+      "id": "claudecode-72e9d6b8c7fb",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.340",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/77427800cf44708786b75d200ee7d8b10736512b22a97a53fbae2cf97ba4fd23/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.340",
+      "sectionText": "- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings\n- Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy\n- Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes\n- Fixed long waits with nothing on screen after an API error when telemetry is turned off\n- Fixed auto mode refusing many actions that one of your hooks had changed\n- Fixed MCP tools staying unavailable after a slow reply from a remote server, calls hanging after a bad reply, and results with many images being cut short\n- Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks' output not reaching Claude after you edit an earlier message in the desktop app\n- Fixed artifacts that couldn't be published after `/clear`, a rewind or a fork, couldn't be opened after switching accounts, or were wrongly reported as missing\n- Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session\n- Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped\n- Fixed `/goal clear` doing nothing in the desktop app while Claude is working\n- Fixed a `grep` or `diff` that was killed being reported as \"No matches found\" or \"Files differ\"\n- Fixed pressing Esc in a cloud session sometimes stopping background agents too\n- Fixed messages to a running subagent being refused in organizations that turn on the security-guidance plugin\n- Fixed some plugins being turned off by an update (regressio"
+    },
+    "codex-ef941f27734b": {
+      "id": "codex-ef941f27734b",
+      "kind": "codex",
+      "title": "Codex 0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "source": "Codex",
+      "published": "2026-12-09T01:53:45.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/c4fed8bed23b589cb6253376624e466cfd45c3d2e3482c8df1cbeaed6e6d1d55/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.175.0",
+      "body": "## New Features\n\n- Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586)\n- `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)\n- Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216)\n- Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)\n- View rate limits reported by custom model providers in `/status`. (#65091)\n- Agent Plugins can now declare hooks in `plugin.json` using the existing hook approval flow. (#65316)\n\n## Bug Fixes\n\n- Keep the TUI responsive while loading image previews or pasting images from the Windows clipboard in WSL. (#65079, #65083, #65362)\n- Restore Ctrl+C and Ctrl+D on non-ASCII keyboard layouts in supported terminals. (#65162)\n- Preserve directories supplied with `--add-dir` when starting local conversations and respect workspace changes made by other clients. (#65084, #65087)\n- Keep `--approve-for-me` from carrying over to later conversations opened with `/new` or `/resume`. (#65563)\n- Allow local `codex exec` runs on Unix to be interrupted even when an output pipe is blocked. (#65099)\n- Refresh terminal colors when switching themes, regaining focus, or returning from an external editor. (#65221, #65238)\n\n## Documentation\n\n- Document streaming assistant text and reading provider-specific spending limits through the app-server API. (#65167, #65193)\n- Explain how to select WebSocket transport for SSH tunnels on networks that block HTTP `CONNECT`. (#65212)\n\n## Chores\n\n- Deprecated `-c` and `--config` and restricted them to legacy configuration keys. Use dedicated flags or `config.toml` for other settings. (#65357)\n- Removed the legacy `codex cloud` and `codex apply` commands. Use `codex exec --cloud` for non-interactive Cloud runs. (#65173, #65586)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.174.0...rust-v0.175.0\n\n- #65066 Validate config server policy before replacing login credentials @vishnu-oai\n- #65067 Trace per-step preparation for each tool contributor @wiltzius-openai\n- #65069 Reduce repeated work in filesystem sandbox path checks @dkovalenko-oai\n- #65070 Allow OTLP HTTP exports to approved destinations @karlr-openai\n- #65071 Allow larger text entries in Guardian context budgets @felixxia-oai\n- #65076 Require V3 workers to report results with `send_message` @jif-oai\n- #65077 Run patch hooks for intercepted `apply_patch` commands @Aismit\n- #65079 Load TUI image previews in the background and downscale large JPEGs @fcoury-oai\n- #65083 Keep the TUI responsive during WSL image paste @fcoury-oai\n- #65084 Preserve the thread's selected workspace when the TUI starts a turn @etraut-openai\n- #65086 Fix granular approval defaults at projectless TUI startup @etraut-openai\n- #65087 Preserve `--add-di"
+    },
+    "official-4816f202c85e": {
+      "id": "official-4816f202c85e",
+      "kind": "official",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "published": "2026-12-08T20:06:21.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+      "ogTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "ogDescription": "A Blog post by Ai2 on Hugging Face",
+      "excerpt": "Viewer • Updated about 10 hours ago • 107k • 29 • 1",
+      "description": ""
+    },
+    "official-ed1489c8631c": {
+      "id": "official-ed1489c8631c",
+      "kind": "official",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "published": "2026-12-08T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "ogDescription": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "excerpt": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers. We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it. Some of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them. We’re continuing to coordinate ⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready. Recently, Adam Kues of Searchlight Cyber’s research team ⁠ (opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak ⁠ models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers. The vulnerability, known as NemesIIS, involved a c",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    "official-8930167b6213": {
+      "id": "official-8930167b6213",
+      "kind": "official",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "published": "2026-12-08T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+      "ogTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "ogDescription": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "excerpt": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1 Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search. To get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode ) to upload an image and make edits, or select the Create option in Google Lens. From mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\">Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+    },
+    "official-c876d96cc3a8": {
+      "id": "official-c876d96cc3a8",
+      "kind": "official",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "published": "2026-12-08T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+      "ogTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "ogDescription": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "excerpt": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights. For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more. If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\". Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+    },
+    "official-6e720a665ec5": {
+      "id": "official-6e720a665ec5",
+      "kind": "official",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "published": "2026-12-08T08:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "ogDescription": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "excerpt": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Perplexity ⁠ (opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer. Computer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task. Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says. Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important. Perplexity’s engineering team uses Codex ⁠ and OpenAI models like GPT‑6 Astra for all s",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    "official-9d9823e93f22": {
+      "id": "official-9d9823e93f22",
+      "kind": "official",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "published": "2026-12-08T05:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Millennium expands access to OpenAI models and expertise",
+      "ogDescription": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "excerpt": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm’s commitment to making leading commercial AI tools available to its employees. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium’s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact. The agreement with Millennium adds to OpenAI’s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more.",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+    },
+    "hn-c4edf539eef4": {
+      "id": "hn-c4edf539eef4",
+      "kind": "hn",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "published": "2026-12-08T17:00:16.000Z",
+      "metrics": {
+        "points": 370,
+        "num_comments": 131
+      },
+      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+      "ogTitle": "State of AI 2026 | OpenRouter",
+      "ogDescription": "A study of 3.1 quadrillion tokens",
+      "excerpt": "What 3.1 quadrillion tokens say about how the world used AI this year. Each dot ≈ 1.4T tokens, gathered by model author’s October share It's trite to say there are decades where nothing happens and weeks where decades happen. But this past year was full of decades. In the week of December 1, 2025, OpenRouter processed 5.4 trillion tokens, with Grok 4.1 Fast leading all models at 652 billion. In the last full week of November 2026, 250 trillion tokens flowed through the platform. In fact, in every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025. This massive expansion in token usage came from a number of underlying factors, but the advent of truly autonomous agents is first among them. There were glimmers of this future at the end of last year as model deployment stretched beyond single-turn text completion into planning, tool calling, and interacting across extended contexts. But takeoff arrived in early 2026 as the total tokens used by humans on the platform were overtaken by agents. By November, agentic API keys were sending 79% of tokens, up from 19% in December 2025. Agents use language models in starkly different fashion from someone typing into a chat window. They will often call a model many times to finish one task, employing a number of different tools along the way. In doing so, they end up re-reading their own work dozens or even hundreds of times. In October, the average agentic re",
+      "objectID": "50810899",
+      "points": 370,
+      "num_comments": 131,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50810899",
+        "count": 131,
+        "points": 370
+      }
+    },
+    "hn-46a1a1054e10": {
+      "id": "hn-46a1a1054e10",
+      "kind": "hn",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News",
+      "published": "2026-12-08T11:43:29.000Z",
+      "metrics": {
+        "points": 291,
+        "num_comments": 298
+      },
+      "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+      "ogTitle": "Local LLM Development is here?",
+      "ogDescription": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+      "excerpt": "A wet dream for every developer right now is to cast away the Claudes and the Copilots and run the AI (Large Language Model) on your own local machine. On Friday december 4th 2026 the newest version of Qwen came out, a popular model among us tinkerers. I really hate to be one of the compare-model-guys, but here we are. I tried it out, and now I’m writing about it. I work in vscode and I primarily work with Copilot as my LLM router/harness. I have my reasons that would take another blog post to explain, but I’ve nailed down a way of working that let’s me keep the quality of the code to my standards while benefiting from the improved productivity of GenAI. The new model that I wanted to try was Qwen4 35B A3B. Qwen is a very popular local model, 35B means that it’s a 35 billion parameter model, and A3B means that 3 billion parameters are activated for every prompt. I don’t use Claude. It’s not out of principle, OpenAI is just as horrible company as Anthropic. I just think they’re too expensive. If I would use Claude as my sole AI provider, I would spend $500 out of my own pocket every month. Instead I use “auto” in Copilot, and this means that Copilot will choose a model for me and give me a 10% discount on every prompt, which lands me at $200 per month instead. Yes please! I have perfected my way of working so I don’t need the latest and greatest model. I can go with a cheap model, like GPT Luna, and manage just fine. The more expensive models do not improve speed or quality to",
+      "objectID": "50806994",
+      "points": 291,
+      "num_comments": 298,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50806994",
+        "count": 298,
+        "points": 291
+      }
+    },
+    "hn-c065b1239f22": {
+      "id": "hn-c065b1239f22",
+      "kind": "hn",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "published": "2026-12-08T19:57:30.000Z",
+      "metrics": {
+        "points": 264,
+        "num_comments": 98
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception. The events of the past several months have made this abundantly clear: AI-assisted cryptanalytic discoveries have already been deemed sufficiently serious to prompt urgent calls from the US government for migration away from widely deployed cryptography. In the wake of these discoveries, there have been increasingly sweeping proposals to restrict the use of LLMs for cryptographic research. What appears to have begun as internal restrictions at frontier AI laboratories has evolved into a matter of increasing government involvement. The precise scope of these restrictions, and the mechanisms by which they would be enforced, remain unclear. But I am already hearing from colleagues whose attempts to use frontier models for ordinary academic cryptographic research are being rebuffed, in some cases for work that these same models would readily have assisted with only weeks ago. Even as this essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography. The thesis of this essay is simple: although the safety concerns motivating these restrictions are legitimate, the restrictions now being contemplated could be nothing short of a catastrophe for public cryptographic rese",
+      "objectID": "50813672",
+      "points": 264,
+      "num_comments": 98,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50813672",
+        "count": 98,
+        "points": 264
+      }
+    },
+    "hn-a0bc238f53fc": {
+      "id": "hn-a0bc238f53fc",
+      "kind": "hn",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "Hacker News",
+      "published": "2026-12-08T17:50:55.000Z",
+      "metrics": {
+        "points": 175,
+        "num_comments": 109
+      },
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+      "ogTitle": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "ogDescription": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves. That's the problem GitHub Copilot Fusion is built to solve. On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5. Copilot Fusion grew out of Project HydraFusion , our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think. Which level should you choose? Use Fusion Standard for everyday edits, questions, and quick fixes. Use Fusion High for most feat",
+      "objectID": "50811663",
+      "points": 175,
+      "num_comments": 109,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50811663",
+        "count": 109,
+        "points": 175
+      }
+    },
+    "japan-59e582118d0e": {
+      "id": "japan-59e582118d0e",
+      "kind": "japan",
+      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-09T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/09/cover_news031.jpg",
+      "ogTitle": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+      "ogDescription": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。",
+      "excerpt": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 AIの社内利用ルールは、一度作成すればそのまま使い続けられるわけではない。AIの使われ方は変化し続けているからだ。質問への回答や文章の作成だけではなく、会社のメールやスケジュール、ファイルにアクセスし、情報の検索や送信をするといった使い方も広がり始めている。こうした変化に合わせて、入力できる情報や出力の確認方法に加えて、AIに許可する操作も見直す必要がある。 社内ルールを作成したり、見直したりする際には、個人で契約したAIを業務でどこまで利用できるようにするか、会社のメールやファイルなどにAIを接続する際、誰が申請を受け付け、誰が承認するかといった点を決めなければならない。利用するサービスの設定や機能が変わったときに、どのタイミングで社内ルールを見直すかも決めておく必要がある。 生成AIの研修やコンサルティング、開発を手掛けるUravationは2026年12月2日、企業がAIの社内利用ルールを定めるための資料を同社Webサイトで無料公開した（図）。どのような内容なのか。 「生成AI・AIエージェント 社内利用ガイドライン 2026年版」と題するこの資料は、横型39ページ・全5章のPDFファイルと、「Microsoft Word」（以下、Word）ファイル2本、「Microsoft Excel」（以下、Excel）ファイル1本で構成される。 Wordファイルは、企業が自社の生成AI利用ルールを整備するための規定テンプレートと、AIサービスやAIエージェントの利用を申請するための利用申請書だ。Excelファイルには、AIの社内利用がルールに沿っているかどうかを点検するチェックリストや、AIエージェントの接続状況を管理する台帳、出典一覧などを収録している。 この資料の中核となるのが、従業員がAIエージェントを業務で利用する際の「4つのSTEP」と、AIエージェントに許可する操作を分類する「3つの区分」だ。4つのSTEPは「申請」「読むだけ」「承認つき」「記録と見直し」の順に進める。まず従業員が利用を申請し、管理部門の承認を得て、AIエージェントで会社のメールやファイルなどを参照できるようにする。利用開始後は、社内ルールでAIエージェントの操作を読み取りに限定する。その後、外部への送信などは、人が内容を確認して承認した場合に限って実行できるようにする。利用状況を記録し、次の段階に進む条件も、経過日数ではなく「管理部門が承認したら」といった具体的な条件で定める。 3つの区分の内容は次の通りだ。情報の検索や要約は、人の承認なしで実行できる。社外への情報送信には人の承認を必要とする。情報の削除や支払いは、AIエージェントに実行させない。資料は、こうした操作の区分を接続先と併せて台帳に記録する方法も示す。会社の情報をAIエージェントから参照できるようにするだけではなく、どこまでの操作を認めるかを事前に決めておくためのルールだ。 AIに入力する情報については「公開情報」「社内情報」「社外秘情報」「入力しない情報」の4種類に分類。それぞれの情報を入力してよいかどうかを、会社指定のAIサービスを使う場合、AIエージェントを会社の情報に接続する場合、個人契約のアカウントを使う場合に分けて一覧表にしている。利",
+      "description": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。"
+    },
+    "japan-3b606fe8bb4a": {
+      "id": "japan-3b606fe8bb4a",
+      "kind": "japan",
+      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-09T03:54:59.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003861/10014153/2048",
+      "ogTitle": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
+      "ogDescription": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。",
+      "excerpt": "米Googleは12月8日（現地時間）、画像モデル「Nano Banana 3」を発表した。一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVG形式で出力したりできるようになり、プロクリエイター向けツールとしての訴求を強めている。 同日からGeminiアプリやGoogle Flow、Gemini APIなどで世界向けに順次提供を始めた。利用できる機能はサービスによって異なる。 画像内の物体をタップやプロンプトで指定し、その物体だけを編集できる。 オブジェクトやテキストなどをレイヤーに分割可能に。各レイヤーの背後に隠れていた部分を自動的に補って描くため、ほかのレイヤーを崩さずに1つのレイヤーだけを編集することもできる。 背景透過にも対応。既存の画像から被写体を抽出して透過背景の画像を作ったり、スタンプやアイコンなどを作成できる。 カラーコードで物体の色を指定して塗り替えたり、フォント名を挙げて文字のスタイルを変えたりする操作にも対応した。 APIまたはクリエイター向けツール「Google Flow」でSVG形式の出力を指定すれば、レイヤーに分かれたファイルを出力でき、文字も画像ではなくテキストとして残るため、後から文言の書き換えなどが可能だ。 Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームに順次組み込む。ザハ・ハディド・アーキテクツなど建築分野のクリエイターとも協力し、制作の流れの中でNano Banana 3を使っていくという。 Nano Banana 3で生成・編集した画像にはすべて、目に見えない電子透かし「SynthID」と、C2PAのコンテンツクレデンシャル（Content Credentials）を付け、画像の出どころや編集履歴を確認できるようにする。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法 みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」 コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？ 日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ ガーナチョコレート担当「業務に追われる日々」 目視やExcel作業→AI導入でどう変えた？ 成果は「社員50人分」",
+      "description": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。"
+    },
+    "japan-956dc49c1965": {
+      "id": "japan-956dc49c1965",
+      "kind": "japan",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-09T03:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003718/10014054/2048",
+      "ogTitle": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "ogDescription": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。",
+      "excerpt": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「 Seamless 」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・ おね 氏が手掛けている。X： ＠shiropen2 米ハーバード大学に所属する研究者らが発表した論文「 Artificial Intelligence in the Firm: Bottlenecks in Software Production 」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。 生成AIはコードを書く速度を引き上げるが、それが完成するソフトウェアの量やエンジニアの雇用にどこまで波及するかは分かっていなかった。そこで研究チームは、開発分析プラットフォーム「Jellyfish」を利用する655社・約72万人について、2021年1月〜2026年8月のGitHub、Jira、Googleカレンダー上の作業履歴（計4億4500万件）を分析した。 研究では、コード補完型のAIアシスタントと、より長く複雑な作業を半自律的にこなすAIエージェントの2つに分けて導入効果が検証された。導入から12カ月後の時点で、追加されたコード行数はAIアシスタントで30.4%増、AIエージェントではアシスタント導入済みの状態からさらに44.0%増えていた。 レビュー依頼にあたるプルリクエストの作成数も、AIアシスタントで20.9%、AIエージェントで35.7%増えた。しかし、本番環境への反映を意味するJira上のタスク完了数は、アシスタントで1.5%減、エージェントで13.7%増、大型機能の完了数もそれぞれ3.4%増、18.0%増にとどまった。コード量の伸びに見合うほどの成果は出ておらず、エンジニアの雇用にも有意な変化は確認されなかった。 書かれたコードが最終製品に結びつきにくい主な要因として、コードレビュー（品質検証）が挙げられる。そもそもエンジニアがコードを書く時間は業務全体の3〜4割にすぎず、残りは計画や会議などのマネジメント業務とコードレビューに費やされている。AIエージェントの導入から12カ月後、コードが提出されてから承認・統合されるまでの日数は、導入前平均の3.56日から56.1%（約2日間）延びていた。 レビュー着手までの待ち時間が59.9%延びたうえ、プルリクエスト1件あたりの指摘コメント数も38.6%増えるなど、審査の負担も重くなっている。研究チームは、AIが生成したコードの品質低下で修正の手間が増えた可能性を指摘する。 すでに約8割の企業がAIによる自動レビューツールを導入しているが、AIが書いたレビューコメントは全体の23.3%にとどまり、レビューの大半は今も人間が担っている。レビューの82.8%は担当者が過去に触れたコードベースで行われており、誰でも代われる作業ではない。研究チームのモデル推定では、AIエージェント導入後、コーディングに割り当てられる労働が22.7%減り、レビューに割り当てられる労働が43.4%増えるという役割のシフトが起きたとみられる。 一方で研究チームは、企業が人員規模を調整する段階に入ると、ソフトウェア市場の需要の伸びには限りがあるため、生産量が16.1%増える一方でエンジニアの総雇用は13.2%削減されると試算している。 さらに2031年までの技術進歩を織り込んだ予測では",
+      "description": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+    },
+    "japan-411c7cd4e395": {
+      "id": "japan-411c7cd4e395",
+      "kind": "japan",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-09T03:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003820/10014024/2048",
+      "ogTitle": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "ogDescription": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。",
+      "excerpt": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「 Seamless 」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・ おね 氏が手掛けている。X： ＠shiropen2 米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「 The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures 」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。 AIコーディングエージェントの普及に伴い、エンジニアのトークン消費量を生産性の評価やノルマに使う動きが出てきている。米Metaでは社員の1人が消費量を競うダッシュボードを作り、米Salesforceは月間の最低消費目標を設けた。しかし、かつてのコード行数と同様に、数えやすく水増しもしやすいだけで、実際の生産性とはかけ離れているのではないかという疑問もある。 こうした中、研究チームは、JetBrainsのエンジニア404人の5週間にわたる利用データとコード提出（コミット）履歴、さらに従業員412人が回答した社内アンケートを分析し、トークン消費量が本当に測っているものを検証した。 分析の結果、トークン消費量は、その週の成果よりも、誰が使っているかに強く依存していることがわかった。消費量のばらつきの約8割はエンジニア個人の違いで説明でき、コミット数が同程度の週同士で比べても、消費量の上位10%と下位10%の水準には39倍から240倍の開きがあった。 同一エンジニアの中で見ても、普段の2倍のトークンを使った週のコミット数は約10%多いだけで、逆にコミット数が2倍の週でもトークンは約20%しか多くない。コミット数などの作業指標や役職、チームの違いを踏まえても、消費量の差の大部分は説明できなかった。 さらに、全トークンの最大約4割は、その週のコミット数に連動せずに消費されていたと推計された。トークンの大半はやり取りのたびに再送信される文脈で、新しく出力されるテキストは全体の1%未満にすぎない。コミット数の割に消費が多い週には、新モデルの利用や長時間のセッションが多かった。 アンケートでは、技術職によるコーディングエージェント評価の89%で、データ分析（52%）やアイデア出し（49%）、調査（44%）、計画立案（39%）など、コードを書く以外の用途が挙がった。自己申告の削減時間（中央値）は、コード記述のみに使った人が週3時間、コード以外の用途を2種類以上挙げた人が週10時間だった。不慣れな領域での作業や、見送っていた課題の解決に役立ったという声もあった。 一方で、時間を取られた要因の自由記述では、約半数が誤った出力や質の低い出力を挙げた。技術職のエージェント利用者の31%は認知負荷が増えたと答え（51%は減ったと回答）、別の設問では、回答した299人の55%が、同僚がAIで作ったと思われる成果物に対処しており、その負担は週平均1.6時間だった。 研究チームは、トークン消費量はあくまで、どれだけエージェントを介して仕事をしたかという入力の記録であり、仕事の成果や価値を測るものではないと結論づけている。 Source a",
+      "description": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
+    },
+    "trending-16afb8cfe07e": {
+      "id": "trending-16afb8cfe07e",
+      "kind": "trending",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {
+        "stars": 10163,
+        "starsToday": 1709,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/9e7d9d6a4402c7570f228c2c3c62aed5da65217dd00df858df0077ed61515d29/RinDig/icm-architect",
+      "ogTitle": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "ogDescription": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one - RinDig/icm-architect",
+      "excerpt": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. Every ICM is built from three primitives: a sequence (numbered steps, each one's output the next one's input), a shelf (a folder of same-shaped files), and a catalog (a small file that points down). The forms are recipes over them: Pipeline , Record library , Knowledge bundle (including one built from transcripts and research, with every quote checked against its source), Context map , and System map . They nest. Every step ends at a check (a person, a script, or a small model) so a wrong turn is caught before the next step amplifies it. Every result is validated with the walk test : an agent with no memory must orient, act, and report status from the files alone. The workspaces it builds are plain folders and markdown with AGENTS.md as the e",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python"
+    },
+    "trending-0241e600b90d": {
+      "id": "trending-0241e600b90d",
+      "kind": "trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {
+        "stars": 13423,
+        "starsToday": 1409,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/cfee96d67c1ef9440c16729acc8cbf5ec83cc9e0d2c3aa28d7a94763d4e15830/magnitudedev/magnitude",
+      "ogTitle": "GitHub - magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "ogDescription": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. - magnitudedev/magnitude",
+      "excerpt": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Setting up a server? Install the CLI only: For more info, see CLI only . For Docker container installs, see Docker . Most large open models today are ultra sparse MoEs: they are split into hundreds of small parts called experts, and only ~5% activate for each token. Magnitude spreads the model into tiers (GPU VRAM holds the shared layers and most used experts, system RAM holds the next tier of frequently used experts, and your NVMe SSD holds the rest). On every token, Magnitude predicts and prefetches upcoming experts up from SSD to RAM to VRAM before the GPU needs them. Other engines ship one-size-fits-all kernels, because tuning each model for each chip by hand would take forever. Magnitude tunes kernels automatically on your actual chip when you download a model, pairs each model with its best speculative decoding drafter, and predicts and prefetches streamed experts off RAM and SSD ahead of time. See the full benchmarks. Any Apple Silicon, NVIDIA, AMD, or Intel GPU, or nothing but a CPU, on macOS, Linux, or Windows (desktop app, headless CLI, or Docker).",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {
+        "stars": 9299,
+        "starsToday": 714,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/92e76e6c2230db5992ae2eb072ed60f4a21f37f7242db35f21bd23be157160ea/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start o",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-9808a458e52f": {
+      "id": "trending-9808a458e52f",
+      "kind": "trending",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "GitHub Trending",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {
+        "stars": 4686,
+        "starsToday": 618,
+        "language": "C++"
+      },
+      "image": "https://opengraph.githubassets.com/d2aac4b1a347deed0aa945dcc560444aee4eec0791a5446e7ecfe27b1764b301/jesdga95/basalt",
+      "ogTitle": "GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell",
+      "ogDescription": "Local inference engine optimized for NVIDIA Blackwell - jesdga95/basalt",
+      "excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next , DeepSeek-V4.1-Flash , Qwen3.8-27B , Qwen4-35B-A3B , Qwen3.6-35B-A3B , Hy4-flash , Inkling 2 Mini , ERNIE-5.5-Flash , Gemma 4 and GLM-5.3-Flash . It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com . Help wanted: spare Blackwell compute for testing? See Contributing . Questions, help or just hanging out: join the Discord . Prebuilt Linux and Windows archives for x64 and Arm64 are attached to each release ( what they need ); otherwise build from source: Put the settings in basalt_config.json : The server listens on 127.0.0.1. Every setting: configuration . More examples: example configurations . Every model reads documents (PDF, text), and its drafter is on by default unless the table says otherwise. STQ-Trellis ( v8 ) packs use mixed-bitrate per-expert trellis quantization (1.50 to 4.00 bpw) for smaller RAM footprints and lower KLD at matched size; currently supported for DeepSeek-V4.1-Flash (single GPU and two-GPU --gpu-mode split ), with --gpu-mode peer and further models to follow. All models compared, with each one's context limit, flags and cards: models . Qwen4-35B-A3B, Qwen3.8-Flash-Next and Qwen3",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++"
+    },
+    "trending-3113b966f947": {
+      "id": "trending-3113b966f947",
+      "kind": "trending",
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending",
+      "published": "2026-12-09T04:46:57.400Z",
+      "metrics": {
+        "stars": 32862,
+        "starsToday": 575,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/79e8dc3c86548e7e298178bfb856df2a331033ff0ef6f320fa1bda12e42f6540/jackwener/OpenCLI",
+      "ogTitle": "GitHub - jackwener/OpenCLI: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "ogDescription": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. - jackwener/OpenCLI",
+      "excerpt": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: npm install -g @jackwener/opencli · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide . OpenCLI gives you one surface for three different kinds of automation: Commands default to JSON: { \"ok\": true, \"data\": ... } ; failures return { \"ok\": false, \"error\": { \"code\": \"...\", \"message\": \"...\", \"hint\": \"...\" } } on stdout with a nonzero exit code. Logs use stderr. Explicit human formats, help, version and completion retain their own formats; browser follow modes use JSON Lines. list returns compact, paginated capabilities ( commands , total , nextOffset ); read arguments with <command> --help -f json . Page scope is --session , native Chrome calls need no session. Adapter authoring is grouped under adapter init|check|test . state --diagnostics and network --static replace analyze and discover . This changes CLI syntax and JSON output. JS adapters keep cli({...}) , func(args) and func",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript"
+    },
+    "usage-983139f59dab6f54": {
+      "id": "usage-983139f59dab6f54",
+      "kind": "usage",
+      "title": "JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
+      "source": "hatena",
+      "host": "engineers.ntt.com",
+      "language": "ja",
+      "publishedAt": "2026-12-08T09:46:33+09:00",
+      "published": "2026-12-08T09:46:33+09:00",
+      "metrics": {
+        "observedAt": "2026-12-09T04:46:57.400Z",
+        "hb": 108
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-08T06:45:03.079Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は、 NTT docomo Business Advent Calendar 2026 8日目の記事です。 エンジニアリングマネージャー不要論が言われる昨今、JTCのエンジニアリングマネージャーはAI時代を生き抜くことができるのか？ …まぁ、できないと私は思ってるのですけれど、できないなりに、一人のJTCのエンジニアリングマネージャーがこの時代を生き抜くべくやっていることなどをご紹介します。 はじめに エンジニアリングマネージャー不要論 生存戦略: プレイヤーとしての自分の時間を作る 自分の時間を作るために、チームの仕組みを作る 繰り返す雑務ほどエージェントにやらせよう それでもなお人間に残るもの 目指せソフトウェアファクトリ？ おわりに はじめに NTTドコモビジネス イノベーションセンターの波多野 (@haeena) です。 私は、2026年4月から大規模ITインフラ運用向けのAIOpsプラットフォームを研究開発するチームで、マネージャーのお仕事をしています。 本題に入る前に、チームの皆に感謝を述べさせてください。 この記事では「私がやったこと」という書き方をしますが、どれも「とりあえずやってみようよ」から始まった実験で、その実験に付き合ってくれたのはチームのメンバーです。 やり方が毎月のように変わり、昨日までのルールが今日は無くなっている。そんな環境の中で、私が雑に言い出したことを動くSKILLやルールにして、おかしなところはプルリクエスト（以下、PR）で直してくれました。 そういうチームでなければ、ここに書くことの半分も実現していません。本当にありがとうございます。 エンジニアリングマネージャー不要論 2026年に入ってから、欧米系の技術ブログなどで「AIは開発者を置き換えない、置き換えるのはマネージャーだ」という主張の記事を見かけるようになりました。 代表的なものだと、 AI Won't Replace Developers. It'll Replace Bad Managers. という記事があります。 中間層のエンジニアリングマネージャー（以下、EM）の一日は、チーム間の調整、ビジネス要件のタスクへの翻訳、ブロッカーの追跡、上への報告、フォローアップでできている。それはつまるところ情報のルーティングで、AIがいちばん得意とするところだ、と。 物を作る人ではなく、物を作る人たちの間でメッセージを受け渡しているだけの人から先に要らなくなる、という主張です。 同じ流れで、 AI won't replace engineers, it will replace project managers のように、ユーザーとコードの間で翻訳をしているPMが要らなくなる、という記事も出ています。 これがただの煽りかというとそうでもありません。 LeadDev の記事 によれば、Googleは部下が3人未満のマネージャーの35%を削減し、Amazonは2025年第1四半期までにマネージャー1人あたりのエンジニアなどの実務担当者の人数比率を15%引き上げるよう求めたそうです。 一方で同じ記事は、元EMがエンジニアとして引く手あまたになっている、という話も紹介しています。 コーディングエージェントに仕事を任せるには、文脈を渡し、タスクを分解し、委任する必要があります。それはマネージャーがずっとやってきたことそのものだ、と。 「人間のチームを管理していた人がagentのチームを管理するほうが、誰も管理したことのない人が始めるより簡単だ」というわけです。",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-adventcalender-day8/entry",
+        "source": "hatena",
+        "count": 108
+      }
+    },
+    "usage-85d422467459da6f": {
+      "id": "usage-85d422467459da6f",
+      "kind": "usage",
+      "title": "AI 駆動開発における継続的品質保証と QA 民主化",
+      "url": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-08T03:56:27+09:00",
+      "published": "2026-12-08T03:56:27+09:00",
+      "metrics": {
+        "observedAt": "2026-12-09T04:46:57.400Z",
+        "hb": 88,
+        "likes": 11,
+        "saves": 3
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-09T04:46:57.400Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 株式会社 Autest の後藤（ @ren510dev ）です。 昨今、生成 AI に設計やコーディングを任せる AI 駆動開発が広がっています。AWS が提唱している AI-DLC をはじめ、開発の進め方そのものが変わりつつあります。 開発者の仕事は、自分でコードを書くことから、AI と一緒にシステム全体を設計し、検証することへシフトしてきています。加速するシステム開発において、AI が作ったものが要件どおりに動くかを確かめる QA はこれからますます重要になります。 一方で、従来の人手に頼る QA 手法では、構造上 AI ベースの開発速度に追いつかず、品質保証のプロセスそのものがボトルネックになります。 今回のブログでは QA が追いつけなくなる構造上の課題と、その解決策として挙げられる 「継続的品質保証」 と 「DevQaOps」 というプラクティス、また QA というプロセス自体に、チーム全体で関与できるようにする試み、通称 「QA の民主化」 という考え方について紹介したいと思います。 なぜ QA がボトルネックになるのか AI 駆動開発の速度に QA が追いつけない原因は、QA が開発の外側に置かれている構造にあります。多くの場合、QA は DevOps から切り離された工程として、人手で行われています。このやり方のままでは、AI で開発が速くなるほど、QA がボトルネックになります。 AI が作ったものを確かめる QA は、AI 駆動開発でむしろ重要になります。QA の重要性が増していく中で、QA を AI 駆動開発の速度にどう合わせるかが課題になります。 AI 駆動開発の進め方 AI 駆動開発では、AI が計画を立て、わからない点を人に質問します。人が質問に答えて計画を承認すると、AI は計画に沿って実装し、最後に人が結果を確かめます。人の仕事は、自分で作ることから、AI が作ったものを確かめて判断することへシフトします。 実装を AI が担うことで、作れる量と速度は格段に大きくなりましたが、確かめる役は人に依存したままなので、作る量が増えるほど、人がすべてを確かめきることは難しくなります。変更が大きくなれば、一機能の確認にも手間がかかります。 参考 DevOps から切り離された QA まず、開発・運用の基本的になプラクティスである DevOps とそれに対する QA の位置付けを整理してみます。 DevOps とは、開発チームと運用チームが協力してシステムを作り、動かし続ける考え方です。計画、コード、ビルド、自動テスト、リリース、デプロイ、運用、監視を短い間隔で繰り返します。この繰り返しをここでは 開発運用サイクル と呼びます。 開発運用サイクルでは、変更を小さく分けてリリースし、1 回のリリースごとのリスクを抑えます。ビルド、テスト、デプロイは、変更のたびに CI/CD のパイプラインで自動的に実行されます。チーム間の引き継ぎを減らし、本番環境で得たフィードバックをすぐ次の変更に活かします。 このサイクルの中で自動で確かめているのは、主に開発者が書くユニットテストや結合テストです。利用者の視点で要件を満たしているかを確かめる 受け入れテスト（UAT：User Acceptance Testing） のような QA は、サイクルの外で行われることが少なくありません。 つまり 開発が終わったあとに、専属の QA エンジニアやテスターが 画面を操作して手作業で確かめる形になっています。テストの担当者が開発チームの外にいる",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Autest",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+        "source": "hatena",
+        "count": 88
+      }
+    },
+    "usage-12f0d5a58b985acc": {
+      "id": "usage-12f0d5a58b985acc",
+      "kind": "usage",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "hn",
+      "host": "newsletter.forethought.org",
+      "language": "en",
+      "publishedAt": "2026-12-07T23:40:43+00:00",
+      "published": "2026-12-07T23:40:43+00:00",
+      "metrics": {
+        "observedAt": "2026-12-09T04:46:57.400Z",
+        "hb": 0,
+        "hnPoints": 52,
+        "hnComments": 77
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-09T04:46:57.400Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Why I worry about superhuman AI persuasion AI manipulation and social influence is within the human range today, but could soon be superhuman, and may be key in many of the earliest routes to AI takeover. Linch Dec 07, 2026 29 8 4 Share I think we should be significantly worried about increased AI manipulation and social influence, especially the possibility of superhuman AI manipulation and social influence. Here’s my basic case: AI manipulation and social influence is well within the human range today . AI manipulation and social influence can significantly exceed peak human levels, and is reasonably likely to do so in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to AI takeover. Superhuman or peak-human-level AI persuasion can be catastrophically bad for reasons other than direct takeover. For example, it could lead people to believe false things, which makes them worse at navigating the transition to superhuman AI. Or it could entrench preferences that a better reflection process wouldn't have led them to, which could make the future worse. We should take significantly more actions to reduce, mitigate and counteract the effects of superhuman AI manipulation. This article is an early attempt to distill my best and simplest arguments for each of these core points. Note that this doesn’t fully represent my actual beliefs, which have both a small number of strong arguments, but also a plethora of individually ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Linch",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50813038",
+        "source": "hn",
+        "count": 77,
+        "points": 52
+      }
+    },
+    "usage-5259461b58de2dab": {
+      "id": "usage-5259461b58de2dab",
+      "kind": "usage",
+      "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
+      "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-08T00:23:23.727+09:00",
+      "published": "2026-12-08T00:23:23.727+09:00",
+      "metrics": {
+        "observedAt": "2026-12-09T04:46:57.400Z",
+        "hb": 24,
+        "likes": 16,
+        "saves": 4
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-09T04:46:57.400Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は Xの元記事 をZenn向けに再掲載したものです。 Claude Projectsと projects-core https://github.com/u-ichi/agent-plugins/tree/main/plugins/projects-core の紹介記事です｡ 上記ポストの通り､Claude Projectsの導入でコードを書く開発は元より通常業務への効果もとても強く、測った数字ではないものの体感で生産性が5倍ぐらいには体感あがりました｡業務要素もかなりありますがGithubの草も10月後半ぐらいから一気に濃くなりました｡ ところがプロジェクトが増えるほど、毎日のように更新する「プロジェクト指示」と30個ほどの skill を全プロジェクトでそろえる手作業が増えていきました。 自分の手作業を減らすために Claude Projects へ移ったのに、ルール管理でまた自分が詰まる。これを解消するために自作した同期の仕組みを、公開用の plugin「 projects-core 」と設定リポジトリのひな形として切り出しました。 そもそもClaude Projects とは何か･どういうメリットがあるか 移る前にも AI を並列で動かす構成をいくつも試しました。ローカルの Claude Code はセッションが使い捨てで切り替えも進捗確認もすべて自分、Grok Bot はトークン消費と日本語の調整で詰まり、Orca bot とカンバンボードの組み合わせもタスクの順番と合流を人間が決め続けるため速度が出ませんでした。作業の切り分けと軌道修正を人間が持つ限り、何並列にしても自分がボトルネックになります。 Claude Projects（claude.ai の機能）では、プロジェクト全体の窓口である「コーディネーター（ project chat ）」と、クラウド上でリポジトリを clone して動く作業単位の「スレッド」が最初から分かれています（全会話の先頭には共通の「プロジェクト指示」が入ります）。 左と中央では作業の切り分けや合流判断が利用者に残り、右の Claude Projects ではコーディネーターがその調整を受け持つ。 やりたいことをコーディネーターに話すだけで範囲と前提付きのスレッドが立ち上がり、進捗追跡も軌道修正もコーディネーターが引き受けます。スレッド同士もプロジェクト内に蓄積されながら連絡し合って衝突を調整するため、人間が担うのは「何を作るかと要件を決めること」だけになりました。 仕組みとしてはコーディネーターがスレッドの人とLLMの対話内容を常に監視しています｡これによって､うまく動いてないときには横から差し込みを入れたり､スレッドが自走するときに止まっていたら横から継続させる事などを実現しており､人間がこれまでやっていたことをかなり代替してくれる動きをしてくれます｡ プロジェクトが増えて起きた3つの問題 使い勝手が良いほどプロジェクトは増えていきます。今の自分は10プロジェクトぐらいで通常業務を回してます｡ すると、ローカルの Claude Code（ CLAUDE.md を1か所直せば済む）には無かった問題が3つ出てきました。 プロジェクトが増えるたびに同じ手作業が掛け算で増え、履歴欠落・食い違い・上限超過・意図しない書き換えが重なる。 プロジェクト指示の手作業と意図しない書き換え 。共通ルールを直すたびに各プロジェクトの設定画面で貼り直すことになり、履歴が残らず写し漏れが起き、UTF-8 で 16,000",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "u1",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/u1/articles/projects-core-config-sync",
+        "source": "hatena",
+        "count": 24
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 7082,
+      "downloads": 155467,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2755,
+      "downloads": 17046819,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1751,
+      "downloads": 4287411,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "ok",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

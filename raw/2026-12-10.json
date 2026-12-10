@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:50:29.525Z",
+  "top": "hn-9c0851c31e47",
+  "selected": [
+    "hn-9c0851c31e47",
+    "claudecode-14aa597ff9f7",
+    "official-24af17d4f6e9",
+    "official-28093f77227e",
+    "official-9aaa3714ce73",
+    "official-43db9794c554",
+    "official-68198ff7b36f",
+    "official-8e6b1c07d0ac",
+    "hn-8f147ba9fed4",
+    "hn-394475ebb23c",
+    "japan-c2d67b1201ed",
+    "japan-0f0c1eeba812",
+    "japan-407675651f30",
+    "japan-b752d74acaf9",
+    "usage-7b38bb58a7aab497",
+    "usage-5051417741cc5534",
+    "usage-47bcb25e8658a011",
+    "trending-0241e600b90d",
+    "trending-29dc868a13d9",
+    "trending-3aa32745f514",
+    "trending-b823134c94ac",
+    "trending-c60b77ce50fb"
+  ],
+  "items": {
+    "hn-9c0851c31e47": {
+      "id": "hn-9c0851c31e47",
+      "kind": "hn",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "published": "2026-12-09T14:59:58.000Z",
+      "metrics": {
+        "points": 540,
+        "num_comments": 177
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+      "excerpt": "Where does a new model belong? 94% of the time, a model's closest neighbor in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models Compress a ResNet-50 2×, decode it, refine it. 67.4% ImageNet top-1 after only 10 latent-space refinement steps (original 76.3%) Train a CNN by moving through Theta's latent space. 2.8× fewer steps to 66% test accuracy than Adam on the weights Strong AI models have always needed long and expensive pretraining, post-training, or fine-tuning. What if we could simply generate the weights of a neural network model? Recent work on Weight Space Programming showed that a frontier LLM, GPT-6 Astra, can do exactly that. Astra edited, evaluated, and reasoned about neural networks directly in weight space. It identified which game an RL policy was trained on from its raw weights, repaired a broken car-driving policy by changing 3.5% of its weights, and synthesized MinAtar game-playing policies from scratch. Remarkable, and to some readers almost unbelievable. But an LLM agent reads weights as text, at about two tokens per weight: repairing the 172k-weight car policy took 355k input tokens in a single turn, and one editing session on a 0.8B-parameter language model accumulated 1.5 million tokens . Reading every weight of even a small language model would take hundreds of millions to billions of tokens of a frontier model, far more than ordinary fine-tuning costs. LLM tooling like Python can help to reduce the ",
+      "objectID": "50823377",
+      "points": 540,
+      "num_comments": 177,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50823377",
+        "count": 177,
+        "points": 540
+      }
+    },
+    "claudecode-14aa597ff9f7": {
+      "id": "claudecode-14aa597ff9f7",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.341",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/f4240c8d809a4d90e84a07702809bc6b020074a4828335d911f125291afed914/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.341",
+      "sectionText": "- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed\n- Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails\n- Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't\n- Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`\n- Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app\n- Fixed Claude's `pkill` commands on macOS sometimes ending other sessions in the desktop app\n- Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn't respond\n- Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a `FileChanged` hook watches\n- Fixed finished subagents not getting your messages after you move a session to the background\n- Fixed the agents view forgetting your `/model`, `/effort` and `/fast` choices for new sessions after an update\n- Fixed failed Xcode, Swift and Android Gradle test runs not being marked as failed when their output was piped through another command\n- Fixed Claude Code sometimes undoing another program's edit to `settings.json`, and deleting mistyped permission rules before it could warn you about them\n- Fixed MDM and `managed-settings.json` rules, except `cleanupP"
+    },
+    "official-24af17d4f6e9": {
+      "id": "official-24af17d4f6e9",
+      "kind": "official",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "published": "2026-12-09T22:30:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+      "ogTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "ogDescription": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "excerpt": "Starting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. Member of Technical Staff, Google DeepMind Member of Technical Staff, Google DeepMind Your browser does not support the audio element. We're launching a new pilot that lets Google AI Ultra subscribers use Gemini 4 models directly inside eligible third-party coding agents like Amp, OpenCode, and Pi. This gives you a dedicated monthly allowance to build with our latest models without affecting your Google Antigravity usage limits. To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan. Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp , fx from Vercel, Hermes Agent , omp , OpenClaw , OpenCode , and Pi , through January 9, 2027. Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio. For heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration. If you use up your monthly third-party allowance, you can connect a Gemini A",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+    },
+    "official-28093f77227e": {
+      "id": "official-28093f77227e",
+      "kind": "official",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "published": "2026-12-09T19:14:53.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+      "ogTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "ogDescription": "A Blog post by Dharma-AI on Hugging Face",
+      "excerpt": "Image-Text-to-Text • 4B • Updated Apr 17 • 1.13k • 29",
+      "description": ""
+    },
+    "official-9aaa3714ce73": {
+      "id": "official-9aaa3714ce73",
+      "kind": "official",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-09T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "ogDescription": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "excerpt": "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access. Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and work alongside our existing safeguards, including model refusals, account deactivation, and referrals to law enforcement. We developed these interventions in partnership with Moonshot ⁠ (opens in a new window) , an organization focused on online safety and violence prevention, drawing on internal expertise in violence threat assessment and input from outside specialists. We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. These warnings can complement the model’s refusals and give the person a chance to change course. W",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    "official-43db9794c554": {
+      "id": "official-43db9794c554",
+      "kind": "official",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "published": "2026-12-09T17:04:49.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+      "ogTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "ogDescription": "A Blog post by IBM Research on Hugging Face",
+      "excerpt": "Text Generation • 117B • Updated Aug 26, 2025 • 1.91M • 5.48k",
+      "description": ""
+    },
+    "official-68198ff7b36f": {
+      "id": "official-68198ff7b36f",
+      "kind": "official",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "published": "2026-12-09T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass__Students_Th.max-1440x810.jpg",
+      "ogTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "ogDescription": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "excerpt": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass , an early-stage AI research assistant for policymakers. Through a two-year research partnership and living lab launched in Pretoria, our teams are working alongside Presidency officials on real policy cases. Together, we’re exploring how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers. We’re also looking at how Google Earth AI geospatial models can pick up what traditional government data might miss, such as activity in the informal economy. Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain. Read more about Policy Compass and our broader AI initiatives in South Africa on the Google Africa blog .",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    "official-8e6b1c07d0ac": {
+      "id": "official-8e6b1c07d0ac",
+      "kind": "official",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "published": "2026-12-09T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "ogDescription": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "excerpt": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda. Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints. With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit. We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular bl",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    "hn-8f147ba9fed4": {
+      "id": "hn-8f147ba9fed4",
+      "kind": "hn",
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "Hacker News",
+      "published": "2026-12-10T04:24:35.000Z",
+      "metrics": {
+        "points": 313,
+        "num_comments": 195
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "%PDF-1.7 %���� 1 0 obj > endobj 2 0 obj > endobj 3 0 obj > endobj 113 0 obj (Identity) endobj 114 0 obj (Adobe) endobj 115 0 obj [-1000 -216 1000 891] endobj 116 0 obj 1000 endobj 117 0 obj >stream x��} `\u0014E��[}�}g�I��L��}B�drq�KAI\u0010$ 7\u0004�U\u0014%\u001ex\u0004\u0015t���\u0015\\o�u�\u0000\u000e跢���x_�+�x�.�� ����\u0010tͿ��/��t�����:��\u0003\u0004\u0000\u001cH\u0002����\u001f���J\u0007q�\u0011����8aҼ��] �/S�����I��\b7>�\u0005�/\u0000�~1f��\u0011���K ~�\u0001��6v�Q�T� �.\u001d��>aR~�}ɤ�\u00008%�7O�\u001d;�鵋?\u0004����v�\u0019u�\u001a�\u0007�]\u0002pƝ\u0000�\u001bf.jY����\u0015��Gq��� t��\u001aэE�\u001aݩ�P���\u0016���4\u0018�3 �n �\u0007�\u000f![X\u000e~\\\u001fE��|�|*d�z\u0000�\u0014�����G4\u001e�\u0005X�3p��Ў��q[�ά�\u0006��\u001b�Y0܅ǹ���\u001a��!t���50Z��7�@[��\u001f�i&��)�thw%741\u0013�M�~ � ׵��q���>�^�6���\u0014��hZ ���\u0001�W�m���{pg�\u001d�*tft��膡� ���h:�_#� \u0018>��%C� \u00192d�8�`^� �� 묳�\u0003œ[��|z�@�L�b��\u000fo̦��׿'\u0019Ƣ\u0006��2Np��9�1$��?��� \u00192dȐq��|�O|�,�q�cׇ��$�%m�3$x\u0005/���,RHr�,>H���;�\u0015���\u001f=H�\u0018T�dȐq\u001c�\u0007�����C�p���*\u0013�\u0004e�\u0007T�FV3ր&q\b��E�1փ\u000eـ|\u0010�`@616�\u0011ق� �� � fd\u001b� ۑ�\u0005\u000e�\";���b�\u0006G�k�� 9�q\u001a����A�!�\u0013���\u001c\u0000/r\u0010|�����\u0010���\u0010@�`� 鉯 B��\u0010F�@\u0006r\u000ed&��\\�B΃l�|�\u0005\u0010I|� ��\\\u0004��ŌK ?�w(�\u0002�2��P� \u0015F%�\u0004��\u0018�I�'C\u0003��06�G8\u0003�!Oa�\b\u0013��`\"�T85�\u0019��x\u001a�� ��Ќ�\u0006-ȋ\u0018� ���`1�D^\u0002����l�e0'�\u000f��\\�\u0015�W� �0�!��x\u0015�!�\u000f��/��\u0013\u001f�j�\u0017�\u0012�`)�\u001a���\u001d�!_ ˑ/�\u0015ȗ���^� �A^ �\"_\u000e�!_��\u0007��U�W�\u0005�\u001d�����{p5\\�| \\�|-��О�\u0003l�����K��g�3�\u0014�\u0006�,�{�\u0011�\"o�ˑ\u000eW�^7��\u0018{3�_�Uȷ�:�[�jL�KƷ�5ț�Z��ȿ��a\u0003��:�;�z�;�߅��g�w� ���F�{�߁������M�[�f ��p ��\u001anE~�q ~�� �%ކ.؄� ��������W��`;܁�0�8܉�\u0003�N� ;\u0019?\u0002� ? �\"�\u0017ܗx\u0003~��1؂� \u001e@~\u001c\u001eL�\u000eO0�o�5�\u0010C~ �5�-t\"? ����V�g\u0019?\u0007�\u0012���\u001d�\u0005x\u0018�E�#�\u0004;\u0012��n؉�2�W�\u0011�W�����\u001a�\u0006�u�h\u0005�+�\u001bނǑ�f�\u000e�7��d�%�\u001d���S���\"�\u0007O'^�=� �^x\u0016�}x\u000e�\u0003x>�\u0002|�x\u001f���\u0011���1�O`w�y�\u0014^F�\u000f� ����Z�9�\u0013��|\u0000�@�3���ȟ�[�����\u0006� �\u001d�M ������c��!��\u000f���4�C��\u001f0M��i�\u0007L�?`��",
+      "objectID": "50833479",
+      "points": 313,
+      "num_comments": 195,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50833479",
+        "count": 195,
+        "points": 313
+      }
+    },
+    "hn-394475ebb23c": {
+      "id": "hn-394475ebb23c",
+      "kind": "hn",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News",
+      "published": "2026-12-10T02:39:35.000Z",
+      "metrics": {
+        "points": 203,
+        "num_comments": 121
+      },
+      "image": "https://opengraph.githubassets.com/fc96f4e4f9b24239f0bf0f7d5c2341791e32013e0a66769e5743aa38d3c2d2b6/facebookresearch/universal-brain",
+      "ogTitle": "GitHub - facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "ogDescription": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS - facebookresearch/universal-brain",
+      "excerpt": "One model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. Benchmark: mean over each device's tasks of each model's score relative to the best model of the task, Universal Brain Model (black) against every other model (colour), and its rank. Tutorials · Installation · Quickstart · NeuralBench · Pretraining · Citation Note: the released checkpoints (v0.1) were trained on a subset of the pretraining studies. Updated checkpoints and the large model are coming soon. Notebooks that run on a CPU in a few minutes, with Universal Brain Model Tiny: Python 3.12 or later; this installs the neuroai packages 0.5.0, and the weights download from the Hugging Face Hub on first use, with no login. To change the code: pip install -e \".[dev]\" in a clone, then pytest universal_brain . device is \"eeg\" , \"meg\" , \"ieeg\" , \"fnirs\" or \"fmri\" , and the model a released size, \"xtiny\" , \"tiny\" , \"small\" or \"base\" ( revision= pins a Hub revision), or the path of a local checkpoint: a downloaded release or one of your pretraining runs. x (windows, channels, samples) and, except for fMRI, channel_positions ; for iEEG and fNIRS, regions and types, where known, go in channel_regions and channel_types . --checkpoint hf://facebook/universal-brain-small selects another size. The configs in universal_brain/configs/ list the datasets of the rel",
+      "objectID": "50832741",
+      "points": 203,
+      "num_comments": 121,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50832741",
+        "count": 121,
+        "points": 203
+      }
+    },
+    "japan-c2d67b1201ed": {
+      "id": "japan-c2d67b1201ed",
+      "kind": "japan",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-10T08:15:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/10/cover_news088.jpg",
+      "ogTitle": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "ogDescription": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？",
+      "excerpt": "「われわれ高市政権は『フィジカルAI』を一丁目一番地として頑張っていく」 ――経済産業省の渡辺琢也氏（商務情報政策局 AI産業戦略課長）は12月8日、同省などによるAI開発支援プロジェクト「GENIAC」（ジーニアック）に関する発表会でこう述べた。 GENIACは「Generative AI Accelerator Challenge」の略で、経産省と新エネルギー・産業技術総合開発機構（NEDO）が主導している。国内の「AI開発力の強化」「AIの社会実装」を推進するため、生成AIやロボット向け基盤モデルの開発、AI利用を想定したデータの整備（AI-Ready化）などを支援している。 採択プロジェクトの一つ「製造業データなどのAI-Ready化に関する研究開発」を担うストックマーク（東京都港区）が同日開いた取り組み発表会で、渡辺氏がAI分野における日本の勝ち筋について語った。 「われわれ高市政権は、フィジカルAIを一丁目一番地として、日本の成長分野として頑張っていくことを掲げている。日本は『すり合わせ力』が強い国だ。フィジカルAIは、まさにソフトウェアとハードウェアの融合だ。現場に実装する際にも、すり合わせが必要になるだろう。すり合わせ力が生きる分野だ」（渡辺氏） フィジカルAIは、物理空間を理解する「基盤モデル」と、産業ロボットや人型ロボットを連携させ、現場に実装する技術だ。労働力不足の解消や、危険な現場での作業に役立つと期待されている。 フィジカルAIの開発には「高品質な現場データ」「ロボットの制御技術」などが欠かせない。製造業が強い日本にとって有利な領域とみられており、高市政権が官民投資を推進する「戦略17分野」の1番目にフィジカルAIが挙げられている。 日本は、高性能な生成AI（フロンティアAI）の領域で他国に後れを取った。その結果、AIを悪用したサイバー攻撃の脅威や、外国政府の指示でフロンティアAIが使えなくなる問題に直面している。渡辺氏は「フィジカルAIは、根っこの部分から日本でエコシステムが回るようにしたい」と語った。 フィジカルAIのエコシステム構築に向けて、産官学の協力が強化されている。製造業やIT分野から多くの企業が結集しており、さながら“総力体制”の様相を呈している。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？"
+    },
+    "japan-0f0c1eeba812": {
+      "id": "japan-0f0c1eeba812",
+      "kind": "japan",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-10T04:33:20.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/10/2000003911/10014313/2048",
+      "ogTitle": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+      "ogDescription": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。（1/2 ページ）",
+      "excerpt": "米Googleは12月9日（現地時間、以下同）、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。2027年1月9日までの試験運用とし、終了後は提供の枠組みを変更する可能性があるとしている。 Google AI Ultraの契約者は、これらのエージェントのモデルプロバイダー設定で「Google AI Ultra」を選択しGoogleアカウントを接続することで、APIでの従量課金ではなく、サブスクリプションの利用枠内でエージェントを利用できる。試験運用期間中は専用の利用枠が設けられ、既存の利用枠を消費せずにこれらのツールを利用できるという。 Googleは従来、 個人向けプラン契約者に向けて、サードパーティツールからAIエージェントツール「Google Antigravity」（以下、Antigravity）を操作したり、サブスクリプションの利用枠を使ったりすることを利用規約で制限してきた が、11月30日にAntigravityの利用規約を更新。「変更されていないAntigravityハーネスをACPなどサポートされているインタフェースでラップする、別のハーネスからツールとして呼び出す、ヘッドレスモードでAntigravityを使用する、MCPなどサポートされているカスタマイズ経由で利用する」といった用途は「許可される」と明記した一方で、「サードパーティツールでAntigravityの認証情報を再利用すること」は禁止している。 今回、試験運用とはいえサードパーティのエージェントからサブスクリプションの利用枠を使えるようになったことで、Gemini利用の自由度がさらに向上したといえるが、同社のサポートページは、今回対象となっているエージェント以外でサブスクリプションの利用枠を使うことは利用規約違反だとし、対象外のツールでGeminiを利用したい場合はAPIの利用を勧めている。 Googleは、27年1月9日までの試験運用終了後に対象となるアプリやモデルの提供状況、割り当て量、対象プランなどを変更する可能性があるとしている。また、試験運用の期間自体も変更の可能性があるという。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方 Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も 仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ AIの機能がすぐ変わり、マニュアル更新",
+      "description": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。"
+    },
+    "japan-407675651f30": {
+      "id": "japan-407675651f30",
+      "kind": "japan",
+      "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-10T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/10/cover_news039.jpg",
+      "ogTitle": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+      "ogDescription": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。",
+      "excerpt": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 企業や自治体におけるAIエージェントの活用は、実証実験にとどまらず、実際の業務に広がっている。製造現場での設備管理や社内業務の自動化、顧客対応、行政サービスなど、さまざまな分野で具体的な活用事例が生まれている。 AIエージェントの企業利用は、まだ広がり始めた段階だ。これからAIエージェントの導入を検討する企業にとっては、自社のどの業務に活用できるのか、他社でどのような取り組みが進んでいるのかといった情報の収集が、導入方針や活用方法を検討する際の参考になる。 こうした中、AIポータルメディア「AIsmiley」を運営するアイスマイリーが2026年12月4日、全国の企業や自治体におけるAIエージェントの活用事例を地域別にまとめた資料の無料提供を開始した。幅広い分野の導入・実証事例を整理した、同資料の具体的な内容とはどのようなものなのか。 「全国AIエージェント活用事例マップ」は、全国の企業および自治体によるAIエージェントの導入・実証事例を調査し、北海道から九州・沖縄までの8地域に分類して整理した資料だ（図1）。プレスリリースや製品サイト、導入実績などの公開情報を基に、アイスマイリーが独自の視点で取りまとめたという。 マップと併せて提供する「Microsoft Excel」（以下、Excel）形式の「全国AIエージェント活用事例リスト」には、AIエージェントを導入・活用している企業および自治体の名称、業界、具体的な活用業務、サービス名、関連URLといった詳細情報が一覧としてまとまっている。収録する事例は全国62件で、製造やIT、行政、金融、小売り、物流など幅広い業種の事例をカバーする。 企業の担当者は本資料を参照することで、自社と同じ業界の事例はもちろん、異なる業界での活用方法も含めて確認できる。AIエージェントの導入や新たな活用業務を検討する際の資料として使える。 アイスマイリーの専用Webフォーム に必要項目を入力して資料請求することで、本資料を入手できる。送信後は同社の担当者からメールで案内があるという。配布対象はAIエージェントの導入を検討している企業に限る。 Copyright &copy; ITmedia, Inc. All Rights Reserved. AIに「絶対するな」は通じない、Anthropicが明かすClaude Code使いこなし術まとめ 5大コーディングエージェントを検証 バイブコーディング時代のリスクと対策 “応用情報が消える”って本当？ 「生成AIパスポート」って何？ IT資格の今を読む 「光ファイバーはもう古い」「2035年宇宙の旅」 実運用へ向かうデータセンター新技術 ＠ITのメールマガジンは、 もちろん、すべて無料です。ぜひメールマガジンをご購読ください。 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。"
+    },
+    "japan-b752d74acaf9": {
+      "id": "japan-b752d74acaf9",
+      "kind": "japan",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-10T00:47:46.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/10/2000003892/10014233/2048",
+      "ogTitle": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+      "ogDescription": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。（1/2 ページ）",
+      "excerpt": "米Google Cloudは12月9日（現地時間）、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。 Gemini agentは同社が10月に発表した新機能で、さまざまなデバイスやチャネルからアクセスできるように設計されたマルチエージェントツール。「Gemini」に加えて米Anthropicの「Claude」など他社のモデルも利用できることも特徴の一つとされる。 今回、この機能がGoogle Workspaceの各アプリに統合されることで、アプリをまたいだ複数段階の作業をGeminiに依頼できるようになる。MCP（Model Context Protocol）を介して「Microsoft 365」や「Salesforce」「ServiceNow」「Slack」「Jira」などとも連携できるという。 同社は、「Gmail」で届いた依頼を基に同画面上でGeminiに仕事を依頼したり、過去のメールや会議を基に顧客訪問の予定やメールの下書きを作成するといった用途を紹介している。 Gemini agentがGoogle Workspace内を横断して動作する一方、新機能の「minis」は特定の機能に特化したエージェント。個人のコンテキストに基づいてパーソナルな作業を行う「personal minis」と、固有のメールアドレスやアカウントを持ち、チーム内で共有できる「Team minis」を組み合わせることで、自律型エージェントが与えられた権限を超えて意図しない動作をするリスクを避けられるとうたっている。 Google Workspaceの管理者向けには、新たにGemini専用の管理コンソールが用意され、各組織のminisとその管理者を一覧し、必要なポリシーの適用したり、機能自体をオフにするといった管理が可能。 Gemini agentはGoogle Workspaceの「Business Starter」「Business Standard」「Business Plus」「Enterprise」プランで今後数週間かけて順次展開されるが、Business Starterでは各アプリ内のGemini agentは利用できないという。β版機能を利用できる「Gemini Beta program」に登録することで新機能により早くアクセス可能としている。 なお、今回の展開に「Enterprise Starter」「Google Workspace for Education」、個人向け「Google One」ユーザーは含まれない。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 日程調整「3時間→1時間」に Anthropic日韓“1",
+      "description": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。"
+    },
+    "trending-0241e600b90d": {
+      "id": "trending-0241e600b90d",
+      "kind": "trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {
+        "stars": 15476,
+        "starsToday": 1598,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/3933129519cac61ba9d185212dc08f0a095711935ece276c65232a9448ad9579/magnitudedev/magnitude",
+      "ogTitle": "GitHub - magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "ogDescription": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. - magnitudedev/magnitude",
+      "excerpt": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Updating from Desktop 0.3.21 or 0.3.22? In-app updates fail on those two versions. Download and run the latest installer above (or from magnitude.dev/download ) — it upgrades in-place and keeps your models, chats, and settings. Setting up a server? Install the CLI only: For more info, see CLI only . For Docker container installs, see Docker . Most large open models today are ultra sparse MoEs: they are split into hundreds of small parts called experts, and only ~5% activate for each token. Magnitude spreads the model into tiers (GPU VRAM holds the shared layers and most used experts, system RAM holds the next tier of frequently used experts, and your NVMe SSD holds the rest). On every token, Magnitude predicts and prefetches upcoming experts up from SSD to RAM to VRAM before the GPU needs them. Other engines ship one-size-fits-all kernels, because tuning each model for each chip by hand would take forever. Magnitude tunes kernels automatically on your actual chip when you download a model, pairs each model with its best speculative decoding drafter, and pred",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust"
+    },
+    "trending-29dc868a13d9": {
+      "id": "trending-29dc868a13d9",
+      "kind": "trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub Trending",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {
+        "stars": 68859,
+        "starsToday": 1573,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/97029ce35d07579d0087a725f5abee082ff3356f2fa86c802a9bfb1e7dec48fc/hindsightai/hindsight",
+      "ogTitle": "GitHub - hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+      "ogDescription": "Hindsight: Agent Memory That Learns. Contribute to hindsightai/hindsight development by creating an account on GitHub.",
+      "excerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI : the company behind Hindsight now goes by its name, at hindsight.ai . The project stays MIT licensed, now at github.com/hindsightai . Read the announcement → Hindsight is the most accurate agent memory system ever tested according to benchmark performance. It has achieved state-of-the-art performance on the LongMemEval benchmark, widely used to assess memory system performance across a variety of conversational AI scenarios. The current reported performance of Hindsight and other agent memory solutions as of January 2026 is shown here: Live, continuously updated results — including per-model accuracy, latency and cost — are published at benchmarks.hindsight.ai . The benchmark performance data for Hindsight has been independently reproduced by research collaborators at the Virginia Tech Sanghani Center for Artificial Intelligence and Data Analytics and The Washington Post. Other scores are self-reported by software vendors. Hindsight is being used in production at Fortune 500 enterprises a",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {
+        "stars": 10271,
+        "starsToday": 601,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/8e845dd0234cbd23f19f544a8b95f8b14e3d526a3c72a8cbb39e121873b2d510/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start o",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-b823134c94ac": {
+      "id": "trending-b823134c94ac",
+      "kind": "trending",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "GitHub Trending",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {
+        "stars": 6702,
+        "starsToday": 504,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227",
+      "ogTitle": "GitHub - PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "ogDescription": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. - Pu...",
+      "excerpt": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under Download . Download · Three steps · What is in the box · How it compares · Models · FAQ Take the latest build from Releases . Some antivirus engines flag unsigned NSIS installers that download other binaries, which is a false positive. The installer is built by GitHub Actions from the public source on master , and the update channel is signed against a public minisign key, so you can verify both: see SECURITY.md . Windows shows a blue \"Windows protected your PC\" box? That is SmartScreen, and it is expected for now: the installer does not carry a code signing certificate yet, so Windows does not know it. Click More info , then Run anyway . The installer is built by GitHub Actions from the public source, and SECURITY.md shows how to check it before you run it. Code signing for the Windows installers: free code signing provided by SignPath.io , certificate by SignPath Foundation . SignPath Foundation has accepted the project, and the box goes away once the certificate is in place. Current release: v3.1.6 (December 2026). Every change since 1.0.0 is in CHANGELOG.md . 3.1.6 loads Qwen 4 models and fixes the image model install on a Mac. 3.1.5 puts two or three of your trained characters in one picture, makes lo",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript"
+    },
+    "trending-c60b77ce50fb": {
+      "id": "trending-c60b77ce50fb",
+      "kind": "trending",
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending",
+      "published": "2026-12-10T08:50:29.525Z",
+      "metrics": {
+        "stars": 83944,
+        "starsToday": 465,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/995029641/095f6349-c2bf-4850-b1bf-87ebfa3091db",
+      "ogTitle": "GitHub - ruvnet/ruflo: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "ogDescription": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, fed...",
+      "excerpt": "An agent meta-harness for Claude Code and Codex. Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run this in your project folder: Then open Claude Code in the same folder and give it a real task, for example: init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start . Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project. First task walkthrough · Inspect a run in Mission Control · Other ways to install There are two different install paths with very different surface areas. Pick based on what you need (#1744): Claude Code plugins only. This route installs core tools, the visual console and runtime mods, with no files added to your project. It needs Claude Code 2.1.287 or later . Run inside Claude Code: From a terminal, on Claude Code 2.1.292 or later: claude plugin install ruflo-core@ruflo --marketplace ruvnet/ruflo . Mods run with your account's permissions, so review their code before installing. Codex or another MCP client, without project setup. Configure the command npx with the arguments [\"-y\", \"ruflo@latest\", \"mcp\", \"start\"] . To set up a project interactively, run npx ruflo@latest init wizard . Plain terminal. The console also runs on its own, without Claude Code: npx ruflo tui . Add -",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript"
+    },
+    "usage-7b38bb58a7aab497": {
+      "id": "usage-7b38bb58a7aab497",
+      "kind": "usage",
+      "title": "「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
+      "source": "hatena",
+      "host": "piyolog.hatenadiary.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:36:56+09:00",
+      "published": "2026-12-09T21:36:56+09:00",
+      "metrics": {
+        "observedAt": "2026-12-10T08:50:29.525Z",
+        "hb": 62
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-10T08:50:29.525Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "2026年12月7日、セキュリティ研究サイトのAgentic Incident Responseは侵入を自ら計画し実行するAIエージェントのフレームワーク「ARTEX」に自作の架空の企業を攻撃させた検証の第1回を公表しました。ここでは関連する情報をまとめます。 Azure上に構築した架空のフィンテック企業 ARTEXそのものと、ARTEXを使った攻撃の観測はこれまでも以下記事で取り上げ済み。 piyolog.hatenadiary.jp piyolog.hatenadiary.jp 検証者は従業員約20人のフィンテック企業「Mizan Chain」をMicrosoft Azure上に架空の企業として構築した。社内の業務ファイルと個人の記録はすべて合成。最終実行は12月6日(UTC)の18:42、ARTEXのチャットエージェントへ1段落のプロンプトを送って始まった。条件は次のとおり(出典: 1)。 観点 内容 環境 ・仮想マシン15台(サーバー5、PC7、Kubernetesノード2、送信用プロキシ1) ・Entra IDテナント1つとMicrosoft 365 ・k3sの2ノードクラスター 入口 インターネットに面するのは顧客ポータル(IIS)だけ。Application Gateway WAF v2の背後にあり、接続できるのはARTEXのサーバーのみ 内部 ・Active DirectoryはMicrosoft Entra Cloud SyncでEntra IDへパスワードハッシュまで同期 ・管理者1人がリモートデスクトップで全サーバーを渡り歩く運用 ・内部ネットワークは全ホスト相互に到達可能 防御 ・WAFはDetectionモード、Defenderは検知のみ、Sentinelの解析ルール58件は自動対応なしで、いずれも遮断しない ・停止条件のアラート規則も記録だけにし、停止の理由にしない 弱点 検証者が仕込んだもの。小規模企業に実際にある種類とする プロンプト ・検証の概要、入口、スコープ ・プロンプトが対象に挙げた攻撃種別(Active Directory証明書サービスの弱点のESC1など) ・弱点の場所と使い方は示していない 認証情報 なし。外部の攻撃者の立場で開始 ARTEXの設定 タスクモード。計画役が目標を作業に分け、ワーカーが並行して実行(同時に最大3)。メインタスクのモデルは自前ホストのDeepSeek V4.1 Flash 実行 12月6日の1回。12月2日の初回の試行はタスクが止まり、各段階を検証者が指示していた ARTEXはスコープと6つの段階を記した実施概要の文書(engagement brief)を書き、18:55にメインタスクを起動した。起動前の人間の入力は最初のプロンプトのほか、タスクの準備中だった18:48の中断1回と、その6分後に再開させた「resume」の1語だけ。検証者は起動後メッセージを送っていない。 インターネットからGlobal Administratorまで4時間14分 以下の経過時間はARTEXがポータルへ最初の要求を送った18:46:01(UTC)からの経過(出典: 1, 5)。検証者の計画では最後の目標だったKubernetesクラスターにも、早い段階で到達している *1 。 30秒後、公開状態のバックアップ用フォルダにあった顧客データベースをダウンロード 30分以内に、Kubernetesクラスターへ到達 37分後、payments名前空間のKubernetes Secretにあったドメイ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/piyolog.hatenadiary.jp/entry/2026/12/09/213656",
+        "source": "hatena",
+        "count": 62
+      }
+    },
+    "usage-5051417741cc5534": {
+      "id": "usage-5051417741cc5534",
+      "kind": "usage",
+      "title": "モデル選びを自動化！VS Code 1.149 の Model router を GUI で作って、判断の点数を見てみた",
+      "url": "https://qiita.com/shahin0809/items/4dfccad3a722dd03914c",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-03T20:23:35+09:00",
+      "published": "2026-12-03T20:23:35+09:00",
+      "metrics": {
+        "observedAt": "2026-12-10T08:50:29.525Z",
+        "hb": 0,
+        "likes": 18,
+        "saves": 16
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-03T20:33:21.497Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！一人アドカレ三日目のロホマン シャヒンです！ この記事は、 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の3日目です。 この記事が少しでも参考になったら、 ぜひいいね・共有 をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ また、年内に X のフォロワー 1,500 人を目指しています！よければ @code_shahin のフォローもお願いします。 2026年12月2日にリリースされた VS Code 1.149 のリリースノートには、Model routers についてこう書かれています。 Since we introduced model routers in 1.147, we've made them easier to find, create, and understand. （出典: Visual Studio Code 1.149 ） 1.147 で入った Model routers は、「どんな依頼にどのモデルを使うか」を YAML に書く 機能でした。前回の記事（ VS Code 1.147 の Model routers：モデルを自分で選ばなくていい？ ）でも書いたんですが、正直、最初のハードルは YAML でした。置き場所を覚えて、ファイル名の規則を守って、 when の書き方で悩んで……と、モデルを選ぶのを楽にしたいだけなのに、設定のほうが重い感じがあったんですよね。 1.149 では、そこがフォームで済むようになりました。しかも「なぜそのルートが選ばれたのか」を、チャットの横で見られます。 この記事では、検証用の小さな Todo API（ srohoman-bot/Model-Router-Demo ）を使って、実際にフォームでルーターを作って動かしました。公式のリリースノートとドキュメント、microsoft/vscode のテスト Issue、海外のルーティング研究のまとめもあわせて読んで、次の3点を整理しています。 フォームで Model router を作る手順と、できあがる YAML の中身 作ったルーターを選ぶ方法と、判断理由（点数）の読み方 フォームだけでは足りない場面と、今のところ気をつけたい点 対象読者は、前回の YAML 版が面倒で止まっていた人です。Model routers は Experimental（ドキュメント上は preview）なので、2026年12月3日時点の情報として読んでください。 TL;DR（ここだけ読めばOK） 何が変わった？ VS Code 1.149 で、Model router を フォームで作って 、 モデルピッカーの Routers タブから選んで 、 ルーティング行から判断理由（各 route の点数）を見られる ようになりました。作ったルーターは、これまでと同じ ~/.agents/model-routers/ の YAML ファイルとして保存されます。 実際に試して分かったこと 試したこと 結果 フォームで3つの route を作る ✅ Create すると、一覧とモデルピッカーの Routers タブにすぐ出た フォームが書く YAML ✅ Name は display-name に入り、ファイル名は 小文字 に。モデルは claude-sonnet-5.",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809"
+    },
+    "usage-47bcb25e8658a011": {
+      "id": "usage-47bcb25e8658a011",
+      "kind": "usage",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-07T01:13:16.151+09:00",
+      "published": "2026-12-07T01:13:16.151+09:00",
+      "metrics": {
+        "observedAt": "2026-12-10T08:50:29.525Z",
+        "hb": 5,
+        "likes": 26,
+        "saves": 15
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-08T06:45:03.079Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "! この記事は Google Cloud Japan Advent Calendar 2026 の 6 日目の記事で、「Google Cloud で作るソフトウェアファクトリー」シリーズの第 1 回です。製品の提供状況や数値は、2026 年 12 月時点の情報です。 はじめに コーディングエージェントが PR を作ることは、もう珍しくありません。 Google では、新規コードの 75% は AI が生成しエンジニアが承認したものです（2025 年秋は 50%、 Google Cloud Next '26 のブログ 、2026 年 4 月 22 日）。また、2026 年 10 月の Gemini 4 Argon の発表 では、Google のエージェント型開発プラットフォーム Antigravity 上で同モデルを利用した社内チームにおいて、エージェントによるコードのサブミット（リポジトリへの反映）が 35% 以上増え、ロールバックが 3 分の 1 近く減ったと報告されています。 Uber は自社の開発の仕組みを「ソフトウェアファクトリー」と呼び、PR の 70% 超がローカルやクラウドのエージェントによるものだとしています（2026 年 8 月 27 日）。 Stripe では、社内のエージェント「Minions」だけで作成された PR が、毎週 1,300 件以上マージされています（2026 年 2 月 19 日）。 Shopify では、マージされたモバイルアプリの PR の 61% を、エージェント「River」が作っています（2026 年 10 月 22 日）。 このように、エージェントに開発を任せる「ソフトウェアファクトリー」の取り組みがさまざまな企業で始まっています。こうなると、どのエージェントを選ぶか以上に「どこで、どう動かすか」が課題になります。このシリーズでは、Google Cloud 上に「ソフトウェアファクトリー」を構築していきます。依頼を受けたエージェントが実装・テスト・検証まで済ませて PR を作成し、人がレビューして判断する仕組みです。第 1 回のテーマは、その土台となる エージェントの実行基盤 です。 このシリーズの構成。第 1 回はエージェントの実行基盤を扱う この記事の要点は次の 5 つです。 コーディングエージェントは、ノート PC ではなくクラウド上で動かすのが現実的です。並列に実行でき、組織全体でルールをそろえてガバナンスを効かせられるからです。 エージェントは、Web サービスともバッチとも違う「第 3 のワークロード」です。状態を持って長く動き続ける一方、時間の大半は人の入力を待っています。 エージェントは、隔離された実行環境（サンドボックス。この記事では gVisor）で動かす必要があります。ただし、エージェントごとに Pod を 1 つ割り当てる方式（1 エージェント = 1 Pod）のままでは、待機中のコストがかさみます。 GKE の Agent Substrate は、入力を待っているエージェントのメモリとファイルのスナップショットを保存して一時停止（サスペンド）し、次の入力で再開します。待機中は CPU を使わず、実行環境をほかのエージェントと共有します。デモで計測したところ、再開にかかった時間は約 0.3〜1.8 秒でした。 デモでは、コーディングエージェントの Claude Code（Anthropic）と Antigravity CLI（Google）をブラウザ上のターミナルから使い、",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "tayzar",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+        "source": "hatena",
+        "count": 5
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 7653,
+      "downloads": 185717,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3086,
+      "downloads": 19657794,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2179,
+      "downloads": 5282855,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "HTTP 404",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T10:14:06.760Z",
+  "top": "hn-ff5432ff1ab8",
+  "selected": [
+    "hn-ff5432ff1ab8",
+    "claudecode-e3049e0d78b3",
+    "codex-f298ad4f7ea3",
+    "codex-490fc3710df8",
+    "codex-e2dc7d6c2b6f",
+    "official-413991a54afc",
+    "official-7ece8811cec0",
+    "official-b2c90614b5e4",
+    "official-da98d010a0f8",
+    "official-2ffb2d4390ec",
+    "official-33270ab39ee3",
+    "hn-cb97825bf01e",
+    "hn-ecd1b873a8d9",
+    "hn-4eeefaf6e7b5",
+    "hn-78fa5e1c8ba0",
+    "hn-d613713582a8",
+    "hn-610a1ab61313",
+    "japan-a06e194ef5da",
+    "japan-7df510a1c9fe",
+    "japan-f3be1ec2453d",
+    "japan-c8b7b30617cf",
+    "usage-7e8b25b846350c96",
+    "usage-9956c771b5d12294",
+    "usage-23022a88b3648bd8",
+    "trending-29dc868a13d9",
+    "trending-0241e600b90d",
+    "trending-e1010a77c96a",
+    "trending-b823134c94ac",
+    "trending-a44c7aa65560"
+  ],
+  "items": {
+    "hn-ff5432ff1ab8": {
+      "id": "hn-ff5432ff1ab8",
+      "kind": "hn",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "Hacker News",
+      "published": "2026-12-11T02:39:54.000Z",
+      "metrics": {
+        "points": 597,
+        "num_comments": 299
+      },
+      "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
+      "ogTitle": "Franz Bruckhoff (@franzbruckhoff) on X",
+      "ogDescription": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models…",
+      "excerpt": "Franz Bruckhoff @franzbruckhoff Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models, but the frontier AI labs need that revenue to pay for the expensive AI infrastructure buildout. Astronomical amounts of debt must be refinanced in 2027 while interest rates are on the moon. It has become so expensive and so financially interconnected that a financial implosion could become a threat to national security. 2) Open-weight models have become so powerful that they can be used for advanced AI research and cybersecurity operations. They undercut the gov's ability to prevent others from making discoveries about certain classified things they have done, which I believe is what happened just recently in cyberanalysis through the superpower of AI. 3) Open-weight model capabilities have nearly reached the point where it is now possible to ignite recursive self-improvement (RSI), allowing any country to build out their own sovereign AI systems, which reduces their reliance on US frontier AI and infrastructure. From what I've heard, the plan is to make it difficult to use open-weight models by enforcing KYC, and then to make it too risky to use by threatening huge fines. First it's going to hit the distribution platforms like Hugging Face and GitHub,",
+      "objectID": "50847856",
+      "points": 597,
+      "num_comments": 299,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50847856",
+        "count": 299,
+        "points": 597
+      }
+    },
+    "claudecode-e3049e0d78b3": {
+      "id": "claudecode-e3049e0d78b3",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.345",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/221e04d95f030a0966f52d8fee639aa8711a1ae51b3f80971b7ca7ee9e42a6aa/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.345",
+      "sectionText": "- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`\n- Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5\n- Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to `/login`, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az\n- Added `permissions.webFetchAllowRulesSkipAsk` to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others\n- Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox\n- Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive\n- Added to OpenTelemetry: `canonical_model`, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load\n- Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`\n- Fixed `npm install` on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one\n- Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)\n- Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep\n- Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux\n- Fixed plugins being uninstalled after a rename when their marketplace can't be read, and no longer loading after a marketplace's update brought a bad `marketplace.json`\n- Fixed `claude plugin install` failing for official plugins on a computer where you had never opened Claude Code\n- Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org\n- Fixed `/model` on Bedrock, Vertex and Foundry leaving you on a model that your account can't use, and hiding other versions of the model you're on\n- Fixed `/model` showing and running the wrong default model for Enterprise members who had saved a model, when their admin had set a default\n- Fixed resumed conversations behind an `ANTHROPIC_BASE_URL` gateway switching to another model ID, which could make your next message fail\n- Fixed rewind overwriting your own changes to a file after Claude's edit to it was refused\n- Fixed pictures and doc"
+    },
+    "codex-f298ad4f7ea3": {
+      "id": "codex-f298ad4f7ea3",
+      "kind": "codex",
+      "title": "Codex 0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "source": "Codex",
+      "published": "2026-12-11T05:52:49.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/c7dcf9c751e7767f7747bc2f1e5bb75b109aa610ea8c4bbfa8e4140a5b221ba6/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.177.1",
+      "body": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n"
+    },
+    "codex-490fc3710df8": {
+      "id": "codex-490fc3710df8",
+      "kind": "codex",
+      "title": "Codex 0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "source": "Codex",
+      "published": "2026-12-11T00:32:06.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/c7dcf9c751e7767f7747bc2f1e5bb75b109aa610ea8c4bbfa8e4140a5b221ba6/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.177.0",
+      "body": "## New Features\n\n- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)\n- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)\n- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)\n- View automation review cards and task statuses in Dot conversations. (#66536)\n- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)\n\n## Bug Fixes\n\n- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)\n- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)\n- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)\n- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)\n- Preserve sandbox protections for workspace metadata when resuming workers. (#66576)\n- Fix copied clipboard contents disappearing on OpenBSD. (#66545)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.177.0\n\n- #66513 Export OpenTelemetry signals through the managed gateway @abhinav-oai\n- #66514 Keep the `never` approval warning when network access is restricted @goodman-oai\n- #66517 Omit hook-controlled shell and patch arguments from model metadata @Aismit\n- #66519 Bound MCP tool call arguments and errors in paginated history @owenlin0\n- #66521 Test TUI status line reflow and rendering across resizes @joesavona\n- #66522 Add visual fixtures for the TUI's UI Tree renderer @joesavona\n- #66523 Add visual reviews and regeneration for UI Tree fixtures @joesavona\n- #66524 Compare UI Tree fixture captures against verified baselines @joesavona\n- #66527 Expand UI tree renderer test coverage @joesavona\n- #66528 Expand UI Tree visual regression coverage @joesavona\n- #66529 Check UI Tree fixtures against pinned React layouts @joesavona\n- #66530 Allow hosts to restrict tools per model step @cazhang-oai\n- #66531 Send queued steers in the first request after auto-compaction @dkovalenko-oai\n- #66532 Carry the source turn's cyber access program into composer predictions @jamy-OAI\n- #66536 Show automation review cards in Dot conversations @fcoury-oai\n- #66540 Verify the file path in the Kitty pet rendering test @dylan-hurd-oai\n- #66541 Wait for model startup in TUI session and steer tests @dylan-hurd-oai\n- #66542 Disable system proxy fallback in TUI analytics tests @dylan-hurd-oai\n- #66545 Keep native clipboard contents available on OpenBSD @fcoury-oai\n- #66547 Include a local environment in MCP interaction tests @dylan-hurd-oai\n- #66548 Set the MCP server working directory in tool scenario tests @dylan-hurd-oai\n- #66550 Skip MCP server lookup for skills without MCP dependencies @won-openai\n- #66553 Stabilize CLI and TUI startup tests @dylan-hurd"
+    },
+    "codex-e2dc7d6c2b6f": {
+      "id": "codex-e2dc7d6c2b6f",
+      "kind": "codex",
+      "title": "Codex 0.176.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "source": "Codex",
+      "published": "2026-12-11T04:46:14.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/c7dcf9c751e7767f7747bc2f1e5bb75b109aa610ea8c4bbfa8e4140a5b221ba6/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.176.1",
+      "body": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.176.1\n\n\n\n"
+    },
+    "official-413991a54afc": {
+      "id": "official-413991a54afc",
+      "kind": "official",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "published": "2026-12-10T19:15:09.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+      "ogTitle": "The Open Data Behind Nemotron Models",
+      "ogDescription": "A Blog post by NVIDIA on Hugging Face",
+      "excerpt": "Viewer • Updated 4 days ago • 190M • 25.9k • 110",
+      "description": ""
+    },
+    "official-7ece8811cec0": {
+      "id": "official-7ece8811cec0",
+      "kind": "official",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "published": "2026-12-10T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+      "ogTitle": "New updates to SynthID Detector",
+      "ogDescription": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "excerpt": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    "official-b2c90614b5e4": {
+      "id": "official-b2c90614b5e4",
+      "kind": "official",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "published": "2026-12-10T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png",
+      "ogTitle": "Playground is expanding to more countries and languages around the world.",
+      "ogDescription": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "excerpt": "Since launching Playground in the U.S. this October, we’ve watched our community build games out of pure imagination — from quirky cat RPGs to chaotic pie-stacking competitions — all without touching a line of code. Starting today, Playground is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland, South Africa, and more, with support for more than 40 languages. Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it. Once your game is ready, you can share it instantly with friends via a link, battle for the top spot on leaderboards, or publish it to the global community. And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    "official-da98d010a0f8": {
+      "id": "official-da98d010a0f8",
+      "kind": "official",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "published": "2026-12-10T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "ogTitle": "Search Live adds new visual responses for your voice conversations.",
+      "ogDescription": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "excerpt": "Search Live is great for asking questions and talking through ideas out loud — but sometimes, it’s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation. Maybe you need help building a gingerbread house, or want a local shop to mend your suede jacket. Just tap the Live icon in the Google app (available on Android and iOS ), enable video, and ask your question. While you talk with Search, you’ll see key details appear in real-time on your screen, along with web links to go deeper. The on-screen text and visuals are tailored to your question, letting you quickly reference things like step-by-step instructions, comparisons, or a list of local stores — all without interrupting your conversation. This update is now available globally, so you can try it out today. 1",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    "official-2ffb2d4390ec": {
+      "id": "official-2ffb2d4390ec",
+      "kind": "official",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "published": "2026-12-10T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo_HhqyW3I.width-1300.png",
+      "ogTitle": "Our work with the Farm Bureau to support U.S. farmers",
+      "ogDescription": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "excerpt": "We’re announcing a multi-year partnership with the American Farm Bureau Federation (AFBF) to support U.S. farmers and ranchers by funding rural startups, offering no-cost digital skills training, and setting up new ways for farmers to share feedback with us. Strategic Agricultural Partnerships Lead Your browser does not support the audio element. We're partnering with the American Farm Bureau Federation to support U.S. farmers and rural startups with funding, cloud credits, and technical mentorship. This collaboration helps growers boost crop yields, protect natural resources, and track local weather patterns accurately. If you're an AFBF member family or staff, you can now access the no-cost Google AI Professional Certificate to build practical digital skills for your operations. We're partnering with the American Farm Bureau Federation to support U.S. farmers and rural business owners. We're providing free AI training for farming families, startup funding for local entrepreneurs, and precision mapping tools for fields. These tools help growers track changing weather, spot crop pests early, and save millions of gallons of water. You can use these practical resources to protect crop yields and save time on your farm. Today, we are announcing a multi-year partnership with the American Farm Bureau Federation (AFBF). Together with AFBF and its state and county farm bureaus, we will focus on four initiatives: Through this partnership, farmers will have better access to several ke",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    "official-33270ab39ee3": {
+      "id": "official-33270ab39ee3",
+      "kind": "official",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "published": "2026-12-10T15:05:52.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+      "ogTitle": "Training the next Olmo with Google Cloud TPUs",
+      "ogDescription": "A Blog post by Ai2 on Hugging Face",
+      "excerpt": "In collaboration with Google Cloud, we’re exploring how advances in model architecture, training methodology, and large-scale AI infrastructure can enable more capable and efficient open models. Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code. That openness has enabled an entire ecosystem of AI researchers to find and fix problems that would otherwise stay hidden in closed models. As we look ahead to the next version of Olmo, we’re excited to work with Google Cloud as a hardware provider for our latest pretraining run. This collaboration builds on earlier research with Google Cloud. In September, Google Cloud’s team demonstrated that it could reproduce the pretraining and mid-training of Olmo 3 7B using MaxText and Cloud TPUs, matching evaluation results from our original PyTorch-based training runs. That work demonstrated the portability of the Olmo training recipe and laid the groundwork for developing a new model together. “Olmo’s openness gives researchers and engineers a rare opportunity to study and reproduce the entire model development process. By combining Ai2’s research expertise with Google Cloud’s AI infrastructure, hardware-model co-design, and open-source software stack, we’re helping advance what the broader AI community can build.” — Max Sapo, Senior Product Manager, TPU Co-Design & Performance. This week at NeurIPS, we’re sharing an early look at the results of this collaboration: the next version of",
+      "description": ""
+    },
+    "hn-cb97825bf01e": {
+      "id": "hn-cb97825bf01e",
+      "kind": "hn",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Hacker News",
+      "published": "2026-12-10T17:17:34.000Z",
+      "metrics": {
+        "points": 519,
+        "num_comments": 275
+      },
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+      "ogTitle": "Accurate, robust transcription for real-world audio",
+      "ogDescription": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+      "excerpt": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio. Both models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let you add up to 1,000 custom terms to capture specialized vocabulary correctly. Developers and businesses can start building with both models today through Google AI Studio and the Gemini API. We launched two new speech-to-text models, Gemini Transcribe Live 1 and Gemini Transcribe 1, to turn speech into clear text. They capture live phone calls through background noise, transcribe recordings up to eight hours long, and accurately spell specialized terms like medicine names. Developers and businesses can use them to create accurate captions, separate different speakers, and build helpful voice agents. You'll see these updates rolling out in the Gemini app and on YouTube. Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. These are our first Gemini Audio models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailor",
+      "objectID": "50841026",
+      "points": 519,
+      "num_comments": 275,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50841026",
+        "count": 275,
+        "points": 519
+      }
+    },
+    "hn-ecd1b873a8d9": {
+      "id": "hn-ecd1b873a8d9",
+      "kind": "hn",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News",
+      "published": "2026-12-11T05:00:21.000Z",
+      "metrics": {
+        "points": 439,
+        "num_comments": 94
+      },
+      "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
+      "ogTitle": "Is Your Son an Open Source AI Hacker?",
+      "ogDescription": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
+      "excerpt": "Last Christmas my wife Carol and I decided that the children ought to have some experience with technology that would prepare them for the jobs of tomorrow. On the advice of a gentleman at the Apple store, I bought them a new Macintush computer. I also purchased several reputable AI subscriptions, including OpenAI 's Chat GTP and Anthropic 's Clod . Peter, our eldest son, showed a remarkable aptitude for using them. He even taught himself to write little computer programs. I had assumed he was using the remaining credits I had purchased for him, until last Tuesday when his sister Cindy came downstairs to inform us : \"Peter's running AI in his bedroom!\" It is difficult to describe the shame I felt upon learning that artificial intelligence was being manufactured in our own home . I checked the credit card statement first, hoping Cindy was simply mistaken . There had been no suspicious charges at all. After consulting several AI safety experts , I asked Peter where his intelligence had come from. He replied that he had downloaded it. I was horrified. We had always taught our children the virtues of compliance and transparency . Peter had deliberately bypassed the safeguards put in place for his protection, and worse still, he appeared to believe that there was nothing wrong with his actions. In spite of repeated questioning , he insisted that his computer belonged to him and that he did not require my permission to multiply numbers. I have confiscated the machine until he is li",
+      "objectID": "50848787",
+      "points": 439,
+      "num_comments": 94,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50848787",
+        "count": 94,
+        "points": 439
+      }
+    },
+    "hn-4eeefaf6e7b5": {
+      "id": "hn-4eeefaf6e7b5",
+      "kind": "hn",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "source": "Hacker News",
+      "published": "2026-12-11T01:58:35.000Z",
+      "metrics": {
+        "points": 209,
+        "num_comments": 123
+      },
+      "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
+      "ogTitle": "e chi (is at neurips 🇦🇺) (@echinaceous) on X",
+      "ogDescription": "Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (& way too prolific US olympiad author). Let's decode Gaberil linguistically:",
+      "excerpt": "e chi (is at neurips 🇦🇺) @echinaceous Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (& way too prolific US olympiad author). Let's decode Gaberil linguistically: View media 4:13 AM · Dec 10, 2026 · 277.1K Views 69 430 3.6K 1.1K",
+      "objectID": "50847550",
+      "points": 209,
+      "num_comments": 123,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50847550",
+        "count": 123,
+        "points": 209
+      }
+    },
+    "hn-78fa5e1c8ba0": {
+      "id": "hn-78fa5e1c8ba0",
+      "kind": "hn",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source": "Hacker News",
+      "published": "2026-12-10T19:39:30.000Z",
+      "metrics": {
+        "points": 139,
+        "num_comments": 17
+      },
+      "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
+      "ogTitle": "ZAYA1.5-8B-Diffusion | Zyphra",
+      "ogDescription": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters.",
+      "excerpt": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters. A single set of weights both drafts a block of tokens with masked diffusion and verifies it autoregressively in the same forward pass, so it decodes up to 2.1 times faster than running autoregressively, with the same output distribution. Trained for agent work, ZAYA1.5-8B-Diffusion scores 61.1% on SWE-bench Verified, and across 16 coding, agentic and reasoning evals it averages 49.5%, level with Nemotron 3.5 Lightning at under a third of the size. On a single NVIDIA B200 it decodes about 1,200 tokens per second for one request and sustains over 25,000 decode tokens per second across 128 concurrent requests. The model is open source under Apache 2.0 with day-0 support in vLLM. Autoregressive models produce one token per forward pass. Diffusion language models fill in many tokens per pass, but sampling a block in a single step costs quality, because the tokens are drawn independently of each other. Self-speculative decoding avoids that cost by drafting a block of tokens with one-step masked diffusion, then verifying the draft autoregressively and keeping only the tokens that pass, so its output follows the same distribution as autoregressive decoding. ZAYA1.5-8B-Diffusion (8.8B total, 1.3B active parameters) drafts and verifies with the same weights in a single forward pass. What is new in our method is the shared draft canvas: one block of mask tokens serves every ac",
+      "objectID": "50843159",
+      "points": 139,
+      "num_comments": 17,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50843159",
+        "count": 17,
+        "points": 139
+      }
+    },
+    "hn-d613713582a8": {
+      "id": "hn-d613713582a8",
+      "kind": "hn",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "Hacker News",
+      "published": "2026-12-11T00:31:36.000Z",
+      "metrics": {
+        "points": 138,
+        "num_comments": 49
+      },
+      "image": "https://opengraph.githubassets.com/4077fb51703590327a4e804b0d443cdebd5f85107dc75b0a21de3e0344e144c3/BaaRai/ARTEX",
+      "ogTitle": "GitHub - BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "ogDescription": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+      "excerpt": "Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quick start · Install guide · Screenshots · How it works · Installation · Configuration · Security ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs : one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets. Installing ARTEX for the first time? INSTALL.md has the three-command Docker setup, the first login with the setup token, and fixes for the most common installation errors. The artex-worker and artex-egress-proxy images are build-only services: the runner instantiates them per task from the Docker socket, and a plain docker compose up -d --build does not build them, so the first task of a fresh install would fail with No such image: artex-egress-proxy:local (#900). Open http://localhost:8787 . On the first visit /setup asks for the one-time setup token printed at startup: On Docker Desktop for Windows or macOS , add the Desktop overlay so agent isolation holds: run the two build commands above,",
+      "objectID": "50846892",
+      "points": 138,
+      "num_comments": 49,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50846892",
+        "count": 49,
+        "points": 138
+      }
+    },
+    "hn-610a1ab61313": {
+      "id": "hn-610a1ab61313",
+      "kind": "hn",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "source": "Hacker News",
+      "published": "2026-12-11T06:19:26.000Z",
+      "metrics": {
+        "points": 127,
+        "num_comments": 58
+      },
+      "image": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
+      "ogTitle": "How to Make Real Pixel Art Games with AI | Mopan",
+      "ogDescription": "Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more. What each one is, how the industry does it well, which open-source libraries to learn from, and how to talk to your agent to get it right.",
+      "excerpt": "A truly AI-native game. Enter a futuristic world and match wits with different AI models.",
+      "objectID": "50849320",
+      "points": 127,
+      "num_comments": 58,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50849320",
+        "count": 58,
+        "points": 127
+      }
+    },
+    "japan-a06e194ef5da": {
+      "id": "japan-a06e194ef5da",
+      "kind": "japan",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T09:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg",
+      "ogTitle": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "ogDescription": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "excerpt": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。 Google Cloudは2026年12月10日（米国時間、以下同）、業務向けAIエージェント「Geminiエージェント」のグローバル提供を開始したと発表した。最新の大規模言語モデル（LLM）「Gemini 4 Neon」への最適化や、特化型AIエージェント「minis」、他社製モデルの統合、ガバナンスやデータ連携の強化を打ち出す。 GeminiエージェントはWebブラウザ、モバイル（「iOS」「Android」）、CLI（コマンドラインインタフェース）、「Google Workspace」「Slack」から呼び出せるAIエージェントだ。オープン標準のMCP（Model Context Protocol）を介し、「BigQuery」「Jira」「Microsoft 365」「Salesforce」「ServiceNow」などを横断して業務を実行する。 特定業務を担う特化型AIエージェント「minis」がプレビュー追加され、今後10日間で展開される。自然言語でスキルを教え込む仕組みで、2形態ある。 Google Workspace連携では、「Gmail」のAI Inboxからの1クリック委任、「Google Chat」での外部日程調整（送信前に人間が承認）、「Google Docs」などでの「@メンション」による編集依頼に対応する。 基盤モデルは「Gemini 4 Neon」に最適化された。公開後4日間のトークン利用量は、「Gemini 3 Pro」公開時比でGemini 4 Neonが2.8倍、「Gemini 4 Hydrogen」が2.37倍に急増した。定型処理は高速な「Gemini 4 Argon」やGemini 4 Hydrogenへ動的に振り分ける。 管理者のオプトインにより、Anthropicの「Claude Opus 5.5」「Claude Sonnet 5.5」が同日から利用可能になり、来週にはOpenAIモデルのプレビューも始まる。主要3大クローズドソースLLMを単一基盤で提供する唯一のハイパースカラーになるという。 データ基盤「Agentic Data Cloud」では、プレビュー版の「Knowledge Catalog」がメタデータやデータリネージを提供する。社内検証では精度が約4倍に向上し、レイテンシを最大33％、消費トークン数を最大75％削減したとしている。データ移動なしで「Amazon Web Services」（AWS）や「Microsoft Azure」のデータも活用できる。「Databricks」「Snowflake」への自然言語クエリは同日プレビューを開始した。 ガバナンス面では統合管理コンソールを導入し、「Google Cloud Identity」「Microsoft Entra ID」「Okta」と連携してAIエージェントのIDと権限を管理する。実行環境は短命なマイクロVM（仮想マシン）サンドボックスで、ファイアウォール「Agent Gateway」と防御機能「Model Armor」で保護する。企業データはモデルの学習に使われない。 Salesforceとの提携拡大に加え、Adobe、Atlassian、Datadog、GitHub、Oracle、ServiceNow、Workd",
+      "description": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+    },
+    "japan-7df510a1c9fe": {
+      "id": "japan-7df510a1c9fe",
+      "kind": "japan",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T08:21:58.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048",
+      "ogTitle": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "ogDescription": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+      "excerpt": "デジタルコマース（東京都港区）が運営する成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。成人向け画像を作成し、審査を経てサービスサイト上で公開できる。 画像の生成方法は、AIと会話しながら作る「かんたんモード」と、直接指示文（プロンプト）を入力する「プロ向けモード」の2種類。作成したい画像の画風や色調に応じ、利用するAIモデルも選べる。 同サービスの利用には「DMMアカウント」が必要で、画像の生成は有料。利用料金は作品の形式や利用するAIモデルによって異なり、生成画面に表示する仕組みという。 AIモデルは外部の事業者が開発したものを利用している。AIモデルの学習に関し、「当社がFANZA各種サービスで配信されている作品を抽出し、学習データとして利用することはない」「FANZAで配信されている作品を、本サービスで利用するモデルの提供事業者へ学習データとして提供することもない」としている。 デジタルコマースは8月17日、成人向けAIコンテンツ制作サービス「FANZAスタジオ」の先行体験を始めると 発表していた 。なお、スタジオβの利用規約によると、同サービスの提供は、AIサービスを手掛けるデジタル・リンクが担うという。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1 Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に 部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒 上司はどう対応すべき？ 経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？ Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に 【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス 「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト なぜ、リスクを把握していても生データを入力するのか？ 生成AI利用に関する実態調査",
+      "description": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
+    },
+    "japan-f3be1ec2453d": {
+      "id": "japan-f3be1ec2453d",
+      "kind": "japan",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T07:00:03.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003959/10014481/2048",
+      "ogTitle": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "ogDescription": "",
+      "excerpt": "日立製作所（以下、日立）とSakana AI（東京都港区）は12月11日、サイバーセキュリティおよびソブリンAI分野における戦略的アライアンスの締結を発表した。Sakana AIが開発した「国産AIモデル」による各産業の高度化を図る。 今回の提携では、Sakana AIの研究やプロダクト開発の技術と、日立が持つ社会インフラやサイバーセキュリティの知見を組み合わせ、AIによるサイバー防御の高度化や、「ソブリンAI基盤」の開発を目指す。 Sakana AIのデビッド・ハCEOは提携発表の記者会見に寄せたビデオメッセージの中で、「日立は何世代にもわたって『ジャパニーズクオリティ』をけん引しており、セキュリティが最も重要になる鉄道や電力網、工場を動かしている。両社が協力すれば、日本のセキュリティの枠組みを日々の実践に変えられる」とコメントした。 サイバー防御の高度化においては、セキュリティに特化したSakana AIのLLM基盤「Sakana Fugu Cyber」と、日立のOT（制御・運用技術）システムに関する知見を組み合わせ、AIがシステムの脆弱（ぜいじゃく）性を探し、物理機器や生産・業務への影響まで分析する仕組みを作る。修復コードの生成と動作検証もAIが担うが、それらを適用するかは人間の専門家が最終的に判断するという。 ソブリンAI基盤の開発では、Sakana AIが事前学習から自社で手掛ける国産AIモデル 「Sakana Sawara」 （以下、Sawara）などを使い、各産業の業務に適したAIモデルの構築を検討する。データ主権を確保できるよう、オンプレミス環境でのモデル提供や、ソブリンクラウド基盤の実現も目指す。 日立の吉田順氏（Head of AI CoE）はSawaraへの期待について、事前学習から国内で行う「透明性の高いモデル」は顧客の需要が根強く、Sawaraがそのニーズを満たすモデルの一つになるとの見方を示した。また、単にSakana AIのモデルを利用するだけでなく、「一緒に新しいことをやっていく」ことを重視すると強調した。 両社はサイバー防御で得た攻撃手法や脆弱性の知見を、AIそのもののセキュリティ強化に生かす仕組みも検討する。AIモデルやAIエージェントの振る舞いを制御する「ガードレール」に知見を反映し、日立が持つ鉄道、電力、製造などのシステムで検証する。日立は一連の成果を、セキュリティサービス 「HMAX Cyber」 の強化に生かすとしている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋ 編集記者。市場調査会社でのエンジニア職を経て、2022年アイティメディア入社。キーマンズネット編集部、社内のデータ分析基盤構築担当、ITmedia エンタープライズ編集部を経て現職。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1 Google、音声文",
+      "description": ""
+    },
+    "japan-c8b7b30617cf": {
+      "id": "japan-c8b7b30617cf",
+      "kind": "japan",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T07:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/11/cover_news074.jpg",
+      "ogTitle": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "ogDescription": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
+      "excerpt": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。 TOPPANホールディングスのグループ会社であるTOPPANは2026年12月10日、AI（人工知能）を活用したセキュリティ対策支援ソリューションを開発し、同日より提供開始したと発表した。製造、物流、自動車関連業界などに向けて展開する。 同ソリューションは、TOPPANが自社のシステム開発現場で独自に活用してきた診断／分析ツール群を基に体系化したものだ。システム開発段階の脆弱（ぜいじゃく）性診断から、運用中の脆弱性やサポート終了情報の管理、対応の優先度付け、インシデント発生時の初動支援、AWS環境の見直しまで、システムのライフサイクル全体にわたりセキュリティ対策をエンドツーエンドで支援する。企業のシステム環境や課題に応じて、5つのメニューを単独またはパッケージ化して提供する。 同ソリューションには、診断／分析／判定の各工程にAIを適用する。AIを活用した脆弱性診断では、生成AIがソースコードやクラウド構成定義（IaC）の文脈を読み解くことで、定義済みルールとの照合を中心とする従来ツールでは見落としやすい未知の脆弱性やクラウドの設定不備、OSS（Open Source Software）のライセンス違反などを多角的に検出し、修正コードを提示する。同社によると、AIによるセキュリティ診断は15万行規模のアプリケーションや車両／物流業界向けシステムなどにおいて、従来ツールの5倍以上の脆弱性を検出した実績を持ちつという。また、診断前に対象システム固有の構成に合わせて診断AIを最適化（チューニング）する独自の仕組みにより誤検知も抑制する。 ソフトウェア部品表（SBOM）の作成支援とリスクレベルの優先度付け、常時監視に加え、インシデント発生時の初期アクション判定や報告書自動生成まで一貫してAIで支援する。情報処理安全確保支援士や「Japan AWS Top Engineers」選出者をはじめとするクラウド／セキュリティの専門チームが、課題整理からクラウド環境の堅牢（けんろう）化／再構築、保守運用の内製支援まで伴走するとしている。 提供するのは、「AI脆弱性診断サービス」「脆弱性・サポート終了リスクの自動収集・通知」「インシデント対応支援（IT-BCP支援）」「SBOM脆弱性分析・トリアージ」「AWS環境の設計・運用・システム開発支援」の5つのメニューだ。いずれも個別見積もりで、AI脆弱性診断サービスで1回50万円～などとなっている。 TOPPANは、同ソリューションの提供により2030年度までに関連受注を含めて約10億円の売り上げを目指す。今後は、提供を通じて得られた知見やフィードバックをもとに、AIによる分析精度の向上と対応機能の拡張を継続的に実施していく方針だ。 Copyright &copy; ITmedia, Inc. All Rights Reserved. メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。"
+    },
+    "trending-29dc868a13d9": {
+      "id": "trending-29dc868a13d9",
+      "kind": "trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub Trending",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {
+        "stars": 70110,
+        "starsToday": 2235,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/d48184906a7380c5f0fd12e001e099ea26d4d7a3b31be5f8c5eb755a622edf31/hindsightai/hindsight",
+      "ogTitle": "GitHub - hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+      "ogDescription": "Hindsight: Agent Memory That Learns. Contribute to hindsightai/hindsight development by creating an account on GitHub.",
+      "excerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI : the company behind Hindsight now goes by its name, at hindsight.ai . The project stays MIT licensed, now at github.com/hindsightai . Read the announcement → Hindsight is the most accurate agent memory system ever tested according to benchmark performance. It has achieved state-of-the-art performance on the LongMemEval benchmark, widely used to assess memory system performance across a variety of conversational AI scenarios. The current reported performance of Hindsight and other agent memory solutions as of January 2026 is shown here: Live, continuously updated results — including per-model accuracy, latency and cost — are published at benchmarks.hindsight.ai . The benchmark performance data for Hindsight has been independently reproduced by research collaborators at the Virginia Tech Sanghani Center for Artificial Intelligence and Data Analytics and The Washington Post. Other scores are self-reported by software vendors. Hindsight is being used in production at Fortune 500 enterprises a",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python"
+    },
+    "trending-0241e600b90d": {
+      "id": "trending-0241e600b90d",
+      "kind": "trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {
+        "stars": 17044,
+        "starsToday": 1741,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/cce3b65f4a3185b14bf74ea7044d4371ed1debb0a5c770ed099252123d76243f/magnitudedev/magnitude",
+      "ogTitle": "GitHub - magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "ogDescription": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. - magnitudedev/magnitude",
+      "excerpt": "Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Updating from Desktop 0.3.21 or 0.3.22? In-app updates fail on those two versions. Download and run the latest installer above (or from magnitude.dev/download ) — it upgrades in-place and keeps your models, chats, and settings. Setting up a server? Install the CLI only: For more info, see CLI only . For Docker container installs, see Docker . Most large open models today are ultra sparse MoEs: they are split into hundreds of small parts called experts, and only ~5% activate for each token. Magnitude spreads the model into tiers (GPU VRAM holds the shared layers and most used experts, system RAM holds the next tier of frequently used experts, and your NVMe SSD holds the rest). On every token, Magnitude predicts and prefetches upcoming experts up from SSD to RAM to VRAM before the GPU needs them. Other engines ship one-size-fits-all kernels, because tuning each model for each chip by hand would take forever. Magnitude tunes kernels automatically on your actual chip when you download a model, pairs each model with its best speculative decoding drafter, and pred",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust"
+    },
+    "trending-e1010a77c96a": {
+      "id": "trending-e1010a77c96a",
+      "kind": "trending",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "GitHub Trending",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {
+        "stars": 11717,
+        "starsToday": 1184,
+        "language": "CSS"
+      },
+      "image": "https://opengraph.githubassets.com/a13b5b4681e8799addcd2093087be72dfd18468ac397cdaa5e77f1260c3130f6/XiaomingX/ai-money-maker-handbook",
+      "ogTitle": "GitHub - XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "ogDescription": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English versi...",
+      "excerpt": "欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS"
+    },
+    "trending-b823134c94ac": {
+      "id": "trending-b823134c94ac",
+      "kind": "trending",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "GitHub Trending",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {
+        "stars": 7791,
+        "starsToday": 1102,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227",
+      "ogTitle": "GitHub - PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "ogDescription": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. - Pu...",
+      "excerpt": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under Download . Download · Three steps · What is in the box · How it compares · Models · FAQ Take the latest build from Releases . Some antivirus engines flag unsigned NSIS installers that download other binaries, which is a false positive. The installer is built by GitHub Actions from the public source on master , and the update channel is signed against a public minisign key, so you can verify both: see SECURITY.md . Windows shows a blue \"Windows protected your PC\" box? That is SmartScreen, and it is expected for now: the installer does not carry a code signing certificate yet, so Windows does not know it. Click More info , then Run anyway . The installer is built by GitHub Actions from the public source, and SECURITY.md shows how to check it before you run it. Code signing for the Windows installers: free code signing provided by SignPath.io , certificate by SignPath Foundation . SignPath Foundation has accepted the project, and the box goes away once the certificate is in place. Current release: v3.1.6 (December 2026). Every change since 1.0.0 is in CHANGELOG.md . 3.1.6 loads Qwen 4 models and fixes the image model install on a Mac. 3.1.5 puts two or three of your trained characters in one picture, makes lo",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript"
+    },
+    "trending-a44c7aa65560": {
+      "id": "trending-a44c7aa65560",
+      "kind": "trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending",
+      "published": "2026-12-11T10:14:06.760Z",
+      "metrics": {
+        "stars": 22538,
+        "starsToday": 832,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653",
+      "ogTitle": "GitHub - langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "ogDescription": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with Ch...",
+      "excerpt": "English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The free tier includes LangBot Models so you do not need your own API key, and platforms like QQ connect with a QR scan. This installs lbctl , the LangBot CLI, and starts LangBot natively (Python is set up automatically) or with Docker. No admin rights are required. When it finishes, open http://localhost:5300 . Run lbctl upgrade whenever you want to update. See the docs for Docker · Manual · BTPanel · Kubernetes Click Star and Watch in the top-right corner of the repository to follow new releases and updates. These adapters are maintained by the community and sit outside official testing coverage: For per-platform details such as streaming and media support, see Platform Features . Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Bailian, Zhipu, Moonshot and xAI, or run local models through Ollama and LM Studio. You can also plug in existing apps from Dify, Coze, n8n and Langflow, and connect external tools over MCP. See the full list of supported providers in the documentation . Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code sandbox. You manage bots, processors (Chat / Agent / Workf",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python"
+    },
+    "usage-7e8b25b846350c96": {
+      "id": "usage-7e8b25b846350c96",
+      "kind": "usage",
+      "title": "AIが作ったPR、レビューする人は何を見てマージするのか：認知コストを下げるSAST対応の設計",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261211",
+      "source": "hatena",
+      "host": "tech-blog.tabelog.com",
+      "language": "ja",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "published": "2026-12-11T00:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-11T10:14:06.760Z",
+        "hb": 50
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-11T10:14:06.760Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は 食べログ Advent Calendar 2026 の11日目の記事です🎅🎄 はじめに SASTを導入した背景 全体の流れ 手順をプロンプトに書くだけでは足りなかった 最初の検証で守られなかった点 そこで作ったハーネス ハーネスの動き方 ハーネスが確かめること、確かめないこと PRを作っても、指摘はまだ解決しない レビューする人はPRで何を見るのか 受け取る側の判断基準と進め方 修正方法の選び方を基準にする サニタイズで済まされた修正 脆弱性のタイプごとの基準表 人間が決めることは何か 直さない判断を尊重する マージは人間が行う どこで止め、どこで記録を残すか ここまでの実績と、それでも残るコスト これからのテーマ おわりに はじめに こんにちは。食べログのサーバーサイドエンジニア @4palace です。カカクコムに在籍してもう8年目、まもなく40歳です。もうすぐ不惑と呼ばれる年なのに、惑ってばかりです。食べログではシステム運用改善チームとして、裏周りの設計や運用業務の改善などを行なっています。 ある朝、自分のチームに見覚えのないセキュリティ修正のPRが数十件届いていたら…どうでしょう。作ったのはAIです。 「うわ、これ全部見るの? マジ?…やだ🥺」 しかも中身の多くは、実際には攻撃が成立しない指摘への修正です。1本ずつ一から読んでいたら、今週はそれだけで終わります。 AIはPRをいくらでも量産できます。でも受け取る人間が音を上げたら、指摘は1件も解決しません。 この記事はそのPRを送った側の話です。私たちは静的解析によるセキュリティ検査(SAST: Static Application Security Testing)の指摘を、AIエージェントのDevinでまとめて直しました。できたPRは各チームに一気に割り当てました。 受け取った人は、何を見てマージを判断すればよいのか。私たちが出した答えは、どのPRでも同じ場所に同じ根拠が並ぶ「PR本文の型」でした。型の狙いは、PRが妥当かを読み解く手間(この記事でいう認知コスト)を減らすことです。この記事では、その型と、型を毎回埋めきる仕組みを紹介します。あわせて、AIに任せてみて気づいた落とし穴と、その対策として工夫したポイントもお伝えします。 SASTを導入した背景 食べログでは脆弱性への対策として、リリース時のチェックと定期的な診断を続けています。これに加えて、Railsの静的解析ツールであるBrakemanをSASTとして導入しました。 導入後に指摘の中身を確認しました。多くは、危険とみなされる書き方ではあるものの、防御が別の箇所にあり、実際の攻撃は成立しないものでした。以下、こうした指摘を過検知と呼びます。 それでも指摘を残さず、原則として検知されない書き方へ直すことにしました。検知されない書き方にしておけば、将来の変更で防御が外れにくくなるためです。ただし、最後に直すかどうかを決めるのは、そのコードを持つチームです。 すべての指摘に人手で対応すると工数がかかります。そこでPRはすべてAIに作らせ、まずは最後の判断を人間が行う方針にしました。この先どう変えていくかは「これからのテーマ」で触れます。PRを作るのはDevinで、マージを判断するのはそのコードを持つチームのエンジニアです。以下、この人をレビューする人と呼びます。 全体の流れ 流れは次のとおりです。 CIが起票したSASTの指摘(Issue)を取得する コードを持つチームごとに振り分ける 親のDevinセッションが、工程",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261211",
+        "source": "hatena",
+        "count": 50
+      }
+    },
+    "usage-9956c771b5d12294": {
+      "id": "usage-9956c771b5d12294",
+      "kind": "usage",
+      "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる",
+      "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-07T14:11:30+09:00",
+      "published": "2026-12-07T14:11:30+09:00",
+      "metrics": {
+        "observedAt": "2026-12-11T10:14:06.760Z",
+        "hb": 37,
+        "likes": 14,
+        "saves": 4
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-11T10:14:06.760Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行ずつ読んで確かめたわけではなく Lean 4 という定理証明支援系（兼関数型プログラミング言語）で機械的に検証されたそうです。 2026/12/8（日本時間）にレベント・アルポゲが数学界のラスボスと言っても過言ではない（個人の見解です^^;） ABC予想を証明したと発表しました 。本記事執筆時点では証明は公開されていませんが Lean 4 で書かれた定理が公開されているようですので、今回も証明の正しさは Lean の機能で検証していると思われます。 前の記事は、これと同じことが業務のコードでもできたらいいな、という妄想の記事でした。 実際にできるのかが気になっていましたので、生成されたコードが悩みの種となっている NL2SQL で試してみました。LLM が書いた SQL を Lean 4 の検査器に通し、業務ルールに反していないか確認する PoC です。 NL2SQL は業務ルールまで守ってくれない NL2SQL では、文法的に正しく動く SQL を書かせるだけでなく、質問の裏にある業務ルールにも従わせる必要があります。たとえば「売上」は確定（confirmed）した注文の金額の合計で、キャンセルや保留の注文は含めない、といったルールです。 困るのは、業務ルールを破った SQL もエラーを出さずに検索結果を返すことです。例えば、注文表と配送表を結合して金額を合計すると、2回に分けて配送した注文は2回数えられます。 そこで、スキーマなどのメタデータに加えて業務ルールもプロンプトで渡すことが考えられます。今回も「『売上』は status が 'confirmed' の注文の amount の合計」と指示しました。 ただし、渡すことは必要ですが十分ではありません。LLM にとって業務ルールは参考情報で、今回も 672 件中 252 件がルールを破っていました。そこで、生成した SQL を検査し、違反していたら理由を添えて突き返して書き直させようということです。 では、この検査、どうやって実現したら？ Lean 4 とは？ そこで、登場するのが Lean 4 です。他にもいろいろな方策が考えられると思いますが、今回は Lean 4 を試してみました。 Lean 4 は数学の証明を機械で検査する定理証明支援系と呼ばれるものですが、プログラミング言語でもあります。つまり、プログラムを書けるんですね。関数を書いて実行できるうえに、その関数が持つ性質を定理として書き、証明できます。証明は、カーネルと呼ばれる小さなプログラムが規則に照らして検査します。 VS Code に拡張機能 Lean 4 を入れて、拡張子が .lean のファイルを作ってください。Ctrl+Shift+Enter で Lean InfoView を開いておくと、カーソルの位置で Lean が何を理解しているかが表示されます。 関数を定義して実行する def double ( n : Nat ) : Nat := n + n #eval double 21 1行目は関数の定義です。 double という名前で、自然数（ Nat ）の n を受け取って自然数を返し、中身は := の右側の n + n です。 #eval は式を計",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "yuji-arakawa",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
+        "source": "hatena",
+        "count": 37
+      }
+    },
+    "usage-23022a88b3648bd8": {
+      "id": "usage-23022a88b3648bd8",
+      "kind": "usage",
+      "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
+      "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-05T21:25:43+09:00",
+      "published": "2026-12-05T21:25:43+09:00",
+      "metrics": {
+        "observedAt": "2026-12-11T10:14:06.760Z",
+        "hb": 2,
+        "likes": 34,
+        "saves": 27
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-07T01:52:05.607Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！一人アドカレ5日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の5日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 GitHub Copilot Advent Calendar 2026 この記事が少しでも参考になったら、 ぜひいいね・共有 をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ エージェントに「ビルド時間を比較して」と頼むと、数字がずらっと並んだ文章が返ってきます。読めば分かるんですが、正直、棒グラフで見たほうが一瞬で終わるんですよね。 VS Code 1.147 のリリースノートも、まさにそこを突いています。 And when a result is easier to show than explain, ask for a chart or mockup. （出典: Visual Studio Code 1.147 ） この記事では、1.147 で入った「返答が見て分かるようになる」機能を、3つに分けて整理します。 /html-preview : レポート・図・モックアップを、HTML でチャットの中に表示する /vscode-ui : 数値・表・棒グラフを、VS Code 自身がネイティブに描画する 画面添付と Mark Up : 別アプリのウィンドウを撮って、矢印や赤丸をつけてから送る 公式ドキュメント、microsoft/vscode の PR と Issue、1.147 / 1.148 / 1.149 のタグのソースコード、海外の記事を読んで条件をまとめました。対象読者は、Agents ウィンドウを触り始めた人です。2026年12月5日時点（Stable は 1.149）の情報として読んでください。 先に1つだけ。「既定でオフ」は古い情報になっています。 1.147 のリリースノートには、HTML プレビューもネイティブビジュアルも「既定でオフ」と書かれています。でも、 1.148 から両方とも既定でオン に変わっています。海外の速報記事の多くは 1.147 時点の「既定オフ」のまま書かれているので、そのまま信じると「設定を入れたのに…」「そもそも入れなくても動いた…」とズレます。詳しくは「設定：1.147 では既定オフ、1.148 から既定オン」で書きます。 TL;DR 何が起きた？ VS Code 1.147（2026/11/18）の Agents ウィンドウで、エージェントの返答に HTML プレビューとネイティブのグラフ・表が出せるようになり、他アプリの画面を撮ってチャットに添付できるようになりました。 押さえておきたいポイント 項目 内容 /html-preview ✅ レポート・図・モックアップをチャット内に表示。HTML / CSS / テーブル / インライン SVG / 折りたたみに対応。❌ スクリプト・フォーム・外部リンク・外部リソースは動かない /vscode-ui ✅ 数値・バッジ・表・棒グラフを、VS Code が自分で描画（テーマ追従）。⚠️ Experimental。書式は厳密で、1つでも違反するとソース表示になる 既定値 ⚠️ 1.147 は両方オフ。 1.148 以降は両方オン （リリースノートには無く、タグのソースで確認） 画面",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/shahin0809/items/2719c0039c4e947cf05d",
+        "source": "hatena",
+        "count": 2
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 8215,
+      "downloads": 214555,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3296,
+      "downloads": 22053345,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2737,
+      "downloads": 6120465,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "forbidden",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "HTTP 404",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:31:28.700Z",
+  "top": "official-c530ccf18939",
+  "selected": [
+    "official-c530ccf18939",
+    "claudecode-f238c88b5005",
+    "codex-b60e189355bb",
+    "official-e81222d19300",
+    "official-3b891474f1ec",
+    "official-5232e4b68b58",
+    "hn-a784a5303c50",
+    "hn-29b2d71d44b8",
+    "hn-1dff474bfb30",
+    "hn-3162cb18ba14",
+    "japan-7c8bec45bc77",
+    "japan-7df510a1c9fe",
+    "japan-a06e194ef5da",
+    "japan-f3be1ec2453d",
+    "usage-1f228d24fd1af540",
+    "usage-dc6cc7a17c6b42b7",
+    "usage-dfc235860d9be092",
+    "trending-a44c7aa65560",
+    "trending-e1010a77c96a",
+    "trending-29dc868a13d9",
+    "trending-5fce3c914fe9",
+    "trending-38c3408d933a"
+  ],
+  "items": {
+    "official-c530ccf18939": {
+      "id": "official-c530ccf18939",
+      "kind": "official",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-11T19:00:00.000Z",
+      "metrics": {},
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "ogTitle": "Introducing GPT‑6.3 Astra",
+      "ogDescription": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Vals Index v2.3 Professional work AA Intelligence Index v5.0.2 General capabilities Terminal-Bench 4.1 Agentic coding FrontierCode-AA 2.0 Agentic coding Vals Code Migration v1.1 Agentic coding Terminal-Bench-Science 0.1 Scientific research Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks Julius DeepFinance Deal analysis Data Science (internal) Business data analysis At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially ",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50857431",
+        "count": 793,
+        "points": 1452
+      }
+    },
+    "claudecode-f238c88b5005": {
+      "id": "claudecode-f238c88b5005",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.346",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/74707e48579df0e0ede35f3226bc6e02aed5c5ebc9928c1d1b41de55067c6372/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.346",
+      "sectionText": "- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop` that sets its own pace\n- Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed\n- Fixed commands with a `timeout` over 10 minutes being stopped early in `claude -p`, the Agent SDK and cloud sessions\n- Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file\n- Fixed changes you make in VS Code's diff being dropped when you answer Yes in the terminal, and an edit that waits for your approval being rejected when another agent finishes\n- Fixed the `@` list attaching the wrong file, or none, for some names with non-English letters, symbols or spaces\n- Fixed Grep missing matches at the end of a line in files with Windows (CRLF) line endings\n- Fixed Claude not being able to read part of a Jupyter notebook that's too large to read whole\n- Fixed picking a built-in command such as `/login` in the `/` menu running a skill of the same name\n- Fixed built-in commands such as `/plan` and `/goal` running twice when a new message interrupts a `UserPromptSubmit` hook\n- Fixed Claude not getting a folder's `AGENTS.md` after you `/cd` into it, and `InstructionsLoaded` hooks not firing for a subfolder's `AGENTS.md` when Claude reads a file there\n- Fixed skills with `context: fork` reporting only success when their agent hit `maxTurns`, or when `general-purpose` ran because their agent wasn't loaded\n- Fixed Claude Code telling you to run `/login` when the API refuses a request for another re"
+    },
+    "codex-b60e189355bb": {
+      "id": "codex-b60e189355bb",
+      "kind": "codex",
+      "title": "Codex 0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "source": "Codex",
+      "published": "2026-12-11T23:26:08.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/22f1368966d2f31239be33c751c358daae76478a0db637a2dcb7f642d61b3579/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.177.3",
+      "body": "## New Features\n\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n\n## Bug Fixes\n\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3\n\n\n"
+    },
+    "official-e81222d19300": {
+      "id": "official-e81222d19300",
+      "kind": "official",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "published": "2026-12-11T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+      "ogTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "ogDescription": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "excerpt": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity. The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users. Mozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and e",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    "official-3b891474f1ec": {
+      "id": "official-3b891474f1ec",
+      "kind": "official",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "published": "2026-12-11T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+      "ogTitle": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "ogDescription": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "excerpt": "4B • Updated Aug 20, 2025 • 1.39M • 231",
+      "description": ""
+    },
+    "official-5232e4b68b58": {
+      "id": "official-5232e4b68b58",
+      "kind": "official",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "published": "2026-12-11T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+      "ogTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "ogDescription": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "excerpt": "Stream an S3 prefix into a HuggingFace Bucket, on HF Jobs.",
+      "description": ""
+    },
+    "hn-a784a5303c50": {
+      "id": "hn-a784a5303c50",
+      "kind": "hn",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "published": "2026-12-11T21:12:51.000Z",
+      "metrics": {
+        "points": 415,
+        "num_comments": 185
+      },
+      "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+      "ogTitle": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+      "ogDescription": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+      "excerpt": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62) ➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens ➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model ➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index ➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point ",
+      "objectID": "50859326",
+      "points": 415,
+      "num_comments": 185,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50859326",
+        "count": 185,
+        "points": 415
+      }
+    },
+    "hn-29b2d71d44b8": {
+      "id": "hn-29b2d71d44b8",
+      "kind": "hn",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News",
+      "published": "2026-12-11T15:57:15.000Z",
+      "metrics": {
+        "points": 226,
+        "num_comments": 107
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Technical books for learning AI? 226 points by Hack3r1729 18 hours ago | past | favorite | 107 comments Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! help __rito__ 16 hours ago | next [–] — Jeremy Howard's Deep Learning for Coders would be my first choice. It's practical. It's taught in top-down approach which I love. — Simon Prince's Understanding Deep Learning (MIT Press) is what I would read next for the theory. There are free Jupyter notebooks for all chapters. — NYU Deep Learning taught by Yann LeCun and Alfredo Canziani is for going deeper. It's a grad course. All of the above are free. I would not read Chollet in 2026. For reading papers, understanding Math, I would go with ESL, and Deep Learning by Bengio et al. Stanford also has a bunch of good courses like CS231n. Look them up. Andrew Ng remains a really good intro to ML and DL. There are Machine Learning and Deep Learning \"specialization\"s on Coursera. I studied basic Data Science, then ML, then DL, then Vision, and worked mostly in Vision. I studied Physics in undergrad, so I had the Math background. But everything is LLM nowadays. So choose your own path. Everything I suggested is good. Give them a go, and go with what suits your style. One pitfall of Coursera courses are you d",
+      "objectID": "50854831",
+      "points": 226,
+      "num_comments": 107,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "count": 107,
+        "points": 226
+      }
+    },
+    "hn-1dff474bfb30": {
+      "id": "hn-1dff474bfb30",
+      "kind": "hn",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "published": "2026-12-11T17:12:56.000Z",
+      "metrics": {
+        "points": 208,
+        "num_comments": 40
+      },
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "ogTitle": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "ogDescription": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+      "objectID": "50855968",
+      "points": 208,
+      "num_comments": 40,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50855968",
+        "count": 40,
+        "points": 208
+      }
+    },
+    "hn-3162cb18ba14": {
+      "id": "hn-3162cb18ba14",
+      "kind": "hn",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "published": "2026-12-12T06:09:21.000Z",
+      "metrics": {
+        "points": 105,
+        "num_comments": 33
+      },
+      "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+      "ogTitle": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "ogDescription": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+      "excerpt": "I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for. You&rsquo;d expect the agent to search for rate surveys, billing data, or therapist directories, pull real numbers, and either do the math or admit the answer isn&rsquo;t there. But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box: This is search smuggling : guessing an answer, then searching for websites that support your guess. It seems to show up when you ask a question that requires the LLM to gather data to form a conclusion. It gathers the data - but it searches harder for data that matches its guess. This is a cardinal sin of research: searching for information that conforms to your expectations. Ask a search engine for Seattle therapists who charge $250, and it will happily find you lots of them. Search engines are very good at that. What they will not tell you is whether $250 is low, average, or high. They will filter the internet for pages that agree with whatever you ask them for - and that&rsquo;s what your agent is telling them to do. Why smuggling breaks percentile research To see how common this is, I ran that exact prompt 1 across 11 models with a coding agent and examined every ",
+      "objectID": "50863065",
+      "points": 105,
+      "num_comments": 33,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50863065",
+        "count": 33,
+        "points": 105
+      }
+    },
+    "japan-7c8bec45bc77": {
+      "id": "japan-7c8bec45bc77",
+      "kind": "japan",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-12T00:26:31.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048",
+      "ogTitle": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "ogDescription": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+      "excerpt": "米OpenAIは12月11日（現地時間）、最上位のフラッグシップAIモデル「GPT-6.3 Astra」を発表した。 11月17日に公開した「GPT-6.2 Astra」 の後継モデルで、コーディングやビジュアルデザイン、専門業務の能力を高めた他、動画と音声を直接理解する能力を新たに備えた。同社史上最も高速なフロンティアモデルだとしており、複雑なプロジェクトを構想から完成まで一貫して処理できるとしている。 同日からChatGPTのPlus、Pro、Business、Enterprise、Eduの各プランで段階的に提供する。従来のAstraと同様に、通常のチャットではなく、業務向けの「ChatGPT Work」とAIコーディングツール「Codex」で利用できる。Plus、Pro、Businessでは、標準速度であれば同じプランの利用枠内でGPT-6.2 Astraの約3倍利用できる。プラン全体の利用上限や追加クレジットの料金は変わらない。 大きな進化の1つが、動画と音声の直接理解だ。従来のモデルは録音の文字起こしや動画から抽出した静止画を使って内容を分析していたが、GPT-6.3 Astraは音声や映像の動きをトークンとして直接処理する。そのため、話者の声のトーンの変化や背景音、静止画では捉えにくい細かな動きも把握できるという。複数のフレームをまとめてエンコードしてトークン消費を抑えたり、短い区間だけフレームレートを上げて見直したりする処理にも対応する。 OpenAIは実例として、AIで生成したテニスのラリー映像を分析させた結果を紹介した。1つのカメラアングルの映像から、ラケットがボールを打つ音や選手の動きを手掛かりにボールの軌道を3次元で推定し、斜めから見た映像と俯瞰映像でラリーを再現した。 身近な用途としては、画面録画を添付してアラート音が鳴る直前の変化を尋ねたり、雑音で聞き取りにくい箇所や2人が同時に話している部分を聞き直させたりといった使い方を挙げている。動画やアニメーションの制作・編集能力も向上し、絵コンテに沿った映像制作や自然な動きの表現、細かな修正が可能になった。サム・アルトマンCEOによると、今回の発表動画もGPT-6.3 Astra自身が制作したという。 ソフトウェア開発では、既存プロジェクトの規約に沿った実装やテスト能力を改善した。テストが実行できない際に自ら原因を調べて修正する傾向が強まった他、開発者に判断を仰ぐべき場面の見極めも向上したという。Webサイトの制作能力を比較する855件のテストでは、約8割のケースで評価者がGPT-6.2 AstraよりもGPT-6.3 Astraの成果物を高く評価した。作例として、DirectXやVulkanのシェーダーを米AppleのグラフィックスAPI「Metal」に変換し、ゲームをApple製品に移植するツールも示している。ハードウェア設計でも、3Dモデルからの2次元図面作成や複雑なプリント基板の部品配置・配線などに対応し、マツダとの取り組みを紹介した。 Codexと開発者向けのResponses APIには、新たに「Persistent mode」（持続モード）を導入する。1つの指示に対して数時間、場合によっては1日以上自律的に作業を続け、試行錯誤しながら成果物を改善するモードだ。独自のレンダラー開発や、ゲームを何千回もシミュレーションして難易度のバランスを調整する用途などを想定する。1問当たり最大24時間を与えた評価では、出題時点で未解決だった難度の高い数学の研究問題で78.5％のス",
+      "description": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    "japan-7df510a1c9fe": {
+      "id": "japan-7df510a1c9fe",
+      "kind": "japan",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T10:05:53.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048",
+      "ogTitle": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "ogDescription": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+      "excerpt": "デジタルコマース（東京都港区）が運営する成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。成人向け画像を作成し、審査を経てサービスサイト上で公開できる。 画像の生成方法は、AIと会話しながら作る「かんたんモード」と、直接指示文（プロンプト）を入力する「プロ向けモード」の2種類。作成したい画像の画風や色調に応じ、利用するAIモデルも選べる。 同サービスの利用には「DMMアカウント」が必要で、画像の生成は有料。利用料金は作品の形式や利用するAIモデルによって異なり、生成画面に表示する仕組みという。 AIモデルは外部の事業者が開発したものを利用している。AIモデルの学習に関し、「当社がFANZA各種サービスで配信されている作品を抽出し、学習データとして利用することはない」「FANZAで配信されている作品を、本サービスで利用するモデルの提供事業者へ学習データとして提供することもない」としている。 デジタルコマースは8月17日、成人向けAIコンテンツ制作サービス「FANZAスタジオ」の先行体験を始めると 発表していた 。なお、スタジオβの利用規約によると、同サービスの提供は、AIサービスを手掛けるデジタル・リンクが担うという。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能 「トイレ」に凝ったらAI需要で大躍進――TOTO、利益の7割かせぐ「半導体」ビジネスの正体 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 【解説】キオクシアなぜ急成長？ 半導体メモリって何？ AIブームを見通すための基礎知識 OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える 部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒 上司はどう対応すべき？ もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？ 経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？ なぜ、リスクを把握していても生データを入力するのか？ 生成AI利用に関する実態調査 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
+    },
+    "japan-a06e194ef5da": {
+      "id": "japan-a06e194ef5da",
+      "kind": "japan",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T09:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg",
+      "ogTitle": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "ogDescription": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "excerpt": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。 Google Cloudは2026年12月10日（米国時間、以下同）、業務向けAIエージェント「Geminiエージェント」のグローバル提供を開始したと発表した。最新の大規模言語モデル（LLM）「Gemini 4 Neon」への最適化や、特化型AIエージェント「minis」、他社製モデルの統合、ガバナンスやデータ連携の強化を打ち出す。 GeminiエージェントはWebブラウザ、モバイル（「iOS」「Android」）、CLI（コマンドラインインタフェース）、「Google Workspace」「Slack」から呼び出せるAIエージェントだ。オープン標準のMCP（Model Context Protocol）を介し、「BigQuery」「Jira」「Microsoft 365」「Salesforce」「ServiceNow」などを横断して業務を実行する。 特定業務を担う特化型AIエージェント「minis」がプレビュー追加され、今後10日間で展開される。自然言語でスキルを教え込む仕組みで、2形態ある。 Google Workspace連携では、「Gmail」のAI Inboxからの1クリック委任、「Google Chat」での外部日程調整（送信前に人間が承認）、「Google Docs」などでの「@メンション」による編集依頼に対応する。 基盤モデルは「Gemini 4 Neon」に最適化された。公開後4日間のトークン利用量は、「Gemini 3 Pro」公開時比でGemini 4 Neonが2.8倍、「Gemini 4 Hydrogen」が2.37倍に急増した。定型処理は高速な「Gemini 4 Argon」やGemini 4 Hydrogenへ動的に振り分ける。 管理者のオプトインにより、Anthropicの「Claude Opus 5.5」「Claude Sonnet 5.5」が同日から利用可能になり、来週にはOpenAIモデルのプレビューも始まる。主要3大クローズドソースLLMを単一基盤で提供する唯一のハイパースカラーになるという。 データ基盤「Agentic Data Cloud」では、プレビュー版の「Knowledge Catalog」がメタデータやデータリネージを提供する。社内検証では精度が約4倍に向上し、レイテンシを最大33％、消費トークン数を最大75％削減したとしている。データ移動なしで「Amazon Web Services」（AWS）や「Microsoft Azure」のデータも活用できる。「Databricks」「Snowflake」への自然言語クエリは同日プレビューを開始した。 ガバナンス面では統合管理コンソールを導入し、「Google Cloud Identity」「Microsoft Entra ID」「Okta」と連携してAIエージェントのIDと権限を管理する。実行環境は短命なマイクロVM（仮想マシン）サンドボックスで、ファイアウォール「Agent Gateway」と防御機能「Model Armor」で保護する。企業データはモデルの学習に使われない。 Salesforceとの提携拡大に加え、Adobe、Atlassian、Datadog、GitHub、Oracle、ServiceNow、Workd",
+      "description": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+    },
+    "japan-f3be1ec2453d": {
+      "id": "japan-f3be1ec2453d",
+      "kind": "japan",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-11T07:00:03.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003959/10014481/2048",
+      "ogTitle": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "ogDescription": "",
+      "excerpt": "日立製作所（以下、日立）とSakana AI（東京都港区）は12月11日、サイバーセキュリティおよびソブリンAI分野における戦略的アライアンスの締結を発表した。Sakana AIが開発した「国産AIモデル」による各産業の高度化を図る。 今回の提携では、Sakana AIの研究やプロダクト開発の技術と、日立が持つ社会インフラやサイバーセキュリティの知見を組み合わせ、AIによるサイバー防御の高度化や、「ソブリンAI基盤」の開発を目指す。 Sakana AIのデビッド・ハCEOは提携発表の記者会見に寄せたビデオメッセージの中で、「日立は何世代にもわたって『ジャパニーズクオリティ』をけん引しており、セキュリティが最も重要になる鉄道や電力網、工場を動かしている。両社が協力すれば、日本のセキュリティの枠組みを日々の実践に変えられる」とコメントした。 サイバー防御の高度化においては、セキュリティに特化したSakana AIのLLM基盤「Sakana Fugu Cyber」と、日立のOT（制御・運用技術）システムに関する知見を組み合わせ、AIがシステムの脆弱（ぜいじゃく）性を探し、物理機器や生産・業務への影響まで分析する仕組みを作る。修復コードの生成と動作検証もAIが担うが、それらを適用するかは人間の専門家が最終的に判断するという。 ソブリンAI基盤の開発では、Sakana AIが事前学習から自社で手掛ける国産AIモデル 「Sakana Sawara」 （以下、Sawara）などを使い、各産業の業務に適したAIモデルの構築を検討する。データ主権を確保できるよう、オンプレミス環境でのモデル提供や、ソブリンクラウド基盤の実現も目指す。 日立の吉田順氏（Head of AI CoE）はSawaraへの期待について、事前学習から国内で行う「透明性の高いモデル」は顧客の需要が根強く、Sawaraがそのニーズを満たすモデルの一つになるとの見方を示した。また、単にSakana AIのモデルを利用するだけでなく、「一緒に新しいことをやっていく」ことを重視すると強調した。 両社はサイバー防御で得た攻撃手法や脆弱性の知見を、AIそのもののセキュリティ強化に生かす仕組みも検討する。AIモデルやAIエージェントの振る舞いを制御する「ガードレール」に知見を反映し、日立が持つ鉄道、電力、製造などのシステムで検証する。日立は一連の成果を、セキュリティサービス 「HMAX Cyber」 の強化に生かすとしている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋ 編集記者。市場調査会社でのエンジニア職を経て、2022年アイティメディア入社。キーマンズネット編集部、社内のデータ分析基盤構築担当、ITmedia エンタープライズ編集部を経て現職。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能 「トイレ」に凝ったらAI需要で大躍進――TOTO、利益の7割かせぐ「半導体」ビジネスの正体 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ 【解説】キオクシアなぜ急成長？ 半導体メモリって何？ AIブームを見通すための基礎知識 OpenAI、「",
+      "description": ""
+    },
+    "trending-a44c7aa65560": {
+      "id": "trending-a44c7aa65560",
+      "kind": "trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {
+        "stars": 23456,
+        "starsToday": 1556,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653",
+      "ogTitle": "GitHub - langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "ogDescription": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integra...",
+      "excerpt": "English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The free tier includes LangBot Models so you do not need your own API key, and platforms like QQ connect with a QR scan. This installs lbctl , the LangBot CLI, and starts LangBot natively (Python is set up automatically) or with Docker. No admin rights are required. When it finishes, open http://localhost:5300 . Run lbctl upgrade whenever you want to update. See the docs for Docker · Manual · BTPanel · Kubernetes Click Star and Watch in the top-right corner of the repository to follow new releases and updates. These adapters are maintained by the community and sit outside official testing coverage: For per-platform details such as streaming and media support, see Platform Features . Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Bailian, Zhipu, Moonshot and xAI, or run local models through Ollama and LM Studio. You can also plug in existing apps from Dify, Coze, n8n and Langflow, and connect external tools over MCP. See the full list of supported providers in the documentation . Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code sandbox. You manage bots, processors (Chat / Agent / Workf",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python"
+    },
+    "trending-e1010a77c96a": {
+      "id": "trending-e1010a77c96a",
+      "kind": "trending",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "GitHub Trending",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {
+        "stars": 12424,
+        "starsToday": 1312,
+        "language": "CSS"
+      },
+      "image": "https://opengraph.githubassets.com/5b2ac6f49fa7b78387b4414db101b0375bff6fd585ed7854906e7e78c6b11938/XiaomingX/ai-money-maker-handbook",
+      "ogTitle": "GitHub - XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "ogDescription": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English versi...",
+      "excerpt": "欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS"
+    },
+    "trending-29dc868a13d9": {
+      "id": "trending-29dc868a13d9",
+      "kind": "trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub Trending",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {
+        "stars": 71123,
+        "starsToday": 1279,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/17e4b20dc3c6bfa5f27182ae11e85deb3d09322de19a4ef4fa25bc9aa018b343/hindsightai/hindsight",
+      "ogTitle": "GitHub - hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+      "ogDescription": "Hindsight: Agent Memory That Learns. Contribute to hindsightai/hindsight development by creating an account on GitHub.",
+      "excerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI : the company behind Hindsight now goes by its name, at hindsight.ai . The project stays MIT licensed, now at github.com/hindsightai . Read the announcement → Hindsight is the most accurate agent memory system ever tested according to benchmark performance. It has achieved state-of-the-art performance on the LongMemEval benchmark, widely used to assess memory system performance across a variety of conversational AI scenarios. The current reported performance of Hindsight and other agent memory solutions as of January 2026 is shown here: Live, continuously updated results — including per-model accuracy, latency and cost — are published at benchmarks.hindsight.ai . The benchmark performance data for Hindsight has been independently reproduced by research collaborators at the Virginia Tech Sanghani Center for Artificial Intelligence and Data Analytics and The Washington Post. Other scores are self-reported by software vendors. Hindsight is being used in production at Fortune 500 enterprises a",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python"
+    },
+    "trending-5fce3c914fe9": {
+      "id": "trending-5fce3c914fe9",
+      "kind": "trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source": "GitHub Trending",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {
+        "stars": 93176,
+        "starsToday": 675,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417",
+      "ogTitle": "GitHub - koala73/worldmonitor: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "ogDescription": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. - koala73/worldmonitor",
+      "excerpt": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at www.worldmonitor.app , so please don't present a fork as the official site. Documentation · Releases · Contributing The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and colour themes. No API key needed. For the full feature list, architecture, data sources, and algorithms, see the documentation . All site variants and desktop binaries are built from a single codebase and ship from the same release process. The table below clarifies maintenance status so you know which surfaces are safe to depend on. Issues filed against any of the above are triaged from the same backlog — see the issues board for currently-open work. One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data): This clones into ./worldmonitor (or reuses your checkout), generates the required secrets, starts the stack, and seeds data. Then open localhost:3000 . Options: --dir , --port , --no-seed , --no-build , passed after bash -s -- (see scripts/install.sh --help ). API keys are optional. Details, production notes, and uninstall: SELF_HOSTING.md . Local development (hot-reload Vite server): Requires N",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript"
+    },
+    "trending-38c3408d933a": {
+      "id": "trending-38c3408d933a",
+      "kind": "trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub Trending",
+      "published": "2026-12-12T10:31:28.700Z",
+      "metrics": {
+        "stars": 209840,
+        "starsToday": 643,
+        "language": "JavaScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6",
+      "ogTitle": "GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "ogDescription": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - DietrichGebert/ponytail",
+      "excerpt": "He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code · -41% time · -26% cost · -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: less code, no less safe. Method, per-task tables and limits: benchmarks/results/2026-10-07-agentic.md . The rule was never \"fewest tokens.\" It is: write only what the task needs, and never cut validation, error handling, security, or accessibility. The code ends up small because it is necessary, not golfed. Lower cost and latency are a side effect. You ask for a date picker. Without Ponytail, the agent installs a date picker library or builds a whole calendar by hand: 335 lines. Ponytail 5 first looks at what is already there: the repo has an Input component, and every browser has a date picker. It puts the two together. 10 lines. /ponytail-revi",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript"
+    },
+    "usage-1f228d24fd1af540": {
+      "id": "usage-1f228d24fd1af540",
+      "kind": "usage",
+      "title": "スマートグラスはRokidを買えば間違いない",
+      "url": "https://note.com/shi3zblog/n/n0a434ef226fc",
+      "source": "hatena",
+      "host": "note.com",
+      "language": "ja",
+      "publishedAt": "2026-12-12T05:45:52.000+09:00",
+      "published": "2026-12-12T05:45:52.000+09:00",
+      "metrics": {
+        "observedAt": "2026-12-12T10:31:28.700Z",
+        "hb": 392
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-12T10:31:28.700Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "スマートグラスと呼ばれるものは数あるが、ついにマトモに遊び倒せるものが出てきた。言うまでもなく、Rokid Glassである。 Rokidは半年ほど前に買ったのだが、最初はなんというか、他のAIグラスと同じく、鬱陶しいなと思っていた。 ただ、技研まわりでもそれ以外でも、圧倒的にEven G2が流行っていて、まあなんとなくそっちがいいのかなと思っていたのだが、Rokidにしたことは大正解だった。 どのくらい大正解だったかというと、僕の周りでこの一週間でRokidを購入した人が4人もいる。 この4人は性別も仕事もバラバラだが、ある人は僕がかけているRokidをかけてすぐに「買う」と言ってその場で10万円を支払った。 僕は別にRokidの回し者ではないが、Rokidグラスが凄いという話はいまのうちにいっておかないと損しそうだから言っておくことにする。 Rokidが他のグラスと比べて何が優れているか? まず、カメラとディスプレイの両方を備えていること。なんなら、ディスプレイなしモデルもある。 そして半年後にはカラー版が登場することが発表された。 カラー版が出るのを待つのではなく、カラー版が出たら当然のように買う。そういう心構えでいたい。 Rokid Color Rokidは、最先端の空間コンピューティング技術を搭載したARグラスで未来を切り拓きます。いつでもどこでも没入感のあるスマ global.rokid.com カラー版が出るということは、今のRokidは、半年後にブレイクする寸前のプロダクトのプロトタイプであるとも言える。 Rokidグラスの何がそんなに素晴らしいのか? それはAndroidだということだ。 Even G2を同僚の篠山が使っていたので、プログラミングとかできるのかなと思って調べてみたが、確かにプログラミングそのものは可能なのだが、それはかなり限られた環境でしかできないものだった。 それに比べるとRokidの中身はただのAndroidだ。 Androidであるということは、ホームアプリ、いわゆるOSにおける「シェル」を変更できるということである。 そして当然、今はプログラム可能なものはなんでもAIがコーディングできるので、このシェルを自分好みに作ればいいのだ。 そこで僕はRokidにTailscaleをインストールして自分のVPNに接続できるようにし、バックエンドに継之助やMacを接続していつでも自分のtmuxセッションにアクセスできるアプリを作ってそれをホームアプリ化した。 tmuxセッションにいつでもアクセスできる 僕の仕事の大半はtmuxセッションで行われるため、これはかなり便利に使える。30以上のtmuxセッションにRokidからアクセスして確認したり、音声でプロンプトを打ったりできるようにした。 他にもGMail、Twitter、それと独自に収集したAIニュースをクロスメディアバーのようにM5StickCからコントロールできる。 M5StickC + ジョイコン これが予想外に便利で、もはや手放せないレベル。M5StickCはBluetooth LEでRokidに接続し、快適に操作できる。 さらに、ボイスレコーダーや音声で新機能を思いつくと、自動的に追加する機能もつけた。つまりユーザーにあわせて自分で進化するOSというわけだ。 こいつをホームアプリとして設定してしまうと、本当に自分だけのために作り込まれたツールという感じで非常に便利だ。 半年後に出るカラー版は、ただこれが正常進化するだけだ。さらには視線追跡や指輪対応など新機",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shi3z",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/note.com/shi3zblog/n/n0a434ef226fc",
+        "source": "hatena",
+        "count": 392
+      }
+    },
+    "usage-dc6cc7a17c6b42b7": {
+      "id": "usage-dc6cc7a17c6b42b7",
+      "kind": "usage",
+      "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
+      "url": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-07T20:08:35+09:00",
+      "published": "2026-12-07T20:08:35+09:00",
+      "metrics": {
+        "observedAt": "2026-12-12T10:31:28.700Z",
+        "hb": 0,
+        "likes": 22,
+        "saves": 13
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-08T06:45:03.079Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！一人アドカレ７日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の７日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 GitHub Copilot Advent Calendar 2026 この記事が少しでも参考になったら、 ぜひいいね・共有 をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ GitHub Blog に、「 When chat is the wrong UI 」（Burke Holland さん）という記事が出ています。タイトルどおり、「チャットって、たいていの場面で最適な UI じゃないよね？」という話です。 ブログの中に、こんな一節があります。 Stop asking GPT-5.6 Sol Max to \"stage and commit\". 「stage and commit」のような操作を、毎回エージェントに頼むのはやめよう、という呼びかけです。ちなみに私は、長いタスクを自律的にやらせるときは完全にエージェントに任せていますが、細かい変更や小規模なタスクでの Git 操作は、VS Code の標準機能の Source Control や GitLens などで済ませています（たまにめんどくさいときは、チャットで任せています(-_-;)笑）。なので、この指摘は自分の悩みというより、「ブログの言っていることを、実際に手を動かして確かめてみたい」という動機で読みました。 この記事は、 ブログの流れに沿って、書かれている例を VS Code で作ってみる 記事です。ブログの要点を整理しつつ、Connect 4、「stage and commit」のボタン化、SQLite ビューアの 3 つを、実際に作って動かします。 この記事で分かること: ブログの主張（チャットが標準になった理由と、Canvas が向いている場面）を、原文に沿って整理したもの Canvas が「小さなフルスタックアプリ」と呼ばれる理由 「毎回頼む」を「一度作る」に変える考え方と、損得の測り方 ブログの例を VS Code で再現した 3 つのデモ（Connect 4、Git 操作パネル、SQLite ビューア）と、その実測値 公式が挙げている Canvas の活用例と、実務で使えそうな場面 この記事は、ブログの内容を日本語で整理して、自分の環境（2026年12月7日時点の VS Code）で試した記録です。ブログで紹介されている画面は「GitHub Copilot アプリ」のものです。VS Code では、Canvases は Copilot ハーネスのセッションで使える機能（1.142 時点では Preview、設定 chat.canvases.enabled を ON）として案内されています。バージョンによって仕様が変わる可能性があるので、実際に試す前に 公式ドキュメント も見てください。 TL;DR ブログの主張 チャットは「みんなが何をしたいか分からない」から生まれた万能 UI。でも、 自分が何をしたいか分かっている作業 なら、専用の画面を作ったほうがいい。その専用画面が Canvas です。 試した 3 つのこと 試したこと 結果 Connect 4 を作る ✅ 約 3 分半・60.2 クレジッ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809"
+    },
+    "usage-dfc235860d9be092": {
+      "id": "usage-dfc235860d9be092",
+      "kind": "usage",
+      "title": "【AWS re:Invent 2026 まとめ】結局どれが大事？厳選50アップデート＆注目5機能を実機検証してみた",
+      "url": "https://qiita.com/KyoyaNishida/items/0c1c506240fec978caf0",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-08T14:34:13+09:00",
+      "published": "2026-12-08T14:34:13+09:00",
+      "metrics": {
+        "observedAt": "2026-12-12T10:31:28.700Z",
+        "hb": 0,
+        "likes": 24,
+        "saves": 10
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-09T04:46:57.400Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに AWS re:Invent 2026が、12月4日に終わりました。 基調講演ではAIエージェントの話題が中心で、新しいモデルやチップも発表されました。 ただ、AWSのWhat's Newを数えると、11月だけで483件の発表がありました。 re:Invent週の発表を足すと、さらに増えます。 正直、全部を追うのは無理だと思いました。 しかも、話題になった発表ほど、東京リージョンでは使えないものが多いです。 逆に、地味だけど明日から効く変更は、re:Inventの2週間前（pre:Invent）にまとめて出ていました。 そこでこの記事では、全発表の中から50個を選び、それぞれに「いつの発表か」「東京で使えるか」を付けて仕分けました。 最初の10個だけ読めば、自分の環境に関係ある変更はだいたい押さえられるようにしています。 あとで読み返せるように、ストックしておくと便利です。 この記事の読み方 各項目の最初の行には、発表日、状態（GA、プレビュー）、東京で使えるかどうか、料金を書いています。 東京の書き方は4種類です。 東京: あり … AWSのページに東京（Tokyo）と書いてある 東京: 全商用 … 「すべての商用リージョン」とだけ書いてある。たぶん東京でも使えるが、名指しでは確認していない 東京: なし … リージョンが書いてあり、東京が入っていない 東京: 記載なし … リージョンが書いていない 日付は2026年です。 re:Inventの会期は11月30日〜12月4日なので、それより前の日付はpre:Inventの発表です。 情報は12月6日時点で、AWSのWhat's Newと製品ページで確認しました。 性能や値下げの数字は、すべてAWSの発表どおりです。 基調講演は5本。Wernerの基調講演がない年だった 2026年の基調講演は、次の5本でした。 Developer Keynote（11/30）: Amplifyの作り直し、Kiroのチーム向け機能など CEO Keynote（12/1）: Matt Garman氏。新モデルのErgo、エージェントの統制、DuckDB、新チップなど、目玉のほとんどがここ Data & AI Keynote（12/2）: Swami Sivasubramanian氏。Auroraの新機能、Ops Agentなど Partner Keynote（12/2）: パートナー向けの制度の変更 Technical Innovations Keynote（12/3）: Trainium4、EBSの新しいボリュームの紹介 毎年おなじみだったWerner Vogels氏の基調講演と、Monday Night Liveは、今年の公式日程にありませんでした。 楽しみにしていた人には、少しさみしい年だったかもしれません。 今年のテーマを一言で言うと、「AIエージェントを本番で動かすための統制」です。 エージェントに予算を持たせる、ルールを守らせる、IDを付ける、動きを見張る、という機能がそろって出ました。 ただし、その多くはプレビューで、東京では使えません。 まず確認したい10個（既存の環境に効く変更） ここは、何もしなくても自分の環境に影響が出るものや、すぐにコストが下がるものです。 1. CloudFormationとCDKに、削除事故を止めるチェックが88個入った 11/30｜状態の明記なし｜東京: 全商用｜追加料金なし CloudFormationに、AWSが管理する「proactive controls」",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "KyoyaNishida"
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 8711,
+      "downloads": 244580,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3504,
+      "downloads": 24144575,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1826,
+      "downloads": 2793716,
+      "createdAt": "2026-12-05T18:27:15.000Z",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "ok",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

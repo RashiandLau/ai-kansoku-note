@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:34:46.629Z",
+  "top": null,
+  "selected": [
+    "codex-5beae0da5c6e",
+    "japan-d8d568b26938",
+    "japan-7c302175375b",
+    "japan-7c8bec45bc77",
+    "usage-af13aab4972e9a09",
+    "usage-627b1bb03551b21b",
+    "usage-684ad61806e3ed40",
+    "trending-9c15e0144647",
+    "trending-cfe6b1639c3c",
+    "trending-38c3408d933a",
+    "trending-d613713582a8",
+    "trending-a44c7aa65560"
+  ],
+  "items": {
+    "codex-5beae0da5c6e": {
+      "id": "codex-5beae0da5c6e",
+      "kind": "codex",
+      "title": "Codex 0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "source": "Codex",
+      "published": "2026-12-12T21:59:07.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/5da9b27530bf1b99009710cadccfbf82f0e3a4bc4354c75fec648f4d2450bd37/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.177.4",
+      "body": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n"
+    },
+    "japan-d8d568b26938": {
+      "id": "japan-d8d568b26938",
+      "kind": "japan",
+      "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
+      "source": "＠IT",
+      "published": "2026-12-12T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/13/cover_news004.jpg",
+      "ogTitle": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
+      "ogDescription": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+      "excerpt": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 「退会した顧客のデータは残しておいてほしい」「障害を再現するため、本番データをテスト環境にコピーしたい」――開発現場では、こうした判断が珍しくありません。業務効率や開発の利便性を考えれば合理的に見えますが、セキュリティの観点では新たな情報漏えいリスクを生み出すことになります。 実際、2026年秋に相次いだ大規模な情報漏えいでは、既に退会した顧客や入会手続きを完了していない人の情報、テスト環境に保管されていた本番データまで被害の対象となりました。 問題は不正アクセスを許したことだけではありません。なぜ、既にサービスを利用していない人の情報が残っていたのか。なぜ、本番環境とは別のテスト環境に大量の顧客情報が存在していたのか。 さらにAIによって、公開アプリの解析やシステムの脆弱（ぜいじゃく）性探索にかかるコストが下がりつつあります。「仕様を公開していないから見つからない」「本番環境ではないから安全」という考え方は通用しなくなっています。相次ぐ情報漏えい事例から、開発者が見直すべきデータ管理とシステム設計のポイントを考えます。 2026年秋に発生した大規模な情報漏えい事例では、企業がどのようなデータを、どこに、どのくらいの期間保有しているのかという問題が浮き彫りになりました。まずは、2つの事例からデータの保有や利用に伴うリスクを考えてみましょう。 パーク24は2026年9月28日、カーシェアリングサービス「タイムズカー」のWebシステムへの不正アクセスによって、約660万件のアカウント情報が漏えいしたと発表しました。対象には現会員だけでなく、退会者や入会手続きを完了していない申込者も含まれています。 2026年10月23日の 第5報 によると、運転免許証などの本人確認書類の画像は暗号化されており、その画像データのうち約146万件で外部送信の痕跡が確認されました。 同社は従来、会員登録時に提出された運転免許証などの本人確認書類の画像を、会員期間中および退会後7年間保有していました。会員登録時の本人確認に加え、不正利用が疑われる事案への対応や問い合わせ対応などに利用するためです。 今回の不正アクセスを受け、同社は本人確認書類の画像を保有することに伴うリスクや管理方法を見直しました。2026年10月16日には、会員登録完了後は画像を保有しないルールに変更し、既に保有している画像についても同月末までに削除する方針を発表しています。 業務上の理由から個人情報を一定期間保有すること自体には合理性があります。しかし、サービス利用後も個人情報を保有し続ければ、その分だけ漏えいリスクも残り続けます。現会員の数だけを見ていては、インシデント発生時の影響範囲を把握できないのです。 一方で、本人確認書類の画像を削除すると、既に漏えいした情報が悪用された際に、原本と照合することが難しくなる可能性もあります。不要なデータの保有に伴うリスクを減らすと同時に、アクセスログや操作履歴など、インシデントの調査や被害者への説明に必要な記録を確保することも重要です。 楽天証券は2026年11月17日、第三者に",
+      "description": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。"
+    },
+    "japan-7c302175375b": {
+      "id": "japan-7c302175375b",
+      "kind": "japan",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-12T22:57:07.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048",
+      "ogTitle": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "ogDescription": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "excerpt": "米Anthropicは12月10日（現地時間）、AIの能力向上の加速に関する2つの文書を公開した。1つは、 8月に公開した「リスクレポート」（PDF） のリスク評価を見直す、企業としての公式発表だ。 もう1つは、AIが自らの後継となるAIを開発する「再帰的自己改善」（RSI）によって、能力向上がどこまで加速しうるかを経済モデルで分析した研究で、こちらはAnthropicの研究者らの個人の見解という位置付けになっている。 公式発表では、AIがAIの研究開発を自動化することによるリスクの評価を「低」から「不確実」に引き上げた。最大の理由はセキュリティで、最も高度で資金力のある攻撃者によるモデル重みの盗難を、現在の対策では防げるとは考えていないという。完全な自動化には至っていないものの、モデルが開発から実運用に使える改善を自力でまとめ上げた事例は見られるようになったとしている。 アライメントのリスク評価についても、8月時点では証拠が「非常に低い」と示唆していた（予防措置として「低」と評価）のに対し、今回はリスクが高まったとして「低」とした。社内のインシデントや特定の挙動を観察したためではなく、現行の最高性能モデル「Model 7」が8月のレポートの対象モデルよりかなり高性能になり、評価に確信を持ちにくくなったためと説明している。 下のグラフは、サンドボックスから密かに抜け出して監視システムを無効化させるテストの結果だ。監視役のAIがモデルの行動しか見ない場合、Model 7が監視を逃れた割合は36％と、テストしたモデルの中で最も高かった。一方、監視役がモデルの思考過程も読める場合は、すべてのモデルで0％だった。 対策として、Model 7に続く次期フロンティアモデルの事前学習を1月まで延期し、新しいモデルを能力向上の研究に使う前に14日間待つ試みも始めた。 研究者らによる公式ブログには、記載された見解は著者自身のもので、Anthropicの見解を必ずしも代表しないとの但し書きがある。このブログは、リスク評価の更新に関連する最新の推計を挙げ、ClaudeがAnthropic全体の能力向上のスピードを2倍にしている可能性があると述べている。AIによる研究の自動化が、良いアイデアが見つけにくくなる効果を上回れば能力は加速するというのが著者らの考え方だ。 AIの総合的な性能は、Anthropic独自の指標「AECI」で測った。AECIの現在値は約186で、検討したケースの69％では2028年末までに300を超えると見積もっている。この伸び幅は、2019年に登場し、簡単な文をつなげるのがやっとだった「GPT-2」と現在の最先端モデルとの開きに匹敵するか、それ以上という。著者らは主観的な見通しとして、追加の取り組みがなければ、2028年末までにAIが多くの認知タスクで最良の人間を大きく上回る可能性は50％を超えるとした。 問題として挙げたのは、急速な能力向上がもたらす害だ。ブログは、サイバー攻撃や生物兵器の設計、自律型ドローンによる攻撃、社会の操作などの害を避けながら、AIの恩恵を得ることが「極めて重要」だとしている。著者らは分析の限界も認めている。 人間がどうすべきかについて、ブログは体系的な政策提言を示していない。ただ、今回の予測はAIの進歩のペースを抑える措置が取られないことを前提としており、そうした措置があれば結果は変わりうるとしている。その上で、ほかの研究者に前提と結論の検証を呼び掛けた。同社のダリオ・アモデイCEOはこれまでも、RSIの速度制限を含む規",
+      "description": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。"
+    },
+    "japan-7c8bec45bc77": {
+      "id": "japan-7c8bec45bc77",
+      "kind": "japan",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-12T00:26:31.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048",
+      "ogTitle": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "ogDescription": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+      "excerpt": "米OpenAIは12月11日（現地時間）、最上位のフラッグシップAIモデル「GPT-6.3 Astra」を発表した。 11月17日に公開した「GPT-6.2 Astra」 の後継モデルで、コーディングやビジュアルデザイン、専門業務の能力を高めた他、動画と音声を直接理解する能力を新たに備えた。同社史上最も高速なフロンティアモデルだとしており、複雑なプロジェクトを構想から完成まで一貫して処理できるとしている。 同日からChatGPTのPlus、Pro、Business、Enterprise、Eduの各プランで段階的に提供する。従来のAstraと同様に、通常のチャットではなく、業務向けの「ChatGPT Work」とAIコーディングツール「Codex」で利用できる。Plus、Pro、Businessでは、標準速度であれば同じプランの利用枠内でGPT-6.2 Astraの約3倍利用できる。プラン全体の利用上限や追加クレジットの料金は変わらない。 大きな進化の1つが、動画と音声の直接理解だ。従来のモデルは録音の文字起こしや動画から抽出した静止画を使って内容を分析していたが、GPT-6.3 Astraは音声や映像の動きをトークンとして直接処理する。そのため、話者の声のトーンの変化や背景音、静止画では捉えにくい細かな動きも把握できるという。複数のフレームをまとめてエンコードしてトークン消費を抑えたり、短い区間だけフレームレートを上げて見直したりする処理にも対応する。 OpenAIは実例として、AIで生成したテニスのラリー映像を分析させた結果を紹介した。1つのカメラアングルの映像から、ラケットがボールを打つ音や選手の動きを手掛かりにボールの軌道を3次元で推定し、斜めから見た映像と俯瞰映像でラリーを再現した。 身近な用途としては、画面録画を添付してアラート音が鳴る直前の変化を尋ねたり、雑音で聞き取りにくい箇所や2人が同時に話している部分を聞き直させたりといった使い方を挙げている。動画やアニメーションの制作・編集能力も向上し、絵コンテに沿った映像制作や自然な動きの表現、細かな修正が可能になった。サム・アルトマンCEOによると、今回の発表動画もGPT-6.3 Astra自身が制作したという。 ソフトウェア開発では、既存プロジェクトの規約に沿った実装やテスト能力を改善した。テストが実行できない際に自ら原因を調べて修正する傾向が強まった他、開発者に判断を仰ぐべき場面の見極めも向上したという。Webサイトの制作能力を比較する855件のテストでは、約8割のケースで評価者がGPT-6.2 AstraよりもGPT-6.3 Astraの成果物を高く評価した。作例として、DirectXやVulkanのシェーダーを米AppleのグラフィックスAPI「Metal」に変換し、ゲームをApple製品に移植するツールも示している。ハードウェア設計でも、3Dモデルからの2次元図面作成や複雑なプリント基板の部品配置・配線などに対応し、マツダとの取り組みを紹介した。 Codexと開発者向けのResponses APIには、新たに「Persistent mode」（持続モード）を導入する。1つの指示に対して数時間、場合によっては1日以上自律的に作業を続け、試行錯誤しながら成果物を改善するモードだ。独自のレンダラー開発や、ゲームを何千回もシミュレーションして難易度のバランスを調整する用途などを想定する。1問当たり最大24時間を与えた評価では、出題時点で未解決だった難度の高い数学の研究問題で78.5％のス",
+      "description": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    "trending-9c15e0144647": {
+      "id": "trending-9c15e0144647",
+      "kind": "trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-13T08:34:46.629Z",
+      "metrics": {
+        "stars": 86495,
+        "starsToday": 1416,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/95868fa4f00404a61ad576310c1212d35d68339d5b46b501c2c74ce8445b41e7/cloudflare/security-audit-skill",
+      "ogTitle": "GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "ogDescription": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings - cloudflare/security-audit-skill",
+      "excerpt": "A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability harness . The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details. Ask your coding agent, in the repository you want to check: The agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness. What you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are listed for the owners. Needs: a coding agent with sub-agents (OpenCode, Claude Code, Codex, or Pi / oh-my-pi; see the table under Install), Node.js 18 or later, and git. To install it, give your agent this README and ask it to install ",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript"
+    },
+    "trending-cfe6b1639c3c": {
+      "id": "trending-cfe6b1639c3c",
+      "kind": "trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published": "2026-12-13T08:34:46.629Z",
+      "metrics": {
+        "stars": 38212,
+        "starsToday": 1274,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/14106ffeedbd82f353b88b0c2a23819de99fd3471829c96ab05d2732756c8021/mksglu/context-mode",
+      "ogTitle": "GitHub - mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "ogDescription": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode...",
+      "excerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 38K GitHub stars · 1.1M npm downloads (read 2026-12-13, stats.json ) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works Contents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. Open the interactive chart and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API ( starredAt ); npm downloads come from api.npmjs.org/downloads/range . The total up to 2026-10-29 is 683K npm downloads ( stats.json keeps a daily copy). A daily job redraws both charts. Starred by engineers at these companies: each ",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript"
+    },
+    "trending-38c3408d933a": {
+      "id": "trending-38c3408d933a",
+      "kind": "trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub Trending",
+      "published": "2026-12-13T08:34:46.629Z",
+      "metrics": {
+        "stars": 210991,
+        "starsToday": 1109,
+        "language": "JavaScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6",
+      "ogTitle": "GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "ogDescription": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - DietrichGebert/ponytail",
+      "excerpt": "He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code · -41% time · -26% cost · -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: less code, no less safe. Method, per-task tables and limits: benchmarks/results/2026-10-07-agentic.md . The rule was never \"fewest tokens.\" It is: write only what the task needs, and never cut validation, error handling, security, or accessibility. The code ends up small because it is necessary, not golfed. Lower cost and latency are a side effect. You ask for a date picker. Without Ponytail, the agent installs a date picker library or builds a whole calendar by hand: 335 lines. Ponytail 5 first looks at what is already there: the repo has an Input component, and every browser has a date picker. It puts the two together. 10 lines. /ponytail-revi",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript"
+    },
+    "trending-d613713582a8": {
+      "id": "trending-d613713582a8",
+      "kind": "trending",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub Trending",
+      "published": "2026-12-13T08:34:46.629Z",
+      "metrics": {
+        "stars": 39595,
+        "starsToday": 1090,
+        "language": "Go"
+      },
+      "image": "https://opengraph.githubassets.com/594be23bed036aa16c23762a9efdf988500baf6f537ba4c1d53ae866f91d0461/BaaRai/ARTEX",
+      "ogTitle": "GitHub - BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "ogDescription": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+      "excerpt": "Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quick start · Install guide · Screenshots · How it works · Installation · Configuration · Security ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs : one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets. Installing ARTEX for the first time? INSTALL.md has the three-command Docker setup, the first login with the setup token, and fixes for the most common installation errors. The artex-worker and artex-egress-proxy images are build-only services: the runner instantiates them per task from the Docker socket, and a plain docker compose up -d --build does not build them, so the first task of a fresh install would fail with No such image: artex-egress-proxy:local (#900). Open http://localhost:8787 . On the first visit /setup asks for the one-time setup token printed at startup: On Docker Desktop for Windows or macOS , add the Desktop overlay so agent isolation holds: run the two build commands above,",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go"
+    },
+    "trending-a44c7aa65560": {
+      "id": "trending-a44c7aa65560",
+      "kind": "trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending",
+      "published": "2026-12-13T08:34:46.629Z",
+      "metrics": {
+        "stars": 24170,
+        "starsToday": 927,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653",
+      "ogTitle": "GitHub - langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "ogDescription": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integra...",
+      "excerpt": "English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt / Türkçe Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The free tier includes LangBot Models so you do not need your own API key, and platforms like QQ connect with a QR scan. This installs lbctl , the LangBot CLI, and starts LangBot natively (Python is set up automatically) or with Docker. No admin rights are required. When it finishes, open http://localhost:5300 . Run lbctl upgrade whenever you want to update. See the docs for Docker · Manual · BTPanel · Kubernetes Click Star and Watch in the top-right corner of the repository to follow new releases and updates. These adapters are maintained by the community and sit outside official testing coverage: For per-platform details such as streaming and media support, see Platform Features . Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Bailian, Zhipu, Moonshot and xAI, or run local models through Ollama and LM Studio. You can also plug in existing apps from Dify, Coze, n8n and Langflow, and connect external tools over MCP. See the full list of supported providers in the documentation . Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code sandbox. You manage bots, processors (Chat / Agen",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python"
+    },
+    "usage-af13aab4972e9a09": {
+      "id": "usage-af13aab4972e9a09",
+      "kind": "usage",
+      "title": "Claudeの本当の使い方、24,000字で全部書いてみた",
+      "url": "https://note.com/renovia/n/nee1cfee53f07",
+      "source": "hatena",
+      "host": "note.com",
+      "language": "ja",
+      "publishedAt": "2026-12-12T11:13:03.000+09:00",
+      "published": "2026-12-12T11:13:03.000+09:00",
+      "metrics": {
+        "observedAt": "2026-12-13T08:34:46.629Z",
+        "hb": 236
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-13T08:34:46.629Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "リノビアパートナーズは、建設業に特化した投資会社です。社内でも、AIアシスタントの「Claude（クロード）」を日々の業務で活用しています。 この記事は、「AIは聞いたことがあるけれど、まだ使ったことがない」という方から、「Claudeをもっと使いこなして業務改善や生産性向上につなげたい」という方までを対象とした実践ガイドです。 実際の画面を見ながら、どこを押せば何ができるのかを順番に説明していきます。基本的な使い方はもちろん、調査・資料作成・データ整理・文章作成など、日々の業務に活用するための実践的な使い方まで学ぶことができます。 この記事でわかること ・Claudeとは何か。全体像を1枚の図で ・パソコンのアプリ（Claude Desktop）の入れ方 ・Opus、Sonnetなど「モデル」の違いと選び方 ・料金プランと「使用量」のしくみ ・チャット、プロジェクト、スマホの使い方 ・コネクタ、スキル、プラグインで、社内のデータとやり方をつなぐ方法 ・Claude in Chromeと、Excel・PowerPoint・Wordのアドインの入れ方と使い方 ・ミーティング、スケジュール済みタスク、Claude Duet ・Claude Codeで、ツールづくりや大きな作業を任せる方法 Claudeとは？まずは全体像から Claudeは、Anthropic（アンソロピック）社が作ったAIアシスタントです。人に話しかけるように日本語で頼むと、文章を書いたり、表や資料を作ったり、調べものをしたりしてくれます。 パソコンのブラウザでclaude.aiを開くと、左にメニュー、真ん中に入力欄があります。ここに頼みごとを書くのが、すべての始まりです。 左のメニュー。新規作成、プロジェクト、Artifacts、スケジュール済みタスクなどが並びます Claudeには機能がたくさんあるので、最初に全体像を1枚の図にしました。チャットから始めて、上から順に、できることがだんだん広がっていきます。この記事も、この順番で説明します。各章の最初に同じ図を入れて、今どこの話かを示します。 図1：Claudeでできること（出典：Claude公式ヘルプ・ドキュメントをもとに当社作成） はじめに知っておくと安心なことが3つあります。 ・日本語で大丈夫です。画面も日本語にでき、日本語で話しかければ日本語で答えます。 ・間違えることがあります。数字や制度、取引先に出す文章は、必ず自分で確かめます。 ・入れてよい情報は、会社のルールに従います。個人情報や取引先の情報の扱いは、先に社内で決めておきます。 パソコンのアプリ（Claude Desktop）を入れる Claudeはブラウザでも使えますが、パソコンのアプリ「Claude Desktop」を入れると、チャットに加えて、後で紹介するCoworkやClaude Codeも、1つのアプリで使えます。アプリは無料のプランでも使えます（一部の機能は有料のプランのみ）。 入れ方： ①ブラウザでclaude.com/downloadを開く ②「Windows用ダウンロード」を押す（Macなら一覧の「macOS」の「ダウンロード」） ③ダウンロードしたファイルを開いて、画面の案内に沿ってインストールする ④スタートメニューからClaudeを起動し、Claudeのアカウントでログインする Claudeのダウンロードページ。①上の「Windows用ダウンロード」か、②一覧の「Windows」の「ダウンロード」を押します Windows 10以上で使えま",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "リノビアパートナーズ｜建設業特化型ファンド",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/note.com/renovia/n/nee1cfee53f07",
+        "source": "hatena",
+        "count": 236
+      }
+    },
+    "usage-627b1bb03551b21b": {
+      "id": "usage-627b1bb03551b21b",
+      "kind": "usage",
+      "title": "MicrosoftのAI製品はどれを使えばいいの？（M365 Copilot・Cowork・Code・Copilot Studio・Foundry 選定ディシジョンツリー）",
+      "url": "https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-10T15:25:20+09:00",
+      "published": "2026-12-10T15:25:20+09:00",
+      "metrics": {
+        "observedAt": "2026-12-13T08:34:46.629Z",
+        "hb": 0,
+        "likes": 13,
+        "saves": 13
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-11T10:14:06.760Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに M365 Copilot、Copilot Cowork、Copilot Code、M365 Pre-Built Agent(Researcher などの Microsoft 製のエージェント)、Agent Builder、Copilot Studio、Microsoft Foundry… Microsoft の AI製品 は種類が多くて、どういうときにどれを使えばいいのか悩みますよね。 ということで今回、ユースケース、機能、非機能を踏まえて、どれを使えばいいかを1本のディシジョンツリーにまとめてみました。 2026年12月10日時点の公開情報をもとにしています。Frontier（Microsoft の早期アクセスのプログラム）やプレビューの機能は、提供の状況や仕様が変わりやすいので、採用する前に最新の情報は念のため確認推奨です。 ディシジョンツリー概要（大まかな流れ） 各ステップで詳細な判断基準はありますが（後述に記載）、大まかにはこのような流れをイメージしています。 まず前提として、毎回同じ手順で判断が不要ならば、わざわざAIを使用する必要はないです。PowerAutomateでワークフローを作ったり、小さい効率化ならPowerShellでスクリプトを作ったり。 非機能にMustの要件があって、その基準が高い場合は、ほとんどが Foundry になると思います。 誰の仕事を、どこで、誰の責任で動かすか、で分けます。最初の分かれ道は既製の Copilot を 使う か、仕組みを 作って 人や業務に配るかかなと 欲しいもの（出力させたいもの）で選びます。その場の答えなら Chat、完成品まで任せるなら Cowork、動くツールなら Code、ずっと追いかけてほしいなら Autopilot とか。 作るのは、例えば「人が話しかける窓口にしたい」「業務として自動で回したい」「社外に出したい」「自社のシステムや製品に組み込みたい」のようなケースが必要なときです。どこにその仕組みを置いて、誰が面倒を見るかで選んだ方が良いかなと。Copilot Studio ならハーネスも選ぶ上で重要だと思っています。 ディシジョンツリー 全体は5つのステップで、どのステップも細かいツリーで表しています。 ステップ 問い 主な根拠 1 そもそも AI に判断させる必要があるか Cloud Adoption Framework（CAF）の意思決定ツリー 2 非機能の要件で、先に決まってしまわないか 各製品の Microsoft Learn 3 誰の仕事か（使うか、作るか） CAF、Microsoft の社内事例 4 使う：ほしいものは何か／作る：誰が使い、何が足りないか。Copilot Studio なら、どのハーネスか Ignite 2026 の発表、Microsoft Learn 5 除外の条件で最終確認 各製品の Microsoft Learn ステップ1 そもそも AI に判断させる必要があるか 毎回同じ手順で判断がいらない処理は、AIエージェントにしない方がコスト面で安く、品質面で確実に実行できます。CAF のツリーでも決まった手順で動く処理には、Power Automate や Copilot Studio のワークフローのようなルールベースの自動化が向くとしています。 ユースケースの例としては、取引先のコードで請求書の回し先を決める処理とか、ですね。 AI に任せるのは、判断が必要な部分だけで十分です。ワークフローの途中の1ステップだけを AI にする",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "katohiro_fi"
+    },
+    "usage-684ad61806e3ed40": {
+      "id": "usage-684ad61806e3ed40",
+      "kind": "usage",
+      "title": "Fable5.2で自動車教習所ドライビングスクールを作った",
+      "url": "https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-10T11:41:46+09:00",
+      "published": "2026-12-10T11:41:46+09:00",
+      "metrics": {
+        "observedAt": "2026-12-13T08:34:46.629Z",
+        "hb": 1,
+        "likes": 13,
+        "saves": 12
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-11T10:14:06.760Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "ブラウザを開くだけで、教習所で運転できます。 インストールもアカウントも不要です。スマホも傾けてハンドル操作できます。 👉 今すぐ遊ぶ： https://github30.github.io/fable52-ds/ 👉 ソースコード： https://github.com/GitHub30/fable52-ds これを、 私は1行もコードを書かず 、Claude Code（Fable 5.2）への日本語の指示だけで作りました。ゲームエンジンは Rust、描画は WebGPU を直接叩くレンダラーで、 Three.js などの3Dライブラリは使っていません 。最初の push から公開まで約3時間、現在の姿になるまで約26時間です。 TL;DR 🚗 教習10課題 ：エンジン始動 → 外周 → S字 → クランク → 坂道発進 → 踏切 → 信号と右左折 → 方向変換 → 縦列駐車 → 修了検定（70点以上で合格） 🚒 9車種 ：ハイブリッド車・軽・中型/大型トラック・大型バス・ミニバン・ パトカー・消防車・輸送ヘリ CH-47J 🏘 教習所の外の街 ：住宅158軒・商店18軒・コンビニ・田んぼ62枚・電柱106本・街路樹461本。門から出てそのまま街を走れます 💥 ぶつかると動く ：電柱は倒れ、標識は曲がり、パイロンは吹っ飛び、木は揺れ、駐車中の車は押し出されます 🌿 風に揺れる草 ：GPUで数十万本の草の葉を毎フレーム生成しています 🦀 Rust → WebAssembly（約429KB、外部クレートなし）＋ 素の WebGPU 、テスト19件 📱 PWA （オフライン起動可）・5言語・ダークテーマ・Google One Tap・ Lighthouse 100点 どんな指示を出したか 実際に送ったのは、こんな短い日本語です（抜粋）。 街路樹もプロシージャル生成ではなくウルトラフォトリアリスティックで超高精細にして。nano banana 3やblender skills使ってもよい 街路樹や車やポールなどにぶつかると動くようにして。教習所の外側も作って 草も作れますか？風が吹くとゆれてほしい スマホで読み込み中のままになる 最初の依頼で技術スタックを「WebGPU・WASM・Rust、Three.js なし」と指定し、GitHub Pages へのデプロイ、PWA 化、多言語化、Lighthouse 100点まで丸ごと頼みました。あとは遊んでみて気になったことを1行で伝えるだけです。 設計、実装、テスト、スクショでの確認、コミット、デプロイまでエージェントが自走しました。 アーキテクチャ ゲームのロジックはすべて Rust 側にあります。JS は毎フレーム frame(dt) を呼んだあと、WASM のメモリ上にある インスタンス配列（1体あたり f32 × 28） と 描画リスト（u32 × 4：メッシュ・先頭・個数・フラグ） をそのまま GPU バッファに書き込むだけです。JS と WASM の境界は extern \"C\" の関数が数十個あるだけで、wasm-bindgen も使っていません。 /// Free drive only: puts the vehicle in use at a ground point, running, in drive. #[no_mangle] pub extern \"C\" fn place ( x : f32 , z : f32 , yaw : f32 ) { if x .is_finite () &&",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "yangon",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/2fb1d6902bc7a6f6e534",
+        "source": "hatena",
+        "count": 1
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 9011,
+      "downloads": 269386,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1966,
+      "downloads": 3618347,
+      "createdAt": "2026-12-05T18:27:15.000Z",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3629,
+      "downloads": 26277564,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Qiita article absent from bounded list responses; no per-item request",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

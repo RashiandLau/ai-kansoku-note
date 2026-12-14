@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:58:54.402Z",
+  "top": "hn-1dd8ffe7dda5",
+  "selected": [
+    "hn-1dd8ffe7dda5",
+    "hn-caa49b5410bf",
+    "japan-2cf6f94cc79c",
+    "japan-9d980c2880ca",
+    "japan-4e6be69e9076",
+    "japan-7b72e43f6a8c",
+    "japan-5290f49cf064",
+    "usage-c1a69760b427e74f",
+    "usage-6fbbab084a499374",
+    "usage-0ff5f0dc80a85015",
+    "trending-38c3408d933a",
+    "trending-cfe6b1639c3c",
+    "trending-9c15e0144647",
+    "trending-5fce3c914fe9",
+    "trending-ec2b8bd43eef"
+  ],
+  "items": {
+    "hn-1dd8ffe7dda5": {
+      "id": "hn-1dd8ffe7dda5",
+      "kind": "hn",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "published": "2026-12-12T21:18:38.000Z",
+      "metrics": {
+        "points": 584,
+        "num_comments": 185
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50869724",
+      "points": 584,
+      "num_comments": 185,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50869724",
+        "count": 185,
+        "points": 584
+      }
+    },
+    "hn-caa49b5410bf": {
+      "id": "hn-caa49b5410bf",
+      "kind": "hn",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "Hacker News",
+      "published": "2026-12-14T01:37:28.000Z",
+      "metrics": {
+        "points": 484,
+        "num_comments": 575
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50883914",
+      "points": 484,
+      "num_comments": 575,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50883914",
+        "count": 575,
+        "points": 484
+      }
+    },
+    "japan-2cf6f94cc79c": {
+      "id": "japan-2cf6f94cc79c",
+      "kind": "japan",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-14T05:20:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/14/cover_news058.jpg",
+      "ogTitle": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "ogDescription": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
+      "excerpt": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。 この記事は 会員限定 です。会員登録すると全てご覧いただけます。 企業においてさまざまな業務を自律的にこなすAIエージェントの活用が進むと、その利用環境全体を統制する「ガバナンス」の重要性が一層増すのではないか。なぜならば、マルチベンダーのAIエージェントが協働することになれば、ガバナンスが十分に効いていないと安全性を確保できないからだ。まさしくAIエージェント活用の大前提だ。ではどうすればよいのか。アクセンチュアのAI事業責任者である保科学世氏（常務執行役員 Lead-AI and Data, AIセンター長 理学博士）に取材する機会を得たので、この問題について見解を聞いた。保科氏の答えには、AIエージェントの統制をAIエージェントに担わせるという発想も含まれていた。 「AIエージェントの普及に伴う新たな経営リスクとして、AIエージェント固有の権限逸脱や情報漏えい、不正操作、意図からの逸脱、予算超過に対する統制が不可欠となっている」 保科氏は、AIエージェントのガバナンスにおける認識をこう述べた。「新たな経営リスク」と表現したのが印象的だった（図1）。 では、そうした統制をどのように図ればよいのか。やるべきことは何なのか。同氏は、「AIエージェントを本番導入する前に安全性を検証し、稼働中は権限と行動を制限する。さらに、異常発生時にはアクセスを遮断し隔離することで、業務への被害拡大を防ぐことが大事だ」と説いた。ガバナンスというと、稼働中に目が向きがちだが、稼働前にもやるべきことがあるのを頭に入れておきたいところだ（図2）。 その仕組みはどのように構築すればよいのか。同氏は、「AIエージェントを安全に活用するためには、本番稼働前の安全性評価、稼働中の行動・アクセス制御、異常時の緊急停止という多層的な統制の仕組みを、個々のAIエージェントではなく、全社共通のAI基盤として実装する必要がある」と説いた（図3）。 この図においてキーワードとなるのが、本番稼働前にAIエージェントの事前の安全性評価・審査を行う「エージェント評価ゲート」、本番稼働中に人間とAIの流れを制御する「エージェント・オーケストレーター」、AIエージェントの外部とのやりとりを制御する「統一ゲートウェイ」だ。 保科氏は図3から、AIエージェントを統制する基盤に求められるポイントを4つ挙げた。1つ目が「マルチベンダーのAIエージェントも併せてガバナンスを効かせる」、2つ目が「LLM（大規模言語モデル）のコストを最適化する（トークノミクス）」（トークノミクスは、LLMの利用料金を左右するトークン〈LLMが処理するテキストの単位〉の消費量とコストを管理し、最適化する取り組み）、3つ目が「企業レベルのセキュリティをAIエージェントにも効かせる」、4つ目が「ソブリン要求に対応する」（ソブリンは「主権」の意。データやAIモデルを自国・自社の管理下に置いて運用すること）といった内容だ（図4）。 これら4つのポイントについて、同氏はそれぞれ以下のように説明した。 1つ目のマルチベンダーのAIエージェントも併せたガバナンスについては、「AIエージェントの開発・導入基盤はベンダー各社各様なので、企業（ユーザー）が利用するAIエージェントを単一の基盤にすることは、現実的ではない」と",
+      "description": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
+    },
+    "japan-9d980c2880ca": {
+      "id": "japan-9d980c2880ca",
+      "kind": "japan",
+      "title": "AIが性能を確かめながらCADを修正",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-14T05:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/14/cover_news054.jpg",
+      "ogTitle": "AIが性能を確かめながらCADを修正",
+      "ogDescription": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
+      "excerpt": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。 名古屋大学発スタートアップのFAI（ファイ）は2026年12月10日、構造設計向けAI（人工知能）エージェント「 Φ-DesignAgent（ファイ・デザインエージェント） 」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。現在、顧客の部品データと設計要件を用いて導入効果を検証するPoC（概念実証）の相談を受け付けている。 製造業の設計現場では、既存部品の形状や寸法などを変更する流用設計が多く行われている。設計変更のたびにシミュレーションを専門家に依頼し、その結果を受けて再び設計を見直すといった作業に時間を取られ、設計案の比較／検討に十分な時間を割けないケースがある。また、変更箇所や変更量の判断が熟練設計者の経験に依存し、設計変更の根拠を定量的に示しにくいことも課題だ。 トポロジー最適化で得られる有機的な形状についても、既存の加工設備や製法では製造が難しい場合がある。図面による寸法指示や検査も難しく、設計者が形状を作り直さなければならないケースもあるという。 Φ-DesignAgentは、こうした課題の解決に向けて開発されたもので、CADデータの形状変更とシミュレーションによる性能評価をAIが一連のプロセスとして実行する。 まず、設計対象のCADデータと要件書、図面、荷重表などを入力する。AIが資料の内容を読み取り、ユーザーとの対話を通じて設計要件を具体化し、条件を設定する仕組みだ。 続いて、AIが製法ごとの制約の範囲内で、寸法や肉厚の変更、補強などを行う。剛性、応力、変位、固有振動数、質量などの評価結果を設計要件と照らし合わせ、要件を満たすまで設計変更とシミュレーションを繰り返す。 同社が公開した鋳造部品の計算事例では、リブの高さなどを変更することで、設計要件を満たしながら、質量を1.05kgから0.95kgへと約10％削減。計算時間は約23分だったという。 最終的に、AIは質量の最小化を重視した案や設計要件に対する余裕を重視した案など、方向性の異なる複数の設計案を出力する。ユーザーは各案の性能を比較し、目的に応じて選択することが可能だ。 設計案はパラメトリックCADデータとして出力されるため、形状の編集や図面化が可能で、図面に基づく検査も行える。併せて、シミュレーション結果と考察をまとめたレポートを出力し、設計変更の根拠を示すことができる。 設計変更とシミュレーションの繰り返し作業に加え、条件設定や複数案の比較／絞り込みをAIが担うことで、設計工数の削減や開発リードタイムの短縮、省力化を図る。また、熟練設計者の知見を「スキル」として形式化し、チーム内で共有することで、設計業務の標準化にもつなげられるという。形状変更の根拠となる数値がレポートに残るため、なぜその形状にしたのかを定量的に説明することも可能だ。 シミュレーションはユーザーのPC上で実行し、AIはユーザー企業が利用する大規模言語モデル（LLM）環境で動作する。導入に当たっては、ヒアリングで顧客の課題を把握し、PoCで導入効果を確認した上で、契約／利用開始へと進む。導入から運用まで、FA",
+      "description": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。"
+    },
+    "japan-4e6be69e9076": {
+      "id": "japan-4e6be69e9076",
+      "kind": "japan",
+      "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-14T04:56:28.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000004002/10014629/2048",
+      "ogTitle": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "ogDescription": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。",
+      "excerpt": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。ITmedia AI＋編集部で確認したところ、Instagramの「ストーリーズ」を見れなかったり、Museにログインできなかったりした。「Facebook」「Threads」といったサービスに関しても不具合の報告が出ており、Metaが提供する複数のサービスで不具合が生じている可能性がある。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は 生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒 上司はどう対応すべき？ OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ 経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？ Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。"
+    },
+    "japan-7b72e43f6a8c": {
+      "id": "japan-7b72e43f6a8c",
+      "kind": "japan",
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-14T04:14:43.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000003998/10014617/2048",
+      "ogTitle": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "ogDescription": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。",
+      "excerpt": "Preferred Networks（PFN）は12月14日、同社が管理・運用する一部のシステムが不正アクセスを受け、顧客情報を含むソースコードとファイルの一部が漏えいしたか、その可能性があると発表した。 開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。影響範囲の調査・検証を進め、判明次第報告する。 PFNが商用運営するサービスのうち侵入が確認されたのは、法人向けAI向けクラウドサービス「Preferred Computing Platform」（PFCP）と、AIローカライズプラットフォーム「プリロカ」の2つ。両サービスは提供を一時停止している。その他の商用サービスは監視を強化した上で提供を続けている。 8日午後8時9分、攻撃者に開発者向けシステムのアカウントが不正に取得され、9日午後7時7分、同システムへの不正アクセスが始まった。攻撃者は10日午後11時ごろから不正な情報取得を始めたという。 11日午前7時24分、PFNの担当者が異常検知のアラートを認識し、セキュリティチームが対応を開始。同日午前9時37分に緊急対策本部を立ち上げ、正午に同システムや、侵入を受けた可能性があるシステムを緊急停止を始めた。 現在、影響を受けたシステムの外部への通信の遮断や、関連システムの停止、認証情報の無効化・再発行、各種システムへのアクセス権限の制限など対策を行っている。漏えいした顧客情報の不正利用などによる被害や、クレジットカード決済が可能なサービスへの影響は確認されていない。 影響を受ける顧客と取引先には個別に状況を説明し、関係機関への報告を進める。外部専門機関と連携し、調査結果を踏まえた再発防止策を策定・実施する。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は 生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒 上司はどう対応すべき？ OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開 仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ 経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？ Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。"
+    },
+    "japan-5290f49cf064": {
+      "id": "japan-5290f49cf064",
+      "kind": "japan",
+      "title": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news024.html",
+      "source": "＠IT",
+      "published": "2026-12-14T03:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/14/cover_news024.jpg",
+      "ogTitle": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
+      "ogDescription": "Aikido Securityは、AIエージェントが生成したコードに対するプルリクエストの自動チェック手法を公開した。テスト・CIを通過する品質問題や脆弱性を防ぐ「8つの必須チェック」を解説している。",
+      "excerpt": "Aikido Securityは、AIエージェントが生成したコードに対するプルリクエストの自動チェック手法を公開した。テスト・CIを通過する品質問題や脆弱性を防ぐ「8つの必須チェック」を解説している。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 セキュリティベンダーのAikido Security（以下、Aikido）は2026年12月10日（ベルギー時間）、AIのコーディングエージェントが生成したコードに対するプルリクエスト（以下、PR）の自動チェック手法を公式ブログで解説した。 コーディングエージェントは機能実装やテスト、コンテナ構成ファイル「Dockerfile」、インフラ自動化ツール「Terraform」の定義を一度に作成し、自動でPRを発行する。PR数やコード量が増加する一方、レビュワーの時間は変わらず、差分の全行を読むことは難しい。 AI生成コードは脆弱（ぜいじゃく）性の混入源にもなる。英国政府の「 Cyber Security Breaches Survey 2025/2026 」によると、企業の43％（大企業では69％）が過去12カ月間に侵害や攻撃を報告したという。Aikidoが欧米の担当者450人を対象に実施した調査「 2026 State of AI in Security ＆ Development 」では、69％がAI生成コードの脆弱性を発見し、5社に1社（20％）がそれに起因する重大なセキュリティインシデントを経験していた。 マージ前のPRで何を自動チェックすべきか。同社は以下のように解説している。 エージェントのコードは、コンパイルやテストを通過し、継続的インテグレーション（CI）でも「失敗」とされない、次の5つの問題が潜むことがあるという。 これらは将来の変更を困難にする他、脆弱性問題に直結する。例えばトークン検証の周囲に、上記2．の「空のcatchブロック」があると、検証失敗時も処理が継続し、残されたデバッグログがセッショントークンや個人データを書き出すこともある。 リンターや静的解析は空のcatchブロックは検出できるが、全体のコンテキストを要する所有権チェックの欠落などは検出できない。こうしたロジックや認可のバグを捕捉するには、変更をコードベース全体と照合する「エージェント型レビュー」（後述）が必要だとしている。 Aikidoは、全PRで実行すべき8つのチェック手法を挙げている。前半2つがレビュー、後半6つがセキュリティ検査だ。 リポジトリ全体のコンテキストで変更を読み取り、他箇所での不具合やロジックの欠陥、認可境界の侵犯を検査する。 変更行がベストプラクティスや独自ルールに従っているかどうかを確認する。 ソースコードを解析し、信頼できない入力が危険な処理（シンク）に到達しないかどうかを検査する。 DockerfileやTerraformを読み取り、「ポート22番のインターネット公開」など、意図しないポート開放を検査する。 ロックファイルから、新規／更新パッケージが既知かつ到達可能な脆弱性を持ち込んでいないかどうかを確認する。 ロックファイルから、出荷できないライセンスの新規パッケージを検査する。 ロックファイル内のパッケージに悪意があるものが含まれていないかどうかを照合する。 これら8つのチェック手法を別々のツールで実行すると、重大度（Severity）の基準が統一されない。依存関係ツールの「High」とSASTツールの「High」の意味が異なり、確認漏れが生じることもある。これ",
+      "description": "Aikido Securityは、AIエージェントが生成したコードに対するプルリクエストの自動チェック手法を公開した。テスト・CIを通過する品質問題や脆弱性を防ぐ「8つの必須チェック」を解説している。"
+    },
+    "trending-38c3408d933a": {
+      "id": "trending-38c3408d933a",
+      "kind": "trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub Trending",
+      "published": "2026-12-14T08:58:54.402Z",
+      "metrics": {
+        "stars": 212635,
+        "starsToday": 1316,
+        "language": "JavaScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6",
+      "ogTitle": "GitHub - DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "ogDescription": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - DietrichGebert/ponytail",
+      "excerpt": "He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code · -41% time · -26% cost · -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: less code, no less safe. Method, per-task tables and limits: benchmarks/results/2026-10-07-agentic.md . The rule was never \"fewest tokens.\" It is: write only what the task needs, and never cut validation, error handling, security, or accessibility. The code ends up small because it is necessary, not golfed. Lower cost and latency are a side effect. You ask for a date picker. Without Ponytail, the agent installs a date picker library or builds a whole calendar by hand: 335 lines. Ponytail 5 first looks at what is already there: the repo has an Input component, and every browser has a date picker. It puts the two together. 10 lines. /ponytail-revi",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript"
+    },
+    "trending-cfe6b1639c3c": {
+      "id": "trending-cfe6b1639c3c",
+      "kind": "trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published": "2026-12-14T08:58:54.402Z",
+      "metrics": {
+        "stars": 39685,
+        "starsToday": 1059,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/633270658bcfd7e91bf7126a79f84d5e72d25064513a1d5189f4c2790748b753/mksglu/context-mode",
+      "ogTitle": "GitHub - mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "ogDescription": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode...",
+      "excerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 39K GitHub stars · 1.1M npm downloads (read 2026-12-14, stats.json ) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works Contents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. Open the interactive chart and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API ( starredAt ); npm downloads come from api.npmjs.org/downloads/range . The total up to 2026-10-29 is 683K npm downloads ( stats.json keeps a daily copy). A daily job redraws both charts. Starred by engineers at these companies: each ",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript"
+    },
+    "trending-9c15e0144647": {
+      "id": "trending-9c15e0144647",
+      "kind": "trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-14T08:58:54.402Z",
+      "metrics": {
+        "stars": 87335,
+        "starsToday": 820,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/89efd2bd7e1642a1444f03ce49407da73f186a5de80774d4dd0be1e1305995fa/cloudflare/security-audit-skill",
+      "ogTitle": "GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "ogDescription": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings - cloudflare/security-audit-skill",
+      "excerpt": "A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability harness . The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details. Ask your coding agent, in the repository you want to check: The agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness. What you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are listed for the owners. Needs: a coding agent with sub-agents (OpenCode, Claude Code, Codex, or Pi / oh-my-pi; see the table under Install), Node.js 18 or later, and git. To install it, give your agent this README and ask it to install ",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript"
+    },
+    "trending-5fce3c914fe9": {
+      "id": "trending-5fce3c914fe9",
+      "kind": "trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source": "GitHub Trending",
+      "published": "2026-12-14T08:58:54.402Z",
+      "metrics": {
+        "stars": 94536,
+        "starsToday": 604,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417",
+      "ogTitle": "GitHub - koala73/worldmonitor: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "ogDescription": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. - koala73/worldmonitor",
+      "excerpt": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at www.worldmonitor.app , so please don't present a fork as the official site. Documentation · Releases · Contributing The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and colour themes. No API key needed. For the full feature list, architecture, data sources, and algorithms, see the documentation . All site variants and desktop binaries are built from a single codebase and ship from the same release process. The table below clarifies maintenance status so you know which surfaces are safe to depend on. Issues filed against any of the above are triaged from the same backlog — see the issues board for currently-open work. One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data): This clones into ./worldmonitor (or reuses your checkout), generates the required secrets, starts the stack, and seeds data. Then open localhost:3000 . Options: --dir , --port , --no-seed , --no-build , passed after bash -s -- (see scripts/install.sh --help ). API keys are optional. Details, production notes, and uninstall: SELF_HOSTING.md . Local development (hot-reload Vite server): Requires N",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript"
+    },
+    "trending-ec2b8bd43eef": {
+      "id": "trending-ec2b8bd43eef",
+      "kind": "trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending",
+      "published": "2026-12-14T08:58:54.402Z",
+      "metrics": {
+        "stars": 271914,
+        "starsToday": 576,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/ae0050a39147f91a256c54cff55bf6fe698520293eabbf1ed693d2886b9fdef6/NousResearch/hermes-agent",
+      "ogTitle": "GitHub - NousResearch/hermes-agent: The agent that grows with you",
+      "ogDescription": "The agent that grows with you. Contribute to NousResearch/hermes-agent development by creating an account on GitHub.",
+      "excerpt": "The self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal , OpenRouter, OpenAI, your own endpoint, and many others . Switch with hermes model — no code changes, no lock-in. Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively. If you'd rather use WSL2, the Linux/macOS one-liner above works there too. Found a bug? Please file issues . The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM. If Git is absent, it stages the verified Git for Windows archive in Hermes' tool store. It does not replace your system Git. See installation methods for the separate MSIX/App Installer package and its update ownership. Android / Termux: A signed APT repository is available for aarch64 devices, with a stable channel (tagged releases) and a prerelease canary channel. The package includes Python, Node.js, and the TUI. Use the Termux guide , not the desktop/server installer script. Windows: Native Windows is fully supported — the PowerShe",
+      "description": "The agent that grows with you",
+      "language": "Python"
+    },
+    "usage-c1a69760b427e74f": {
+      "id": "usage-c1a69760b427e74f",
+      "kind": "usage",
+      "title": "AI時代の開発生産性ダッシュボードを作ってみた",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+      "source": "hatena",
+      "host": "kaminashi-developer.hatenablog.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-14T09:00:00+09:00",
+      "published": "2026-12-14T09:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-14T08:58:54.402Z",
+        "hb": 76
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-14T08:58:54.402Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは。息子と「ジングルベール、ジングルベール、鈴が鳴る〜♫」を歌っていた途中で「ベルは鳴らんのか〜い」と突っ込んでいた daipresents です。ベルと鈴は同じものをさしてますか？ さてさて、昨今のAI事情を鑑みますと、これまで見てきたチームの生産性といった指標が使いにくくなってきたように感じています。そこで、AI開発組織の情報や、有名人・有名企業の動向等を調べ、今風な開発生産性ダッシュボードを作ってみました。 きっかけ もともとは、定期的なレポートでデプロイ数やPR数、リードタイム等を見ていました。 デプロイ数やリードタイムのダッシュボード。もう使っておらず。データはこちらもダミー ただ、開発の生産量がAIによって増え続けており、「ベロシティトレンドやデプロイ数とリードタイムだけでは考察に限りがあるな！」となったので、数ヶ月前にやめてしまいました。 どうしたもんかなぁと考えてはいたのですが、チームのメンバーに以下の情報を教えてもらい、 レビューをやめたのではなく、読む作業の大半を機械に移した。Claude Codeのチームがコードレビューをどう回しているかを、Anthropicが書いている。 ・6月から9月で、マージされたPRは2倍を超えた。取り消しが必要になった割合は4割以上減った… — 広木 大地/ エンジニアリング組織論への招待 (@hiroki_daichi) 2026年11月26日 なんか新しいレポートが作れるかもーという予感がしたので、AIを使って試行錯誤して作ってみました。 完成したやーつ AI時代の開発生産性ダッシュボード（データはダミー） 解説 まず、世界はAIによってどんどん変化しています。これに異論を唱える人はもはやいないぐらいの広がりです。 Anthropicのモノレポでは、1日あたりの変更件数が、5月の約2,500件から、今年の9月には30,000件以上に増加。これはカミナシでも起きている現象で、このスケールに対抗できるプロセスが必要になっています 大前提は、使い古した言葉ですが、人間ができることに人間は集中し、そうじゃない部分を機械に任せるしかありません もっとも負荷の高いレビューについては、レビューはなくせないが、レビューの開始場所をシフトレフト（開発プロセスのより早い段階に前倒し）することで、PRを作成してビルド・チェックしていた状況から、開発しながらリアルタイムでビルド・チェック、さらにレビューする状態が作れるようになりました。これによって、レビュー前に一定レベルの品質を確保できるようになっています とはいえ、エージェントが大量に生成するコードをすべてレビューするのは難しいのは変わりません。そのため、人間が最小限のレビューで済むようにプロセスを考え、その結果をモニタリングしていく形を取る必要が出てきています この状況を考えると、以下のような方向性で生産性や品質指標を考えられます。 AIによって仕事量を増やす 人間が関わっている仕事の数値を下げる 品質のガードレールを作る 1については、AIの恩恵を最大限に活かすため、量を増やし続ける方法を模索します。 2については、人間がボトルネックになっていないかを確認し、アジリティを落とさないように注意します。また、リスクに応じて人間が承認することで、「全部を人間が見る」必要性をなくしていきます。 3については、アクセルマックスで開発を進めるチームのガードレールとなる安全面を考えます。Anthropicのブログに書いていましたが、「特定の数値が悪化したら、自動で承",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+        "source": "hatena",
+        "count": 76
+      }
+    },
+    "usage-6fbbab084a499374": {
+      "id": "usage-6fbbab084a499374",
+      "kind": "usage",
+      "title": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/14",
+      "source": "hatena",
+      "host": "tech.iimon.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-14T10:00:00+09:00",
+      "published": "2026-12-14T10:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-14T08:58:54.402Z",
+        "hb": 51
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-14T08:58:54.402Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに チームの開発スタイル 静的解析を見直してみた 既存のコードにmypyを導入 まずは緩く入れる 除外リストの解消 型注釈の必須化 型スタブのないライブラリの扱い 抑制コメントの制限 warningもエラー扱いに noLeakedRenderの導入 API側の抑制コメントのルール ruffのルール追加 pre-pushでCIと同じチェックを導入 機械で検出できないものの扱い 静的解析を厳しくして良かったこと 人間のレビューでは気づきにくい問題が見つかった AIがその場で直せるようになった 静的解析の次に考えていること テストのガードレール レビューなしでマージできるPRを増やしたい おわりに 参考 はじめに 株式会社iimonでエンジニアをしている「あめちゃん」です！ 本記事はiimon Advent Calendar 2026の14日目の記事となります！ もう12月の中旬で、年の締めくくりに近づいてきてますね。 私自身、今年はチームを異動して、一緒に働くメンバーが変わったりといろんなことがありました。 せっかくなので、少し振り返りをしてみようと思います。 AIを使った開発が当たり前になってきた中でここ数か月、私がこのチームで取り組んできたことをお伝えできればと思います。 チームの開発スタイル 異動先のチームで開発しているプロジェクトの1つは、API・管理画面・モバイルアプリが同じリポジトリに入っています。 構成はざっくりこんな感じです。 領域 言語 API Python 管理画面 TypeScript モバイルアプリ TypeScript 開発は、Issueを書いてそれをもとにAIエージェントが実装する形で進めています。 リポジトリには共通の設計ドキュメントやADRも置いてあり、AIはそれを読みながら実装します。 人間はIssueを書いたり、設計を決めたりレビューをしたりするのが主な仕事になっています。 AIにコードを書いてもらうこと自体は簡単になりましたが、そのコードが正しいことをどう保証するかは、まだ人間が考えなければいけません。 特に書かれるコードの量が増えると、紛れ込んだバグに人間が全部気づけるとは限りません。 人間の目だけに頼るのではなく、機械で止められるところは機械で止めたい。 最終的には、静的解析やテストといった機械のチェックが通れば、人間のレビューなしでもマージできる状態にしたいと考えています。 その第一歩として、まずは静的解析から厳しくしていくことにしました！ ただ、静的解析で止められるのは、型の食い違いや書き方の問題までです。 実装が仕様どおりに動くかどうかは、テストなど別の仕組みで確かめる必要があります。 こうした取り組みも、最近よく耳にする ガードレール の一つなのかなと思います。 静的解析を見直してみた 異動してしばらく経った頃、ガードレールの一部として、まずはいまの静的解析を見直してみました。 設計ドキュメントを読むと、言語ごとに使うツールをまとめた表がありました。 言語 Linter Formatter 型チェック Python(API) Ruff Ruff mypy ADRにもPythonはmypy、TypeScriptはtscを使うと書いてありました。 なるほど！型チェックはちゃんとやっているんだな、と思いリポジトリを確認してみたら、mypyがどこにも入っていませんでした... ちなみに型ヒント自体はそれなりに書いてあって、django-ninjaのスキーマはもちろん、関数の引数や戻り値にも半分以上は設定",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/14",
+        "source": "hatena",
+        "count": 51
+      }
+    },
+    "usage-0ff5f0dc80a85015": {
+      "id": "usage-0ff5f0dc80a85015",
+      "kind": "usage",
+      "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った",
+      "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+      "source": "hatena",
+      "host": "tech.readyfor.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-14T09:00:00+09:00",
+      "published": "2026-12-14T09:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-14T08:58:54.402Z",
+        "hb": 14
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-14T08:58:54.402Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 14 日目の記事です。 はじめに READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です。 今年の 7 月にプロダクト＆エンジニアリング部で「READYFOR プロダクトエンジニア指針（2026年7月版）」を策定しました。今回はなぜ作ったのか、何を書いたのかを紹介します。 特に目新しいことを書いているわけではないと思いますが、AI 時代のエンジニアの在り方について考えている方の参考になれば幸いです。 はじめに なぜ指針を作ったのか 指針の中身 はじめに — すべてはパーパスのために 1. そもそも、私たちの仕事とは 2. AI との向き合い方 3. 生産性とは何か 4. 学びの比重 5. 持続可能性 — 長く続けるために 6. 変化に適応し続ける 作るときに意識したこと どうやって作ったか おわりに なぜ指針を作ったのか 一言でいうと、AI で前提が変わってきていて、一度目線を合わせる必要があると感じたからです。 ここ 1〜2 年でコードを書くことのコストは大きく下がりました。Coding Agent に Issue を渡せば PR が出てくるし、レビューも AI がしてくれる。それ自体はとてもよいことだと思っています。 一方で、そうなると「エンジニアの仕事って何だっけ？」「生産性が高いってどういうことだっけ？」という問いへの答えが人によってバラバラになりがちです。AI でたくさんコードを書けることを生産性と捉える人もいれば、AI の出力をどこまで信じてよいか迷っている人もいる。AI の使い方のノウハウを追いかけることに時間を使いすぎてしまうということもあります。 どれか一つが正解というわけではないのですが、少なくとも READYFOR のプロダクトエンジニアとしてどうあってほしいのかは言葉にしておいたほうがよいと考えました。 なお、ここで作ったのは「ルール」ではなく「指針」です。どのツールを使えとか、これはやってはいけないとかを決めるものではありません。在り方とそれに沿った行動の方向性を示すものです。 指針の中身 指針は「はじめに」「おわりに」と 6 つの項目で構成しています。 そもそも、私たちの仕事とは AI との向き合い方 生産性とは何か 学びの比重 持続可能性 — 長く続けるために 変化に適応し続ける ここで紹介する内容は 2026 年 7 月の制定時点のものです。AI まわりは変化が速いので、今読むとアップデートしたほうがよい部分もあるかもしれませんが、制定当時の状況に合わせた内容としてそのまま紹介します。 部内への共有では、各項目を「一言でいうと何か」とそれを支える 2 つのポイントに絞ったスライドで説明しました。以下でもその一言を軸に、要点を抜粋しつつ紹介します。 はじめに — すべてはパーパスのために 最初に置いたのは、AI の話ではなくパーパスの話です。 私たちのすべての活動はパーパスを実現するために、よりよいプロダクトを生み出し育てていくためにあります。 READYFOR には「みんなの想いを集め、社会を良くするお金の流れをつくる」というパーパスがあります。AI をどう使うかはあくまでその手段の話でしかありません。なので「必要なら AI も使いますし、使わない選択もします」と書きました。 また、この指針は評価のためだけのものではないことも",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+        "source": "hatena",
+        "count": 14
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 9402,
+      "downloads": 290818,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2119,
+      "downloads": 4099129,
+      "createdAt": "2026-12-05T18:27:15.000Z",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3800,
+      "downloads": 28462711,
+      "createdAt": "2026-12-03T04:11:31.000Z",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "ok",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

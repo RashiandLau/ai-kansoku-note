@@ -1,0 +1,659 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T14:58:45.013Z",
+  "top": "hn-289eaaa56b94",
+  "selected": [
+    "hn-289eaaa56b94",
+    "claudecode-cc0283ad60c7",
+    "official-c5aed2515ead",
+    "official-297804c941d4",
+    "official-227cc7531f91",
+    "official-974ad9b2839a",
+    "official-db0dc8bb8f48",
+    "official-07658956d3a4",
+    "hn-e778e8e8502a",
+    "hn-1ec34529822c",
+    "hn-68dc811e5623",
+    "hn-ba3064d3d35b",
+    "hn-d40b1de74d36",
+    "japan-1caf38596944",
+    "japan-2a17ceb97ae1",
+    "japan-16093285a1b7",
+    "japan-09621056c24d",
+    "japan-5f4c97e52d62",
+    "usage-9803086c2bffb8ac",
+    "usage-2291c2b7e467bed8",
+    "usage-791b191153c07452",
+    "trending-6e18aa23e1f0",
+    "trending-3aa32745f514",
+    "trending-cfe6b1639c3c",
+    "trending-637c99109af3",
+    "trending-ec2b8bd43eef"
+  ],
+  "items": {
+    "hn-289eaaa56b94": {
+      "id": "hn-289eaaa56b94",
+      "kind": "hn",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "published": "2026-12-14T12:40:17.000Z",
+      "metrics": {
+        "points": 2266,
+        "num_comments": 962
+      },
+      "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+      "ogTitle": "更新日志 | DeepSeek API Docs",
+      "ogDescription": "时间: 2026-12-14",
+      "excerpt": "DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见 自动电脑操作 。 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括： Search、Fetch 、 OCR 、 ASR 、 TTS 。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端 。 使用方法请参阅 构建 Chatbot ，价格见 模型 & 价格 。 DeepSeek 网页端与 API 端的搜索能力均由自研 DeepSeek 搜索引擎提供底层支持，稳定处理每天来自全球各地的数亿次搜索请求。DeepSeek 搜索是 AI 原生的通用搜索引擎，索引了全球千亿级网页，支持多语言搜索，实时返回高相关、高权威、高时效的优质结果。针对 SEO 作弊、GEO 操纵和低质 AIGC，我们通过严格的识别机制进行过滤，确保向用户与 LLM 呈现权威可信的信息。使用方式请参考 网页搜索与抓取指南 。 DeepSeek V4.1 Flash 已升级至 DeepSeek-V4.1-Flash-1017，官方网页端与 APP 模型也已同步更新至新版本。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 相比上一版本的 DeepSeek V4.1，新模型在各基准测试中取得了显著提升： * 表示仅在 HLE 评",
+      "objectID": "50889013",
+      "points": 2266,
+      "num_comments": 962,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50889013",
+        "count": 962,
+        "points": 2266
+      }
+    },
+    "claudecode-cc0283ad60c7": {
+      "id": "claudecode-cc0283ad60c7",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.347",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/6aab42d78d55c6d6ea4632a122fdfc179ac488978cd7fffcd5324a19e0af1ff0/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.347",
+      "sectionText": "- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)\n- Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder\n- Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop\n- Added company sign-in through device management: set `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, and people sign in through your identity provider with no `apiKeyHelper` script\n- Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings\n- Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off\n- Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`\n- Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and `user:password@` in endpoints\n- Added search to Claude's Artifact tool, so that it can find your artifacts by title\n- Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets\n- Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked\n- Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt\n- Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions\n- Fixed `WebFetch` allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an `ask` rule for `Agent` made them ask, or fail in `claude -p`\n- Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)\n- Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)\n- Fixed MCP tools missing or out of date for a whole session when an HTTP server's firs"
+    },
+    "official-c5aed2515ead": {
+      "id": "official-c5aed2515ead",
+      "kind": "official",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "published": "2026-12-15T14:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.width-1300.png",
+      "ogTitle": "3 things we learned from 60 million AI interactions",
+      "ogDescription": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "excerpt": "Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies. AI & Economy Research Program Co-Lead, Chief Economist’s Office AI & Economy Research Program Co-Lead, Technology & Society We released new findings from our ATLAS 2.0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini. The data shows young adults are leading adoption worldwide, while workers in over 90% of occupations use AI for tasks like writing, data analysis, and home repairs. Read the full report to explore how AI is shaping jobs, learning, and local economies. We analyzed 60 million global AI interactions to see how people use artificial intelligence in their daily routines. Our data shows that workers across most jobs use AI for common tasks like writing documents, analyzing data, and planning projects. Outside the workplace, people often turn to AI tools to learn foreign languages, repair vehicles, and manage household chores. It's clear that AI is quickly becoming a practical helper for everyday life and work worldwide. How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “ Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0 ,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults. People use AI in ways tha",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
+    },
+    "official-297804c941d4": {
+      "id": "official-297804c941d4",
+      "kind": "official",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "published": "2026-12-15T06:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+      "ogTitle": "AI use is accelerating. So is the gap between companies.",
+      "ogDescription": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "excerpt": "Frontier firms preview how enterprise AI will evolve in 2027. AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November. Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue. Engineers at Asana , a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks. For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks. 2 By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all ",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    "official-227cc7531f91": {
+      "id": "official-227cc7531f91",
+      "kind": "official",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "published": "2026-12-14T21:49:44.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+      "ogTitle": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "ogDescription": "A Blog post by IBM Research on Hugging Face",
+      "excerpt": "Text Generation • 9B • Updated May 4 • 19.3k • 257",
+      "description": ""
+    },
+    "official-974ad9b2839a": {
+      "id": "official-974ad9b2839a",
+      "kind": "official",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "published": "2026-12-14T20:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+      "ogTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "ogDescription": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "excerpt": "Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s ⁠ (opens in a new window) journey across the globe. It is a tradition that brings generations together, and this year, we are excited to continue our collaboration with NORAD to help families make the season a little more magical. Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT. From designing an elf outfit to imagining a new toy or creating a holiday bedtime story, these activities offer simple and playful ways for parents and families to get creative together. The experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered on www.NORADSanta.org ⁠ (opens in a new window) . 🎄 Dress Your Elf ⁠ — Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories. They can also use ChatGPT to turn their elf into a printable coloring page. 🧸 Toy Workshop ⁠ — Families can customize their dream toy, add magical touches like wings or a festive glow, and choose how to package it. With ChatGPT, they can see what their creation might look like in real life. 📖 Story Creator ⁠ — Families can put their own spin on beloved classics like The Nutcracker and A Christmas Carol by filling in the blanks with imaginative details. They can then use ChatGPT to continue their story and",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    "official-db0dc8bb8f48": {
+      "id": "official-db0dc8bb8f48",
+      "kind": "official",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "published": "2026-12-14T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Meet Skydive",
+      "ogDescription": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "excerpt": "Use your computer at the speed of thought. Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together. This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human. We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pr",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    "official-07658956d3a4": {
+      "id": "official-07658956d3a4",
+      "kind": "official",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "published": "2026-12-14T18:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Is insurance the answer?",
+      "ogDescription": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "excerpt": "Author’s note: This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees. Over the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance. But as this idea has increased in prominence, so too have the unanswered questions about this regulatory framework. How will we ensure independent assessors are truly independent of both industry influence and undue political pressure? What is the best way to foster trust among policymakers and the broader public in the ecosystem of third-party assessment bodies? Do these organizations have a role to play in the pacing of frontier AI development, and if so, what role exactly? Undergirding all these questions is a search for the mechanism by which assessors will operate. What kinds of artifacts will their assessments produce, and what will be the consequences of those assessments? Should the assessments be sent to government and approved as “sufficient” before a model is allowed to be released, or should assessments serve simply as a means of fostering insight and transparency, with no direct consequences for frontier AI development and deployment? If assessments are ultimately an input into a government-led, FDA-like approval process, oversight would be robust, but at the risk of overly throttling ",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    "hn-e778e8e8502a": {
+      "id": "hn-e778e8e8502a",
+      "kind": "hn",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "published": "2026-12-15T00:41:50.000Z",
+      "metrics": {
+        "points": 765,
+        "num_comments": 353
+      },
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "ogTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "ogDescription": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+      "excerpt": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I’ll share some of my own experiments and dig into how it achieved these results. Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6 , which was released on November 4th. Here’s one of those reference images: I extracted the prompts it sent to the image generator into this markdown file . Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal",
+      "objectID": "50899404",
+      "points": 765,
+      "num_comments": 353,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50899404",
+        "count": 353,
+        "points": 765
+      }
+    },
+    "hn-1ec34529822c": {
+      "id": "hn-1ec34529822c",
+      "kind": "hn",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "published": "2026-12-14T17:12:31.000Z",
+      "metrics": {
+        "points": 586,
+        "num_comments": 289
+      },
+      "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+      "ogTitle": "New Gemini agent — Proactive AI chat assistant",
+      "ogDescription": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
+      "excerpt": "Personal, proactive, and powerful. Now in one continuous conversation. Talk things through, show what you see with your camera or screen, and hand off tasks in the background—then hang up while Gemini finishes the job. Free on mobile in 70+ languages and dialects. You decide the what while Gemini takes care of the how. Go off on a tangent or two and get more than a few things going, all in one conversation. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail and Calendar. Throughout the day, Gemini stays quiet unless something matters—flagging a schedule conflict, an unpaid bill, or an urgent email to help keep important things from slipping through the cracks. Hand off several tasks at once and let Gemini handle the legwork across your apps and the web. Pull details from emails onto your calendar, draft replies in Gmail, compare prices, and track down savings—without juggling a dozen tabs. Follow tasks as they unfold, step in whenever you'd like, and have the final say on what gets sent, booked, or purchased. Quick questions, ongoing plans, and background tasks now live together in one continuous chat. Ask what you need while Gemini keeps working behind the scenes. Start your day with a tailored morning brief pulling together your schedule and key updates from Gmail an",
+      "objectID": "50893169",
+      "points": 586,
+      "num_comments": 289,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50893169",
+        "count": 289,
+        "points": 586
+      }
+    },
+    "hn-68dc811e5623": {
+      "id": "hn-68dc811e5623",
+      "kind": "hn",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News",
+      "published": "2026-12-14T18:25:33.000Z",
+      "metrics": {
+        "points": 257,
+        "num_comments": 378
+      },
+      "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
+      "ogTitle": "Paul Graham (@paulg) on X",
+      "ogDescription": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
+      "excerpt": "Paul Graham @paulg Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change. 4:39 PM · Dec 14, 2026 · 958.6K Views 811 3.2K 28K 2.1K",
+      "objectID": "50894420",
+      "points": 257,
+      "num_comments": 378,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50894420",
+        "count": 378,
+        "points": 257
+      }
+    },
+    "hn-ba3064d3d35b": {
+      "id": "hn-ba3064d3d35b",
+      "kind": "hn",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "Hacker News",
+      "published": "2026-12-14T16:01:18.000Z",
+      "metrics": {
+        "points": 139,
+        "num_comments": 25
+      },
+      "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+      "ogTitle": "LLM Memory Calculator",
+      "ogDescription": "Estimate LLM weight and KV-cache memory, calculate generation speed in tokens per second, and find the highest-scoring models within your GPU memory budget.",
+      "excerpt": "Estimate inference memory and generation speed or find the highest-scoring models for your GPU . Enable JavaScript to use the calculator. The formulas and assumptions below are available without JavaScript. Keep the tables in CPU RAM or on disk if your inference software supports it. Count prompt and generated tokens per sequence. Leave room for activations, quantization metadata, and runtime buffers. Estimates exclude runtime overhead. Select a row to change the context length. Select a model to load it in the calculator. Remaining memory includes your reserve. Artificial Analysis scores apply to the evaluated model, which may use a different precision. Actual memory use depends on your inference software. Choose a preset or enter a bandwidth. Your memory budget stays the same. The default 70% utilization is an example. Assumes one sequence and all weights on one device. Actual speed depends on the model and inference software. How I estimate tokens per second If you encountered an issue, please don't hesitate to file a GitHub issue at https://github.com/rasbt/llm-architecture-gallery/issues and I'll have a look. Let's say we want to run Qwen3 8B in BF16. My back-of-the-envelope estimate for the weights is 8 billion parameters × 2 bytes = 16 GB. So why does this drop to 14.90 when I switch to GiB? It's the little “i” in GiB. One GB is 10 9 bytes. One GiB is 2 30 bytes. So, 16 billion bytes ÷ 2 30 ≈ 14.90 GiB. Suppose we feed Qwen3 a 3,072-token prompt and it generates anothe",
+      "objectID": "50891904",
+      "points": 139,
+      "num_comments": 25,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50891904",
+        "count": 25,
+        "points": 139
+      }
+    },
+    "hn-d40b1de74d36": {
+      "id": "hn-d40b1de74d36",
+      "kind": "hn",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "Hacker News",
+      "published": "2026-12-15T00:05:28.000Z",
+      "metrics": {
+        "points": 131,
+        "num_comments": 118
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December ( statements_only.tar.gz ) Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished. Each project is built in a sandbox and its theorems are compared with the published statements and rechecked by several independent proof checkers. Results, logs and exports are posted here as they become available. Together the 15 projects come to 100,327 modules and 14,577,554 lines of Lean , on top of Mathlib. Related: bridges from the published abc and ERH statements to the corresponding statements of Formal Conjectures; RFC 3161 timestamps of the logs, the inputs and the export hashes, taken on 13 December 2026. The Lean source, exactly as we received and checked it: 14 tarballs (225 MB), with their hashes.",
+      "objectID": "50899093",
+      "points": 131,
+      "num_comments": 118,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50899093",
+        "count": 118,
+        "points": 131
+      }
+    },
+    "japan-1caf38596944": {
+      "id": "japan-1caf38596944",
+      "kind": "japan",
+      "title": "技術テストは「AI使用可」が新常識 7割の企業が見直した“AI前提”エンジニア選考プロセスの実態",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news027.html",
+      "source": "＠IT",
+      "published": "2026-12-15T09:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/15/cover_news027.jpg",
+      "ogTitle": "技術テストは「AI使用可」が新常識 7割の企業が見直した“AI前提”エンジニア選考プロセスの実態",
+      "ogDescription": "レバテックは2026年11月5日、生成AIの普及に伴うITエンジニア採用市場の実態調査の結果を公表した。約7割の企業が選考プロセスを見直し、約9割の企業が候補者のAI活用スキルは選考評価に影響すると回答している。",
+      "excerpt": "レバテックは2026年11月5日、生成AIの普及に伴うITエンジニア採用市場の実態調査の結果を公表した。約7割の企業が選考プロセスを見直し、約9割の企業が候補者のAI活用スキルは選考評価に影響すると回答している。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 レバテックは2026年11月5日、ITエンジニアの採用を実施している企業の担当者553人を対象に、生成AI普及に伴う採用市場の実態調査を行い、結果を公表した。 同調査によると、約7割の企業が選考プロセスの見直しを実施したと回答。AIの普及で従来の選考手法だけでは候補者の能力を見極めにくくなっていることが背景にあるとしている。各社がAIの利用を前提とした評価方法を取り入れ、選考の進め方や評価の体制を組み直そうとしている状況がうかがえるという。 選考プロセス見直しの内容で最も多かったのは「AI使用可の技術課題を追加」の59.3％で、「技術課題以外の課題を追加」の51.5％が続いた。 コーディングテストなどの技術選考を取り入れている企業のうち、70.4％は課題の作成時にAIの使用を認めているという調査結果も得られた。 候補者のAI活用スキルが評価基準に入るかどうかを尋ねたところ、「活用度合いで合否が変わる」が28.6％、「活用度合いだけでは合否は変わらないが、評価には加味される」が60.0％となり、合わせて約9割の企業がAI活用スキルは選考評価に影響すると回答している。 業態別に見ると、SIerやSESなどのシステム開発関連会社で「活用度合いで合否が変わる」とした企業は38.6％で、非IT関連の事業会社（17.9％）の2倍以上だった。レバテックは、システム開発関連会社では案件や開発環境が多様なため、新しい技術を素早く習得して実務に生かす力が求められ、それが選考結果への影響の大きさにつながっているとみている。 企業の選考業務におけるAI活用状況を尋ねたところ、65.5％の企業が活用していると回答した。具体的な用途としては「スカウト文章をAIで生成している」（47.0％）、「書類選考のスクリーニングをAIに実施させている」（44.2％）などが挙げられている。 求職者が選考でAIを利用することについては、候補者が「ポジティブに感じている」と「ややポジティブに感じている」の合計が61.0％となった。 この結果を受けてレバテックは、企業だけでなく候補者もAIを使って選考に臨むことが受け入れられ始めており、採用活動がAI利用を前提とした選考へ変わりつつあると考察している。 AI活用のメリットとしては、面接の文字起こしや要約の自動化で議事録作成の手間が減ったとの回答（58.3％）や、求人作成や書類選考の時間が短縮され選考スピードが上がったとの回答（51.1％）が上位に挙がった。 一方、デメリットとしては、AIの評価基準や出力結果に偏りや誤りがないかどうか不安があるとの回答（57.5％）や、判断プロセスがブラックボックス化して評価の理由を説明しにくいとの回答（43.4％）が目立った。 レバテックでは、AIが業務効率化に有効な半面、合否判断の客観性や妥当性を確保するには、人の目による確認を完全になくすことは現時点では難しいと受け止められているとの見方を示している。 同社 代表執行役社長 泉澤匡寛氏は、定型業務はAIで効率化しつつ、候補者の思考プロセスや価値観への深い寄り添い、責任を伴う最終的な意思決定は人が担うなど、「AIと人の役割分担」の最適化が求められると指摘する。AIの導入自体を目",
+      "description": "レバテックは2026年11月5日、生成AIの普及に伴うITエンジニア採用市場の実態調査の結果を公表した。約7割の企業が選考プロセスを見直し、約9割の企業が候補者のAI活用スキルは選考評価に影響すると回答している。"
+    },
+    "japan-2a17ceb97ae1": {
+      "id": "japan-2a17ceb97ae1",
+      "kind": "japan",
+      "title": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html",
+      "source": "＠IT",
+      "published": "2026-12-15T08:30:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/15/cover_news030.jpg",
+      "ogTitle": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
+      "ogDescription": "サイバーエージェントがソフトウェア開発向けAIエージェントの利用支援を始めて1年。開発におけるAIツールの“主役”が変わり、AIの役割までもが変化したという。それはどういうことなのか。実態を追う。",
+      "excerpt": "サイバーエージェントがソフトウェア開発向けAIエージェントの利用支援を始めて1年。開発におけるAIツールの“主役”が変わり、AIの役割までもが変化したという。それはどういうことなのか。実態を追う。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「 ヒットニュース 」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。 サイバーエージェントは「2028年までに全社の開発プロセスを完全自動化する」という目標を掲げる。2025年6月には、ソフトウェア開発を支援するAIエージェント（以下、開発AIエージェント）の導入に年間約4億円を投資する方針を示し、利用費として1人当たり月額200ドル（約3万2000円《1ドル＝約160円換算》）を補助する制度を始めた。開発業務に携わるエンジニア約1200人が対象だ。 制度導入から2026年6月で1年が経過した。「この1年は、開発AIエージェントが開発現場に定着した1年だった」と、サイバーエージェントの専務執行役員（技術担当）、長瀬慶重氏は振り返る。当初は年間約4億円規模の投資を想定していたものの、開発現場での活用が想定を大きく上回るスピードで拡大。投資規模は当初の計画を大幅に超える水準になったという。 サイバーエージェントでは開発AIエージェントの活用が広がり、「Claude Code」「Codex」などの開発AIエージェントのライセンス数や利用トークン数が大幅に増加しているという。一方で大きく減ったものもあると、同社は説明する。 それはGitHubのコーディングアシスタント「GitHub Copilot」によるソースコード補完の生成回数であり、この1年で約75％減少した。背景には開発スタイルの変化がある。 これまでサイバーエージェントでは、エンジニアがエディタでソースコードを書きながら、GitHub Copilotによるソースコード補完を受けるスタイルが中心だった。現在では、開発AIエージェントに実装やテストを依頼し、AIが生成した成果物を人がレビューして改善するスタイルへと変化した。 サイバーエージェントにおけるAI活用は、一部の先進的なエンジニアによる取り組みから、開発組織全体へと広がった。要件定義や設計、実装、ソースコードレビュー、テスト、ドキュメント生成など、開発プロセス全体で活用することが日常的になっているという。 開発AIエージェントの活用が広がる中、さまざまな事業部で定量的な効果が現れている（図）。具体的には監視業務のスピードを約10倍に高めた事例や、仕様書の作成工数を約70％、実装工数を約50％削減した事例もある。 開発効率の向上に開発AIエージェントが貢献する一方で、サイバーエージェントではレビュー工程の負荷をどう抑えるかが課題になっているという。AIを前提とした開発ワークフローの再設計や、AI活用の拡大に伴うコストの管理についても、今後の重要な経営課題として長瀬氏は挙げる。 サイバーエージェントはこうした課題に向き合いながら、開発組織をAI活用前提の体制に進化させる。開発プロセ",
+      "description": "サイバーエージェントがソフトウェア開発向けAIエージェントの利用支援を始めて1年。開発におけるAIツールの“主役”が変わり、AIの役割までもが変化したという。それはどういうことなのか。実態を追う。"
+    },
+    "japan-16093285a1b7": {
+      "id": "japan-16093285a1b7",
+      "kind": "japan",
+      "title": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-15T08:04:30.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004049/10014801/2048",
+      "ogTitle": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "ogDescription": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。（1/2 ページ）",
+      "excerpt": "中国DeepSeekは12月14日（現地時間）、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。同社はこのモデルの学習において米NVIDIA製GPUと中国Huawei製GPUを併用し、「Kimi K3.1 Pro」など、より大規模なオープンモデルに匹敵する性能を実現したとうたっている。 DeepSeek-V4.1-Flash-1214の総パラメータ数は7630億。新バージョンのモデルカードにはアクティブパラメータ数の記載はないが、初版のDeepSeek-V4.1-Flashのモデルカードでは、アクティブパラメータ数が入力時80億、出力時160億のMoEモデルとされている。 DeepSeek-V4.1-Flash-1214は各種ベンチマークで前バージョン「DeepSeek-V4.1-Flash-1017」を上回り、総パラメータ数2兆を超える「Kimi K3.1 Pro」や「MiniMax M4」に匹敵する性能を実現したとうたっている。特にコンピュータ操作能力が向上したとされ、権限と明確な指示があれば、長時間にわたる複雑なタスクを代行できるという。 DeepSeekは今回のバージョンの学習において、NVIDIA製GPUに加えて、HuaweiのGPU「Ascend 950DT」を使用したとしている。また、Ascend 950DT向けのカーネルの記述や、分散並列処理、強化学習、ハーネス開発などAIを改善する能力も向上させたことで、「RSI（再帰的自己改善）に向けて構築を進めている」とした。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更 生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】 アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？ NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？ GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "description": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。"
+    },
+    "japan-09621056c24d": {
+      "id": "japan-09621056c24d",
+      "kind": "japan",
+      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-15T08:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/15/cover_news040.jpg",
+      "ogTitle": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "ogDescription": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+      "excerpt": "NECは12月14日、8月に開設した“全員AIの部署”である「コーポレートAI・Workforce部門」のAI社員が200体を超えたと発表した。拡大するAI自律型組織を適切に運用するための管理センター「AI-Workforce Intelligence Operations Center」（以下、AIOC）を12月に設置。こうした取り組みで培った知見や技術をパッケージ化し、顧客への提供を目指す。 コーポレートAI・Workforce部門は、部門長から社員までをAIが担う社内組織だ。全体を監督する「AI部門長」、AI組織内の経営メンバーとして統制を担う「AIボード」、AI社員のタスク管理や品質管理を担当する「AIマネージャー」、財務分析や資料作成といった実務を手掛ける「AI社員」から成る。 「（8月の立ち上げ時点で、AI社員は17体だった。）当時は『きちんと機能するのか？』と思った人もいただろう。今や、AI社員は237体に増え、部門共通の業務、営業関係のタスク、事業戦略立案などさまざまなことができるようになった」――NECの小玉浩氏（執行役 Corporate EVP 兼 CAXO）は、同日の記者説明会でこう説明した。 コーポレートAI・Workforce部門は当初、NECの経営分析のみを手掛けていた。現在は、237体のAI社員が事業戦略、営業、マーケティング、調達、経理、財務、人事など多様な職種の業務を支援している。 AI自律型組織の設立以降、社内からAI社員の作成依頼が多数寄せられたという。小玉氏は「社内のFDE（Forward Deployed Engineer：現場に入り込んで実装を支援するエンジニア職）が業務部門とAI自律型組織の間に入ってやりとりしていたが、それでは追い付かなくなった。そこで、FDEをAI化した」と述べる。 AI社員の業務範囲を広げる上でボトルネックだった「人間の作業」を省略し、AIがAI社員を作る仕組みにしたことで、FDEが対応する場合と比べて約14倍の依頼に対応できるようになり、1件当たりの作業時間を約80％減らせた。 AI社員を作る方法は2つある。1つ目は、業務部門が「こういう業務をお願いしたい」と依頼するケースで、依頼者がAI版FDEと対話しながら必要な機能を備えたAI社員を作る。2つ目は、AI自律型組織の方から「こういうAI社員が必要ではないか」と提案してくる場合だ。その流れを、小玉氏は次のように説明した。 「AIが『あなたは普段、こんな業務ニーズがあると言っていますよね。こういうAI社員が作れますがどうですか？』と提案してくる。それを人間が見て、承認ボタンを押したら“入社”する仕組みだ。人間が承認しない限り、勝手に入社することはない」 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。"
+    },
+    "japan-5f4c97e52d62": {
+      "id": "japan-5f4c97e52d62",
+      "kind": "japan",
+      "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き 「カメラワークやばい」「AIアニメもここまで来たか」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-15T05:02:52.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004038/10014778/2048",
+      "ogTitle": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き 「カメラワークやばい」「AIアニメもここまで来たか」",
+      "ogDescription": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。（1/2 ページ）",
+      "excerpt": "中国の動画サービス大手、快手（Kuaishou）は12月15日、動画生成AIの新モデル「Kling 4.5 Preview」を有料会員向けに先行公開した。米国の画像・動画生成AIサービス「Higgsfield」が同モデルに対応し、作成したアニメをXに投稿。視聴者から「カメラワークがやばい」「AIアニメもここまで来たか」などと驚きの声が上がり、話題になっている。 Kling 4.5 Previewは、1回に生成できる動画の長さを前バージョン（4.0）の最大30秒から45秒に延長。最大1万6000トークンまで対応し、ショットの順番、映像の細部、キャラクターの動き、物語のテンポなどの指示に一度に沿って生成できる。 動きは物理法則に基づいて描かれており、複数ステップの動作でも、開始条件を引き継いで中間過程を自然に見せるという。被写体を追うトラッキングショットや周りを回るオービット、空間を通り抜けるフライスルーといった複雑なカメラワークも、安定して制御するとしている。 X上では、Higgsfieldが生成したアニメが話題になっている他、先行体験した国内外のユーザーが次々にアニメを投稿し、話題が広がっている。 各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。 Kling 4.5 Previewは、映像だけでなく、せりふや音楽、効果音も生成する。台詞は口の動きに合わせて話し、日本語にも対応。キャラは表情や声のトーン、しぐさで感情の変化を表し、会話では間を置いて自然に反応するという。 有料会員のほか、一部の法人顧客と開発者にはAPIで提供。Higgsfieldなど外部サービスからも利用できる。 正式版の公開に向けて改良を続ける。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更 生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析 経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】 アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？ NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？ GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "description": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。"
+    },
+    "trending-6e18aa23e1f0": {
+      "id": "trending-6e18aa23e1f0",
+      "kind": "trending",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {
+        "stars": 106050,
+        "starsToday": 3188,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375",
+      "ogTitle": "GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "ogDescription": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. - heygen-com/hyperframes",
+      "excerpt": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required. HyperFrames Studio has a free plan, in the browser and in the app, with the HyperFrames agent included; a new web account gets up to 20,000 credits once. Pro ($25 a month) adds top video, image, voice and music models (HeyGen Video 1, Seedance 2.5, Lyria 3 Pro and more) and 25,000 credits a month. Click any clip to watch it with sound. By job: AI video editor · animated captions · add text to video · AI motion graphics · HTML to MP4 · Lottie to MP4 · SVG to MP4 Community skills ( hyperframes-community-skills , community-maintained, review before use): camera-3d-captions (captions in 3D around a speaker), vox-explainer (collage explainers), p5-paint-animation (handwriting and paint-on), prod-by-claude (live-coded mu",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {
+        "stars": 15048,
+        "starsToday": 1689,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/568706d72f9b2796e35b113d8ef6c2d80d03f120663b2e160c9601a9301efcf7/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start o",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-cfe6b1639c3c": {
+      "id": "trending-cfe6b1639c3c",
+      "kind": "trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {
+        "stars": 40890,
+        "starsToday": 970,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/15e68a8536924f2d74bb52a4006aaac1182b9ab64140e19bb3cc474b02928f36/mksglu/context-mode",
+      "ogTitle": "GitHub - mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "ogDescription": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode...",
+      "excerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 40K GitHub stars · 1.2M npm downloads (read 2026-12-15, stats.json ) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works Contents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. Open the interactive chart and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API ( starredAt ); npm downloads come from api.npmjs.org/downloads/range . The total up to 2026-10-29 is 683K npm downloads ( stats.json keeps a daily copy). A daily job redraws both charts. Starred by engineers at these companies: each ",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {
+        "stars": 347876,
+        "starsToday": 904,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/9e61a43796f4a434df5c54823e2c4633377682b606158db87bd5522130b5674a/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-ec2b8bd43eef": {
+      "id": "trending-ec2b8bd43eef",
+      "kind": "trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending",
+      "published": "2026-12-15T14:58:45.013Z",
+      "metrics": {
+        "stars": 272723,
+        "starsToday": 671,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/65485df5e5eea4e8bb9baa588fcc067080c551b9901c655684a761fb7ab3dd94/NousResearch/hermes-agent",
+      "ogTitle": "GitHub - NousResearch/hermes-agent: The agent that grows with you",
+      "ogDescription": "The agent that grows with you. Contribute to NousResearch/hermes-agent development by creating an account on GitHub.",
+      "excerpt": "The self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal , OpenRouter, OpenAI, your own endpoint, and many others . Switch with hermes model — no code changes, no lock-in. Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively. If you'd rather use WSL2, the Linux/macOS one-liner above works there too. Found a bug? Please file issues . The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM. If Git is absent, it stages the verified Git for Windows archive in Hermes' tool store. It does not replace your system Git. See installation methods for the separate MSIX/App Installer package and its update ownership. Android / Termux: A signed APT repository is available for aarch64 devices, with a stable channel (tagged releases) and a prerelease canary channel. The package includes Python, Node.js, and the TUI. Use the Termux guide , not the desktop/server installer script. Windows: Native Windows is fully supported — the PowerShe",
+      "description": "The agent that grows with you",
+      "language": "Python"
+    },
+    "usage-9803086c2bffb8ac": {
+      "id": "usage-9803086c2bffb8ac",
+      "kind": "usage",
+      "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話",
+      "url": "https://tech.speee.jp/entry/rethink-the-question",
+      "source": "hatena",
+      "host": "tech.speee.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-15T11:30:00+09:00",
+      "published": "2026-12-15T11:30:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-15T14:58:45.013Z",
+        "hb": 114
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-15T14:58:45.013Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "※この記事は、 2026 Speee Advent Calendar 15日目の記事です。 昨日の記事は こちら こんにちは。DX事業本部で、エンジニアをしている木俣雄太です。 AI を使うようになってから、コードを書くことも、解決策の案を出すことも、スピード自体はたしかに上がりました。一方で、AI はこちらが投げた問いに対してそれっぽい答えをすぐ返してくれるぶん、「そもそもその問いが合っているのか」を疑わないまま話が進んでしまうことが増えたと感じています。考えるべきところを手放したまま進めると、どれだけ速く作れても結局中途半端なものが出来上がってしまう、と実感することが増えています。 この記事では、社内の問い合わせ対応を自動化しようとして、まさにその状態にはまったときの経験を書きます。AI を使った開発の現場でエンジニアが何を考えているのか知りたい学生の方や、日々の進め方に悩んでいる方の参考になれば幸いです。 取引先企業からの問い合わせを自動化したい、という依頼が来た Speee では多くの取引先企業とやり取りをしており、そのぶん社内には日々たくさんの問い合わせが届きます。ある日、その問い合わせ対応の一部を自動化できないか、という依頼が来ました。 取引先企業から問い合わせが届き、社内でそれを受け取って内容を確認し、返信しているのが社内窓口の担当者です。私はエンジニアとして、この社内窓口の負担を減らす仕組みをつくることになりました。 登場人物の関係図 話を聞いた当初は、正直なところ「AI に聞きながら進めれば、要件の整理も速く片付くのでは」という見立てを持っていました。条件の洗い出しや整理は、AI が得意そうに見えたからです。 似た2種類の問い合わせが、混ざって届いていた 実際に現場の業務を聞いてみると、想像していたよりずっと複雑な実態がありました。 自動化の対象になったのは、よく似た2種類の問い合わせです。どちらも取引先企業から届く「過去の案件についての問い合わせ」なのですが、社内で答えを出すために確認すべき資料が異なります。片方は Speee との過去の対応が残っている PDF を見れば答えが出せるもの。もう片方は、取引先企業の手元にある資料を見ないと判断できないものでした。 問い合わせを送る取引先企業の立場から見れば、どちらも「過去の案件について聞きたいこと」に変わりはありません。そのため、2種類ははっきり区別されないまま、同じ流れの中に混ざって届いていました。 しかも相手は取引先企業なので、取り違えたまま返すわけにはいきません。社内窓口の担当者は、届いた文面と添付された資料をひとつずつ突き合わせて、「これはどちらの問い合わせなのか」を見分けていました。そのうえで、それぞれの手順に沿って処理をしていました。 普段やっている業務を聞けば聞くほど、担当者が頭の中でさばいていることの多さに圧倒されました。確認事項も例外もとにかく多く、これをそのまま全部 AI にやらせようとしたら、想定外の考慮漏れが無限に出てきそうでした。いつまでも要件の整理と把握をやり続けることになる、という予感がありました。 AI に見分け方を聞くほど、要件が膨らんだ まずは目の前の「混ざって届く2種類の問い合わせをどう見分けるか」から検証を始めました。添付されている PDF をもとに、判定のルール（要件）を AI と一緒に組み立てていくことにしたのです。 たとえば、「資料の中に特定のロゴが入っているかどうかで判定できないか」という案が出ます。一見うまくいきそうでも、「ロゴが",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/rethink-the-question",
+        "source": "hatena",
+        "count": 114
+      }
+    },
+    "usage-2291c2b7e467bed8": {
+      "id": "usage-2291c2b7e467bed8",
+      "kind": "usage",
+      "title": "AI時代のコードレビューで大切にしたいこと",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+      "source": "hatena",
+      "host": "tech.iimon.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-15T10:42:35+09:00",
+      "published": "2026-12-15T10:42:35+09:00",
+      "metrics": {
+        "observedAt": "2026-12-15T14:58:45.013Z",
+        "hb": 109
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-15T14:58:45.013Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 「違和感」が消えたレビュー 存在しないのに「ありそう」なもの テストが実装をなぞってしまう ドキュメント同士が食い違っていた 最後に 参考 はじめに こんにちは、iimonエンジニアのmariです！本記事はiimon Advent Calendar 2026の15日目の記事となります！ 今所属しているチームでは、開発のほとんどをAIで進めています。その中で、AIが書いたコードをレビューする機会も増えましたが、コードを一通り読んでも特に違和感を覚えず、「問題なさそう」と判断してしまうことがあります。 ただ、本当にコードに問題がないのか、それとも自分が問題に気づけていないだけなのか。そもそも、AIが書いたコードをどのような視点でレビューすればいいのか、自分の中でも曖昧に感じていました。 この記事では、そうした疑問をもとに、AIが書いたコードをレビューするときに意識したいポイントを、整理していきます。 「違和感」が消えたレビュー 人が書いたコードをレビューしていると、「ここは少しおかしいかも」と感じて手が止まることがあります。変数名が分かりにくかったり、関数の役割が曖昧だったり、処理の流れに違和感があったり。そうした小さな違和感をきっかけに、問題がないか確認することも多かったと思います。 一方で、AIが書いたコードは少し違います。コードの構成や変数名も整っていて、コメントや型定義もしっかり書かれているため、一見すると問題がなさそうに見えます。 例えば、次のコードをレビューするとしたらどうでしょうか。 /** items を batchSize 件ずつのバッチに分割する */ export function splitIntoBatches < T >( items : T [] , batchSize : number ): T [][] { if (batchSize <= 0 ) { throw new RangeError ( \"batchSize must be positive\" ); } const batches: T [][] = [] ; for ( let i = 0 ; i < items. length - 1 ; i += batchSize) { batches. push (items. slice (i, i + batchSize)); } return batches; } ジェネリクスで型も定義されていて、JSDocもあり、引数のチェックまで入っています。ぱっと見では丁寧に書かれているコードに見えます。 しかし、よく見ると for 文の終了条件が i < items.length - 1 になっています。このままだと、例えば要素が11件で batchSize が10の場合、最後の1件が処理されずに消えてしまいます。要素が1件だけの場合も、空の配列が返ってきます。 このようなバグは、コードがきれいにまとまっているほど見落としやすいと感じます。読みやすいコードであれば、処理の内容を理解するのは簡単です。ただ、それだけで正しく動くことまで確認できたわけではありません。 むしろ、コードが整っていると「ちゃんと考えて書かれているはず」と思ってしまい、細かい部分まで確認しなくなってしまうこともあります。 そのため、見た目や読みやすさだけで判断せず、一つひとつの処理が本当に意図したとおりに動くのかを確認することが大切だと思いました。 存在しないのに「ありそう」なもの AIにコードを書いてもらうとき、AIがリポジトリのす",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/15",
+        "source": "hatena",
+        "count": 109
+      }
+    },
+    "usage-791b191153c07452": {
+      "id": "usage-791b191153c07452",
+      "kind": "usage",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-14T09:30:05.683+09:00",
+      "published": "2026-12-14T09:30:05.683+09:00",
+      "metrics": {
+        "observedAt": "2026-12-15T14:58:45.013Z",
+        "hb": 72,
+        "likes": 84,
+        "saves": 20
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-15T14:58:45.013Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事はGENDA Advent Calendar 2026 14日目の記事です。 https://qiita.com/advent-calendar/2026/genda 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/config は以下のように記載することでしょう。 ~/.aws/config [profile hoge-prod-readonly] sso_session = company sso_account_id = 123456789012 sso_role_name = AWSReadOnlyAccess region = ap-northeast-1 [profile hoge-prod-admin] sso_session = company sso_account_id = 123456789012 sso_role_name = AWSAdministratorAccess region = ap-northeast-1 [sso-session company] sso_start_url = https://example.awsapps.com/start sso_region = ap-northeast-1 sso_registration_scopes = sso:account:access そして、読み取り専用で調査を行いたい場合には hoge-prod-readonly で十分だ、と思うことでしょう。 その場合、以下のようにReadOnlyのプロファイルを指定してログインし、そのプロファイルで後続のコマンドを実行する、というのがよく知られている流れだと思います。 aws sso login --profile hoge-prod-readonly aws {任意のコマンド} --profile hoge-prod-readonly このとき、2でコマンドを実行できるのは1で指定した hoge-prod-readonly プロファイルのみだと思いますよね。少なくとも私はそう思ってました。 だから、AIにAWS CLIを使わせるとき、 aws sso login のみ人間が実行するよう制限をかけていれば、Administrator権限で実行されることは防げると思っていました。 でも、それは狙い通りに機能しないことを、AIに指摘されて気付きました。 みなさん、お手元で試してみてください 注）2026/12/11時点での最新のmacOS向けAWS CLI 2.43.7の挙動です。将来的に挙動が変わる可能性があります。 何でもいいので、 sso_session が一致するプロファイルを2つ用意してください。 まず、readonlyプロファイルを指定してログインします。 % aws sso login --profile xxx-readonly 同じプロファイルで get-caller-identity を実行すると、今このコマンドを実行しているReadOnly用のロールが返ります。 % aws sts get-caller-identity --profil",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "namiki64",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+        "source": "hatena",
+        "count": 72
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2630,
+      "downloads": 22018,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 9815,
+      "downloads": 331870,
+      "createdAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3751,
+      "downloads": 12116254,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "fetch failed",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

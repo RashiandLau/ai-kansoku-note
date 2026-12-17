@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T23:37:51.010Z",
+  "top": "hn-d2c5683a0005",
+  "selected": [
+    "hn-d2c5683a0005",
+    "claudecode-81d9e9414c3f",
+    "codex-fdbc30678780",
+    "official-2a314de7e867",
+    "official-26040c66e29c",
+    "official-ee706ac25855",
+    "official-87588e29dd02",
+    "official-c55ac896ce09",
+    "official-e5453592470c",
+    "hn-699859a80f98",
+    "japan-567e15db26d7",
+    "japan-850de407e171",
+    "japan-42a34a6c70cd",
+    "japan-5d34905eedab",
+    "japan-c90850e8ee2b",
+    "usage-66abe09169985aae",
+    "usage-dd1ae693364487aa",
+    "usage-bde4d34a468b0abe",
+    "trending-3aa32745f514",
+    "trending-637c99109af3",
+    "trending-beef76747653",
+    "trending-f36df30631aa",
+    "trending-8c6014a36ca9"
+  ],
+  "items": {
+    "hn-d2c5683a0005": {
+      "id": "hn-d2c5683a0005",
+      "kind": "hn",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "published": "2026-12-17T18:33:57.000Z",
+      "metrics": {
+        "points": 807,
+        "num_comments": 223
+      },
+      "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+      "ogTitle": "Mistral 5. Nano and Flash",
+      "ogDescription": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "excerpt": "Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license. We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition. Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API . Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir. Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open f",
+      "objectID": "50940325",
+      "points": 807,
+      "num_comments": 223,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50940325",
+        "count": 223,
+        "points": 807
+      }
+    },
+    "claudecode-81d9e9414c3f": {
+      "id": "claudecode-81d9e9414c3f",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.352",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/f34ca9f5be896335ff3ee8c7081922260dba834c6ecf18e9d4a0a9bf67dcfd6a/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.352",
+      "sectionText": "- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories\n- Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports\n- Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n- Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events\n- Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n- Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder\n- Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n- Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after `/compact` (regression in 2.1.349)\n- Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)\n- Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper script that starts a plain `sh` (regression in 2.1.348)\n- Fixed Bash commands that set a shell variable, such as `X=1; ls`, briefly asking for permission (or being refused with `-p`) early in a session (regression in 2.1.333)\n- Fixed npm updates replacing a working Claude Code with one that doesn't start when the download was cut off\n- Fixed headless, SDK and cloud sessions losing their earlier conversation on resume, for example after an empty message or a background job's report\n- Fixed a message being lost when you sent it after `/clear` while Claude was working\n- Fixed Claude being told that a command or edit was rejected when you pressed Esc after it had started, which could make it do the work twice\n- Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped\n- Fixed `claude -p` results holding only the last part of Claude's answer, or nothing when th"
+    },
+    "codex-fdbc30678780": {
+      "id": "codex-fdbc30678780",
+      "kind": "codex",
+      "title": "Codex 0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "source": "Codex",
+      "published": "2026-12-17T22:51:58.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/105715430158ee8e9c0ea91856f73d89f3cdcbd84a140502a30d582aedbd49a3/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.179.0",
+      "body": "## New Features\n\n- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)\n- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)\n- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)\n- Expand individual commands within grouped transcript entries. (#68270)\n- Autocomplete MCP server names when using `/mcp login`. (#67641)\n\n## Bug Fixes\n\n- Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933)\n- Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036)\n- Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948)\n- Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (#67596)\n- Fix pasting clipboard images that are available only as PNGs in WSL. (#67665)\n- Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (#67796, #68277)\n\n## Documentation\n\n- Refresh the `$openai-docs` skill’s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (#67984)\n\n## Chores\n\n- Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (#68001)\n- Reduce startup overhead by overlapping Linux accessibility checks and avoiding redundant Git operations. (#67550, #67583, #67700)\n- Reuse HTTP connections across model requests to reduce connection setup overhead. (#68026, #68027, #68028)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.178.0...rust-v0.179.0\n\n- #67540 Retry interrupted model refreshes during initial TUI thread setup @etraut-openai\n- #67550 Overlap the Linux reduced-motion lookup with TUI startup @fcoury-oai\n- #67583 Reuse the thread's initial Git snapshot in the rollout header @chess-oai\n- #67596 Keep wheel scrolling working when TUI mouse capture is disabled @etraut-openai\n- #67597 Fix bidirectional text rendering in TUI Markdown headings @etraut-openai\n- #67617 Support Vim motions for Command Center navigation in the TUI @bc-openai\n- #67628 Tighten automatic approval criteria for TUI changes @bc-openai\n- #67630 Keep TUI sidebar titles and resize guides aligned across emoji redraws @bc-openai\n- #67635 Preload visible Cloud threads in the TUI agents overview @bc-openai\n- #67641 Add server name completion for `/mcp login` in the TUI @bc-openai\n- #67646 Open Cloud tasks in the TUI editor while they connect @bc-openai\n- #67661 Keep TUI model choices available during workspace routing refreshes @bc-openai\n- #67665 Support pasting PNG-only clipboard images in WSL @bc-openai\n- #67667 Open links with `Enter` in transcript select mode @bc-openai\n- #67680 Require consent to share Cloud thread history "
+    },
+    "official-2a314de7e867": {
+      "id": "official-2a314de7e867",
+      "kind": "official",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "published": "2026-12-17T22:51:03.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+      "ogTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "ogDescription": "A Blog post by NVIDIA on Hugging Face",
+      "excerpt": "Feature Extraction • 8B • Updated about 9 hours ago • 3.36k • 151",
+      "description": ""
+    },
+    "official-26040c66e29c": {
+      "id": "official-26040c66e29c",
+      "kind": "official",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T19:24:18.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+      "ogTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "ogDescription": "A Blog post by Ai2 on Hugging Face",
+      "excerpt": "2 items • Updated 14 days ago • 22",
+      "description": ""
+    },
+    "official-ee706ac25855": {
+      "id": "official-ee706ac25855",
+      "kind": "official",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "published": "2026-12-17T17:52:43.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "ogTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "ogDescription": "A Blog post by IBM Granite on Hugging Face",
+      "excerpt": "Text Generation • 30B • Updated about 7 hours ago • 2.71k • 50",
+      "description": ""
+    },
+    "official-87588e29dd02": {
+      "id": "official-87588e29dd02",
+      "kind": "official",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "published": "2026-12-17T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Global post-election report",
+      "ogDescription": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "excerpt": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026. ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build. OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world. Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year. OpenAI continually invests in election preparedness, not just during major elections. By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections. We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse. Three objectives anchored our election work this year ⁠ : Support voters : ChatGPT responses should be accurate, traceable, a",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    "official-c55ac896ce09": {
+      "id": "official-c55ac896ce09",
+      "kind": "official",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "published": "2026-12-17T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+      "ogTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "ogDescription": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "excerpt": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications. Research Product Manager, Google DeepMind Engineering Manager, Google DeepMind Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2 , it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment. Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports. General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including med",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+    },
+    "official-e5453592470c": {
+      "id": "official-e5453592470c",
+      "kind": "official",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "published": "2026-12-17T17:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784x1566_1.max-1440x810.png",
+      "ogTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "ogDescription": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "excerpt": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can: Download Google Finance on the App Store or Google Play today.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    "hn-699859a80f98": {
+      "id": "hn-699859a80f98",
+      "kind": "hn",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "published": "2026-12-17T17:05:34.000Z",
+      "metrics": {
+        "points": 429,
+        "num_comments": 245
+      },
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "ogTitle": "Introducing Claude Conjectures",
+      "ogDescription": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+      "excerpt": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures. The catalog spans the tree of life. It includes conjectures about: We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research. Experiments will be critical in pursuing these conjectures—and w",
+      "objectID": "50938868",
+      "points": 429,
+      "num_comments": 245,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50938868",
+        "count": 245,
+        "points": 429
+      }
+    },
+    "japan-567e15db26d7": {
+      "id": "japan-567e15db26d7",
+      "kind": "japan",
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-17T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/18/cover_news063.jpg",
+      "ogTitle": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "ogDescription": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
+      "excerpt": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。 三菱電機は2026年10月にグループのAI活用を支える「AI（人工知能）エージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得したと発表した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。 その狙いや取得に際しての「AIならでは」の苦労について、プロジェクトを推進した三菱電機 デジタルイノベーション事業本部 AXイノベーションセンター 基盤開発部 基盤開発グループの吉田昴洋氏、同センター AI技術基盤開発プロジェクトグループ 基盤開発部 次長の洲鎌康氏、同センター 戦略企画部 ガバナンスグループ 主席研究員でISO/IEC JTC1 SC 42専門委員会 幹事の橋本美樹氏に話を聞いた。 ISO/IEC 42001は、組織がAI固有のリスクを適切に管理し、責任あるAIシステムを開発、提供、使用するために、リスクベースアプローチなどのマネジメント要件を定めた国際規格である。信頼性や透明性、説明責任を備えたAIシステムの利活用ができるよう、そのリスクを特定し、軽減するとともに、AIの公平性や個人のプライバシーなどへの配慮についても要求している。 マネジメントシステムの構築については、品質マネジメントシステム（QMS）規格の「ISO 9001」や情報セキュリティマネジメントシステム（ISMS）規格の「ISO/IEC 27001」など既存のマネジメントシステム規格と同様のアプローチを採用している。一方で、AI固有のリスクへの対応や、AIシステムが個人や社会に与える影響の評価を求めていることが、ISO/IEC 42001の大きな特徴だ。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 八三四で進んだホンダの社長交代リレー、49歳新社長のホンダ愛が止まらない これをチタンで？ 中国のモノづくりの「角度」がやっぱり違う件 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。"
+    },
+    "japan-850de407e171": {
+      "id": "japan-850de407e171",
+      "kind": "japan",
+      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-17T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004160/10015147/2048",
+      "ogTitle": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+      "ogDescription": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。（1/2 ページ）",
+      "excerpt": "AIの話題が大手メディアでも取り上げられるようになったのは、2022年12月ごろの話である。もう4年が経過したわけだが、今年は特にAIに振り回された1年といえるのではないだろうか。職場で導入され、恩恵を受けているという人も多いだろうが、各個人が直接的な被害を受けたという点では、今年9月ごろから始まった一連の情報漏えい事件が思い当たる。とくに「タイムズカー」の免許証情報の漏えいは、集団訴訟にまで発展するといった動きを見せている。 今回は今年1年、話題になったことや筆者がトライしたことなどを中心に、AIの利用範囲や立ち位置はどのように変化したのかを、カテゴリー別に振り返ってみたい。 これは個人的な取り組みだが、2024年5月に 『そろそろ「日本語入力」にもAIパワーを注入してみないか？』 という記事を書いた。当時AIの中心は生成AIだったが、その加速度的な進化に比べれば、日本語の入力は相変わらず旧態依然としており、同音異義語の誤変換や英語混じりの入力に悩まされていた。こうしたことこそ、AIを活用すべきなのではないか、という提案である。 およそその1年後の2025年4月には、筆者はAIコードエディタの「Cursor」を使って 原稿を書くという方法論 を開拓した。日本語変換はまだそのままだが、書いた文章の続きをAIが提案してくれる。言葉に詰まったら、AIがなんとなくそれっぽい続きを書いてくれるので、それを採用するか否かにかかわらず、先へ進めるという効果がある。 そして同年7月には、AI技術を全面的に活用したニューラルかな漢字変換エンジン搭載の日本語入力システム、 「azooKey on macOS」をご紹介 した。こうして少しずつではあるが、日本語入力にAIが活用できる基盤がそろっていった。 そして今年1月には、米Microsoftの 「Copilot Keyboard」 を取り上げた。変換効率の向上もさることながら、新語対応にAIを使うというアプローチは興味深い。大手OS開発企業も日本語入力の改善に乗り出しているということが分かり、心強い気持ちになった。 一方老舗日本語入力システムの「ATOK」は、Tech Ver.36で生成AIを活用した文章作成アシスタント、 「ATOK MiRA」を搭載 した。これは入力中の文章や、選択した文章を、特定のフォーマットに書き直してくれる機能である。例えばビジネス文書にしたり、箇条書きにしたり、英訳したりできる。 とはいえ、それはかな漢字変換そのものを助ける話ではなく、入力時の課題は解決しない。想定されるのはメール文章のリライトだろうが、「Gmail」には英訳したり例文を提示したりという機能が付いてしまった。また1日の利用量に上限があるなかでAIに処理を投げるという仕組みは、古いようにも思う。 筆者は1995年からすでに30年以上ATOKのユーザーだが、今年の段階でAIを使った変換変革に乗り切れていないのでは、これ以上継続して利用料金を払うのは難しいと感じ始めている。 今年10月から取り組んできたのは、オープンソースの日本語入力システム 「Meltype」の改良 だ。日英まぜがきを自動判定するため、英単語を入力する際にいちいち入力方法を切り替える必要がない。Mac版をAIにビルドさせる際に、日本語変換にニューラルかな漢字変換システム「Zenzai」を使うような変更を加えて使うという方法を試した。 現在はMac版もビルドが公開されるようになっており、変換エンジンは「Mozc」とZenzaiのハイブリッドになった。そのまま",
+      "description": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。"
+    },
+    "japan-42a34a6c70cd": {
+      "id": "japan-42a34a6c70cd",
+      "kind": "japan",
+      "title": "PHPは7割が歴7年以上の「ベテラン村」 “AIツールほぼ全員利用”のPHP開発現場は生成コードをどう評価？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news047.html",
+      "source": "＠IT",
+      "published": "2026-12-17T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/18/cover_news047.jpg",
+      "ogTitle": "PHPは7割が歴7年以上の「ベテラン村」 “AIツールほぼ全員利用”のPHP開発現場は生成コードをどう評価？",
+      "ogDescription": "JetBrainsはPHP開発者の現状調査レポート「The State of PHP 2026」を発表し、主な内容をブログで紹介した。",
+      "excerpt": "JetBrainsはPHP開発者の現状調査レポート「The State of PHP 2026」を発表し、主な内容をブログで紹介した。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 JetBrainsは2026年12月14日（現地時間）、PHP開発者の現状調査レポート「The State of PHP 2026」を発表し、主な内容をブログで紹介した。調査はThe PHP FoundationとJetBrainsが2026年6～10月に実施し、約6500人が回答した。 回答者の多くは経験豊富なプロフェッショナルだ。PHP使用歴が3年未満の回答者は約5％に過ぎず、70％超が7年以上使っている。10人中6人は、2～7人のプロジェクトチームに所属している。大半は今後もPHPを使い続ける意向だ。PHPをメイン言語の一つとして挙げた回答者のうち、1年以内に別の言語に移行すると答えたのは5人に1人に満たない。 フレームワークとCMS（コンテンツ管理システム）の使用率では、「Laravel」が62％と圧倒的な首位を維持し、「Symfony」が30％、「WordPress」が23％で続いた。 PHPコードの用途として多くの回答者が挙げたのは、アプリケーションロジックとワークフロー（76％）、APIやサービスとの連携（68％）、APIやサービスの提供（65％）で、大きく引き離されているものの、ライブラリ／フレームワーク（44％）、ユーザーインタフェース（40％）が続いた。 回答者の92％がメイン言語の一つとしてPHPを挙げたが、プロジェクトで使う言語がPHPだけであることは“まれ”だ。過去12カ月間に80％がJavaScriptを、66％がSQLを使用している。シェルスクリプト（53％）とTypeScript（46％）は約半数が、Pythonは37％が、Goは22％が使用している。 新しいバージョンへの移行は着実に進んでいる。最も広く使われているのはPHP 8.4（57％）で、リリースから1年未満のPHP 8.5も既に42％が利用している。 その一方で、サポート終了から4年が経過したPHP 7.4も、回答者の約4人に1人が日常的に使っている。ただし、PHP 7.4利用者の約半数はPHP 8.4も併用しており、新規開発を新しいバージョンで行いながら、既存アプリの稼働を維持している場合が多い。こうしたアプリの移行を阻む主な要因は、フレームワークや依存関係の互換性（53％）、レガシーまたは複雑なコードベース（44％）だ。 Copyright &copy; ITmedia, Inc. All Rights Reserved. AIに「絶対するな」は通じない、Anthropicが明かすClaude Code使いこなし術まとめ 5大コーディングエージェントを検証 バイブコーディング時代のリスクと対策 “応用情報が消える”って本当？ 「生成AIパスポート」って何？ IT資格の今を読む 「光ファイバーはもう古い」「2035年宇宙の旅」 実運用へ向かうデータセンター新技術 ＠ITのメールマガジンは、 もちろん、すべて無料です。ぜひメールマガジンをご購読ください。 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "JetBrainsはPHP開発者の現状調査レポート「The State of PHP 2026」を発表し、主な内容をブログで紹介した。"
+    },
+    "japan-5d34905eedab": {
+      "id": "japan-5d34905eedab",
+      "kind": "japan",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-17T22:10:50.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004168/10015198/2048",
+      "ogTitle": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "ogDescription": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
+      "excerpt": "米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる。スマートフォンアプリには、言語の異なる2人の会話を音声で通訳するリアルタイム翻訳のβ版も加わった。 クイック入力が使えるのは、個人向けのFree、Pro、Max、Ultraの各プラン。法人向けのTeamとEnterpriseは未対応だ。追加料金についての記載はないが、Claudeへの依頼や、Claudeが整えた音声入力はプランの利用枠を消費する。 利用にはバージョン19.28495.0以降のデスクトップアプリが必要で、macOS 14以降、Windows、Linux（X11環境）で動作する。アプリを更新後、設定の「デスクトップアプリ」にある「クイック入力」の項目で「どこでも音声入力」をオンにする。Macでは、アクセシビリティとマイクの使用も許可する。 使い方は大きく2つある。1つは音声入力だ。入力したい場所をクリックし、Macでは右Commandキー、WindowsとLinuxでは右Ctrlキーを押したまま話すと、その場所に文字が入る。話した内容を整える機能が標準でオンになっているため、待ち合わせの時刻を途中で言い直せば、訂正後の時刻だけが文章に残る。1回の入力は最長2分だ。 もう1つは、Claudeに文章を書かせる使い方だ。Macでは右Commandと右Option、WindowsとLinuxでは右Ctrlと右Shiftを同時に押しながら話す。例えばメールの画面で「木曜で大丈夫だが、2時にできないか聞いて」と頼むと、Claudeが返信を下書きする。ユーザーは内容を確認してから送信する。文章を選択し、短くしたり、親しみやすい表現に変えたりすることもできる。 ターミナルやパスワード管理アプリなどでは使えず、「Googleドキュメント」やコードエディタでは一部の操作が制限される。 プライバシーについてAnthropicは、音声を聞き取るのはキーを押している間だけで、スクリーンショットは撮影しないと説明する。選択していない画面上の文章を読む必要がある場合は、事前に許可を求める。音声は保存しないが、依頼内容と整形後の文章はテキストで保存する。安全性の確認対象になったものを除き、モデルの学習には使わないとしている。 リアルタイム翻訳は、iPhone版とAndroid版のアプリで、有料のPro、Max、Ultraプランのユーザーが利用できる。音声モードと同じ50言語に対応し、日本語も含まれる。旅行先の飲食店で席の希望を伝えるといった場面で使える。 アプリを最新版に更新し、チャットで「ロシア語を話す人と会話したい」などと頼むと、2つの言語を示すカードが表示される。言語を確認してスマートフォンを2人の間に置き、「Start」をタップすれば、あとは交互に話すだけでよい。翻訳は画面に表示され、音声でも読み上げられる。 ヘッドフォンを接続していても、音声の入出力にはスマートフォン本体のマイクとスピーカーを使う。アプリを離れたり画面をロックしたりすると会話は終了する。音声は文字に変換した後に削除するが、会話のテキストはチャット履歴に残る。Anthropicは、AIが翻訳し、会話が保存されることを相手に伝えるよう案内している。誤訳の可能性があるため、医療や法律、緊急時の用途",
+      "description": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。"
+    },
+    "japan-c90850e8ee2b": {
+      "id": "japan-c90850e8ee2b",
+      "kind": "japan",
+      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-17T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/18/cover_news020.jpg",
+      "ogTitle": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "ogDescription": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+      "excerpt": "戦略系コンサルティングファームを経て、BIG4のパートナーを7年半務める。現在フリーの経営コンサルタントとして活動。ビジネススクール卒業後、米国での勤務経験あり。多文化的な視点から、日本語・英語の両方でオピニオンやコラムを執筆中。 “AI産業の中央銀行”ともいわれる米NVIDIAが揺れている。きっかけは、同社のジェンスン・フアンCEOが私生活を巡る問題で11月12日に辞任を発表したことだった。米議会は12月、3度にわたってフアン氏を聴取し、さらに上院はラトニック商務長官も公聴会に呼んでおり、政府側の対応も問われている。 公聴会の焦点の一つが、同社の高性能半導体が輸出規制をかいくぐって中国に渡ったのではないかという疑惑だ。フアン氏は上院の公聴会で「残念ながら、当社のチップを搭載したコンピュータが密輸されていると考えている」と 証言した 。 半導体チップは、AI時代の希少資源だ。AIチップの争奪戦は、企業間の取引から、国家を巻き込むテーマとなった。米中の覇権争いも、伝統的な軍事力の優劣に加え、どちらがより早く、より強力なAIを手にするかにかかっている。 こうした背景を踏まえ、本稿ではAI時代の計算資源について、地理的条件がもたらす政治、経済、ビジネスへの影響を分析する「地政学」の視点から解説する。 AIの開発・実行に必要な計算資源を誰が手に入れるのか――。NVIDIA騒動を受けたとみられる米国の輸出規制強化も、こうした“競争”の延長線上にある。米商務省は11月16日、中国企業が遠隔利用する第三国のデータセンター（以下、DC）へ先端半導体を輸出する際に、同省の許可を取ることを義務付けると 発表した 。中国が第三国を通じて計算能力を得る「迂回ルート」を封じる狙いだ。 同じ輸出管理規則で、インドネシア、マレーシア、シンガポール、タイ、ブラジルの5カ国向けの先端半導体の輸出も原則許可制になり、東南アジアのDC投資ブームに冷や水を浴びせている。 一方、米国の同盟国である日本は、今回の許可制の対象外で、チップを置ける「信頼できる場所」と見なされている。この面では、日本におけるDCの優位性は、東南アジア諸国に比べて相対的に高まった。 AI競争で米中の背中を追う日本にとっても、自国内でのAIインフラ整備は地政学リスクへの備えと切り離せない。国内DCの重要性は高まるばかりだ。 DCが「国内」にあることが、安全保障に効くのはなぜか。これは、海外のDCでAIを動かす場合を考えると分かりやすい。まず、海外のDCはその国の法律の下に置かれる。データの利用や開示が相手国の方針に左右され、利用側の国の手が及ばなくなる可能性がある。 さらに深刻なのは、紛争や制裁、関係悪化といった有事が起きると、海外の計算能力やデータにアクセスできなくなる恐れがあることだ。AIは今や、防衛分野だけでなく社会全般に浸透した。そのAIを、外国に「人質」に取られかねない。 8月の本連載で解説した ように、海底ケーブルを切られて通信できなくなるリスクもある。経済面からも、雇用の創出など経済波及効果が大きいDCは国内に持っておきたい。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プラ",
+      "description": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {
+        "stars": 19133,
+        "starsToday": 1432,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/a820a3b9f1820809a4205be09004d02c0c5ac264b717ed942430879c6267ca8e/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand. → Quick start · Full setup walkthrough Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {
+        "stars": 350814,
+        "starsToday": 1341,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/7930d36c68e00b661ad53aee5029212ccc17ff9d5c6d210d24bbd2f389f88155/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-beef76747653": {
+      "id": "trending-beef76747653",
+      "kind": "trending",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub Trending",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {
+        "stars": 72468,
+        "starsToday": 1270,
+        "language": "HTML"
+      },
+      "image": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59",
+      "ogTitle": "GitHub - shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+      "ogDescription": "from vibe coding to agentic engineering - practice makes claude perfect - shanraisshan/claude-code-best-practice",
+      "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) Visit the How to Use section to take full advantage of this repo. See orchestration-workflow for implementation details of Command → Agent → Skill pattern. All major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship Note: yellow tags are sub-loops — steps that repeat inside a parent step (e.g. per task, per story, or until a verify condition passes). Use Claude Code together with other models — Codex, Gemini, GPT, Kimi, DeepSeek, local — via three mechanisms: Methodology: Cross-Model (Claude Code + Codex) Workflow — manual two-terminal flow with Plan in Claude, QA-Review in Codex. Repos primarily known as curated libraries of SKILL.md files (distinct from full workflow methodologies above). Sorted by stars descending. Repos primarily known as curated libraries of subagent definitions ( .claude/agents/*.md ). Sorted by stars descending. Prompting · Planning · Context · Session · CLAUDE.md + .claude/rules · Agents · Commands · Skills · Hooks · Workflows · Advanced · Git / PR · Debugging · Utilities · Daily · Usage / Limits ■ CLAUDE.md + .claude/rules (8) Spinner Verbs & Tips (extracted from CLI binary v2.1.121) If you have answers, do let me know at shanraisshan@gmail.com Agents, Skills & Workflows (6) Get the maximum out of this repo by following these steps: ✨Trending on Github ",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML"
+    },
+    "trending-f36df30631aa": {
+      "id": "trending-f36df30631aa",
+      "kind": "trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "GitHub Trending",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {
+        "stars": 11203,
+        "starsToday": 1238,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/9258041304424086f3b3fd36ee99de1b3e494f5b88e9832ef29dbe312df581f2/openai/plugins",
+      "ogTitle": "GitHub - openai/plugins: OpenAI Plugins",
+      "ogDescription": "OpenAI Plugins. Contribute to openai/plugins development by creating an account on GitHub.",
+      "excerpt": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/api_marketplace.json . Highlighted richer examples in this repo include:",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-12-17T23:37:51.010Z",
+      "metrics": {
+        "stars": 339767,
+        "starsToday": 576,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/2950ffd324e07a40e7d3ad7fbe867a19243a8424b29cd36f7d82964bb25cb815/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "usage-66abe09169985aae": {
+      "id": "usage-66abe09169985aae",
+      "kind": "usage",
+      "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+      "source": "hatena",
+      "host": "tech-blog.tabelog.com",
+      "language": "ja",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "published": "2026-12-16T00:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-17T23:37:51.010Z",
+        "hb": 95
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-16T09:12:01.204Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに この記事は 食べログアドベントカレンダー2026 の16日目の記事です🎄 こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの栗山 a.k.a. @weakboson です。 呪術廻戦には、初対面の相手との思い出が突然よみがえる「存在しない記憶」という有名な場面があります。これを AI で起こしたい、というのが本記事の話です。初めて頼んだ作業なのに、誰かが前に詰まって見つけた回避策を自分の AI が知っていて、「知らないはずなのに、なぜか対応できるぞ！？」となる。AI にとって、存在しない記憶はありがたいものです。 そこで、AI の記憶を組織で共有するリモート MCP サーバーを作りました。正式名は memory-mcp ですが、Claude Code には検索しやすい alaya という名前で登録しています。由来は仏教の唯識で説かれる阿頼耶識です。八つの識のうち最も深い第八識にあたり、すべての経験の種子を蔵すると言われています。以下、alaya と呼びます。 本記事では alaya を作った理由と仕組み、使ってみて起きたこと、まだ解けていない課題をご紹介します。なお Development 相当の環境だけで動かしている PoC の段階である点はご了承ください。 はじめに なぜ作ったか alaya の仕組み 使ってみる 反響 記憶は汚れる これから おわりに なぜ作ったか 私が目指しているのは次の状態です。 誰がどこでエージェントを動かしても、適切なスキルとコンテキストが入って同じ精度の成果が出る 開発中に得たナレッジが、自動で集まって溜まっていく スキルは社内のマーケットプレイスからプラグインで配れるようになりました。一方、コンテキストは、各チームが GitHub や Confluence に自分たちのナレッジを集めているものの、組織全体で見ると散らばっています。AI セッションの記憶はもっと閉じていて、Claude Code の auto memory は公式ドキュメントに「Auto memory is machine-local」とあるとおり、マシンの外に出ません 1 。 直接のきっかけは、Claude Code を Cloud Functions 上で動かす Bot の記憶継承でした。Cloud Functions はタスクごとにインスタンスが破棄されるので、記憶をコンテナの外部に置いて引き継ぐ仕組みが欲しいと考えました。 理想のコンテキストは、正確なものが必要十分にあることだと考えています。Anthropic の context engineering の記事も、目的に要る最小限のトークンを選ぶことを勧めています 2 。alaya は、そのための知識を AI が読み書きできる形で集める器です。 ドキュメントでコンテキストを整える方法と比べたときの alaya の利点は、書いた記憶が次の人の AI に届くまでの速さです。ドキュメントは整理とレビューを経てから読まれますが、alaya なら作業中の AI がその場で書いた記憶を、次の人の AI がすぐに読めます。逆に、レビューを経ない分だけ精度は落ちうるので、そこは次の章の設計で手当てしました。 作る前に既存のプロダクトも調べましたが、みんなのナレッジを吸い上げる仕組みが無いなどの理由で合いませんでした。記事を書くにあたって改めて調べ直すと、次のようになります。 人をまたいだ共有 書き込みの権限 承認 同時書き込みの競合制御 期限 ナレッジの吸い上げ CLAU",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261216",
+        "source": "hatena",
+        "count": 95
+      }
+    },
+    "usage-dd1ae693364487aa": {
+      "id": "usage-dd1ae693364487aa",
+      "kind": "usage",
+      "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
+      "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-15T08:25:18+09:00",
+      "published": "2026-12-15T08:25:18+09:00",
+      "metrics": {
+        "observedAt": "2026-12-17T23:37:51.010Z",
+        "hb": 55,
+        "likes": 77,
+        "saves": 47
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-16T09:12:01.204Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは、「拳で」と申します！ 本記事は NRI xPalette Advent Calendar 2026 の15日目の記事です。 12月の頭に、MetaのパーソナルAIエージェント「Muse」をセットアップしました。 触ってみると、中身はLinuxのVMとMarkdownファイル。 Claude Codeの各種設定やプロンプトをいじる感覚で、どんどん手を入れたくなります。 セットアップ初日、深夜まで設定を詰めたあとで、Museに「私のキャラクターを分析して？」と聞いてみました。 「一言で言うと」と返ってきたのがこちらです。 個人用のAIエージェントを、企業システムみたいに統治しようとする人 初日でこれです😇 それから10日。 ホームをgitで管理して、決まった作業はスクリプトにして、失敗したときの動きまで決めて...と、言われたとおりの 「統治しようとする人」 になっていました。 本記事は、その「統治」の中身をまとめた設定集です。 Museは更新がとても速いです。 内容は2026年12月13日時点の、自分の環境(無料プラン)のものです。 誤りがあったら申し訳ございません。コメントで教えていただけると大変喜びます🙇‍♂️ 想定読者 仕事だけでなく、私生活でもAIエージェントを使ってみたい方 Claude Code や Codex は使っているが、常駐型のエージェントはまだ触っていない方 これからMuseの利用を検討している方 Museを入れてみたものの、初期設定のまま使っている方 AIエージェントの設定をカッチリ管理したい方 TL;DR 常駐型のエージェントは、仕事より先に 私生活で当たり前になる と予想 私生活はMuseに賭けろ Museに私生活を任せたら、 保育園の連絡メール、献立、毎朝の服選び、食事の記録 が手を離れた( ユースケース ) 預けるなら、暴走が怖いので 設定はカッチリ管理する 。gitで設定管理、定型作業のスクリプト化、コンテキストの肥大化監視 企業システムみたいに統治せよ 設定チートシート おすすめの設定内容をシートにまとめました💡 テキスト版 # 対象 おすすめ 理由 1 承認の設定 最初は「常に確認」 任せてよい操作が分かるまでは全部見る 2 SSH Ask 既定は拒否。git push に使う分だけ開ける 3 コネクタ 使うものだけ接続 余計な権限を渡さない 4 AGENTS.md Ask first / Never を明記 夜間ジョブは誰にも質問できない 5 MEMORY.md 索引のみ 放置すると肥大化してトークンを食う 6 HEARTBEAT.md チェック項目を足さない 定期チェックのたびにトークンを使う 7 PROACTIVE_PREFERENCES.md 時刻・件数・送らない条件を明記 通知が多いと結局見なくなる 8 git管理 ホームを許可リスト方式で管理 鍵や会話ログをコミットしない 9 バックアップ backup.sh + 終了コード 毎晩同じ手順。Museに考えさせない 10 秘密情報スキャン secretlint(検出時はpush中止) 漏れたら履歴を消しても手遅れ 11 サイズ監視 doctor.sh を週1実行 10日で倍に肥大化 12 掃除 cleanup.sh(dry-run既定 + ゴミ箱7日) 消しすぎても戻せる 13 外部のSkill SOURCE.md に出典とコミットを記録 npmパッケージと同じ扱い 14 画面の設定 SETTINGS.md に手書き gitに残ら",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "john-Q",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/john-Q/items/819c3c343439caf19cc0",
+        "source": "hatena",
+        "count": 55
+      }
+    },
+    "usage-bde4d34a468b0abe": {
+      "id": "usage-bde4d34a468b0abe",
+      "kind": "usage",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070",
+      "source": "hatena",
+      "host": "www.itmedia.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-16T11:22:44+09:00",
+      "published": "2026-12-16T11:22:44+09:00",
+      "metrics": {
+        "observedAt": "2026-12-17T23:37:51.010Z",
+        "hb": 54
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-16T09:12:01.204Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Share 印刷する Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 公開 2026年12月16日 11時22分 [ITmedia] 印刷する Googleで優先するソースとして追加 米Googleは12月15日（現地時間）、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版では、AIがユーザーに代わってコンピュータを操作する「computer use」機能を無料ユーザーにも開放する。日本、米国、インド、韓国の18歳以上の個人Googleアカウントユーザーを対象に、英語で段階的に提供する。 computer useは、ローカルファイルやデスクトップアプリ、Webサイトを横断する複数ステップの作業をGeminiに任せられる機能。例えば、PDFから製品仕様を抽出してWebフォームに入力し、配送費の見積もりを比較したり、写真編集アプリで複数の人物写真を一括編集したりできる。 Geminiがユーザーに代わって3D制作ソフト「Blender」を操作する例（画像：Google） AIがユーザーに代わってPCを操作する機能は、米OpenAIや米Anthropicも提供している。OpenAIは12月14日に音声やテキストでMacをリアルタイムに操作できる 「Skydive」を発表 したばかりだ。Anthropicも3月から「Claude Cowork」などでPC操作機能を提供しているが、いずれも有料プラン向けだ。Googleは無料化で利用者層の拡大を図る。 Geminiは専用の仮想ディスプレイ上で作業するため、ユーザーはその間も自分の画面やカーソルを自由に使える。Geminiがアクセスできるアプリを指定でき、作業の様子をリアルタイムで確認したり、ワンクリックで停止したりできる。機密性の高い操作についてはユーザーに確認を求める。 Mac版ではまた、Apple純正の「メール」「メモ」「リマインダー」「カレンダー」「メッセージ」との直接連携機能も追加する。メールやメッセージで約束した事項をリマインダーに登録したり、メモに記録した旅行の予定をカレンダーに登録したりできる。まず米国の18歳以上の個人アカウントユーザーを対象に英語で提供し、今後対象国を拡大する。日本での提供開始時期は未発表だ。 Geminiの新機能としてはこの他に、Word、PowerPoint、Excel、PDFなどのファイルやインタラクティブなWebアプリを生成し、チャット画面の横に表示して確認・編集できる機能も、日本を含む世界で段階的に提供する。GoogleドキュメントやGoogleスプレッドシートの直接編集にも対応する。接続したローカルフォルダ内のファイルを基に成果物を作成する機能も日本で利用可能になる。 Windows版には、「Alt＋G」で作業中のアプリに重ねて小さなチャット画面を表示する「ミニチャット」、開いているウィンドウをGeminiと共有する機能、ローカルフォルダとの連携機能を追加する。いずれも日本は提供対象地域に含まれる。ミニチャットとウィンドウ共有はGoogle Workspaceユーザーも利用できるが、ローカルフォルダ連携は18歳以上の個人アカウントユーザーが対象だ。 Mac版およびWindows版のGeminiアプリは、 専用Webサイト からダウンロードできる。 Copyright © ITmedia, Inc. All Rights Reserved. 印刷する SNSでシェア 関連リンク Ge",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/16/2000004070",
+        "source": "hatena",
+        "count": 54
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3579,
+      "downloads": 66827,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "pipeline_tag": "text-to-audio",
+      "likes": 1080,
+      "downloads": 9008,
+      "createdAt": "2026-12-11T04:24:00.000Z",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 4200,
+      "downloads": 13846172,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ],
+  "usageSources": {
+    "zenn": "forbidden",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:zenn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

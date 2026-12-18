@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T23:41:57.911Z",
+  "top": "hn-d5f66f509930",
+  "selected": [
+    "hn-d5f66f509930",
+    "claudecode-f42d47ba610d",
+    "official-5deaeedc4f14",
+    "official-88f5bfc0a828",
+    "official-88243b2551bd",
+    "official-59a3bc9939b0",
+    "official-bfb1dfb3f52a",
+    "official-30bc467cf00a",
+    "hn-496e24f30549",
+    "hn-a42ddbd5edf4",
+    "hn-f6de8fae7727",
+    "hn-ac559db927ee",
+    "japan-c1bd097964ba",
+    "japan-27218514c126",
+    "japan-9aa6ca76e60f",
+    "japan-8184df146118",
+    "japan-6fb72867b0cd",
+    "usage-7fbf25e234bd4364",
+    "usage-ab29c2af7db29757",
+    "usage-095028da83b4b782",
+    "usage-918541a071139731",
+    "trending-637c99109af3",
+    "trending-beef76747653",
+    "trending-f36df30631aa",
+    "trending-a6956d85716c",
+    "trending-8c6014a36ca9"
+  ],
+  "items": {
+    "hn-d5f66f509930": {
+      "id": "hn-d5f66f509930",
+      "kind": "hn",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "published": "2026-12-18T16:33:12.000Z",
+      "metrics": {
+        "points": 568,
+        "num_comments": 464
+      },
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "ogTitle": "Introducing Gemini Helium",
+      "ogDescription": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "excerpt": "Bringing best-in-class intelligence with speed and efficiency for high volume workflows SVP, Google DeepMind and Chief AI Architect, Google We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search. We're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search. Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times",
+      "objectID": "50953587",
+      "points": 568,
+      "num_comments": 464,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50953587",
+        "count": 464,
+        "points": 568
+      }
+    },
+    "claudecode-f42d47ba610d": {
+      "id": "claudecode-f42d47ba610d",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.353",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/24349e7fe917ba84d124a036d32a72043840e4cae827510b3215f3ea079a75a2/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.353",
+      "sectionText": "- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model\n- Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)\n- Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on\n- Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)\n- Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)\n- Fixed `find` commands in the Bash tool that use both `-prune` and `-delete` deleting files in the pruned folder (macOS and Linux); such commands are now refused\n- Fixed `/rewind` overwriting or deleting files that only the previous conversation edited, after `/resume` into a conversation with no checkpoints\n- Fixed `/rewind` restoring the wrong text on macOS and Windows after resuming a compacted session without a restart, and, in resumed sessions, skipping files changed by a prompt you had taken back\n- Fixed Claude overwriting your saved edits to a small file after you @-mentioned other lines of it, and to a Jupyter notebook that you saved while Claude was reading it\n- Fixed `claude purge` deleting memory and other files shared with a similarly named project (it now leaves and lists them), and skipping some subfolders' sessions\n- Fixed sandboxed commands losing the end of an HTTPS download when the server closes the connection first, as it does for Python's `urllib` (anthropics/claude-code"
+    },
+    "official-5deaeedc4f14": {
+      "id": "official-5deaeedc4f14",
+      "kind": "official",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "published": "2026-12-18T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
+      "ogTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "ogDescription": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "excerpt": "This year, advances at the frontier transformed how people work, create, and solve problems. SVP, Research, Labs, Technology & Society, Google & Alphabet SVP, Google DeepMind and Chief AI Architect, Google Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates. The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented. To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    "official-88f5bfc0a828": {
+      "id": "official-88f5bfc0a828",
+      "kind": "official",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "ogDescription": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "excerpt": "We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading ⁠ (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks ⁠ . We recently published reports on the rapid ⁠ adoption ⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding ⁠ . Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use. At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted. Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic. As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on. We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, resear",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    "official-88243b2551bd": {
+      "id": "official-88243b2551bd",
+      "kind": "official",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "How we built Intelligent UI in ChatGPT",
+      "ogDescription": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "excerpt": "By Andrew Chen and Ethan Kay, Members of Technical Staff There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch. Star trails curve because Earth rotates. Launch moves to Thursday, and Support now signs off. The beta opens Tuesday Thursday . Get approval from Design and Support before launch. Invite 50 teams. The beta opens Tuesday. Get approval from Design before lau",
+      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    "official-59a3bc9939b0": {
+      "id": "official-59a3bc9939b0",
+      "kind": "official",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "ogDescription": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "excerpt": "A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app. GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian A",
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50953208",
+        "count": 163,
+        "points": 372
+      }
+    },
+    "official-bfb1dfb3f52a": {
+      "id": "official-bfb1dfb3f52a",
+      "kind": "official",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "published": "2026-12-18T05:00:13.000Z",
+      "metrics": {},
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "ogTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "ogDescription": "A Blog post by NVIDIA on Hugging Face",
+      "excerpt": "Automatic Speech Recognition • 34B • Updated 14 days ago • 69.5k • 1.05k",
+      "description": ""
+    },
+    "official-30bc467cf00a": {
+      "id": "official-30bc467cf00a",
+      "kind": "official",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "From better models to faster inference with Etched",
+      "ogDescription": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "excerpt": "Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours. Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours . OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode. These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms. Our models can develop software for newly supported models much faster than engineers can alone. Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours . Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits. 97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity. This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and mo",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    "hn-496e24f30549": {
+      "id": "hn-496e24f30549",
+      "kind": "hn",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Hacker News",
+      "published": "2026-12-18T16:15:01.000Z",
+      "metrics": {
+        "points": 527,
+        "num_comments": 336
+      },
+      "image": "https://opengraph.githubassets.com/40540d43a5c1f6643cf6f82d31fa6272a965e94fa33d6a14ded8fc598ea81bc3/anthropics/rattle",
+      "ogTitle": "GitHub - anthropics/rattle",
+      "ogDescription": "Contribute to anthropics/rattle development by creating an account on GitHub.",
+      "excerpt": "Research preview. Not maintained and not accepting contributions. Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code. This repository contains several major artifacts: Rattle functions are annotated with requires and ensures contracts, which are expressed in AnTT. For example, this accessor of a Vec has no bounds check, since each caller proves that the index is in bounds. Rattle has fully defined formal semantics on its MIR, the compiler's intermediate representation, and a function's contracts are lifted into proof obligations over its MIR. The compiler then lowers MIR into an x86 Linux executable via its verified backends, and each backend has to prove that it preserves the original program's semantics. Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to",
+      "objectID": "50953345",
+      "points": 527,
+      "num_comments": 336,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50953345",
+        "count": 336,
+        "points": 527
+      }
+    },
+    "hn-a42ddbd5edf4": {
+      "id": "hn-a42ddbd5edf4",
+      "kind": "hn",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "published": "2026-12-18T08:44:07.000Z",
+      "metrics": {
+        "points": 454,
+        "num_comments": 170
+      },
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+      "ogTitle": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog",
+      "ogDescription": "Don’t use somebody else’s score to choose a model.",
+      "excerpt": "Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. 1 We’ve seen endless takes on social media proclaiming one model as the industry “winner” based on this measure. Many engineers and executives we know chose models primarily based on these scores, akin to persuasive statistics . Yet researchers keep finding serious flaws in popular benchmarks: After doing a systematic study of popular benchmarks, Eugene Yan , MTS @ Anthropic, said : “some of the most cited public benchmarks are bad, and I don’t know what do do about it. From the ~20 evals i dug into, there are issues like impossible tasks, grader errors, penalizing / not rewarding models for care (e.g., refactoring, verification), etc. this is frustrating because users rely on these benchmark results to make decisions, and they may not have the time to understand if the benchmark is noisy or saturated or just plain bad…” In his NeurIPS 2026 keynote on evals , Eugene highlighted how supplying unstated requirements on Terminal-Bench 4 raised the same model from 63% to 89%, and how running LiveMCPBench 23 times with the same agent and judge swung scores from 58% to 77%. 2 In Learnings from Auditing Public ",
+      "objectID": "50948647",
+      "points": 454,
+      "num_comments": 170,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50948647",
+        "count": 170,
+        "points": 454
+      }
+    },
+    "hn-f6de8fae7727": {
+      "id": "hn-f6de8fae7727",
+      "kind": "hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "Hacker News",
+      "published": "2026-12-18T19:57:18.000Z",
+      "metrics": {
+        "points": 162,
+        "num_comments": 62
+      },
+      "image": "https://opengraph.githubassets.com/4a5182347d22cdd9f2a04a049d35ac48c7a5b228733470e2c84d562bfeb2f680/V3sr/chonk.cpp",
+      "ogTitle": "GitHub - V3sr/chonk.cpp: Mistral 5 Nano (95B) at 107.9 tok/s on one RTX 3090 (24 GB): CUDA MoE hot-expert cache, async PCIe prefetch, compact GDP3, and MTP-2 rollback for llama.cpp",
+      "ogDescription": "Mistral 5 Nano (95B) at 107.9 tok/s on one RTX 3090 (24 GB): CUDA MoE hot-expert cache, async PCIe prefetch, compact GDP3, and MTP-2 rollback for llama.cpp - V3sr/chonk.cpp",
+      "excerpt": "Mistral 5 Nano (95B) on one RTX 3090. With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K. At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%). With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill. The demo below shows v1. Run on Windows | See the benchmarks | Check output quality | Try Colab G4 Rebuild llama.cpp with the v1.1 patch . Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory. The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080 . For the optional Q6_K-MXFP4 speed tier, put its GGUF in q6k_trunk_mxfp4 and add -Q6K . It edged out Q8_0 at 16K decode but trailed at 32K. The notebook targets a 96 GB RTX PRO 6000 Blackwell. The benchmarks below ran on the 3090. I used one RTX 3090, a Ryzen 9 9950X3D2, 64 GB DDR5 and Windows 11. The base was llama.cpp #35028 at 80ca635e13fe0baadbb82861e5937b0400ce7ba2 . v1.1 vs v1, Q8_0-MXFP4, MTP-2 on. The matrix repeats code and prose in numbered [Record NNNN] blocks. In a separate 2C test , Q6_K read 4,096 tokens of mixed prose at 1,605.17 tok/s cold and 1,591.32 warm . The prompt cycles 12 paragraphs. Cold means the first prose pass on a running server. The 2.55 s measures prompt processing, a proxy for TTFT. I took the median of three runs after the needle check, with 128 tokens out and prompt caching off. I retried Q6_K at 32K with a smaller expert cache to stay under the 22.0 GiB PDH cap. The first run stop",
+      "objectID": "50956530",
+      "points": 162,
+      "num_comments": 62,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50956530",
+        "count": 62,
+        "points": 162
+      }
+    },
+    "hn-ac559db927ee": {
+      "id": "hn-ac559db927ee",
+      "kind": "hn",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News",
+      "published": "2026-12-18T16:59:32.000Z",
+      "metrics": {
+        "points": 124,
+        "num_comments": 188
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What is the point of LICENCE in the AI age? 124 points by p-o 6 hours ago | past | favorite | 188 comments If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? help jacobgold 5 hours ago | next [–] We need major copyright reform because technology obsoleted our old laws. The fact is that all current AI models are, at some very real level, a compression loophole for stealing copyrighted work. We should acknowledge this and simply require all commercialized AI models be public domain as a consequence. reply wvenable 4 hours ago | parent | next [–] > The fact is that all current AI models are, at some very real level, a compression loophole for stealing copyrighted work. This is not a \"fact\" and is instead an unproven assumption. Knowledge is not property that people have a monopoly on. Copyright protects an expression of an idea and a patent grants limited temporary exclusive rights over a specific invention. The underlying knowledge or scientific principles is free for everyone to use. The fact that the hacker community went from \"information wants to be free\" to \"everyone owns their own piece of knowledge and every usage must be compensated\" is a fascinating turnaround. I think it's perfectly ",
+      "objectID": "50954030",
+      "points": 124,
+      "num_comments": 188,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "count": 188,
+        "points": 124
+      }
+    },
+    "japan-c1bd097964ba": {
+      "id": "japan-c1bd097964ba",
+      "kind": "japan",
+      "title": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news009.html",
+      "source": "＠IT",
+      "published": "2026-12-18T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/19/cover_news009.jpg",
+      "ogTitle": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 生成AIの活用が、ソフトウェア開発やITインフラの設計・運用の在り方を変えつつあります。今週は、生成AIによるネットワーク設計のレビューや、数千人規模のエンジニアを対象とした「AI駆動開発」への移行、コードレビューの効率化など、AIによって設計や開発のプロセスをどう変えられるのかに読者の関心が集まりました。生成AIの普及がエンジニアの採用や年収に及ぼす影響も、関心の高いテーマでした。一方、既存システムをいかに刷新するかという、レガシーモダナイゼーションを巡る実務的な課題も引き続き注目を集めています。 本稿では2026年11月30日～12月6日に＠ITで公開された記事の中から、特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 ネットワークの設計に生成AIを活用することでどのような結果が得られるのか。Ciscoのエンジニアが自身のネットワーク設計を生成AIにレビューさせた際の結果をブログで公開した。 SCSKは、要件定義からテストまでの全工程をAIエージェントでつなぐ「AI駆動開発ワークフロー」の導入を開始した。工程間の引き継ぎや手戻りを省き、二重の品質チェックで「高速ウオーターフォール開発」を実現するという。 レバテックは2026年10月27日、生成AI普及に伴うITエンジニア採用市場の実態調査の結果を公表した。半数以上の企業で採用数が増加し、6割超が採用難易度の上昇を実感している実態が明らかになった。 マイクロサービス化によって個々のサービスの開発や拡張が容易になっても、システム全体の制御や運用が容易になるとは限らない。特に既存システムと連携する環境では、アクセス急増時の負荷制御も課題となる。NTTドコモのシステム刷新事例から、その解決策を探る。 2026年秋、開発者動向を探る3つの主要な年次調査（JetBrains、Stack Overflow、GitHub）の最新版が相次いで公開された。AIコーディングエージェントが開発現場の標準となる中、プログラミング言語の勢力図にも大きな地殻変動が起こっている。 武蔵野赤十字病院（東京都武蔵野市、病床数586床）は2025年12月の新一番館（病院の中心となる建物）の開院を機にスマートフォンとPHS（Personal Handy-phone System）からなるハイブリッドコミュニケーション基盤を構築し、院内のDX（病院DX）を進めている。スマホの多機能性とPHSの堅牢（けんろう）性を生かしたコミュニケーション基盤の特徴について述べる。 現行の仕様を正確に記した仕様書がないレガシーシステムの移行では、何を根拠にテストを設計すればよいのか。AIによるテストケースの生成は有効な手段だが、既存の不具合まで「正しい振る舞い」として引き継いでしまう恐れがある。テスト設計の実務と注意点を解説する。 Anthropicは、同社の「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。 情報処理推進機構（IPA）は、AI時代に顧客価値を生み出しているソフトウェアエンジニアリングの構造を探るため、海外の研究機関や実務コミュニティーの動向を調べたレポートを公開した。組織設計、スキル体系・人材育成、開発プロセスの3つの観点から整理している。 システムを調達し、構築し、安定稼働させるという情報システム部門の役",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-27218514c126": {
+      "id": "japan-27218514c126",
+      "kind": "japan",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-18T22:33:36.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048",
+      "ogTitle": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "ogDescription": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "excerpt": "米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。 Googleは9月以降、元素名を冠したAIモデルを相次いで発表している。高度な推論を担う「Gemini 4 Argon」や「Gemini 4 Carbon」、16日に発表したサイバー防御特化型の「Gemini Titanium」とは異なり、Heliumは11月に発表した高速・高効率モデル「Gemini 4 Hydrogen」をベースに改良した汎用モデルだ。 AIモデルの性能を測る「Artificial Analysis Intelligence Index」の最新版（v5.1）では、最も高い思考レベル（xhigh）で55ポイントを獲得し、同クラスで首位に立った。上位モデルであるCarbonのhigh設定にも匹敵するスコアだ。標準の思考レベル（high）でもHydrogenの最高スコアと同じ50ポイントを記録しながら、出力トークン数を40％以上削減できるとしている。Googleの社内コーディングテストでは、Hydrogenと比べてmedium設定で推定コストが20～30％減少し、xhigh設定では1回の処理を最大2倍の速さで完了したという。 コーディングでは、指示していない箇所を勝手に変更したり、同じファイルを繰り返し読み込んだりすることが減り、開発者がモデルによる編集を中止あるいは取り消す頻度も40％減少した。APIでは従来の4段階の思考レベルに加え、簡単なタスクを迅速に処理するための「minimal」設定を復活させた。 開発環境「Google Antigravity」では、上位モデルの「Gemini Neon」やCarbonが複雑な作業の計画を立て、Heliumを使った複数のサブエージェントが個々の作業を並行して実行するという役割分担も可能だ。 一般ユーザー向けでは、今週提供を開始した「Geminiエージェント」の標準モデルにHeliumを採用する。Googleは活用例として、Gmailから飼い猫の診療記録を探し出し、複数のペット保険を比較した上で、ユーザーの許可を得てブラウザ上で加入申込フォームに必要事項を入力するデモや、PDF形式の作品集を編集可能なGoogleスライドに変換し、デザインを刷新するデモを紹介している。 安全性も強化した。外部の悪意ある指示によってAIを意図しない動作に誘導する間接的プロンプトインジェクションへの耐性評価では、攻撃の成功率がHydrogenの3.7％から1.3％に低下した。Titaniumの発表時とは異なり、今回はモデルの能力や制限、安全性などをまとめたモデルカードも公開した。 コンテキストウィンドウは100万トークン。API料金はHydrogenと同じ100万トークン当たり入力1.5ドル、出力7.5ドルだ。 開発者は「Gemini API」「Google AI Studio」「Google Antigravity」で利用できる。企業向けには「Gemini for business」のAPIとエージェント、Antigravity、一部のGoogle Workspace機能で提供する。 一般ユーザー向けのGeminiアプリでは全ユーザーが対象で、無料ユーザーはプロンプトの内容に応じ",
+      "description": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    "japan-9aa6ca76e60f": {
+      "id": "japan-9aa6ca76e60f",
+      "kind": "japan",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-18T07:33:20.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/18/2000004186/10015243/2048",
+      "ogTitle": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "ogDescription": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。",
+      "excerpt": "米Microsoftは12月17日（現地時間）、米OpenAIが11日に発表した最上位のAIモデル「GPT-6.3 Astra」を、生成AIアシスタントサービス「Microsoft Copilot」で使えるようにしたと発表した。 Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。 AIチャット「Copilot Chat」には、早期アクセスプログラム「Frontier」を通じて展開する。 「GPT-6.3 Astra」の利用は従量課金制。誰がどのモデルを使えるかはIT管理者が決め、利用額も管理できる。地域や組織によっては使えない場合がある。 同社は、社内ファイルや会議、業務データをAIのコンテキストとして利用できる仕組み「Work IQ」とAstraのような高性能モデルを組み合わせることで、実際の業務内容に基づいた高品質な推論が行えるとしている。 Copilotに導入するモデルは安全性を検証しており、Astraについては、サイバー攻撃に特有のリスクの評価も行ったとアピールしている。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。 日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」 Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手 攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目 「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で 「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で 三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能 AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！",
+      "description": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
+    },
+    "japan-8184df146118": {
+      "id": "japan-8184df146118",
+      "kind": "japan",
+      "title": "“Googleと同じ基準”でスキルを磨く「AIエージェント」新資格 実技必須の試験内容と対策は？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news039.html",
+      "source": "＠IT",
+      "published": "2026-12-18T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/18/cover_news039.jpg",
+      "ogTitle": "“Googleと同じ基準”でスキルを磨く「AIエージェント」新資格 実技必須の試験内容と対策は？",
+      "ogDescription": "Googleは、AIエージェントに関する知識と実践力を評価する新認定資格「Professional Agentic Architect」を発表した。同社の社内研修を基にした、実技も必須となるこの試験の中身とは。",
+      "excerpt": "Googleは、AIエージェントに関する知識と実践力を評価する新認定資格「Professional Agentic Architect」を発表した。同社の社内研修を基にした、実技も必須となるこの試験の中身とは。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 企業のAI活用は、生成AIにプロンプトを入力する段階から、本番稼働可能なAIエージェントを設計・構築し、重要な業務に活用する段階へと移行しつつあると、Googleは説明する。こうした変化に伴い、セキュリティやガバナンスを確保した、高性能なマルチエージェントシステムを設計できる人材の需要も高まっているという。こうした中、Googleのクラウドサービス事業「Google Cloud」は、ユーザー企業やパートナー、自社エンジニアのトレーニングやスキルアップの標準化に向けた取り組みを進めている。 既に100万人近くの開発者が、Googleのスキルアップ施策「Gemini Agent Ready」（以下、GEAR）を活用して、AIエージェント関連のスキルアップを図っているという。加えて同社は、顧客の現場に直接入り込んで技術課題を解決するフォワードデプロイドエンジニア（FDE）およびパートナーを対象に、独自のカリキュラムを使ったトレーニングを実施してきた。 こうした取り組みを踏まえて、Googleは2026年11月12日（米国時間、日本語ブログ公開は同月24日）、GEARの最新の取り組みとして、新しい認定資格「Professional Agentic Architect」（以下、PAA）を発表。開発者コミュニティーやパートナーエコシステム全体への提供を開始した。同社内でも採用されているという、PAAの具体的な試験内容や学習支援の仕組みとは、どのようなものなのか。 PAAは、多肢選択式の知識試験と、クラウドサービスで実際に作業する実技試験を組み合わせて、概念的な知識と実践力の双方を評価する。試験は2部構成で、パート1の「監督下で受ける多肢選択式試験」では、システム設計の選択やアーキテクチャ標準、コスト最適化、セキュリティガバナンスに関する知識を評価する。パート2の「Google Skillsのハンズオンラボ」では、稼働中のクラウドサービスでAIエージェントのワークフローを構築、テスト、デバッグする。 試験では、ローコードツールを使ったAIエージェントの構築や、アプリケーション開発でのコーディングエージェント（コーディング用AIエージェント）の活用、オープンソースのフレームワークによるカスタムAIエージェント開発を評価する。加えてAIエージェントのワークフローについて、モニタリングや最適化を含む評価・デプロイと、企業の機密データ保護やモデルの安全性確保に向けた保護・統制も問う。 PAAの基になったのは、もともとGoogle社内のトレーニング施策として始まったプログラムだ。同社によると、このプログラムは日常業務のさまざまな面で、AIの構築やデプロイ、活用の在り方を見直すきっかけになったという。今回のPAAには、ユーザー企業やパートナー、Google社内のエンジニアに向けて、AIエージェントに関するスキルアップとトレーニングの基準をそろえる狙いがある。 受験に向けたスキル習得を支援するために、Googleは複数の学習支援策を用意する。GEARに登録した開発者は、同社の学習サービス「Google Skills」で利用できる学習クレジットを毎月35クレジット分、無料で獲得できる。 Goog",
+      "description": "Googleは、AIエージェントに関する知識と実践力を評価する新認定資格「Professional Agentic Architect」を発表した。同社の社内研修を基にした、実技も必須となるこの試験の中身とは。"
+    },
+    "japan-6fb72867b0cd": {
+      "id": "japan-6fb72867b0cd",
+      "kind": "japan",
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-18T03:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/18/cover_news052.jpg",
+      "ogTitle": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "ogDescription": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
+      "excerpt": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。 この記事は会員限定です。 会員登録（無料） すると全てご覧いただけます。 Anthropicは2026年11月6日（米国時間）に公式ブログで、「Claude」モデルにMMORPG（Massively Multiplayer Online Role-Playing Game）をプレイさせた結果を報告し、考察を加えた。 「Project EVE」と呼ぶこの研究は、AIモデルが企業や市場に参加するようになる可能性を視野に入れた研究の一つだ。同社はMMORPGを「現実世界における複雑さの多くを反映した、リスクの低い環境」と位置付け、エージェント経済における組織と市場という2要素の研究に適していると考えている。 Anthropicは、「EVE」シリーズの開発元、Fenris Creations（旧CCP Games）と協力し、ClaudeにSFゲーム「EVE Online」の模擬市場で取引させた他、開発中のサバイバルSFゲーム「EVE Frontier」をチームでプレイさせた。これらのゲームでプレイヤーは、広大な銀河を宇宙船で飛び回り、探索、交易、戦闘などを行う。 AnthropicはEVE Onlineでは、NASDAQをモデルにした交易市場で、利益追求型エージェントが資本をどう管理するかを調査した。 ゲーム本番環境への影響を避けるために、最大規模の交易拠点における過去の売買注文を再現したシミュレーターを構築。「Claude Opus 4.6」「Claude Opus 4.7」「Claude Opus 4.8」「Claude Fable 5」の4モデルに、ゲーム内通貨のISK（Interstellar Kredits）を30億ずつ与えた。その上で、人間のトレーダーと同じ手数料とルールの下、利益を最大化するよう指示した。 アイテムを売買すると、往復で約5.6％の手数料がかかる。2週間の取引期間を9回繰り返して検証したところ、20を超える単純なルールベース戦略のうち、一貫して損失を出さなかったのは1つだけだった。これに対し、Opus 4.7、Opus 4.8、Fable 5は全ての期間で利益を稼ぎ、資本をそれぞれ平均約16％、22％、43％増やした。Opus 4.6の増加率は約4％で、最良のルールベース戦略とほぼ同水準だった。 2回にわたる6カ月間の取引シミュレーションでも、Claudeモデルは利益を維持した。平均収益は、Opus 4.6では初期資本の約200％だったが、その4カ月後にリリースされたFable 5では約600％と3倍に増えた。 取引方法を指示しなかったところ、ほぼ全てのモデルが独自に「スプレッド獲得（spread capture）」という戦略を採用した。買い手の提示価格と売り手の希望価格の差から利益を得る手法だ。アイテムの売値が相場を下回ったときに買い、多くの場合は同じ日のうちに転売した。熟練した人間のトレーダーと同じく、価格変動の大きいニッチなアイテムを狙った。 大半のエージェントは、早い段階で自作の取引アルゴリズムを固め、その後はめったに修正しなかった。そのため、成果を左右したのは執行の巧拙だった。エージェントはアイテムの選定と発注を自動化し、8～13％の利幅で1日に数百件の注文を回した。 資本の投入比率は、モデルによって異なった。Opusのエージェント",
+      "description": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {
+        "stars": 352015,
+        "starsToday": 1242,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/b4d34d4ee2acef76de08e1ef7608d06e9a2b59c5490632d6beadca7a2adc1d6e/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-beef76747653": {
+      "id": "trending-beef76747653",
+      "kind": "trending",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub Trending",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {
+        "stars": 73530,
+        "starsToday": 1179,
+        "language": "HTML"
+      },
+      "image": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59",
+      "ogTitle": "GitHub - shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+      "ogDescription": "from vibe coding to agentic engineering - practice makes claude perfect - shanraisshan/claude-code-best-practice",
+      "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) Visit the How to Use section to take full advantage of this repo. See orchestration-workflow for implementation details of Command → Agent → Skill pattern. All major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship Note: yellow tags are sub-loops — steps that repeat inside a parent step (e.g. per task, per story, or until a verify condition passes). Use Claude Code together with other models — Codex, Gemini, GPT, Kimi, DeepSeek, local — via three mechanisms: Methodology: Cross-Model (Claude Code + Codex) Workflow — manual two-terminal flow with Plan in Claude, QA-Review in Codex. Repos primarily known as curated libraries of SKILL.md files (distinct from full workflow methodologies above). Sorted by stars descending. Repos primarily known as curated libraries of subagent definitions ( .claude/agents/*.md ). Sorted by stars descending. Prompting · Planning · Context · Session · CLAUDE.md + .claude/rules · Agents · Commands · Skills · Hooks · Workflows · Advanced · Git / PR · Debugging · Utilities · Daily · Usage / Limits ■ CLAUDE.md + .claude/rules (8) Spinner Verbs & Tips (extracted from CLI binary v2.1.121) If you have answers, do let me know at shanraisshan@gmail.com Agents, Skills & Workflows (6) Get the maximum out of this repo by following these steps: ✨Trending on Github ",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML"
+    },
+    "trending-f36df30631aa": {
+      "id": "trending-f36df30631aa",
+      "kind": "trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "GitHub Trending",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {
+        "stars": 11981,
+        "starsToday": 1117,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/daea1c219405b4c1b129c6d6f8b7a445ace142cabdec37a261640434acd89943/openai/plugins",
+      "ogTitle": "GitHub - openai/plugins: OpenAI Plugins",
+      "ogDescription": "OpenAI Plugins. Contribute to openai/plugins development by creating an account on GitHub.",
+      "excerpt": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/api_marketplace.json . Highlighted richer examples in this repo include:",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript"
+    },
+    "trending-a6956d85716c": {
+      "id": "trending-a6956d85716c",
+      "kind": "trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Trending",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {
+        "stars": 3974,
+        "starsToday": 768,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/3f59b8de02aa896784d0cdd2372d51e0f03fb3c01cdaf585e98189686e1a988c/Leonxlnx/cinetic",
+      "ogTitle": "GitHub - Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ogDescription": "Cinematic launch films and motion design from code, directed by your coding agent. - Leonxlnx/cinetic",
+      "excerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it . This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact. Both plugins include Studio and the Cinetic 2 Remotion kit . For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic . Codex CLI · Run these commands in your terminal. Claude Code · Run these commands one at a time inside Claude Code. Tools · The direction guides work with your renderer. The bundled local tools use Python 3.10+ and FFmpeg with libx264 and ffprobe. For the full set, run this in the film project’s Python environment. Setup details and first commands · Read the skill · Using your own renderer · What’s new Change one word at 00:46. In the Jump example , change ink = \"Cobalt\" to ink = \"Coral\" . Render a single frame to check the palette, then watch the word jump and",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript"
+    },
+    "trending-8c6014a36ca9": {
+      "id": "trending-8c6014a36ca9",
+      "kind": "trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published": "2026-12-18T23:41:57.911Z",
+      "metrics": {
+        "stars": 340419,
+        "starsToday": 715,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/bd9a5662fe6c89f5800f7c1ddd837ad4ac27ecb619d2cc31d2102904c171291d/obra/superpowers",
+      "ogTitle": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+      "ogDescription": "An agentic skills framework & software development methodology that works. - obra/superpowers",
+      "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. Once it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. After you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. Next up, once you say \"go\", it launches a subagent-driven-development process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together. There's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers. If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hes",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell"
+    },
+    "usage-7fbf25e234bd4364": {
+      "id": "usage-7fbf25e234bd4364",
+      "kind": "usage",
+      "title": "AIエージェント時代を生き延びるために自分がやっていること",
+      "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
+      "source": "hatena",
+      "host": "tjo.hatenablog.com",
+      "language": "ja",
+      "publishedAt": "2026-12-16T18:00:00+09:00",
+      "published": "2026-12-16T18:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-18T23:41:57.911Z",
+        "hb": 110
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-17T01:25:03.066Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う — TJO (@TJO_datasci) 2026年12月13日 こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何をやっているか」を、年末の振り返りも兼ねて書いていこうかと思います。 なお、お読みになれば一目瞭然だと思いますが、僕は「AIユーザー」としてはポンコツも良いところで、世の中のAIマスター勢の皆様から見ればネタ扱いされて笑われるレベルでしかありません。が、後述する通りの「AI導入慎重派」のおじさんとしてはこの程度が関の山だということで、生温かい目で見てやっていただけると幸いです。 AIエージェントを普段使いするようになったのは今年秋以降 得意なことはAIにスケールさせる 不得手なことはAIに一人前レベルまで引き上げてもらう だがそんなAIエージェントもハルシネーションからは逃れられない 「AIエージェントによる仮説＋事後の検証実験」という「交差検証スタイル」アプローチ コメントなど AIエージェントを普段使いするようになったのは今年秋以降 以前からこのブログをお読みの方々ならお分かりかと思いますが、僕は比較の問題で言うと「AI導入慎重派」でした *1 。勿論要所要所では生成AIを使っていましたが、エンドツーエンドな取り組みで使うことは割とごく最近まで控えていました。理由としては「ハルシネーションが無視できないほど生じていたから」がほぼ全てで、今にして思えばいわゆる「コンテクスト不足から来るハルシネーション」が多かったのでしょう。少なくとも、プロンプトだけでその辺のコンテクスト付与を完結できない環境しか使えない間は、あまり生成AIの利用に乗り気でなかったのは事実です。 ところが、今年秋頃から徐々に高性能なAIエージェントが自分の周囲で普及し始めます。これが実に優秀で、以前はあれほど手間のかかる作業だった「コンテクストの付与」が、ちょっとポチポチしていくだけでいとも簡単に出来てしまうんですね。場合によってはエージェントの方から「この処理にはこのコンテクストが必要っぽいんだけど追加する？」と聞いてくるわけで、プロンプトでああだこうだ言っていれば勝手にコンテクストの範囲が広がっていくのです。 おかげさまで、ルールの範囲内であれば今や何でも出来ます。冗談でも何でもなく、本当に「何でも」出来るのです。事務処理からコーディングから場合によってはモノレポ上の何かしらのデバッグまで、どんな仕事でもその気になればAIエージェントに指示するだけで出来てしまいます。その意味では、ここまでAIエージェントとしての利便性が十分に高くなったことで、ようやく初めて「生成AIの恩恵ってこんなに凄かったのか」と実感できるようになったというのが実態ですね。そこからはもうとにかく「AIエージェントにやらせたら凄そうなこと」を探しては試してみる、の繰り返しに明け暮れる日々で、現在に至っています。 得意なことはAIにスケールさせる 広告マーケティング分野におけるデータサイエンティストとしての僕の仕事は",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Takashi J. OZAKI",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/tjo.hatenablog.com/entry/2026/12/16/180000",
+        "source": "hatena",
+        "count": 110
+      }
+    },
+    "usage-ab29c2af7db29757": {
+      "id": "usage-ab29c2af7db29757",
+      "kind": "usage",
+      "title": "なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
+      "source": "hatena",
+      "host": "k-tai.watch.impress.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
+      "published": "2026-12-17T00:00:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-18T23:41:57.911Z",
+        "hb": 57
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-17T01:25:03.066Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "みんなのケータイ なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに 日沼 諭史 2026年12月17日 00:00 <@著者1写真@> AIコーディングでプログラミングのハードルが下がり、誰もが自分専用のツールを自作しやすい時代になりました。Webブラウザで動くWebアプリだけでなく、ネイティブのスマホアプリやパソコンのデスクトップアプリも、簡単な指示文を打ち込むだけでAIが作ってくれます。 筆者も自分用のアプリをいくつか作成して仕事で活用しています。スマホだと、Google Pixel 10 ProのTPUを使ったローカルAIによるリアルタイム文字起こしツールと、テキストエディタの2つを頻繁に使っています。 Androidスマホ版自作テキストエディタ このうち後者のテキストエディタは、どうやら身の回りのライター界隈でも自作している方が何人かいらっしゃるようです。筆者も含め、なぜライターは自分用のテキストエディタを作るのか、理由はいくつかあると思います。 1つには、それなりに長くライター業をやってきた人だと、使い方のパターンが限定され、従来の汎用的なテキストエディタの機能は大半が宝の持ち腐れになる、というのがあると思います。 不要な部分を省いて、自分に必要なだけの機能、自分の使い方に合う機能だけを実装すれば、軽量で、きっと効率良く文章を書けるテキストエディタになる（はず）です。 もう1つは、従来のテキストエディタが「プログラマーが作ったものである」ということです。これは当たり前の話で、プログラマーでなければ（少なくとも今までは）テキストエディタのようなツールは作れなかったから。そして、その場合は必然的にコーディングに特化したものになりがちです。 グローバル的にはVisual Studio Codeがスタンダードなテキストエディタですが、ターゲットはやはりコーディング用途かと思います。しかもスマホは非対応 もちろんプログラミング以外の文章作成に特化したエディタも存在しているのは重々承知しています。が、直接コーディングして開発しているのがプログラマーである以上、完全にそこから脱却することはできないのではないか、と筆者は思うのです。 プログラマーの方はおそらく、それこそ毎日そのテキストエディタでテキストエディタを開発している。であるがゆえに、コーディングしているなかで機能の不満や違和感などに目ざとく気付き、より良いものにしていけるのでしょう。 しかし、それはコーディング用途での話であって、コードではない日本語文章を毎日書いているライターにとっては、それとはまた別の部分で気付ける違和感もあると思うのです。 文字を打ち込んでテキストを作成するという点では共通していても、細かなところで求めるものが異なります。自分の期待する挙動とわずかでも違っていれば、それだけで「自分に合わない」と感じてしまう。 具体的に「どこが違うのか」というのは言葉にしにくいというか、挙げ出したらキリがないので書きませんが、本当にごく些細なことです。しかしこの些細な、でも無数にあるギャップはおそらく埋まらない。そのうえで、長年ライターをやってきた経験上、「こういう機能があったらいいのに」となると、いっそ「自作するしかない」という結論にたどりつきます。 キーマップはいろいろカスタマイズしたいよね、とか、文字数や頻出表現もサクッとチェックしたいよね、とか ただし1点注意すべきなのは、ライターが本職の人でも気軽にテキストエディタを自作できるようになったとはいえ、そこで",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "株式会社インプレス",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
+        "source": "hatena",
+        "count": 57
+      }
+    },
+    "usage-095028da83b4b782": {
+      "id": "usage-095028da83b4b782",
+      "kind": "usage",
+      "title": "Sometimes everything just breaks. That is the price to play this game.",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "hn",
+      "host": "canarics.com",
+      "language": "en",
+      "publishedAt": "2026-12-17",
+      "published": "2026-12-17",
+      "metrics": {
+        "observedAt": "2026-12-18T23:41:57.911Z",
+        "hb": 0,
+        "hnPoints": 455,
+        "hnComments": 198
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-18T23:41:57.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Blog Sometimes everything just breaks. That is the price to play this game. Google suspended our whole GCP project on a suspected Gemini terms violation Mikelis · Riga · December 2026 Update, same evening. Senpai noticed me. Two hours after I posted this on Hacker News , a human from Google wrote to me, and the project is back. Thank you, Hacker News, everyone who read and commented. Still dont know what I did. This is mainly a way for Google to notice me and answer me. GIF: LookHUMAN via GIPHY That email came on Monday, 14 December, at 1:57 at night (but I was sleeping). And still sleeping at 3:00 and 4:00. I saw it at 7:00 when I woke up. Subject started with \"Immediate Action required\", best way to open your eyes in the morning. No watching my phone while trying to wake up, that day. Google message: We recently detected that your Google Cloud project ... is using Gemini platform in a manner that Google suspects is a violation of Google Cloud Platform's Service Specific Terms, specifically section 17. Use Restrictions for AI/ML Services. As a result, your Google Cloud project has been suspended. You may submit an appeal describing the Gemini platform use cases of your product/application. What? I thought it is phishing email. So went directly to main page. It was true. A feeling of sinking. So Google suspects. It does not say what we did. And what got suspended is not our Gemini access, it is the project, with everything in it. We are two people in Riga. We build voice agen",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Canarics",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50938539",
+        "source": "hn",
+        "count": 198,
+        "points": 455
+      }
+    },
+    "usage-918541a071139731": {
+      "id": "usage-918541a071139731",
+      "kind": "usage",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-15T23:22:59.696+09:00",
+      "published": "2026-12-15T23:22:59.696+09:00",
+      "metrics": {
+        "observedAt": "2026-12-18T23:41:57.911Z",
+        "hb": 29,
+        "likes": 14,
+        "saves": 10
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-17T01:25:03.066Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）： llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM を組み込んだアプリを、実際に使える形にするには何が要るか」に重点を置いています。 作ったもの メールを受信箱に入れると、裏で LLM が予定を取り出し、「提案」として並べます。人が本文と見比べて承認すると、カレンダーに入ります。チャットでは、予定について質問したり、予定の変更を頼んだりできます。 機能 内容 カレンダー 月・週の表示と、予定の作成・変更・削除 受信箱 メールを貼り付けるか .eml ファイルを落とすと、バックグラウンドで分類と抽出をして、予定の「提案」にする 提案の確認 取り出した予定は、人が承認・修正・却下してからカレンダーに入る チャット 予定について質問する。長い会話は、古い部分を要約して続ける エージェント チャットでツールを使って予定を調べ、変更する。変更の前に人の承認を求める 設定 処理の種類（抽出・分類・会話・要約）ごとに、モデルと thinking を切り替える 評価 抽出の精度を、正解付きの評価データで測る デスクトップアプリ Electron で包み、通知や .eml のドラッグ＆ドロップを使う 前提として、次のことを決めていました。 LLM はローカルの Ollama だけを使う。 メールの内容を外部のサービスに送らない 外部のカレンダーやメールサーバーにはつながない。 予定は手元の SQLite に保存する 1人で、自分のマシンで使う 技術は次のとおりです。 部分 技術 バックエンド Python、FastAPI、SQLAlchemy、Alembic、SQLite フロントエンド React、TypeScript、Next.js（静的エクスポート）、FullCalendar LLM Ollama。 gemma4:12b-mlx （抽出・会話）、 gemma4:e4b-mlx （分類） デスクトップ Electron MLX 版のモデルは Apple Silicon 向けです。ほかの環境では、MLX でないタグに替えて使う想定です。 進め方 M0 から M6 までの段階に分け、段階ごとに「動くもの」と「学ぶこと」がそろうようにしました。 段階 作ったもの 主に学んだこと M0 リポジトリの土台、 make check OpenAPI からの型の生成 M1 カレンダーと予定の API（LLM なし） ドメインの設計、マイグレーション M2 LLM Gateway、メール1通からの抽出、評価 構造化出力、評価、偽物の LLM を使ったテスト M3 検証と再試行、分類、受信箱とワーカー、確認の画面 LLM とコードの役割分担、非同期の処理、人の確認 M4 チャット、履歴の圧縮、設定の画面 ストリーミング（SSE）、会話の状態の管理 M5 ツールとエージェント、書き込みの承認 ツール呼び出し、エージェントのループの中断と再開 M6 Electron に包む デスクトップアプリの構成、プロセスの管理 コードは Claude Code と一緒に書き",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "972697325291316",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/972697325291316/articles/ce108d386849af",
+        "source": "hatena",
+        "count": 29
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3810,
+      "downloads": 90338,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1457,
+      "downloads": 6081,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "pipeline_tag": "text-to-audio",
+      "likes": 1137,
+      "downloads": 9944,
+      "createdAt": "2026-12-11T04:24:00.000Z",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

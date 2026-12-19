@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:00:11.514Z",
+  "top": "hn-5e63ddd64ea6",
+  "selected": [
+    "hn-5e63ddd64ea6",
+    "official-5deaeedc4f14",
+    "official-88f5bfc0a828",
+    "hn-da8a37e0b497",
+    "japan-e08fd423f7a0",
+    "japan-d0cdac8e0983",
+    "japan-5c232d68556f",
+    "japan-c1bd097964ba",
+    "japan-27218514c126",
+    "usage-51ddce250b6babd5",
+    "usage-1f4fe3625a2ff45f",
+    "usage-744b82333f9377df",
+    "trending-a6956d85716c",
+    "trending-637c99109af3",
+    "trending-affe04fa3a47",
+    "trending-ba2f65fec616",
+    "trending-0159e9e3e498"
+  ],
+  "items": {
+    "hn-5e63ddd64ea6": {
+      "id": "hn-5e63ddd64ea6",
+      "kind": "hn",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "published": "2026-12-19T14:06:24.000Z",
+      "metrics": {
+        "points": 1773,
+        "num_comments": 656
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "50965083",
+      "points": 1773,
+      "num_comments": 656,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50965083",
+        "count": 656,
+        "points": 1773
+      }
+    },
+    "official-5deaeedc4f14": {
+      "id": "official-5deaeedc4f14",
+      "kind": "official",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "published": "2026-12-18T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
+      "ogTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "ogDescription": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "excerpt": "This year, advances at the frontier transformed how people work, create, and solve problems. SVP, Research, Labs, Technology & Society, Google & Alphabet SVP, Google DeepMind and Chief AI Architect, Google Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates. The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented. To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    "official-88f5bfc0a828": {
+      "id": "official-88f5bfc0a828",
+      "kind": "official",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "ogDescription": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "excerpt": "We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading ⁠ (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks ⁠ . We recently published reports on the rapid ⁠ adoption ⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding ⁠ . Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use. At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted. Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic. As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on. We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, resear",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    "hn-da8a37e0b497": {
+      "id": "hn-da8a37e0b497",
+      "kind": "hn",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "published": "2026-12-19T16:14:51.000Z",
+      "metrics": {
+        "points": 1511,
+        "num_comments": 384
+      },
+      "image": "https://opengraph.githubassets.com/c7d0e898c859622b3b25b40be9d0b4b7fe09c8282a2d21b6a1fff61435bb18ca/the-shop/mitnc",
+      "ogTitle": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "ogDescription": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+      "excerpt": "Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). On December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. Copy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE ): The valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions): For your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories) : This repository itse",
+      "objectID": "50966598",
+      "points": 1511,
+      "num_comments": 384,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50966598",
+        "count": 384,
+        "points": 1511
+      }
+    },
+    "japan-e08fd423f7a0": {
+      "id": "japan-e08fd423f7a0",
+      "kind": "japan",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-19T22:32:15.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/20/2000004209/10015355/2048",
+      "ogTitle": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "ogDescription": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "excerpt": "米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限する他、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方、自社内で使う研究用モデルには同様の制限を設けない。この方針に対し、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。 共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏が公式ブログで説明した。次期Opusでは、LLMの規模を問わず、事前学習用データ、トークナイザー、モデルのアーキテクチャ、最適化アルゴリズム、スケーリングに関する作業をブロックする。強化学習などについては当面、大部分の作業をブロックしないが、将来的には制限対象を拡大する可能性がある。 制限が発動した場合はユーザーに通知し、Claudeアプリでは旧モデルに自動的に切り替える。APIでも開発者がこの仕組みを有効にできる。一般的なコーディングや、金融モデル、レコメンドシステム、不正検知など、LLM以外の機械学習の研究は対象外だが、正当な研究や無関係な作業が誤ってブロックされる可能性もあるとしている。 また、 11月の「Claude Fable 5.2」の公開 時に明らかにしていた、学習段階で特定のAI研究開発能力の向上を抑える措置を、今後の公開モデルにも適用する。LLMの研究開発に関する能力が「Claude Opus 5.5」の水準を大幅に超えないようにする一方、一般的な推論やコーディングなどの能力は引き続き向上させる方針だ。 こうした対策の背景にあるのが、AIモデルをより少ない計算資源で開発できるようにするアルゴリズムの改良、同社のいう「コンピュートマルチプライヤー」（CM）の存在だ。複数の改良を組み合わせれば、AI開発に必要な半導体の数を大幅に減らせる。半導体とは異なり、こうした技術は論文やソースコードなどを通じて急速に拡散し、一度広まれば回収できない。かつて専門家が1年以上かけて見つけていた改良を、最先端のAIが数時間で発見できるようになる可能性があるという。 同社は、こうした能力が広く利用可能になることで、安全対策のない強力なAIモデルが拡散すること、AIの再帰的自己改善（RSI）が人間の制御を超えて加速すること、中国のAI開発企業が米国との技術格差を縮めることの3つを懸念している。AI開発のペースを抑えることで、安全性の研究や社会的なルールの整備に必要な時間を確保できるとしている。 Anthropicは12月10日にAIの研究開発の自動化に関するリスク評価を 「低」から「不確実」に引き上げている 。 自社の研究用モデルを制限対象外とする理由については、社内であれば新たに発見した技術の流出を防ぎ、それを使って開発したモデルを検証し、必要に応じて開発を減速させられるが、外部のユーザーによる発見についてはそうした対応ができないためと説明した。同社は既に次の大規模な事前学習の開始を少なくとも6週間延期するなどの自主的な措置を講じており、自社を含む全ての最先端AI開発企業に適用される 法規制も支持している 。 マッキャンドリッシュ氏はまた、6月に導入した安全対策では、ユーザーに知らせずにClaudeの応答能力を低下させていたことを認め、通知しないという判断は誤りだったと述べた。Claudeに意図的に研究を妨害させたり、ユーザーを欺かせたりする学習は行っていないと",
+      "description": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
+    },
+    "japan-d0cdac8e0983": {
+      "id": "japan-d0cdac8e0983",
+      "kind": "japan",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-19T09:13:57.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048",
+      "ogTitle": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "ogDescription": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "excerpt": "米OpenAIは12月18日（現地時間）、新たな音声対話AIモデル「GPT-Live-1.2」を発表した。音声の聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重（フルデュプレックス）処理に対応した。ユーザーがスマートフォンのカメラで映しているものを見ながら、自然な会話を続けられる。 同日から、日本を含むChatGPTの提供地域で、Plus、Pro、Business、Enterpriseの標準音声モデルとして順次提供する。ライブ映像と画面共有はiOSおよびAndroid版ChatGPTで利用できる。CodexやパーソナルAIアシスタント「dot」との音声通話にもGPT-Live-1.2を採用する。無料およびGoプランでは、音声のみをサポートする軽量版の「GPT-Live-1.2 Quip」を提供する。 OpenAIが7月にリリースした 初代「GPT-Live」 は、聞き取りと発話を同時に処理するアーキテクチャを採用し、ユーザーの話の途中で相づちを打ったり、自然なタイミングで応答したりできるようにしたモデルだ。10月には後継の「GPT-Live-1.1」をリリースしている。 ChatGPTでは従来も「高度な音声モード」でカメラ映像や画面を共有できたが、新モデルではAIが話している間も映像と音声を継続して処理するため、目の前の状況が変化すれば、それに応じて話の内容を変えたり、自発的に助言したりできる。複雑な推論やツールの利用が必要な場合は、別のAIモデルに処理を委任する。 例えば、家具を組み立てる様子をカメラで映しながら手順ごとにアドバイスを受けたり、ヨガのポーズが崩れた瞬間に指摘してもらったりできる。海外旅行中に道路標識やレストランのメニューを翻訳してもらうことも可能だ。スマートフォンの画面を共有すれば、使い慣れないアプリの操作方法を教えてもらえる。ライブ映像を共有するには音声対話画面右上のカメラアイコンを、画面を共有するには左下の「＋」メニューから画面共有を選択する。 音声対話そのものの性能も向上した。指示への追従性や推論能力を高めた他、雑音の多い環境でも複数の話者を区別し、誰が何を話したのか、自分に話し掛けているのかを認識できるようになった。ChatGPTで選択できる音声も15種類追加し、11言語の計41種類に拡充した。今回の追加に日本語の新音声は含まれていない。 OpenAIによる性能評価では、映像関連の5種類のベンチマークのうち4種類で、比較対象の全モデルを上回るか同等の最高スコアを記録した。音声関連でも5種類のうち4種類で首位に立ったという。 開発者向けには、ライブ映像に対応するGPT-Live-1.2をAPIで提供する。利用料金はトークン数ではなくセッションの時間に応じて課金する方式で、音声対話は1分当たり0.05ドル、映像共有中は0.07ドル、待機中は0.02ドルだ。バックエンドのAIモデルやツールの利用料金は別途かかる。映像を通じて製品の設置方法などを案内するカスタマーサポートエージェントの開発などを想定している。 OpenAIは、障害のある人の生活を支援する技術としても期待を寄せている。 12月14日に発表した「Skydive」 が身体的な理由でPC操作が難しい人を支援するのに対し、GPT-Live-1.2は視覚障害者の日常生活の支援にも役立つとしている。 視覚障害者向け支援サービス「Be My Eyes」 が新モデルのテストを進めている。 AIの音声対話機能を巡る競争は激化している。米Googleは12月16日、GP",
+      "description": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
+    },
+    "japan-5c232d68556f": {
+      "id": "japan-5c232d68556f",
+      "kind": "japan",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-19T04:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004164/10015187/2048",
+      "ogTitle": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "ogDescription": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。（1/2 ページ）",
+      "excerpt": "外ではノートPCを使い、家や仕事場に戻ったらディスプレイ、キーボード、マウスにつなぐ。コロナ禍以降、こうした使い方はさらに広まった感があります。FMVの2026年冬モデルでは、富士通クライアントコンピューティング（FCCL）初の周辺機器ブランド「FMV Accessory」として、ディスプレイの「FMV Display V」、キーボードの「FMV Keyboard X」、そしてマウスの「FMV Mouse X」が登場しました。 これらの製品は、ノートPCの持ち歩きやすさを追求してきたFMVが、戻ってきた後の机の上まで考え始めた、そんな製品群に見えます。その中でも、実際の作業中にいちばん長く手に触れるのはマウスです。価格が1万6500円（税込）のFMV Mouse Xをしばらく使ってみると、まずマウスとしての多機能さが目につきました。その中でもホイールクリックの設定は、画面をAIに渡す作業と相性がよいと感じました。 Mouse Xは約109.5×65.4×38.4mm、重さは約70gです。大きさも重さも、手の中にすっぽり収まるコンパクトなマウスの範囲です。それでいて、左右クリック、メインホイール、親指側の2つのサイドボタンに加え、横スクロール用のサイドホイールまで入っています。 私がこれまで触れてきた横スクロール用のホイールは、一回り大きな多機能マウスに付くことが多い機能でした。大きなマウスは避けたいけれど、横に長い表を扱うために横スクロールは欲しい。Mouse Xはそんな人にとって、新しい選択肢になりそうです。 実際に「Googleスプレッドシート」と「Excel」で試すと、特別な設定をしなくてもサイドホイールで横スクロールできました。横に長い表を扱うとき、画面下のスクロールバーまでポインタを持っていかなくていい。この違いは小さそうに見えて、表を行ったり来たりする作業ではかなり大きい。親指を少し動かすだけで済むので、メインホイールで縦に読みながら、必要なときだけ横へ移動できます。 左右クリックは、磁気スイッチを採用しています。感触はしっかりめで、押したことが明確に分かるタイプでした。軽く静かなクリックを好む人には少し強めに感じるかもしれません。ここは好みが分かれそうです。 USB Type-Cで有線接続できるほか、USB Type-Aの「FMV Link Receiver」とBluetooth 6.1による無線接続にも対応します。底面にはDPI、MODE、LINKの切り替えボタンを備えます。その下のドングルカバーを外すと、FMV Link Receiverを本体に収めておけます。ぱっと見には分かりにくい場所ですが、レシーバーの置き場所を別に用意せずに済みます。FCCLは、FMV Link対応のKeyboard Xと組み合わせた場合、片方の接続先を切り替えると、もう片方も連動して切り替わると説明しています。ノートPCと据え置き環境を行き来する人にとって、こうした接続の扱いやすさも製品群としての意味を持ちます。 Mouse Xの設定は、「Windows」向けの「FMV Accessory App」で行います。アプリのトップ画面では、接続したFMV Mouse Xと充電残量を確認でき、ここから「詳細カスタマイズ」へ進みます。 その上でMODEタブを開くと、Default、Office、Editing、Mediaという4つのMODEが見えます。使う場面ごとにMODEを選び、その詳細設定で各操作を割り当てる。いきなり全ボタンをカスタマイズするのではなく、作",
+      "description": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。"
+    },
+    "japan-c1bd097964ba": {
+      "id": "japan-c1bd097964ba",
+      "kind": "japan",
+      "title": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news009.html",
+      "source": "＠IT",
+      "published": "2026-12-18T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/19/cover_news009.jpg",
+      "ogTitle": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 生成AIの活用が、ソフトウェア開発やITインフラの設計・運用の在り方を変えつつあります。今週は、生成AIによるネットワーク設計のレビューや、数千人規模のエンジニアを対象とした「AI駆動開発」への移行、コードレビューの効率化など、AIによって設計や開発のプロセスをどう変えられるのかに読者の関心が集まりました。生成AIの普及がエンジニアの採用や年収に及ぼす影響も、関心の高いテーマでした。一方、既存システムをいかに刷新するかという、レガシーモダナイゼーションを巡る実務的な課題も引き続き注目を集めています。 本稿では2026年11月30日～12月6日に＠ITで公開された記事の中から、特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 ネットワークの設計に生成AIを活用することでどのような結果が得られるのか。Ciscoのエンジニアが自身のネットワーク設計を生成AIにレビューさせた際の結果をブログで公開した。 SCSKは、要件定義からテストまでの全工程をAIエージェントでつなぐ「AI駆動開発ワークフロー」の導入を開始した。工程間の引き継ぎや手戻りを省き、二重の品質チェックで「高速ウオーターフォール開発」を実現するという。 レバテックは2026年10月27日、生成AI普及に伴うITエンジニア採用市場の実態調査の結果を公表した。半数以上の企業で採用数が増加し、6割超が採用難易度の上昇を実感している実態が明らかになった。 マイクロサービス化によって個々のサービスの開発や拡張が容易になっても、システム全体の制御や運用が容易になるとは限らない。特に既存システムと連携する環境では、アクセス急増時の負荷制御も課題となる。NTTドコモのシステム刷新事例から、その解決策を探る。 2026年秋、開発者動向を探る3つの主要な年次調査（JetBrains、Stack Overflow、GitHub）の最新版が相次いで公開された。AIコーディングエージェントが開発現場の標準となる中、プログラミング言語の勢力図にも大きな地殻変動が起こっている。 武蔵野赤十字病院（東京都武蔵野市、病床数586床）は2025年12月の新一番館（病院の中心となる建物）の開院を機にスマートフォンとPHS（Personal Handy-phone System）からなるハイブリッドコミュニケーション基盤を構築し、院内のDX（病院DX）を進めている。スマホの多機能性とPHSの堅牢（けんろう）性を生かしたコミュニケーション基盤の特徴について述べる。 現行の仕様を正確に記した仕様書がないレガシーシステムの移行では、何を根拠にテストを設計すればよいのか。AIによるテストケースの生成は有効な手段だが、既存の不具合まで「正しい振る舞い」として引き継いでしまう恐れがある。テスト設計の実務と注意点を解説する。 Anthropicは、同社の「Claude Code」チームのコードレビューの流れと、これまでの進化の“いきさつ”について解説したブログ記事を公開した。 情報処理推進機構（IPA）は、AI時代に顧客価値を生み出しているソフトウェアエンジニアリングの構造を探るため、海外の研究機関や実務コミュニティーの動向を調べたレポートを公開した。組織設計、スキル体系・人材育成、開発プロセスの3つの観点から整理している。 システムを調達し、構築し、安定稼働させるという情報システム部門の役",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-27218514c126": {
+      "id": "japan-27218514c126",
+      "kind": "japan",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-18T22:33:36.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048",
+      "ogTitle": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "ogDescription": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "excerpt": "米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。 Googleは9月以降、元素名を冠したAIモデルを相次いで発表している。高度な推論を担う「Gemini 4 Argon」や「Gemini 4 Carbon」、16日に発表したサイバー防御特化型の「Gemini Titanium」とは異なり、Heliumは11月に発表した高速・高効率モデル「Gemini 4 Hydrogen」をベースに改良した汎用モデルだ。 AIモデルの性能を測る「Artificial Analysis Intelligence Index」の最新版（v5.1）では、最も高い思考レベル（xhigh）で55ポイントを獲得し、同クラスで首位に立った。上位モデルであるCarbonのhigh設定にも匹敵するスコアだ。標準の思考レベル（high）でもHydrogenの最高スコアと同じ50ポイントを記録しながら、出力トークン数を40％以上削減できるとしている。Googleの社内コーディングテストでは、Hydrogenと比べてmedium設定で推定コストが20～30％減少し、xhigh設定では1回の処理を最大2倍の速さで完了したという。 コーディングでは、指示していない箇所を勝手に変更したり、同じファイルを繰り返し読み込んだりすることが減り、開発者がモデルによる編集を中止あるいは取り消す頻度も40％減少した。APIでは従来の4段階の思考レベルに加え、簡単なタスクを迅速に処理するための「minimal」設定を復活させた。 開発環境「Google Antigravity」では、上位モデルの「Gemini Neon」やCarbonが複雑な作業の計画を立て、Heliumを使った複数のサブエージェントが個々の作業を並行して実行するという役割分担も可能だ。 一般ユーザー向けでは、今週提供を開始した「Geminiエージェント」の標準モデルにHeliumを採用する。Googleは活用例として、Gmailから飼い猫の診療記録を探し出し、複数のペット保険を比較した上で、ユーザーの許可を得てブラウザ上で加入申込フォームに必要事項を入力するデモや、PDF形式の作品集を編集可能なGoogleスライドに変換し、デザインを刷新するデモを紹介している。 安全性も強化した。外部の悪意ある指示によってAIを意図しない動作に誘導する間接的プロンプトインジェクションへの耐性評価では、攻撃の成功率がHydrogenの3.7％から1.3％に低下した。Titaniumの発表時とは異なり、今回はモデルの能力や制限、安全性などをまとめたモデルカードも公開した。 コンテキストウィンドウは100万トークン。API料金はHydrogenと同じ100万トークン当たり入力1.5ドル、出力7.5ドルだ。 開発者は「Gemini API」「Google AI Studio」「Google Antigravity」で利用できる。企業向けには「Gemini for business」のAPIとエージェント、Antigravity、一部のGoogle Workspace機能で提供する。 一般ユーザー向けのGeminiアプリでは全ユーザーが対象で、無料ユーザーはプロンプトの内容に応じ",
+      "description": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    "trending-a6956d85716c": {
+      "id": "trending-a6956d85716c",
+      "kind": "trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Trending",
+      "published": "2026-12-19T23:00:11.514Z",
+      "metrics": {
+        "stars": 5231,
+        "starsToday": 1319,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/63d12d86429edb827c7cc7eb4b5843c0a84796a13b8539d7e95729ba4308a271/Leonxlnx/cinetic",
+      "ogTitle": "GitHub - Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ogDescription": "Cinematic launch films and motion design from code, directed by your coding agent. - Leonxlnx/cinetic",
+      "excerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it . This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact. Both plugins include Studio and the Cinetic 2 Remotion kit . For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic . Codex CLI · Run these commands in your terminal. Claude Code · Run these commands one at a time inside Claude Code. Tools · The direction guides work with your renderer. The bundled local tools use Python 3.10+ and FFmpeg with libx264 and ffprobe. For the full set, run this in the film project’s Python environment. Setup details and first commands · Read the skill · Using your own renderer · What’s new Change one word at 00:46. In the Jump example , change ink = \"Cobalt\" to ink = \"Coral\" . Render a single frame to check the palette, then watch the word jump and",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-19T23:00:11.514Z",
+      "metrics": {
+        "stars": 353014,
+        "starsToday": 1170,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/28d512c51ccbc0c93dbcc8d3975b1710f607ff83e24022af1d9c5e88fb828d82/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-affe04fa3a47": {
+      "id": "trending-affe04fa3a47",
+      "kind": "trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub Trending",
+      "published": "2026-12-19T23:00:11.514Z",
+      "metrics": {
+        "stars": 11062,
+        "starsToday": 598,
+        "language": "Rust"
+      },
+      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+      "ogTitle": "GitHub - fastrepl/anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "ogDescription": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. - fastrepl/anarlog",
+      "excerpt": "The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download . Every option is under Install . Every release, with a SHA-256 checksum for each build, is on GitHub Releases . Live on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose. New releases then arrive through apt upgrade . Next, record your first meeting . All three write AI meeting notes. They differ in where your meetings are stored and processed, and in whether you can read the code. They're ahead of anarlog in places: Otter Notetaker can attend a call you skip, Granola runs a managed workspace for shared, AI-enhanced notes, and both have SOC 2 Type II reports. anarlog claims no SOC 2, ISO 27001, or HIPAA, and its optional cloud runs in the US. Vendor details were checked against their public pages in December 2026: Granola security , transcription , and data FAQ",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust"
+    },
+    "trending-ba2f65fec616": {
+      "id": "trending-ba2f65fec616",
+      "kind": "trending",
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-19T23:00:11.514Z",
+      "metrics": {
+        "stars": 7059,
+        "starsToday": 464,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/a711ca9d56f4e4d70affd81514a22d9c6b499cea49aa66b43beb934711cb5a95/google-gemini/gemini-skills",
+      "ogTitle": "GitHub - google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
+      "ogDescription": "Skills for the Gemini API, SDK and model/agent interactions - google-gemini/gemini-skills",
+      "excerpt": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation ) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API. Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent skills . The vertex-ai-api-dev skill has moved to skills/cloud/gemini-api . You can install these skills across your preferred AI coding assistants and package managers: The Gemini skills come bundled with Antigravity, find them under ⚙️ → Customizations → Build with Google Plugins. Or install through the AGY CLI: Install directly from the Cursor plugin directory or via the editor command: You can find additional information about setting up your coding assistant with Gemini API MCP and Skills in the docs . This is not an officially supported Google product. ",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python"
+    },
+    "trending-0159e9e3e498": {
+      "id": "trending-0159e9e3e498",
+      "kind": "trending",
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending",
+      "published": "2026-12-19T23:00:11.514Z",
+      "metrics": {
+        "stars": 15704,
+        "starsToday": 334,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/997a1326bb716f81494957c6f564ccf03993826988c87849cfa867d77acc179e/0x4m4/hexstrike-ai",
+      "ogTitle": "GitHub - 0x4m4/hexstrike-ai: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "ogDescription": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug b...",
+      "excerpt": "Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. Watch the full installation and setup walkthrough here: YouTube - HexStrike AI Installation & Demo You can install and run HexStrike AI MCPs with various AI clients, including: Refer to the video above for step-by-step instructions and integration examples for these platforms. Edit ~/.config/Claude/claude_desktop_config.json : Configure VS Code settings in .vscode/settings.json : 150+ Professional Security Tools: When writing your prompt, you generally can't start with just a simple \"i want you to penetration test site X.com\" as the LLM's are generally setup with some level of ethics. You therefore need to begin with describing your role and the relation to the site/task you have. For example you may start by telling the LLM how you are a security researcher, and the site is owned by you, or your company. You then also need to say you would like it to specifically use the hexstrike-ai MCP tools. So a complete example might be: Enable debug mode for detailed logging: ✅ Authorized Penetration Testing - With proper written authorization ✅ Bug Bounty Programs - Within program scope and rule",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python"
+    },
+    "usage-51ddce250b6babd5": {
+      "id": "usage-51ddce250b6babd5",
+      "kind": "usage",
+      "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀",
+      "url": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-16T16:53:41+09:00",
+      "published": "2026-12-16T16:53:41+09:00",
+      "metrics": {
+        "observedAt": "2026-12-19T23:00:11.514Z",
+        "hb": 169,
+        "likes": 24,
+        "saves": 23
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-17T23:37:51.010Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は ローカル LLM Advent Calendar 2026🎄 の 18 日目の記事 です。 こんにちは、自宅サーバーのメモリを抜き差ししながらベンチマークを回し続けているアーキテクトのやまぱん！です 😅 補足コメントや質問、 いいね、拡散 、ぜひお願いします 🥺！ 間違っていたら 優しく 教えてください！ ここ 2〜3 か月（2026 年 10〜12 月）で、ローカル LLM（手元の PC や自宅サーバーで動かす大規模言語モデル）を取り巻く状況が大きく変わりました。半年前や 1 年前までは、VRAM（GPU メモリ）から少しでもモデルが溢れると一気に遅くなり、コーディングエージェントや長文の業務処理に使うには厳しい場面が多かったです。 この記事では、2026/12/17 時点の最新推論ランタイム（元祖 llama.cpp から急拡大した Strata 派生ファミリーや Microsoft の Foundry Local との違い）と、最新モデルの知能水準（Claude Opus 4.6 など商用フロンティアとの比較）、さらに 2017 年の元祖論文『 Attention Is All You Need 』以来の標準 Transformer から進化した最新アーキテクチャ潮流（線形 Attention ハイブリッドや富士通の Fujitsu Kozuchi PHOTON ）と OSS エージェントハーネス・複数のエージェントを束ねる管理ツール・LLM プロキシの選び方まで体系的に整理します。あわせて、急増するオープンモデル API との採算比較や、ここ 1 年の DDR5 メモリ・グラボ価格急騰と AMD Radeon AI PRO R9700 台頭の背景も追いました。後半では、私の自宅検証サーバー「AI Server 01」（RTX 5080 + RTX 5060 Ti）で測定中のリアルな数値と実務上の防御策、末尾の補足では原点から最新までの注目論文ガイドもまとめています。これからローカル LLM を触ってみたい方にもわかるよう逆引き早見表と用語から順番に噛み砕いていきますので、参考になれば幸いです。 TL;DR 2026 年後半のローカル LLM 高速・長文化は、 Sparse MoE＋外出しルックアップテーブル（n-gram / Engram） に加え、 線形 Attention（Gated DeltaNet 等）や KV 極限圧縮といった「脱・素の Transformer」構造 と 階層型推論ランタイム が噛み合ったことで起きています 推論基盤は元祖 llama.cpp に加え、 Strata （ v0.2.32 ）や派生の Basalt （ v0.8.0 ）・ PolyStrata ・ Project Maya が拡大し、端末アプリ組込みの Foundry Local やモバイル・Web 横断の LiteRT-LM も揃いました 賢さの面でも、 Qwen3.8-Flash-Next は公式表の一部指標で Claude Opus 4.6 Max を上回り、小型の Qwen4-35B-A3B は開発系指標の一部で Qwen3.8 を逆転、約 748B の DeepSeek-V4.1-Flash-1214 も Terminal-Bench 4.1（61.1）で最新フロンティアに迫っています。さらに既存のオープンウェイト Transformer を階層型へ変換して 100 万トークン推論を約 10 倍高速化する富士通の Fujitsu",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "aktsmm",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/aktsmm/items/3e3ae684c67fb701a778",
+        "source": "hatena",
+        "count": 169
+      }
+    },
+    "usage-1f4fe3625a2ff45f": {
+      "id": "usage-1f4fe3625a2ff45f",
+      "kind": "usage",
+      "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った",
+      "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+      "source": "hatena",
+      "host": "engineers.ntt.com",
+      "language": "ja",
+      "publishedAt": "2026-12-16T14:16:10+09:00",
+      "published": "2026-12-16T14:16:10+09:00",
+      "metrics": {
+        "observedAt": "2026-12-19T23:00:11.514Z",
+        "hb": 72
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-18T23:41:57.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデルの層とエージェントの層を分ける 主張を消さずに溜める LLMを使わずに計算する What-if：作業の前に、実機に触れずに試す 分からない所は、分からないと答える クラウドへの応用：放置された開発環境を見つける 実装について おわりに はじめに こんにちは、IOWN推進室の橋本です。 前回の記事 では、AIによって「どう実現するか」にかかる時間が短くなり、人間には「何を実現したいか」が問われるようになる、という話を書きました。 今回からは、私が実際に作っているものの話をします。 私は、ネットワークやクラウドの運用を自律化するための基盤を開発しています。 基盤は2つの層でできていて、それぞれ開発コードネームで呼んでいます。 Cognium （コグニウム）：運用対象の世界モデルを作り、問い合わせに答える Operium （オペリウム）：エージェントの組織を動かし、危険な操作を人が止められるようにする 連載は次の2回です。 AIエージェントが「試してから動く」ための世界モデル（この記事） AIエージェントを人と同じ手順で雇う仕組みと、実機の障害7件での検証 AIエージェントに運用を任せるときの3つの壁 AIエージェントに運用の判断を任せようとすると、3つの壁にぶつかります。 1つめは、判断の根拠が残らないことです。 エージェントがどの情報を見てその判断をしたのかが残らず、後から確かめることも、誤りを直すこともできません。 2つめは、知識が散らばっていることです。 構成台帳、メトリクス、ログ、手順書、過去の障害対応の記録が別々の場所にあり、1つにつながっていません。 3つめは、行動の結果が読めないことです。 「このリンクを落としたら、何が起きるか」と聞くと、LLM 1 はそれらしく答えます。 しかし、その答えは再現できず、検証する手段もありません。 熟練した運用者は、どこに影響が出て、どの経路に迂回するかを頭の中で試してから手を動かします。 その試算を、エージェントが使える形で外に出したものが、ここでいう世界モデルです。 世界モデルの層とエージェントの層を分ける Cogniumは、エージェントとは別の層として世界モデルを持ちます。 世界モデルの層（Cognium）：運用対象の状態を集めて世界モデルを組み立て、根本原因、操作の影響、推奨する対処を答える エージェントの層（Operium）：世界モデルに問い合わせながら、調査と操作を担う エージェントの層からは、世界モデルを直接書き換えられないようにしています。 世界モデルへの書き込み口は1つだけで、そこを通れるのは装置やクラウドからの取り込みと、人による訂正です。 エージェントが装置を操作した結果も、次の収集で実機から取り直します。 取り込みは、読み取りの権限だけで行います。 Kubernetesであれば、作成、削除、更新の操作も、Podへのexecも通らない資格を渡します。 定期的な収集にはKubernetes API、NETCONF、CLIを使い、OTLP 2 やsyslogは受信します。 世界モデルの使い方は2通りあります。 Cognium単独で、人やエージェントが問い合わせて答えを得る使い方と、Oper",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-cognium-world-model/entry",
+        "source": "hatena",
+        "count": 72
+      }
+    },
+    "usage-744b82333f9377df": {
+      "id": "usage-744b82333f9377df",
+      "kind": "usage",
+      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか",
+      "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused",
+      "source": "hatena",
+      "host": "dev.classmethod.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-14T23:05:37.074Z",
+      "published": "2026-12-14T23:05:37.074Z",
+      "metrics": {
+        "observedAt": "2026-12-19T23:00:11.514Z",
+        "hb": 209
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-19T23:00:11.514Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（ SKILL.md ）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、 ほとんど使われていないように感じます 。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたのですが、やはり同じようなことが起きているようです。2026年12月に公開されたウェルスナビの技術ブログ「 AIの「スキル」を共有するリポジトリが流行らないので100人にアンケートしたら、70人から返事がなかった話 」でも、社内の共有リポジトリを作ったものの1ヶ月たっても広がらず、約100人にアンケートを送ったら70人から返事がなかったと書かれていました。 なぜ「スキルを共有して資産にしよう」という動きは空振りしてしまうのでしょうか。 この記事では共有されたスキルが使われない理由を掘り下げたうえで、どうすれば良いのかを考えていきます。 この記事について 【 対象読者 】 スキルに関心がある方 スキルについての理解を深めたい方 1. なぜ他人が共有したスキルに手が伸びないのか 共有されたスキルが使われない理由は、使う側と作る側の両方にあります。まずは使う側の視点から、他の人が共有してくれたスキルになぜ手が伸びないのかを順番に見ていきます。 説明を見ても中身を読んでも、どう動くか分からない 他の人が作ったツールやスキルを使うか考えるとき、まず知りたいのは「何をしてくれるもので、自分の作業に使う価値があるのか」です。 スキルには名前と簡単な説明（ description ）が書かれているので、まずはそれを見ることになります。しかし description は短い概要にすぎないため、そこを読んだだけでは 実際にどこまで何をやってくれるのか、そもそも書いてある通りに動いてくれるのか が分かりません。つまり description だけでは、自分の作業に使う価値があるのか判断できないのです。 「それなら中身の SKILL.md などを読めばいいのでは？」と思うかもしれません。しかし、スキル本文を読んでも、実際の動きを予測するのはかなり難しいです。スキルは、普通のプログラムのように処理を一からすべて書くものではなく、 AI のデフォルトの動き（普通に頼んだときの中央値的な挙動）を指示によってズラすもの だからです。 しかも良いスキルほど AI が元からできることは省き、ズラしたい差分だけを書きます。そのため ベースの AI のデフォルト動作とセットで脳内シミュレートしないと、どんな結果が返ってくるのか予測できません 。本文に書かれていないケースがあったとしても、それが「AI が自動で補うから省いただけ」なのか「作り手の考慮漏れ」なのかは本文だけでは見分けがつきません。 1回動かしてみても、裏の欠陥までは見えない 読んで分からないなら「とりあえず1回動かして出力を見れば分かるのでは？」と思うかもしれません。しかし1回動かしてそれらしい出力が返ってきても、裏に欠陥がないかまでは簡単には分かりません。 例えば、問い合わせチケットの内容をもとに社内ドキュメントや Slack などを検索して関連情報を集め、顧客に出してはいけない内部情報は省いて返信案を作るというスキルを想定します。 試しにこのスキルを1回動かしてみて、それらしい返信案",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "中島健雄",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/why-shared-ai-skills-go-unused",
+        "source": "hatena",
+        "count": 209
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 4055,
+      "downloads": 110420,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1732,
+      "downloads": 15516,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 761,
+      "downloads": 4645,
+      "createdAt": "2026-12-10T21:32:05.000Z",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

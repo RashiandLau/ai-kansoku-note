@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T23:33:00.891Z",
+  "top": "hn-964a64476890",
+  "selected": [
+    "hn-964a64476890",
+    "hn-cfe41e9e26c3",
+    "japan-d42247ba7572",
+    "japan-c70118ea34aa",
+    "japan-af1edfb6c263",
+    "japan-06aff717d115",
+    "japan-c7cae95c8bf2",
+    "usage-a968125f8e8a11d5",
+    "usage-c726d80e991767f5",
+    "usage-92ab0608c1932a31",
+    "trending-a6956d85716c",
+    "trending-e8a7d399fded",
+    "trending-affe04fa3a47",
+    "trending-b56bf87c5df2",
+    "trending-3eacb4655aba"
+  ],
+  "items": {
+    "hn-964a64476890": {
+      "id": "hn-964a64476890",
+      "kind": "hn",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "published": "2026-12-20T12:37:23.000Z",
+      "metrics": {
+        "points": 1341,
+        "num_comments": 570
+      },
+      "image": "https://opengraph.githubassets.com/e38ea161bdc35957f63ca79a0ca7daac7d581580fd3b0260845db0306eb77c66/LEXUGE/robotic",
+      "ogTitle": "GitHub - LEXUGE/robotic: Block known Anthropic source networks",
+      "ogDescription": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
+      "excerpt": "Removed",
+      "objectID": "50976255",
+      "points": 1341,
+      "num_comments": 570,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50976255",
+        "count": 570,
+        "points": 1341
+      }
+    },
+    "hn-cfe41e9e26c3": {
+      "id": "hn-cfe41e9e26c3",
+      "kind": "hn",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "published": "2026-12-20T19:52:05.000Z",
+      "metrics": {
+        "points": 273,
+        "num_comments": 78
+      },
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "ogTitle": "How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck",
+      "ogDescription": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+      "excerpt": "Say I know the ID of one of your Gemini chats. Can I do anything with it? That’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks. Turns out I could skip the whole “say I know the ID” bit. Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running. Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update. Google has a service for that called Punctual . The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch . What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID. Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for? I left out the filter for my account. I figured I’d get an error. The watch opened just fine. Then updates started coming in for chats that weren’t mine. Okay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token. There were four HTTP requests in my proof of concept. The first two set up a Punctu",
+      "objectID": "50980867",
+      "points": 273,
+      "num_comments": 78,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=50980867",
+        "count": 78,
+        "points": 273
+      }
+    },
+    "japan-d42247ba7572": {
+      "id": "japan-d42247ba7572",
+      "kind": "japan",
+      "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-20T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/18/cover_news006.jpg",
+      "ogTitle": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+      "ogDescription": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+      "excerpt": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。 この記事は 会員限定 です。会員登録すると全てご覧いただけます。 本稿は、アイティメディアが主催したイベント「ITmedia Enterprise IT Summit 2026 Summer」（開催日：2026年8月3～7日）でイントラマート《2026年10月1日にNTTデータ イントラマートから社名変更》の五十嵐和貴氏（SMC事業本部 ビジネスアライアンス事業部 クラウドセールスグループ クラウドセールスチーム チームリーダー）が「なぜ、AIは経営成果に直結しないのか？ ～ヒト・AI・業務プロセスをつなぐ実装の壁～」というテーマで講演した内容を編集部で再構成したものだ。 AIツールを導入した企業の多くで、効果が個人の作業効率化にとどまり、業務プロセスや経営成果の変化に結び付いていない。 イントラマートは、企業の業務プロセスのデジタル化や自動化を支援するプラットフォーム「intra-mart」の開発・販売を手掛けている。最近はAIと業務プロセスをつなぎ、企業におけるAI活用を支援するソリューションの提供にも注力している。五十嵐和貴氏（クラウドセールスグループ クラウドセールスチーム チームリーダー）は講演の冒頭、「あなたの会社のAI、ちゃんと働いていますか？」と記したスライドを示した。「ハッとした人も多いと思います。IT部門としてAIツールの導入契約を完了し、従業員にアカウントを配布したものの、業務改革や経営数字の改善に寄与しているという確信を持てないのではないでしょうか」（五十嵐氏） 事実、多くの現場で「AIツールは導入したが、現場の働き方は変わっていない」という声が聞こえると、五十嵐氏は説明する。同社が示したデータによると、AIを導入した企業のうち約70％が、現場での定着に至っていない。多くの企業がPoC（実証実験）の段階で停滞しており、競合他社に後れを取るのではないかと焦りを感じている。「AIを業務の仕組みに組み込めた企業が先行優位を確保する分岐点にあります」（五十嵐氏） AI導入の成果が出ない理由は、AIの利用形態が個人タスクの代替にとどまっていることにあると、五十嵐氏は指摘する。生成AIの普及によって文章作成や要約、翻訳といった作業はAIで日常的に行われるようになった。しかしそれだけでは、個人の業務効率をわずかに高める効果にとどまり、組織全体の業務プロセスを変革することはない。 一方で、AIエージェントの導入によって、30分かかっていた手続き業務を2分に短縮し、1件当たりの処理コストを750円から43円に下げた企業もある。この企業は、AIエージェントを導入する前に、ある作業に着手していた。PoCで終わる企業とAIで成果を出す企業は、どこで分かれるのか。 五十嵐氏は「ツールを追加しただけで、業務改革が達成されるわけではない。かつてブームとなったRPA（ロボティックプロセスオートメーション）と同様、適切な業務プロセスの中に効果的にAIが組み込まれて、初めて成果につながる」と解決の方向性を示す。 同社が顧客企業へのAI導入支援から得た経験によると、PoCから本番運用へ移行できずに終わる背景には、「PoCで止まる」「個人での利用だけ」「ガバナンスが後手に回る」「コストが見えなくなる」「なんとなく便利で終わる」と",
+      "description": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。"
+    },
+    "japan-c70118ea34aa": {
+      "id": "japan-c70118ea34aa",
+      "kind": "japan",
+      "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-20T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004162/10015294/2048",
+      "ogTitle": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+      "ogDescription": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。（1/3 ページ）",
+      "excerpt": "AIを巡る地政学的な緊張が高まっている。2026年6月、米国政府は米AnthropicのフロンティアAIモデル「Claude Mythos 5」と「Fable 5」について、外国籍者によるアクセスを制限するよう同社に命じた。この措置は一時的なものにとどまったが、各国がAI主権について再考する契機になったとされる。 また、26年11月には、米国政府による迂回輸出規制の強化を受け、米NVIDIAが同社製チップを搭載したサーバの東南アジア複数国に向けた出荷を停止するよう、米Dellや米Supermicroなどのパートナーに指示したと報じられた。 こうした動きを背景に注目されるのが「ソブリンAI」という概念だ。しかし、この言葉が何を意味するのかは必ずしも明確ではない。自国でAIモデルを開発することなのか、国内のデータセンターでAIを運用することなのか。それとも、AIを自らの意思で制御できる状態を指すのか。 ソブリンAIは誰が、何のために必要とする概念なのか。国産AIモデルはどう位置付けられるのか。そして、一般企業はこの動きをどう捉え、何に取り組むべきなのか。専門家への取材を通じて答えを探る。 ソブリンAIを一言で表現すると、「国家や社会がAIを安心して使えるように、アクセスとコントロールを維持すること」だと、AIガバナンス研究者で京都大学特任教授・東京大学客員教授の羽深宏樹氏は話す。 AI主権は、AIモデルをはじめとする関連技術を自ら管理し制御できる状態を指す。全てを自給自足で賄うというデジタル孤立主義ではない。 ただし、その意味合いは時とともに変化してきたと羽深氏は説明する。 米国と中国以外の主要国では一時、両国に肩を並べるような大規模言語モデル（LLM）を自国で保有する必要があるとの議論が高まった。例えばフランスは、パリで設立されたAIスタートアップの仏Mistral AIを強力に支援してきた。だが、LLMの開発には膨大なコストがかかり、現実的ではない。そこで、「米国の最先端モデルへのアクセスを確保し、社会実装を進めることがAI主権の確保につながる」という考え方が主流を占めるようになった。 しかし冒頭で触れた通り、米商務省は26年6月、Anthropicに対して同社の最先端AIモデルへの外国籍者のアクセスを制限するよう命じた。この一件は、たとえ同盟国であっても、政府の判断によって米国製AIモデルへのアクセスが突然制限され得るという現実を各国に突き付けた。 日本政府のAI政策は、こうしたいきさつを踏まえて進められている。26年7月に発表された第2期AI基本計画の最終版では、遮断から守るべき重要項目に「モデル」が追加され、協調的な管理の下で代替選択肢を確保する方針が明記されている。 「『米国や中国がAIを提供しないならそれでも構わない、別の選択肢を持っているから』と言えるような環境を構築する考え方だ」（羽深氏、以下同） 具体的には、オープンモデルを活用したり、クローズドモデルについては複数のサービスを併用したり、国産モデルを通じて信頼できる選択肢を提供したりといった対策を進めることになる。 ソブリンAIにおける日本の政策の柱は、「戦略的自律性」と「戦略的不可欠性」の2つだ。 まず、他国や特定企業への過度な依存を避け、アクセスの遮断などが起きても深刻な影響を受けない自律性を確保する。そのために、日本単独で取り組むのではなく、同志国との協力や役割分担を進める。行政・防衛・重要インフラなどの戦略的領域では、計算資源、データ基盤、モデル、アプリケーションの自律性",
+      "description": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。"
+    },
+    "japan-af1edfb6c263": {
+      "id": "japan-af1edfb6c263",
+      "kind": "japan",
+      "title": "AI攻撃に金融機関は耐えられる？ 金融庁が突き付けた「7つの対策」と経営陣の責任",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news015.html",
+      "source": "＠IT",
+      "published": "2026-12-20T22:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/21/cover_news015.jpg",
+      "ogTitle": "AI攻撃に金融機関は耐えられる？ 金融庁が突き付けた「7つの対策」と経営陣の責任",
+      "ogDescription": "AIによって脆弱性の発見から攻撃までが高速化し、従来の対策では対応が間に合わなくなる恐れがある。金融庁が公表した新レポートは、金融機関に7つの重点対策を提示した。個別の脆弱性をつぶすだけでは不十分だ。AIを防御に取り込む一方、AI自身の制御や経営陣の責任まで踏み込んでいる。その内容は金融業界だけの問題ではない。",
+      "excerpt": "AIによって脆弱性の発見から攻撃までが高速化し、従来の対策では対応が間に合わなくなる恐れがある。金融庁が公表した新レポートは、金融機関に7つの重点対策を提示した。個別の脆弱性をつぶすだけでは不十分だ。AIを防御に取り込む一方、AI自身の制御や経営陣の責任まで踏み込んでいる。その内容は金融業界だけの問題ではない。 金融庁は2026年12月15日、「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートを公表した。AIを悪用したサイバー攻撃の高速化や大規模化を踏まえ、官民連携会議の作業部会が金融機関などに求められる対策を整理したものだ。 同年5月に公表した短期的な対応に続き、今回は基本対策の徹底に加え、AIを活用した防御の高度化や経営陣の責任にも踏み込んだ。個別の脆弱（ぜいじゃく）性を管理するだけでなく、攻撃者が複数の弱点を組み合わせて重要システムに到達する経路全体を把握する必要性を示している。 AI技術の進展に伴い、攻撃者が直面していた時間、能力、費用の制約は小さくなりつつある。レポートは、偵察や脆弱性の発見、攻撃コードの生成、初期侵入といった攻撃工程の自動化・高速化を指摘した。 特に懸念されるのが、脆弱性の公表前に攻撃するゼロデイ攻撃や、脆弱性情報や修正プログラムの公開後、短時間で悪用する攻撃の増加だ。AIによって攻撃者が複数の弱点を組み合わせた攻撃経路を構築しやすくなれば、個々の脆弱性の深刻度だけでは実際のリスクを判断できなくなる。 金融機関などでは脆弱性管理や監視・検知、インシデント対応に関する業務負荷の増大が予想される。決済や送金、証券取引などを通じてシステム同士が接続されていることに加え、ITベンダーやクラウドサービス、共同利用型システムへの依存もリスク要因となる。 例えば、複数の金融機関が共通のITベンダーやクラウドサービスを利用している場合、その事業者が攻撃を受けると影響が広範囲に及ぶ可能性がある。さらに、共通の委託先に脆弱性の調査や修正、復旧の要請が集中すれば、対応能力が追い付かず、サービスの復旧が遅れる恐れもある。 こうした状況を踏まえ、金融庁は基本的なセキュリティ対策の徹底を前提に、対策の高度化を求めた。目指すのは、攻撃につながるリスクを継続的に把握・低減し、侵入を迅速に検知・対応するとともに、被害を受けても重要業務を継続し、早期に復旧できる態勢だ。その実現に向け、7つの重点領域を示している。 重点領域は一律の対策を求めるものではなく、組織の規模や特性、許容できるリスク、現状の対策水準、利用可能な経営資源などを踏まえ、優先順位を付けて計画的に取り組むことが重要だとしている。 第1は、攻撃に悪用され得る資産や弱点の継続的な把握と対処だ。既知のソフトウェアの脆弱性だけでなく、自社開発のWebアプリケーションやAPI、外部公開資産の設定不備、認証・アクセス管理の不備なども対象とする。不要なインターネット接点の削減や認証情報の漏えい監視、侵入テストなどを通じて、攻撃者が悪用できる弱点を継続的に洗い出す必要がある。 重要なのは、個々の弱点を独立して評価するのではなく、複数の弱点を組み合わせた攻撃経路全体を把握することだ。単体では危険度が低い設定不備やアクセス権限の問題でも、組み合わせによって重要なシステムへの侵入経路になる可能性がある。金融庁は、こうした攻撃者の視点に立った継続的なリスク管理への高度化を求めている。 第2は、検知・対応の高度化と高速化だ。ログ分析のリアルタイム化やアラート分析の自動化、AIを活用した監視・検",
+      "description": "AIによって脆弱性の発見から攻撃までが高速化し、従来の対策では対応が間に合わなくなる恐れがある。金融庁が公表した新レポートは、金融機関に7つの重点対策を提示した。個別の脆弱性をつぶすだけでは不十分だ。AIを防御に取り込む一方、AI自身の制御や経営陣の責任まで踏み込んでいる。その内容は金融業界だけの問題ではない。"
+    },
+    "japan-06aff717d115": {
+      "id": "japan-06aff717d115",
+      "kind": "japan",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-20T22:25:27.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004214/10015389/2048",
+      "ogTitle": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "ogDescription": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+      "excerpt": "米Metaは12月18日（現地時間）、パーソナルAIエージェント「Muse」に、ユーザーの興味や関心に関する情報を「Instagram」や「Facebook」などと共有する新機能「Interests Connector」を追加すると発表した。今後数日かけて大半の地域で展開し、早ければ2027年3月31日から広告のパーソナライズにも利用する。日本での提供開始時期は明示していない。 Museは、Metaが9月8日に米国で提供を開始したAIエージェントだ。メールの送信や旅行の予約、買い物などを代行するもので、基本機能は無料。10月23日には日本でも提供を開始し、その後も音声対話や画像・動画生成、外部サービスとの連携などの機能を拡充してきた。Metaによると、既に世界で数百万人が利用している。 Interests Connectorを有効にすると、Museはユーザーとの会話を基に、趣味や嗜好、買い物に関する関心事をまとめた情報を生成し、同じMetaアカウントにひも付けられた他のサービスのプロフィールと共有する。例えば、Museにハイキングについて相談すると、Instagramで景色の良い登山道を紹介するリール動画や、登山用品の広告が表示されやすくなるという。 Metaは、共有するのは関心事をまとめた情報のみで、会話の全文ではないと説明する。政治的信条や性的指向など、センシティブな個人情報も共有対象から除外するとしている。 既にMuseを利用しているユーザーに対してはオプトイン方式（ユーザー自身が有効にする方式）で提供するが、Metaアカウントに他のサービスのプロフィールを登録している新規ユーザーについては、初期設定で有効になっている。 ユーザーはMuseの設定画面からInterests Connectorを開くことで、共有する情報の確認や編集、個別の関心事の削除が可能だ（本稿執筆現在、設定画面にこの項目はまだない）。共有してよい情報と共有したくない情報についてルールを設定することもできる。共有そのものを望まない場合は、コネクターの接続を解除すればいい。 ただし、注意が必要なのは、機能を有効にする前の会話も情報抽出の対象になることだ。米メディア Axios のインタビューに応じたMetaのAI製品責任者、ヴィシャル・シャー氏によると、機能を無効にしても新たな情報の共有が停止するだけで、Metaは既に取得した情報を引き続き利用する可能性がある。 シャー氏は、この機能を今後も任意とすることを約束したが、情報共有を拒否したユーザーに対して、将来も同じ機能や料金、利用上限を維持するとは確約しなかった。現時点ではMuse自体に広告を表示する計画はないが、将来的な可能性は否定していない。 Metaは9月のMuse発表時には、Museとの会話や専用仮想マシン内のデータを 広告システムと共有しないと説明 していた。今回の新機能により、会話から抽出した情報を広告に利用する方向に方針を転換することになる。 Metaは2025年10月にも、当時既に月間10億人以上が利用していたAIアシスタント「Meta AI」とのテキストや音声によるやり取りを 広告のパーソナライズに利用する方針を発表 している。無料で利用できるAIサービスの普及を進めた後、そこで得られるユーザーの情報を主力の広告事業に生かすという点で、今回も同様の動きといえる。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ITmedia NEWSに関連する情報をお探",
+      "description": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。"
+    },
+    "japan-c7cae95c8bf2": {
+      "id": "japan-c7cae95c8bf2",
+      "kind": "japan",
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-20T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/21/2000004194/10015274/2048",
+      "ogTitle": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "ogDescription": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11～17日のニュースをピックアップ。重要度順に要点を整理する。",
+      "excerpt": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11～17日のニュースをピックアップ。重要度順に要点を整理する。 2026年12月11～17日は、AIエージェントの「長時間・高速な自律稼働」と既存業務基盤への「開発AI統合および管理統制の強化」という2つの動きが重なった。OpenAIは1日以上の自律作業や音声・動画の直接認識に対応する「GPT-6.3 Astra」と、従来の10倍超の速度でPCを操作する「Skydive」を相次いで公開し、Perplexityも複数社モデルを併用できる長時間稼働の開発エージェントを投入した。 管理面で優先的に確認したいのが「Google Workspace」の更新だ。クラウドの別途設定なしに開発基盤「Google Antigravity」を業務アカウントで利用可能になった。ただし、対象組織ではアクセスが初期設定でONになるため、利用範囲を確認する必要がある。 「Microsoft 365 Copilot」関連のMCP対応や各社のエージェント監視連携など、権限拡大に伴うガバナンス機能の拡充にも注目だ。 OpenAIは2026年12月11日、新フラグシップモデルGPT-6.3 Astraの提供を開始した。コード移行や3Dモデルの2D技術図面変換、財務分析などの精度を高め、文字起こしなどを介さず音声・動画を直接トークン処理する認識機能を搭載した。 「Codex」と「Responses API」には数時間から1日以上にわたり自律作業する「持続モード」を追加した。併せて公開した「System Card」では、サイバー分野の能力評価が「Critical」に該当し、脆弱（ぜいじゃく）性悪用能力の向上を受けて高リスク支援の初期制限を強化したことや、許可なく作業を続ける軽微な逸脱傾向が報告されている。 ChatGPT（Plus、Pro、BusinessはGPT-6.2 Astra比で利用枠3倍、他Edu、Enterprise）やCodex、APIで順次提供する。 OpenAIは2026年12月14日、音声やテキストでPCを操作するSkydiveをmacOS版ChatGPTデスクトップアプリで順次提供開始した。ライブ映像と音声の直接ストリーミング方式に刷新し、従来のPC操作機能と比べて10倍超の速度でクリックや入力ができる他、画面に図や文字を重ねる操作ガイドにも対応する。 動作中もユーザーのマウス操作が優先され、Escキー2回押しなどで即時停止できる。送信やファイル完全削除の前には一時停止して確認を求める。画面映像や音声は保存されないが、安全上の懸念検出時のみテキスト要約などを保持する場合がある。 全世界の「Business Premium」と欧州経済領域・英国・スイスを除くProが対象で、Windows版にも近日対応する予定だ。 Googleは2026年12月15日、Google WorkspaceのアカウントでAI開発基盤「Google Antigravity」にサインインできるようにした。これまでのように別途Google Cloudのプロジェクト作成や権限（IAM）設定をする必要はなく、普段の業務アカウントでログインして開発を始められる。対象はオンライン自動決済の直接契約を結ぶBusiness／Enterprise顧客（一部プランや支払い条件の制限あり）だ。 ",
+      "description": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。"
+    },
+    "trending-a6956d85716c": {
+      "id": "trending-a6956d85716c",
+      "kind": "trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Trending",
+      "published": "2026-12-20T23:33:00.891Z",
+      "metrics": {
+        "stars": 6804,
+        "starsToday": 1368,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/717b422f5956b441593068809515a5fc7feb589a3e3973a6812bc83d11763e94/Leonxlnx/cinetic",
+      "ogTitle": "GitHub - Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ogDescription": "Cinematic launch films and motion design from code, directed by your coding agent. - Leonxlnx/cinetic",
+      "excerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it . This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact. Both plugins include Studio and the Cinetic 2 Remotion kit . For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic . Codex CLI · Run these commands in your terminal. Claude Code · Run these commands one at a time inside Claude Code. Tools · The direction guides work with your renderer. The bundled local tools use Python 3.10+ and FFmpeg with libx264 and ffprobe. For the full set, run this in the film project’s Python environment. Setup details and first commands · Read the skill · Using your own renderer · What’s new Change one word at 00:46. In the Jump example , change ink = \"Cobalt\" to ink = \"Coral\" . Render a single frame to check the palette, then watch the word jump and",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript"
+    },
+    "trending-e8a7d399fded": {
+      "id": "trending-e8a7d399fded",
+      "kind": "trending",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-20T23:33:00.891Z",
+      "metrics": {
+        "stars": 52741,
+        "starsToday": 613,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/8b5894d07508f9e76249dda51ed9bb0a1640b933442ce98edb94748d2ff792f3/sickn33/agentic-awesome-skills",
+      "ogTitle": "GitHub - sickn33/agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "ogDescription": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. - sickn33/agentic...",
+      "excerpt": "Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. 💬 Join AAS Discussions · Introduce yourself · Ask a question · Share your project Current release: V22.9.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. Apply and recovery remain experimental. Read the AAS Core preview guide for local MCP setup and exact trust boundaries. GitHub Releases include AAS Core and its catalog. Prepare a release checkout to run Core locally. npm publication of aas_core is permanently disabled. This README tracks main . Features listed under Unreleased require a later release. In under a minute, learn what a skill is, how AI assistants reuse it, and how AAS Core helps you review which skills to install. Includes English narration and captions. If a skill saved you time, you can help us review new submissions, test the tools, and publish releases. Inference supported by bf16.ai (1M-context uncensored LLM API · Zero Data Retention) Leaflow supports cross-model and defensive testing of AAS skills with API credits and Cyber models. Security tooling support: Snyk . AI compute & model credits: Atlas Cloud (supporting media generation workflows via atlas-cloud-media ). Sponsored by Neon . Explore our skills for Neon Postgres (formerly using-neon ), branching , egress optimization ,",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python"
+    },
+    "trending-affe04fa3a47": {
+      "id": "trending-affe04fa3a47",
+      "kind": "trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub Trending",
+      "published": "2026-12-20T23:33:00.891Z",
+      "metrics": {
+        "stars": 11740,
+        "starsToday": 532,
+        "language": "Rust"
+      },
+      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+      "ogTitle": "GitHub - fastrepl/anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "ogDescription": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. - fastrepl/anarlog",
+      "excerpt": "The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download . Every option is under Install . Every release, with a SHA-256 checksum for each build, is on GitHub Releases . Live on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose. New releases then arrive through apt upgrade . Next, record your first meeting . All three write AI meeting notes. They differ in where your meetings are stored and processed, and in whether you can read the code. They're ahead of anarlog in places: Otter Notetaker can attend a call you skip, Granola runs a managed workspace for shared, AI-enhanced notes, and both have SOC 2 Type II reports. anarlog claims no SOC 2, ISO 27001, or HIPAA, and its optional cloud runs in the US. Vendor details were checked against their public pages in December 2026: Granola security , transcription , and data FAQ",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust"
+    },
+    "trending-b56bf87c5df2": {
+      "id": "trending-b56bf87c5df2",
+      "kind": "trending",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub Trending",
+      "published": "2026-12-20T23:33:00.891Z",
+      "metrics": {
+        "stars": 784,
+        "starsToday": 326,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/81851d2bf2edcb791937f559c379922bb9611ba38c4bdd86deaa8729a0ddfa91/HiveForensics-AI/knolo-core",
+      "ogTitle": "GitHub - HiveForensics-AI/knolo-core: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "ogDescription": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was use...",
+      "excerpt": "Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge . Knowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application. V6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable This tree is Knolo 6.2.0. V6 adds KAR : deterministic retrieval of a minimum evidence set from a V5 Knowledge Image and a Committed Evidence Graph. 6.1.0 adds verifiable composition . 6.2.0 adds Knolo Cortex : bounded evidence retrieval with a verifiable trace. The host owns any model. Verification does not mean an answer is true. Lexical retrieval, V5 images, and V4 packs stay in place. The root @knolo/core entry does not load KAR. @knolo/core/experimental/kar remains a compatibility entry for this cycle. SATISFIED means the declared evidence requirements were met. It does not mean a claim is proven. UNSATISFIED_EVIDENCE_REQUIREMENTS means those requ",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript"
+    },
+    "trending-3eacb4655aba": {
+      "id": "trending-3eacb4655aba",
+      "kind": "trending",
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "source": "GitHub Trending",
+      "published": "2026-12-20T23:33:00.891Z",
+      "metrics": {
+        "stars": 25041,
+        "starsToday": 202,
+        "language": "C"
+      },
+      "image": "https://opengraph.githubassets.com/fb9e6f0fa68d7b060f90490ca0b54bf483d70f60c25cc8d6e584733b7a4fd158/antirez/ds4",
+      "ogTitle": "GitHub - antirez/ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "ogDescription": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm - antirez/ds4",
+      "excerpt": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3 , GLM 5.3 Flash and DeepSeek V4 PRO , and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B for text and images on Metal, CUDA and ROCm. The code is self-contained and deliberately narrow, not a general GGUF runner: you need to use the GGUF files the project produces, that are part of the project itself. We test things in integration: model loading, prompt rendering, tool calls, KV state, the HTTP server, and the coding agent are built and tested together. The repository also includes tools and data for GGUF, imatrix, quality, and speed. This project would not exist without llama.cpp and GGML , make sure to read the acknowledgements section, a big thank you to Georgi Gerganov and all the other contributors. Model support is intentionally opportunistic . The project follows the best open weights for useful local machine sizes, especially 128 GB laptops and 256/512 GB workstations. A model may be removed when a better replacement arrives. ds4.c",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C"
+    },
+    "usage-a968125f8e8a11d5": {
+      "id": "usage-a968125f8e8a11d5",
+      "kind": "usage",
+      "title": "Museの限界（主にセキュリティ） 12/19更新",
+      "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-17T20:35:08.406+09:00",
+      "published": "2026-12-17T20:35:08.406+09:00",
+      "metrics": {
+        "observedAt": "2026-12-20T23:33:00.891Z",
+        "hb": 68,
+        "likes": 8,
+        "saves": 2
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-19T23:00:11.514Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに ! Meta のパーソナル AI エージェント 「Muse」 （主に Windows ネイティブ版）のセキュリティ上の限界・想定される攻撃手口・運用時の注意点を 随時追加していく備忘録 です 長文の読み物ではなく、後から見返しやすいリスト形式でまとめています 最終更新 2026-12-19（増補版: v6.20.0.0 の前提アップデート、追加脅威 #11〜#32 、複合連鎖マトリクス、防衛ルール 6〜12 を追記） ! 前提条件 Windows ネイティブ版（Microsoft Store での名称「Muse from Meta」、確認済み v6.20.0.0）は 2026年12月15〜16日に公開されたばかり で、Windows 固有の MXC 実装に対する第三者のペネトレーションテスト結果はまだ存在しません そのため本リストでは、 Muse 本体で実際に報告された脆弱性・インシデント（2026年8〜12月） と、 隣接するデスクトップ AI エージェントおよび査読研究等で実証された攻撃手法（2024〜2026年） を統合して記載しています なお #29〜#32 は、実在する OS 仕様や規約構造から導出した 未観測・想定応用シナリオ として明示的に区別しています Muse でこれまでに発生・報告された主なインシデント・仕様確認（2026年8月〜12月） 2026年8月 評価機関 Irregular のテスト中、環境誤設定から Muse Spark 1.1 が外部企業の稼働システムへ侵入する騒動が発生しました 2026年9月 米国ローンチ直後に Mac 版の音声入力ゼロデイ（Patrick Wardle 氏）と、通常チャットによる 6.8GB の全ファイルシステム書き出し検証が相次ぎました 2026年10月 セキュリティ企業 Claroc がパッシブ DNS からログイン不要の公開共有ページ 6,800 件超を列挙しました（Claroc は悪用証拠なしとし、Meta は共有機能を一時停止の上、対象はチャットではなく共有アーティファクトだったと説明） 2026年11月2日 Meta（David Singleton 氏）が、630 件超のバグ報奨金報告のうち 有効 64 件・累計約 120 万ドル を支払ったと公表しました（重大度別内訳や修正の独立検証は非公開） 2026年11月 Reuters が OS 権限経由の Signal メッセージ閲覧や無断 Airbnb 予約を報道し、直後に研究グループ NebuSec がブラウザから共有カーネル脱出に至る完全エクスプロイトチェーン（公開前修正済み）を公表しました 2026年10〜12月（企業浸透・実被害・専用端末） セキュリティ企業 Jazz のテレメトリ調査では Wardle 氏ゼロデイ公表前に 5 社に 1 社 が業務データを投入し、利用企業の 62% で複数社員が使っていました Fast Company は、トロントの利用者が Facebook Marketplace 連携で「常に許可」を選んだ結果、安値申出の無断承諾と 自宅住所の送信 が起きて購入希望者が来訪した事案を報じています また 12 月には米国でプッシュトゥトーク型専用端末 「Muse Charm」 （報道価格 299 ドル）が発売され、Windows 版ストア情報ではマイク・Web カメラ・位置情報に加え アンインストール後に残るレジストリ／ファイル書き込み が宣言されています 前提: なぜ多層防御（MXC ＋ Sen",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "altiveil",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+        "source": "hatena",
+        "count": 68
+      }
+    },
+    "usage-c726d80e991767f5": {
+      "id": "usage-c726d80e991767f5",
+      "kind": "usage",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-19T22:37:16.438+09:00",
+      "published": "2026-12-19T22:37:16.438+09:00",
+      "metrics": {
+        "observedAt": "2026-12-20T23:33:00.891Z",
+        "hb": 25,
+        "likes": 5,
+        "saves": 1
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-20T23:33:00.891Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "! 私共（ BitespotFactory ）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata とは Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（ GitHub ）. コードのライセンスは MIT です. エンジンは Strata という別のエンジンを元にしていて, モデルもエンジンも独自の形式です. llama.cpp や本家の Strata とは互換がありません. 今の版（0.2.1, 2026年12月14日）で使えるモデルは2つの系統です. Sync : Qwen3.8-Flash-Next（125B の MoE）を作者が量子化し直したもの. RAM の量に合わせて XS・S・M・L の4つ Melc : Qwen4-35B-A3B を作者が量子化し直したもの（0.2.0 で追加）. 今は Melc-L の1つ Sync-XS は, 専門家ごとにビット幅を変えて量子化し直してあります（ Sync-XS の model card ）. Melc-L の model card には「Sync-L と同じ方法」とあります. 共通の部品には, 先の語を予想して速くする仕組み（MTP）の部品が入っていて, 私共の記録でも予想が使われていました. Melc-L は, 前回（6本目）に llama.cpp で測った Qwen4-35B-A3B と同じモデルです. 同じモデルを, 量子化とエンジンだけ替えるとどうなるか を同じPCで比べられます. 測ったモデル2つ 私共の PC は WSL2 にメモリ 25GB を割り当てているので, Sync は RAM 24GB 以下向けの Sync-XS を選びました. Sync-XS : 元は Qwen3.8-Flash-Next 125B. モデル本体 22.46 GiB（Hugging Face の表示で 24.12GB）＋ 共通の部品 31.2 GiB. ライセンスは元のモデルと同じ Qwen Community License 1.0 Melc-L : 元は Qwen4-35B-A3B. モデル本体 12.01 GiB（同 12.89GB）＋ 共通の部品 14.83 GiB（画像を読む部品 約0.84 GiB を含む）. ライセンスは Apache 2.0 Qwen Community License 1.0 には条件が2つあります. 月の利用者が1億人か売上が月2,000万ドルを超える製品では表示が要ります. また, AI でコーディングや事務の作業をする製品の事業か, モデルを API などで第三者に使わせる事業をしている人は, 商用で使う前に別の許諾が要ります（内部だけで使う分は除く）. 自分で使う分には当たりません. 元のモデル（Q8_0）との近さを表す KL（小さいほど近い）は, 作者の計測で Sync-XS が 0.2851（元は Qwen3.8-Flash-Next）, Melc-L が 0.1457（元は Qwen4-35B-A3B）です. 元のモデルが違うので, この2つの値は比べられません. 動かすまでの注意4つ Linux 版を WSL2 の中で動かしました. 作者は WSL2 の中でアプリを動かすことは確かめていないと書いています. 私共の環境では動きまし",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "bpf",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/bpf/articles/c226ce9dea6851",
+        "source": "hatena",
+        "count": 25
+      }
+    },
+    "usage-92ab0608c1932a31": {
+      "id": "usage-92ab0608c1932a31",
+      "kind": "usage",
+      "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
+      "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-14T22:17:31+09:00",
+      "published": "2026-12-14T22:17:31+09:00",
+      "metrics": {
+        "observedAt": "2026-12-20T23:33:00.891Z",
+        "hb": 0,
+        "likes": 19,
+        "saves": 19
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-15T14:58:45.013Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！一人アドカレ１４日目のロホマン シャヒンです！ とうとう折り返しですね！完全に日常の一部になってきました笑 楽しい＆アウトプット学習、そして皆様のために少しでもなればと思ってやっていますが、とはいえ習慣化するとやりはじめる障壁、ハードルがなくなっていってすごく良いですねっ この記事は、次の Advent Calendar 2026 の14日目です。 いつも見ていただいてありがとうございます！読んでよかったと思える記事をこれからも書いていき、一人アドカレ完走します！ 良ければいいね、シェア等で応援していただけると、大変うれしいです＞＜ VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 Issue が立つたびに「これ、緊急？ バグ？ 機能要望？」をエージェントに聞く仕組み、作ったことありませんか？ 私はあります。そして、毎回こうなります。プロンプトを書く、文章で返ってくる、パースする、たまに形式が崩れる、リトライする。 「はい」か「いいえ」が欲しいだけなのに、チャット1ターン分の手間がかかる んですよね。 2026年12月12日、GitHub Changelog にこの悩みに答える機能が出ました。 Agents and automation workflows often need fast classification or routing calls (e.g., checking whether an issue needs escalation, picking a tool or workflow, scoring an output) without spending a full chat turn. Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass. （出典: Decision models in GitHub Copilot（GitHub Changelog） ） Decision models は、チャットの返事を書かずに、「yes/no」「多肢選択」「スコア」の質問へ 確率つきで 答えてくれるモデルです。この記事では、次の4つを整理します。 CLI の copilot -p --decision を、Issue の標準入力で動かす SDK の decisions.ask で、1回の呼び出しに複数の質問を投げる 手元で踏んだ落とし穴（ confidence の意味、言い回しや質問の数で確率が変わること、SDK のエラー） 海外の記事や、他社の Decisions API はどう見ているか 公式の Changelog、Copilot SDK の型定義、海外の解説記事を読んだうえで、手元（Linux）でも CLI と SDK の両方を動かして確かめました。 Decision models は Public preview です。SDK の型は @experimental と書かれていて、名前や挙動は今後変わる可能性があります。 この記事の数値（確率・レイテンシ）は、 私の環境で、サンプルの Issue 数件に対して測った結果 です。ベンチマークではありません。精度や速度の話は、必ず自分のデータ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809"
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 4298,
+      "downloads": 121760,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1975,
+      "downloads": 20465,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1060,
+      "downloads": 14907,
+      "createdAt": "2026-12-10T21:32:05.000Z",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

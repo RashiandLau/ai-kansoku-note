@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "id": "hn-177aeaf039ab",
+      "category": "models",
+      "headline": "Daybreak有効時もOpenAIの6.1-SolがCTFの課題を断ったと投稿者が報告",
+      "summary": "Hacker Newsの投稿者は、Daybreakを有効にしても6.1-SolがCTFの暗号に関する依頼を断ったと報告した。別の課題でも、モデルは暗号処理を示唆する名前を見つけた段階で解析を止めたという。"
+    },
+    {
+      "id": "claudecode-97f4500478ca",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.357、不具合を修正し信頼性を改善",
+      "summary": "Claude Code 2.1.357の変更記録には、不具合の修正と信頼性の改善が挙がっている。対象の機能や不具合の症状については記載がない。"
+    },
+    {
+      "id": "codex-8b68d78a2e11",
+      "category": "codex",
+      "headline": "Codex 0.180.0、execとreviewで推論の強度を指定可能に",
+      "summary": "codex execとcodex reviewに、推論の強度を指定する--effortオプションが加わった。ローカル実行では--verbosityと--reasoning-summaryも使える。長時間かかるMCPタスクの進捗はTUIとcodex execで確認できる。"
+    },
+    {
+      "id": "official-7c825765ca73",
+      "category": "tools",
+      "headline": "OpenAI、GPT‑Adaで編集可能なアニメを作る例を公開",
+      "summary": "OpenAIは、GPT‑Adaがコードを書き、プロ向けの3Dツールを使ってアニメを制作する例を公開した。同社によると、制作者は登場人物や背景、カメラの動きを個別に編集できる。OpenAI Voyagerを通じて一部の企業や研究機関に先行提供している。"
+    },
+    {
+      "id": "official-485b3725f878",
+      "category": "tools",
+      "headline": "OpenAI、ChatGPT for Financial Servicesに投資条件で企業を絞り込む機能を追加",
+      "summary": "OpenAIはGPT-6.3 Astraを使うChatGPT for Financial Servicesに、投資条件に合う企業を探せるCompany Screenersを追加した。LSEGの市場予想とGrata Intelligenceの非公開企業データも加えた。"
+    },
+    {
+      "id": "hn-ec8ad015e6b1",
+      "category": "oss",
+      "headline": "Hacker NewsのコメントからAI企業とモデルへの評価を別々に集計",
+      "summary": "Hacker Newsで公開された集計では、AI企業への評価と各モデルの性能への評価を分け、肯定的なコメントの割合から否定的な割合を引いている。公開から1カ月以上たった各社の最新モデル32件のうち、20件は直近の評価が公開時を下回ったという。"
+    },
+    {
+      "id": "hn-a56637d79907",
+      "category": "oss",
+      "headline": "RustとMetal 4.1で開発したInferrax、約23GiBで95BのMoEモデルを実行",
+      "summary": "InferraxはApple Silicon搭載Macでテキストの推論を行うエンジンで、MLXのSafeTensorsを直接読み込む。開発元によると、M5 Maxで95B-A7BのMoEモデルを動かした際のピークメモリ使用量は23.19GiBだった。"
+    },
+    {
+      "id": "japan-cc41acf536b6",
+      "category": "japan",
+      "headline": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "summary": "ITmediaは、エヌビディアと日立製作所、日立ヴァンタラの担当者がフィジカルAIの導入効果をどう示すか議論した内容を伝えた。3社の担当者は、企業が自ら管理するデータが導入の成否を大きく左右するとの見方で一致した。"
+    },
+    {
+      "id": "japan-7677a0fe02b9",
+      "category": "japan",
+      "headline": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "summary": "ITmediaは、手術ロボット市場で機器の売り切りからデータやソフトウェアを継続的に提供する事業への移行が進んでいると報じた。術中の映像から血管や神経をリアルタイムで認識し、執刀医に警告するAIの例を紹介している。"
+    },
+    {
+      "id": "japan-65cd89f3f46a",
+      "category": "japan",
+      "headline": "「応用情報」が消えて情報処理技術者試験はどう変わる？ 2027年度からデータ・AI関連など新設で全8区分へ",
+      "summary": "＠ITによると、IPAは現行の応用情報技術者試験と各高度試験を2026年度で終了する。2027年4月からはデータマネジメント試験を含む8区分に再編し、全試験をコンピュータによる多肢選択式で実施する。"
+    },
+    {
+      "id": "japan-a5262e5b8605",
+      "category": "japan",
+      "headline": "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”",
+      "summary": "＠ITが紹介したSonarSource Japanの調査では、回答者の94％がAI生成コードを全面的には信頼しておらず、76％はコード生成の速さに検証が追い付かないと答えた。AI専用の指針や自動チェックの仕組みを整えた組織は23％だった。"
+    },
+    {
+      "id": "japan-7e7ed393d4f5",
+      "category": "japan",
+      "headline": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "summary": "細田守監督はITmediaの取材に、AIが出す企画に面白さを感じないのは、自分が作品を作る動機と結び付かないためだと語った。記事では、アニメ制作現場で人手不足を背景に生成AIの活用が広がる一方、AIを使った作品にSNSで反発が起きることもあると伝えている。"
+    },
+    {
+      "id": "usage-9cf948d0cc3fbd7d",
+      "category": "usage",
+      "headline": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
+      "summary": "筆者は、リモートのJupyterで分析していたが、最近はローカルのVS CodeでAIにSQLやPythonのファイルを作成、実行させ、結果をHTMLで確認することが増えたと報告している。セグメント別のKPIの推移を依頼すると、AIが集計とグラフ作成のコードを書いて実行するという。"
+    },
+    {
+      "id": "usage-603cd06c2f8c3e96",
+      "category": "usage",
+      "headline": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+      "summary": "筆者は、dotfilesリポジトリの直下に.copilotを置き、Copilot in the cloudで同期を有効にすると、個人用のスキルやカスタムエージェントをクラウドで使えると説明している。設定はサンドボックスの作成時か再開時に反映され、実行中には反映されないという。"
+    },
+    {
+      "id": "usage-bbeb9d3e7e9824ce",
+      "category": "usage",
+      "headline": "手作業で構築した言語モデル",
+      "summary": "筆者は100のエージェントに、勾配や学習例への当てはめを使わずにTransformerの重みを手作業で決めさせたと報告している。3日後に完成した1024層のモデルは、実験後に筆者が作った文章題40問のうち32問を解いたという。"
+    },
+    {
+      "id": "usage-f190aa7af2ef2baf",
+      "category": "usage",
+      "headline": "【Agents CLI】LangGraphとClaudeに対応！Cloud Shellで試してわかった落とし穴",
+      "summary": "筆者はCloud ShellでAgents CLIのLangGraphテンプレートを試し、デプロイせずにエージェントを手元で動かしたと報告している。uvでインストール後にバージョンを確認すると、ブログで紹介された1.18.0より古い1.4.2が表示され、インストール時にはPATHに関する警告が出ていたという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-a8aa45452481",
+      "summary": "NVIDIAのNOCAは、隔離したマシンでAIエージェントによるコンピュータ操作を研究する実験用ツールキット。デスクトップアプリやブラウザ、端末での操作を扱う。"
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "nextlevelbuilderのUI/UX設計用AIスキル。プロジェクトの要件を分析してデザインシステムを生成し、見出しや長い文字列の扱いについても指針を示す。"
+    },
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "kalil0321のツールは、利用者やエージェントが閲覧したサイトで実際に使われるAPIに対応する型付きクライアントを生成する。Claude CodeやCodexなどで使える。"
+    },
+    {
+      "id": "trending-c133b93b912d",
+      "summary": "earendil-worksのpiはAIエージェントの開発用ツールキット。LLM向けの共通APIやエージェントの実行ループに加え、ターミナル用UIとコーディングエージェントのCLIを提供する。"
+    },
+    {
+      "id": "trending-c489e6fb5feb",
+      "summary": "alibabaのコードレビュー用CLIは、ルールに基づく検査とLLMエージェントを組み合わせ、行単位で指摘を示す。複数の言語に対応し、スレッドの安全性などを検査する。"
+    }
+  ]
+}

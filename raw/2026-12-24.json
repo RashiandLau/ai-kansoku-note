@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T00:20:09.452Z",
+  "top": "hn-177aeaf039ab",
+  "selected": [
+    "hn-177aeaf039ab",
+    "claudecode-97f4500478ca",
+    "codex-8b68d78a2e11",
+    "official-7c825765ca73",
+    "official-485b3725f878",
+    "hn-ec8ad015e6b1",
+    "hn-a56637d79907",
+    "japan-cc41acf536b6",
+    "japan-7677a0fe02b9",
+    "japan-65cd89f3f46a",
+    "japan-a5262e5b8605",
+    "japan-7e7ed393d4f5",
+    "usage-9cf948d0cc3fbd7d",
+    "usage-603cd06c2f8c3e96",
+    "usage-bbeb9d3e7e9824ce",
+    "usage-f190aa7af2ef2baf",
+    "trending-a8aa45452481",
+    "trending-845dff761b29",
+    "trending-7c297d14c8b3",
+    "trending-c133b93b912d",
+    "trending-c489e6fb5feb"
+  ],
+  "items": {
+    "hn-177aeaf039ab": {
+      "id": "hn-177aeaf039ab",
+      "kind": "hn",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "published": "2026-12-23T19:26:21.000Z",
+      "metrics": {
+        "points": 347,
+        "num_comments": 153
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: OpenAI is nerfing their models too, even with Daybreak 349 points by stackghost 4 hours ago | past | favorite | 153 comments Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal. help structural 25 minutes ago | next [–] I ran into strong refusals using 6.3-Astra with the following prompt: Customer is reporting intermittent crashes",
+      "objectID": "51027707",
+      "points": 347,
+      "num_comments": 153,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "count": 153,
+        "points": 347
+      }
+    },
+    "claudecode-97f4500478ca": {
+      "id": "claudecode-97f4500478ca",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.357",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/a72ea8f963422874e40e5d01eeb723dbb4b4c065e413608d2c5dc01994f5ad31/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.357",
+      "sectionText": "- Bug fixes and reliability improvements"
+    },
+    "codex-8b68d78a2e11": {
+      "id": "codex-8b68d78a2e11",
+      "kind": "codex",
+      "title": "Codex 0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": "Codex",
+      "published": "2026-12-23T01:47:07.000Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/5a4f21f92f87436050a4397e54d8af744e0c31a5995fad301a4f799bb26107d2/openai/codex",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "0.180.0",
+      "body": "## New Features\n\n- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)\n- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)\n- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)\n- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)\n- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)\n\n## Bug Fixes\n\n- Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976)\n- Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767)\n- Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618)\n- Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642)\n- Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908)\n- Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907)\n\n## Documentation\n\n- Added configuration examples for applying shared OpenTelemetry resource attributes to logs, traces, and metrics. (#68881)\n- Documented how app-server clients receive progress updates for long-running MCP tasks. (#68972)\n\n## Chores\n\n- Reduced project configuration discovery overhead by reusing Git checkout lookups and checking configuration directories concurrently. (#68969, #68970)\n- Enabled rotating TUI diagnostic logs by default and included recent session logs in diagnostic reports. (#68619, #68620)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.179.0...rust-v0.180.0\n\n- #68367 Extract JSON equivalence checking into `codex-utils-json-equality` @shaqayeq-openai\n- #68370 Add `--effort` to `codex exec` and `codex review` @bc-openai\n- #68372 Support MCP tool calls that return tasks @callie-openai\n- #68374 Add `--verbosity` to local `codex exec` and `codex review` @bc-openai\n- #68378 Add `--reasoning-summary` to local `exec` and `review` @bc-openai\n- #68384 Review HTTPS requests individually on intercepted CONNECT tunnels @viyatb-oai\n- #68387 Honor saved Daybreak preferences when model metadata is incomplete @sayan-oai\n- #68391 Split image detail budget and Top Chats tests into named cases @dylan-hurd-oai\n- #68392 Add opt-in support for mixed output from direct MCP too"
+    },
+    "official-7c825765ca73": {
+      "id": "official-7c825765ca73",
+      "kind": "official",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "ogTitle": "Animating worlds",
+      "ogDescription": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "excerpt": "What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations. We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile. Through OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to these most advanced AI capabilities. One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep. The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with compositio",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    "official-485b3725f878": {
+      "id": "official-485b3725f878",
+      "kind": "official",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published": "2026-12-22T19:00:00.000Z",
+      "metrics": {},
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "ogTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "ogDescription": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "excerpt": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day. Financial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    "hn-ec8ad015e6b1": {
+      "id": "hn-ec8ad015e6b1",
+      "kind": "hn",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "published": "2026-12-23T17:46:50.000Z",
+      "metrics": {
+        "points": 320,
+        "num_comments": 155
+      },
+      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "ogTitle": "Hacker News sentiment towards AI labs",
+      "ogDescription": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+      "excerpt": "Share of the comments naming a lab that praise or criticize the company. The net score is positive minus negative. How good people say each model is, not what they think of the company behind it. That's why most models score positive even though most labs score negative. Net is the positive share minus the negative share, and it can still change during a model's first 45 days. 22,066 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages. The latest models of each lab that have been out for at least a month. 20 of 32 score lower in their latest reading than at launch; arrows mark the clear changes. Net score over the first six months after release",
+      "objectID": "51026332",
+      "points": 320,
+      "num_comments": 155,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51026332",
+        "count": 155,
+        "points": 320
+      }
+    },
+    "hn-a56637d79907": {
+      "id": "hn-a56637d79907",
+      "kind": "hn",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "published": "2026-12-23T13:43:24.000Z",
+      "metrics": {
+        "points": 293,
+        "num_comments": 86
+      },
+      "image": "https://opengraph.githubassets.com/779f056caab7470306a86f7ae82ea8a9f5033e3bffbc3822e67bdece303ec30b/erfanzar/inferrax",
+      "ogTitle": "GitHub - erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "ogDescription": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax",
+      "excerpt": "Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory. Apple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach phys_footprint peak memory. Full methodology and reproduction script in BENCHMARKS.md . Apple Silicon macOS only. Metal 4.1 NAX tensor_ops::matmul2d kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact). Point any OpenAI SDK or Claude Code straight at it: Conventional local runtimes load or mmap -fault the entire model into unified memory. On a 95B-A7B MoE checkpoint ( 46.55 GiB on disk, 512 routed experts per layer), full-model loading takes 42.6 GiB in Apple MLX — overflowing 32–36 GiB Pro Macs and adding +5.2 GiB of macOS swap even on a 64 GiB M5 Max. Yet each token only activates 10 / 512 experts ( 1.95% ) , and real sessions follow a heavily skewed working set where >50% of the checkpoint never needs to leave SSD. With --quant mxfp4 --expert-cache-mib 19456 , total Mach peak physical footprint stays at 23.19 GiB ( 2.27 GiB shared + 19.00 GiB SLRU slab pool + 1.92 GiB FP16 KV/GDP/arenas) — comfortably below the ~27 GiB default GPU wired ceiling",
+      "objectID": "51022963",
+      "points": 293,
+      "num_comments": 86,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51022963",
+        "count": 86,
+        "points": 293
+      }
+    },
+    "japan-cc41acf536b6": {
+      "id": "japan-cc41acf536b6",
+      "kind": "japan",
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-23T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news019.jpg",
+      "ogTitle": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "ogDescription": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
+      "excerpt": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。 本稿は、日立ヴァンタラが主催したイベント「Hitachi Vantara Exchange Japan 2026」（開催日：2026年11月13日）でエヌビディアの高橋想氏（エンタープライズ事業本部 プロフェッショナルビジュアライゼーション ビジネスデベロップメントマネジャー）と日立製作所の吉田順氏（Deputy Head of AI CoE）、日立ヴァンタラの小林雅弘氏（AIインフラ事業本部 本部長）、経済キャスター／ビジネスジャーナリストの瀧口友里奈氏が「Agentic AIからPhysical AIへ ― データが現場を変革する次のステージ」というテーマで議論した内容を再構成したものだ。 AIエージェントが情報空間で業務を代行し始めた今、次の焦点は工場や設備の中で自ら判断し、動くAIに移りつつある。 日立ヴァンタラが開催したイベントのセッションに、エヌビディアの高橋想氏、日立製作所の吉田順氏、日立ヴァンタラの小林雅弘氏が登壇した。モデレーターは瀧口友里奈氏が務めた。 3人の議論で浮かび上がったのは、フィジカルAIの成否を大きく左右するのは、企業が自ら管理するデータだという共通認識だ。 瀧口氏が最初に投げかけたのは、AIエージェントから現実世界で動くAIへと進む中で、フィジカルAIは今どの段階にあるのかという問いだった。3人はそれぞれの立場から答えた（以下、発言者名は敬称略）。 高橋 2012年頃、画像認識や音声認識でGPUの並列演算が使えそうだと分かり、NVIDIAはAIにかじを切りました。2022年頃に生成AIが一気に広がり、外部のツールと連携して自律的に業務を支えるAIエージェントが登場しています。AIエージェントが情報空間の中で観察し、計画を立てて行動するのに対し、フィジカルAIは現実の空間を認識し、どう動くべきかを計画して、実際に現実空間の中で動きます。 その土台になっているのが、空間を認識するビジョンAIの進歩だ。送電線の検査や、組み立て作業で手順の抜け漏れをAIエージェントが指摘して不良率を下げる用途が、既に広がっているという。 吉田 日立グループは電力、鉄道、製造業など、物理的なアセット（資産）を数多く抱えています。DXの取り組み「Lumada」は今年で10年になり、そこにAIエージェントやフィジカルAIを加えて、自社の工場にも入れています。お客さま向けには「HMAX」（編注1）として提供しています。116年以上社会インフラを支えてきた制御技術とドメインナレッジ（業務領域に固有の知識）、データでは負けないと思っています。 小林 AIを現場で使うにはモデルやGPUが当然必要ですが、私たちはそれを支えるデータ基盤が重要だと考えています。米オクラホマ州にある日立ヴァンタラの工場では、点在していたデータを統合して一元管理し、そこにAIを適用して在庫削減やリードタイム短縮につなげました。AIを使ったことより、正しい形にそろえたデータをAIに使わせたことに意味があります。 （編注1）HMAX：日立のAIソリューション群「HMAX by Hitachi」。日立は、設備や機器から集めたデータと、同社が運用、保守を通じて蓄積したドメインナレッジを組み合わせ、認識AIや生成AI、エージェンティック",
+      "description": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。"
+    },
+    "japan-7677a0fe02b9": {
+      "id": "japan-7677a0fe02b9",
+      "kind": "japan",
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-23T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news012.jpg",
+      "ogTitle": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "ogDescription": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
+      "excerpt": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。 フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓” フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。 AIがリアルタイムに情報を取得しながら、ロボットなどの機械を現実世界で制御する「フィジカルAI」。その実装がいち早く進む現場の一つが外科手術室だ。本連載は、手術ロボット市場の競争の構図や収益モデルの変化、日本企業と医療制度の課題を全4回で取り上げる。IT部門やDX部門のリーダーや担当者、経営層、事業部門のITリーダーに向けて、自社のIT投資やビジネスモデルを見直す視点を、手術ロボット開発企業の社長室に所属する藤本秀基氏が解説する。 私たちは病気になったとき、当然のように「手術が成功すること」を願う。しかし、現実の医療現場には残酷な事実が存在する。それが「医療ガチャ」と呼ばれる問題だ。同じ手術であっても、執刀する外科医が経験豊富なベテランの熟練医か、経験の浅い新人かによって、患者の生存率や手術の成功率に極めて大きな差が生じてしまうのが実態だ。 この不確実性を根本から覆し、患者と病院の双方に劇的なメリットをもたらそうとしているのが、最新のAIを搭載した「手術ロボット」だ。従来の手術ロボットにも医師の手の震えを機械的に補正する機能は備わっていた。最新のAIはそれにとどまらず、術中の高精細映像から血管や神経などの危険領域をリアルタイムで認識して執刀医へ警告し、さらには次世代の実装として「メスが危険領域に近づけば物理的にブレーキをかける」といった高度な安全制御の実現が視野に入っている。これにより、従来はベテランの「神の手」に依存していた手術の質が標準化され、誰が執刀しても高い成功率と安全性を確保できる時代が到来しつつあるのだ。 現実世界でAIがロボットアームなどの機械を物理的に制御する「フィジカルAI」の波が押し寄せる中、その社会実装が過酷かつ先鋭的な形で進んでいるのが、この医療の「手術ロボット」業界だ。 世界の手術ロボット市場ではいま、「アームを滑らかに動かす機械」の競争が終わり、AIとデータを軸とした巨大なプラットフォーム覇権争いへ移りつつある。この動きを主導しているのは医療機器メーカーだけでなくNVIDIAやMicrosoft、Amazon Web Services（AWS）といった米国ビッグテックだ。 この巨大な地殻変動は、決して医療界だけの特殊な事例ではない。「ITmedia エンタープライズ」の読者層であるIT部門やDX部門のリーダーや担当者、経営層、事業部門のITリーダーのうち、これまでサーバやラックといったある程度まとまった大きな額のハードウェアの設備投資やメンテナンス（保守点検）を行ってきた方々にとっても、強烈な教訓を突きつけるものだ。 本連載では、人間の命を預かる手術室の中で起きている「プラットフォーム（実質的なOS）」の覇権争いと、そこから自社のビジネスモデル変革に持ち帰れる「データとソリューションの価値」という真の知見を解き明かしたい。 現在、腹部などの柔らかい組織（軟部組織）の手術ロボット市場において圧倒的シェアを誇る絶対王者が米Intuitive S",
+      "description": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
+    },
+    "japan-65cd89f3f46a": {
+      "id": "japan-65cd89f3f46a",
+      "kind": "japan",
+      "title": "「応用情報」が消えて情報処理技術者試験はどう変わる？ 2027年度からデータ・AI関連など新設で全8区分へ",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news029.html",
+      "source": "＠IT",
+      "published": "2026-12-23T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/24/cover_news029.jpg",
+      "ogTitle": "「応用情報」が消えて情報処理技術者試験はどう変わる？ 2027年度からデータ・AI関連など新設で全8区分へ",
+      "ogDescription": "IPAは、2027年度からの情報処理技術者試験などの新制度を公表した。現行の応用情報や高度試験を統合、再編し、「データマネジメント試験」を含む全8区分に刷新。全試験をCBT方式、多肢選択式で実施する。",
+      "excerpt": "IPAは、2027年度からの情報処理技術者試験などの新制度を公表した。現行の応用情報や高度試験を統合、再編し、「データマネジメント試験」を含む全8区分に刷新。全試験をCBT方式、多肢選択式で実施する。 独立行政法人情報処理推進機構（IPA）は2026年12月22日、2027年度以降に実施する「情報処理技術者試験」および「情報処理安全確保支援士試験」の新試験制度を公表した。同日付で経済産業省が「情報処理の促進に関する法律施行規則の一部を改正する省令」などを公布したことに伴う措置であり、 経済産業省のプレスリリース でも新たな試験区分体系が発表されている。 試験制度の全面的な改定は2009年度以来、18年ぶり。現行の「応用情報技術者試験」および各高度試験は2026年度で終了する。2027年4月以降は新設の「データマネジメント試験」や3区分の「高度情報技術試験」を含む全8区分に再編され、全試験がCBT（Computer Based Testing）方式かつ多肢選択式で実施される。 新試験制度は「専門的スキルの習得を目指す層」「基本的スキルの習得を目指す層」「リテラシーの習得を目指す層」の3階層で構成され、合計8つの試験区分が設けられる。このうち「情報処理安全確保支援士試験」の合格者は、所定の登録手続きを行うことで国家資格「情報処理安全確保支援士（登録セキスペ）」の資格保持者となる。 各階層における試験区分の名称（かっこ内は略号）と評価対象は次の通り。 AI活用で求められるデータの整備や管理についてのスキルを習得、評価する試験として新設される。主にビジネス部門を含む幅広いビジネスパーソンの受験を想定しており、「ITパスポート試験」の次のステップに位置付けられる。 出題分野を現行の「ストラテジ系」「マネジメント系」「テクノロジー系」から、「ビジネス」「テクノロジー」「セキュリティ・倫理」の3分野に再整理する。DX推進で求められるマインドスタンスやデータマネジメントの基礎を新規に追加する他、AI時代に対応したセキュリティ、倫理の出題を強化する。 DXやAI利活用を通じた価値創造に向けて幅広いスキルを評価するために現行の「応用情報技術者試験」と高度試験を大くくり化した上で内容を再編した。「マネジメント領域（MG）」「データ・AI領域（DA）」「システム領域（SY）」の3区分を設け、IPAはAI時代に求められる幅広いスキルを身に付ける上で3試験全てに合格することを推奨している。 両試験とも科目Aの出題範囲体系と、科目Bの出題範囲の一部を変更する。ただし技術動向や環境変化を踏まえた表記の変更などであり、試験で問う知識や技能の範囲そのものに変更はない。 技術動向などを踏まえて科目Aの出題範囲体系を変更する（問う知識、技能の範囲自体は変更なし）とともに、科目Bではマネジメント分野の強化など出題範囲の一部を見直す。併せて試験時間および科目Bの出題形式も変更される。 新制度では全試験区分がCBT方式となり、出題形式は全て多肢選択式、全問必須解答となる。身体の不自由などによってCBT方式で受験できない受験者では、定められた実施期間で筆記（ペーパー方式）による特別措置試験を実施する予定だ。 各試験区分の科目構成、試験時間、出題形式および出題数は次のように定められた。 「ITパスポート試験」は試験時間120分で、四肢択一の多肢選択式で100問を出題する。 新設の「データマネジメント試験」は科目Aと科目Bで構成され、試験時間は両科目合わせて100分となる。出題数は科目Aが40問（",
+      "description": "IPAは、2027年度からの情報処理技術者試験などの新制度を公表した。現行の応用情報や高度試験を統合、再編し、「データマネジメント試験」を含む全8区分に刷新。全試験をCBT方式、多肢選択式で実施する。"
+    },
+    "japan-a5262e5b8605": {
+      "id": "japan-a5262e5b8605",
+      "kind": "japan",
+      "title": "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news035.html",
+      "source": "＠IT",
+      "published": "2026-12-23T22:45:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/24/cover_news035.jpg",
+      "ogTitle": "94％が「AI製コード信頼できない」 重要システムに投入前に考えたい品質・安全を確保する“お約束”",
+      "ogDescription": "AIがコードを書くスピードに、人間の検証が追い付いていない。開発者の94％がAI生成コードを全面的には信頼していないにもかかわらず、その利用は重要システムにまで広がっている。検証ルールを整備した組織はわずか23％。AIエージェントが開発を担う時代、企業はコードの品質と安全性をどう保証するのか。",
+      "excerpt": "AIがコードを書くスピードに、人間の検証が追い付いていない。開発者の94％がAI生成コードを全面的には信頼していないにもかかわらず、その利用は重要システムにまで広がっている。検証ルールを整備した組織はわずか23％。AIエージェントが開発を担う時代、企業はコードの品質と安全性をどう保証するのか。 コードのガバナンスと検証を手掛けるSonarの日本法人SonarSource Japanは2026年12月23日、調査レポート「2027年版 開発者のコードについての実態調査」（原題：State of Code Developer Survey）の日本語版を公開した。同調査は、世界の開発者とエンジニアリングマネジャー1026人を対象に、ソフトウェア開発におけるAIの活用状況やコード検証の課題を調べたものだ。 同調査によると、開発者がコミットするコードの平均65％はAIが生成、またはAIが強く関与している。一方でAIによってコードを大量に生成できるようになった結果、品質や安全性を確かめる作業が新たなボトルネックになっている。回答者の76％は「AIによるコード生成に検証が追い付いていない」と回答した。また、「AI生成コードを全面的には信頼していない」回答者は94％に上ったのに対し、AI専用のガイドラインや自動チェックの仕組みを整備している組織は23％にとどまっているという。 調査結果によると、開発者がコミットするコードのうち平均65％をAIが生成、または大きく支援している。AIによる開発作業の自律化も進んでおり、複数のAIエージェントが開発工程を分担してソフトウェアを作る「エージェント型ソフトウェアファクトリ」の導入を見込む組織も増えている。 今後1年以内に自社の開発チームが同ファクトリを構築、または利用すると見込む回答者は34％に上った。調査時点での導入率である5％から7倍近くに拡大する見通しだ。 一方、AIエージェントによるコード生成の高速化に、開発現場の検証体制は追い付いていない。回答者の76％が「AIによるコード生成に検証が追い付いていない」と回答した。さらに、開発者の53％が、現在はコードを自分で書く作業よりも、コードのレビューに多くの時間を費やしていると答えている。AIツール導入前に同様の回答をした割合は18％であり、35ポイント上昇した。 AIがコードを書く時間を短縮しても、その内容を確認し、問題があれば修正する作業が増えている。開発の生産性を高めるはずのAIが、検証という別の負荷を生み出している。 レビューに費やす時間が増大する中、AI生成コードの品質や安全性に対する懸念も強い。 同調査では、回答者の94％が「AIが生成したコードを全面的には信頼していない」と答えた。ただし、この割合は前年の96％からは低下している。一方、「AIが生成したコードはコミット前に必ずチェックしている」という設問で「強くそう思う」と回答した割合は39％にとどまり、前年の48％から低下した。AI生成コードに対する信頼感と、実際の検証体制の両面で課題が残る。 AIが生成するコード特有の品質リスクに対する警戒感も強い。回答者の42％は、一見すると洗練されたAI生成コードほどバグを見つけにくくなることについて、「非常に」または「極めて」懸念していると回答した。 AIが生成したコードは、構文や見た目が整っていても、業務要件を満たしているとは限らない。認証やアクセス制御などの処理に問題があれば、セキュリティ上のリスクにもつながる。コードが正しく書かれているように見えることと、安全",
+      "description": "AIがコードを書くスピードに、人間の検証が追い付いていない。開発者の94％がAI生成コードを全面的には信頼していないにもかかわらず、その利用は重要システムにまで広がっている。検証ルールを整備した組織はわずか23％。AIエージェントが開発を担う時代、企業はコードの品質と安全性をどう保証するのか。"
+    },
+    "japan-7e7ed393d4f5": {
+      "id": "japan-7e7ed393d4f5",
+      "kind": "japan",
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-23T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news013.jpg",
+      "ogTitle": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "ogDescription": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞いた。",
+      "excerpt": "日本動画協会によると、2025年の日本のアニメ産業の市場規模（速報値）は4兆4491億円で、前年比15.8％増と過去最高を更新した。海外市場が全体の57.1％を占め、日本のアニメーションは「世界で稼ぐ産業」になっている。 需要が膨らむ中、作品づくりの現場では慢性的な人手不足が続いており、生成AIを制作工程の効率化に生かす動きが広がる。その一方で、AIで作られた作品には、XなどのSNSで反発の声が上がり、炎上することもある。企業やクリエイターがAIを業務に取り入れるとき、何をAIに任せ、何を人が担うべきか。 スタートアップ支援を手掛けるPlug and Play Japan（東京都渋谷区）が10月に都内で開いた「Japan Summit 2026」に登壇した、映画『時をかける少女』や『サマーウォーズ』の細田守監督に聞いた。 ――生成AIの活用は、クリエイターの仕事にも広がっています。細田監督は、作品づくりにAIを使っていますか。 文章の校正は、AIでかなりできるようになりましたよね。いろいろ教えてくれるので、なるほどと思うことは多いです。ただ、クリエイティブや企画の部分では、AIはほとんど役に立ちません。企画のアイデアを頼むと、いくつも一気に出してくれる。でも、全く面白くないんです。 何が面白くないのか。アイデアの質の問題ではなく、自分で思いついたものではないから面白くないのかもしれません。アイデアが自分の動機に結びつかず、空回りしている状態です。 調べ物も同じです。アニメーションを作るには、たくさん調べ物をしなければなりません。でも、自分で調べないと駄目なんです。人に調べてもらっても、全く身に付かない。AIに頼んでも同じで、確かにいい答えは返ってくるし、精度も上がっています。それでも、自分を動かせない。結局、自分を動かせるのは自分しかいないことが分かるだけです。それが分かるという意味では、AIはすごくいいと思いますけどね。 一方で、面倒な作業をAIに手伝ってもらい、その分の時間を考えることや思いつくことに回せるなら、それは良いことです。そういう方向で、積極的に考えていきたいと思っています。 ――AIに手伝ってもらえる作業とは、例えばどのようなものですか。 今は文章の校正ですね。絵についても、描く部分そのものは僕らが担うとして、それをきれいに仕上げる作業は自動化できるかもしれません。最近は、AIが3DCGソフトの「Blender」を扱えるようにもなりました。これだけいろいろなことができるようになると「もっとやってよ」と言いたくなります。現場は慢性的な人手不足ですから、なおさらです。 ただ、観客の側にはAIへの嫌悪感もあります。「AIで作ったのなら、そんなものは見ないぞ」という感覚です。僕はその感覚もすごくよく分かります。AIが出した企画を面白いと思えないのと同じで、どれほど優秀でも受け入れにくい。この感覚がやがて消えていくのか、それとも残り続けて、人間同士のコミュニケーションに価値が置かれるようになるのか。それは今後、見極めなければいけません。 ――アイデアを形にする工程では、AIの活用が進んでいます。監督としての働き方は、AIによって変わりましたか。 今の状況から言うと、XやInstagramには「Seedance」などの生成AIで作った映像が次々に流れてきます。はっきり言って、すごい。僕が見ても「これを1人で作ったの？」「AIで10分で出力したの？」と驚くものばかりです。技術が観客を驚かせることは十分にあるし、これからも進んでいくでしょう。 一",
+      "description": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞いた。"
+    },
+    "trending-a8aa45452481": {
+      "id": "trending-a8aa45452481",
+      "kind": "trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "GitHub Trending",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {
+        "stars": 11144,
+        "starsToday": 2957,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/c2b1f649bf2b2569f3c9a88b9b7327345f252de8c1adedabd3f3b279e25ee317/NVIDIA/NOCA",
+      "ogTitle": "GitHub - NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "ogDescription": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. - NVIDIA/NOCA",
+      "excerpt": "Docs · Quick Start · CLI Reference · Examples · Paper · Blog · Security NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session. An example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal. Start with the quickstart to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the repeatable examples . The code, setup guides and example runs support experimentation and evaluation. These results come from NOCA runs with the models listed below. For OSWorld, the first percentage shows the share of tasks completed in full. The percentage in parentheses includes partial credit. See the architecture overview and the agent architecture for details. Follow the quickstart to set up NOCA, run a desktop observation task and inspect the answer and event log. After that, choose a task from the repeatable examples . The landing page explains what each",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python"
+    },
+    "trending-845dff761b29": {
+      "id": "trending-845dff761b29",
+      "kind": "trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {
+        "stars": 168511,
+        "starsToday": 1249,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "ogTitle": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "ogDescription": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. - nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . 🤌 Website: https://3dviz.dev/ The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds. The reasoning engine includes specialized rules for: The guidance now covers common production failures around headings, long tokens, chips, badges, and interrupted micro-interactions: The catalog contains 80 searchable styles backed by stable IDs and aliases: The active set covers 43 general visual families, 2 mobile-specific styles, 4 official platform/design systems, 1 platform material, and 1 core analytics style. Current official systems include Fluent 2, Shopify Polaris, Adobe Spectrum, and Apple Native Experience; Liquid Glass is scoped as an A",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python"
+    },
+    "trending-7c297d14c8b3": {
+      "id": "trending-7c297d14c8b3",
+      "kind": "trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {
+        "stars": 8580,
+        "starsToday": 851,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+      "ogTitle": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ogDescription": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. - kalil0321/reverse-api-engineer",
+      "excerpt": "Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstream platform changes . Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node , or the Vercel agent-browser CLI. It needs no extra Python packages. Manual mode drives a local Playwright browser, which ships in the optional [manual] extra: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer . Settings live in ~/.reverse-api/config.json and can be edited via /set",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python"
+    },
+    "trending-c133b93b912d": {
+      "id": "trending-c133b93b912d",
+      "kind": "trending",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "source": "GitHub Trending",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {
+        "stars": 128959,
+        "starsToday": 526,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/f7d416787e38bd2e30c47044467c76a396dd0aa24c89efcb8c4c5608310664a4/earendil-works/pi",
+      "ogTitle": "GitHub - earendil-works/pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "ogDescription": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI - earendil-works/pi",
+      "excerpt": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md . Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with extensions , skills , prompt templates , and themes . Bundle them as Pi packages and share via npm or git. Pi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way. Use Pi interactively , automate it in print or JSON mode , control it over RPC , or build apps with the Pi TypeScript SDK . See OpenClaw for a real-world integration. Install the command-line interface: The installer pins all dependencies and updates Pi with pi update . Alternatively, install directly with npm, which does not pin transitive dependencies: Pi requires Node.js 22.19 or newer. The macOS, Linux, and Windows installers can install it if needed. Pi does not require dependency lifecycle scripts for a normal npm installation. Start Pi in the directory where you want it to work: For a built-in AI provider, run /login inside Pi to connect a subscription or API key. Then give Pi a task. See the documentation for full setup and usage instructions, or visit pi.dev for demos. stable points at the latest release. Install it with nix profile add github:earendil-works/pi/stable and update with nix profile upgrade pi . Use a release tag such as g",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript"
+    },
+    "trending-c489e6fb5feb": {
+      "id": "trending-c489e6fb5feb",
+      "kind": "trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending",
+      "published": "2026-12-24T00:20:09.452Z",
+      "metrics": {
+        "stars": 60352,
+        "starsToday": 414,
+        "language": "Go"
+      },
+      "image": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d",
+      "ogTitle": "GitHub - alibaba/open-code-review: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "ogDescription": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language rulese...",
+      "excerpt": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia | Português (Brasil) Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, ocr scan reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff. Visit the official website for more details. We continually refine Open Code Review using its performance on the benchmark and real code review tasks from tens of thousands of developers at Alibaba. We balance review quality, token usage, and review time to make the tool practical for everyday use at scale. We use AACR-Bench to evaluate code review quality on real pull requests from open-source projects across several programming languages. The dataset combines review comments written by developers with those genera",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go"
+    },
+    "usage-9cf948d0cc3fbd7d": {
+      "id": "usage-9cf948d0cc3fbd7d",
+      "kind": "usage",
+      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
+      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-22T19:02:54.158+09:00",
+      "published": "2026-12-22T19:02:54.158+09:00",
+      "metrics": {
+        "observedAt": "2026-12-24T00:20:09.452Z",
+        "hb": 15,
+        "likes": 25,
+        "saves": 8
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-24T00:20:09.452Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は DMM Data Blog Advent Calendar 2026 の22日目の記事です。 はじめに データアナリストとして仕事を始めて5年が経ちました。 入社当初はSQLの書き方を覚え、pandasを使ったデータ加工の方法を覚え、少しでもグラフの見栄えを良くしようとmatplotlibの使い方をひたすらググっていました。 ちょうど1年目の研修が終わる頃に、GitHub Copilotが出てきて、当時は「これでmatplotlibの使い方をいちいち覚えたり調べたりしなくて済むぞ！」「まあでもSQLを書くスキルとかはまだまだ重要だよなぁ」なんて思っていました。 時は流れて2026年も終わろうとしています。今ではあれだけ重要だと思っていたSQLもほとんど自分で書かなくなりました。 それに伴って、分析業務の進め方や、データアナリストとして何に時間を使うべきかについても、自分の中で少しずつ考え方が変わってきています。 今回は、自分が普段どんな感じでAIを使って分析業務を行っているのか、その中で何を感じているのかを書き残しておこうと思います。 最近の分析環境 弊社では、会員の購買履歴や行動ログ、商品のメタデータなどをBigQueryで管理しています。 以前は、チームで用意されているリモートのJupyter環境上で、SQLでBigQueryのデータを取得し、Pythonで加工・可視化していました。当時の自分にとっては、分析業務 ≒ Jupyter Notebookの編集でした。 最近は、AIがコードを読み書きしたり実行したりしやすいように、ローカルの開発環境でVS Codeを使って分析することが増えました。AIにSQLやPythonのファイルを作成・実行してもらい、その結果をHTMLで確認するというスタイルです。 また、チームで分析コードやレポートを管理するためのリポジトリを整備して、チーム全体で似たような分析を行えるようにしています。 分析案件ごとにディレクトリを1つ作って作業していて、ざっくり以下のような構成になっています。 . ├── AGENTS.md # AIに分析を依頼する際の共通の指示 ├── docs/agent/ # データの参照手順やSQL・Pythonの書き方など ├── .agents/skills/ # AIに任せたい作業の手順 ├── .local/ # データマートの定義（別リポジトリから取得） ├── templates/ # 分析案件やレポートのひな形 ├── scripts/ # 案件の作成やレポートの公開に使うスクリプト └── reports/ └── チーム名/サービス名/日付-案件名/ ├── env/ # 案件ごとのPython環境 ├── analysis/ │ ├── research/ # 試行錯誤する場所（Git管理外） │ └── submission/ # レポートに載せた結果を再現するコード └── confluence/ ├── report.md # 社内共有用のレポート原稿 └── images/ # レポートに載せる図表 例えば「過去の施策の勝ち負けを分けた要因を知りたいので、ユーザーセグメントごとにKPIの日次推移を見せて」とAIにお願いすると、 analysis/research/ 配下に集計用のSQLやグラフを描画するPythonのコードを書いて実行してくれます。 自分はその結果をHTMLで眺めながら、「あれ、特定のセグメントだけKPIが下がってるな。じゃあ今度はこのセグ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "hanata",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/dmmdata/articles/6d5f2751d78780",
+        "source": "hatena",
+        "count": 15
+      }
+    },
+    "usage-603cd06c2f8c3e96": {
+      "id": "usage-603cd06c2f8c3e96",
+      "kind": "usage",
+      "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+      "url": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-19T01:47:57+09:00",
+      "published": "2026-12-19T01:47:57+09:00",
+      "metrics": {
+        "observedAt": "2026-12-24T00:20:09.452Z",
+        "hb": 0,
+        "likes": 22,
+        "saves": 21
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-18T23:41:57.911Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに こんにちは！１人アドカレ１８日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の18日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 手元の ~/.copilot に、自分用の skills や custom agents を置いている人は多いと思います（たとえば、PR の説明を書く skill や、読み取り専用で説明だけする agent）。ところが、スマホや github.com から始めたクラウドセッションには、これが届いていませんでした。リポジトリに置いた skills はそのリポジトリでしか使えず、「自分の道具」としては持ち歩けなかったんですよね。 12月17日、これを埋める更新が出ました。 dotfiles リポジトリの .copilot ディレクトリを、Copilot in the cloud が読み込む ようになった、というものです。Codespaces の dotfiles と同じ設定を使うので、すでに dotfiles を持っている人は、ほぼ追加の準備なしで試せます。 この記事では、同期の仕組みと、サンプルを使った手順、使う前に引っかかりそうな点を整理しました。公式の changelog と Docs に加えて、Claude Code や Cursor で「クラウドに個人設定が届かない」と言われていた議論も読んでいます。出発点の changelog はこちらです。 Customize GitHub Copilot in the cloud with dotfiles（GitHub Changelog, 2026-12-17） : TL;DR 何が出た？ dotfiles リポジトリのルートに .copilot ディレクトリを置いて、Copilot in the cloud の設定で Sync customizations to cloud sessions にチェックを入れると（changelog では「Sync your customizations to the cloud」）、個人用の skills・custom agents・instructions が、クラウドセッションに届きます。どのクライアントから始めたセッションでも同じです。 公式で分かったこと 項目 内容 置き場所 dotfiles リポジトリの ルートに .copilot （無いと何も入らない） 中身 copilot-instructions.md ・ skills/<名前>/SKILL.md ・ agents/<名前>.agent.md （ローカルの ~/.copilot と同じ形式） 反映のタイミング サンドボックスを 作成・再開 したとき。動いているサンドボックスには反映されない 反映の方法 リポジトリ全体 をホームにコピーする。 install.sh などのスクリプトは 実行しない 使える場所 Cloud のセッション。 Actions のセッションには効かない 見える場所 Customize ページの Installed タブ。custom agents は、github.com でセッションを始めるときのエージェントピッカーにも出る（実際の画面では、instructions の欄は無かった） 提供状況 github.com と GitHub Enterprise Cloud。",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "shahin0809"
+    },
+    "usage-bbeb9d3e7e9824ce": {
+      "id": "usage-bbeb9d3e7e9824ce",
+      "kind": "usage",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "source": "hn",
+      "host": "www.vals.ai",
+      "language": "en",
+      "publishedAt": "2026-12-21",
+      "published": "2026-12-21",
+      "metrics": {
+        "observedAt": "2026-12-24T00:20:09.452Z",
+        "hb": 5,
+        "hnPoints": 95,
+        "hnComments": 35
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-24T00:20:09.452Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Problem Most of the language models you have used have been trained in much the same way. The weights were optimized using a lot of data and something called a loss function to measure errors between predictions and the actual outputs. No one chooses the individual weights by hand — they are the result of the optimization procedure everyone calls “training” the model. The goal was to understand the limits of what an optimizer does, and what happens if I take it away. To this end, I got a team of 100 agents who had to construct a language model by hand (a Transformer of up to 100M parameters) — no gradients, no fitting to examples, no setting weights from statistics counted in text! PyTorch was not even installed. I expected a party trick — one you might find on a coding challenge site. A lot of people have tried to implement small programs by hand in Transformers. One notable example is Tracr from Google DeepMind, which turns code into transformer weights. Discussing the limits of compiled models, the authors wrote that “we will likely never compile full-fledged language models.” Three days later I had a 1,024-layer network whose predictions for Wikipedia cost fewer bits per byte than 7-Zip’s PPMd used on the same text. It correctly added numbers up to 120 digits long and solved 32 out of the 40 word problems I constructed after the run ended. The rules The rules are few and simple. All weights have to be derivable (and explainable). Python computation is allowed. The first t",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Geby Jaff",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51005287",
+        "source": "hn",
+        "count": 35,
+        "points": 95
+      }
+    },
+    "usage-f190aa7af2ef2baf": {
+      "id": "usage-f190aa7af2ef2baf",
+      "kind": "usage",
+      "title": "【Agents CLI】LangGraphとClaudeに対応！Cloud Shellで試してわかった落とし穴",
+      "url": "https://qiita.com/KyoyaNishida/items/24a331a81233382de831",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-17T17:47:47+09:00",
+      "published": "2026-12-17T17:47:47+09:00",
+      "metrics": {
+        "observedAt": "2026-12-24T00:20:09.452Z",
+        "hb": 0,
+        "likes": 33,
+        "saves": 13
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-20T23:33:00.891Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 2026年12月16日に、Google CloudのAgents CLIで、LangGraphとClaude Agent SDKのエージェントを扱えるようになったと発表されました。 これまでAgents CLIは、Google製のAgent Development Kit（ADK）が前提でした。 今回から、ほかのフレームワークで作ったエージェントも、同じコマンドでデプロイや評価ができます。 そこで、Cloud ShellでLangGraphのテンプレートを試してみました。 デプロイはせず、手元でエージェントを動かすところまでです。 試してわかったことと、ドキュメントを読んでわかった落とし穴をまとめます。 Agents CLI、ADK、Agent Runtimeは何が違うのか 名前が似ているので、最初に整理します。 名前 何をするものか Agents CLI エージェントの作成・評価・デプロイをまとめて行うコマンドラインツール Agent Development Kit（ADK） Googleのエージェント開発フレームワーク。Agents CLIのデフォルト Agent Runtime Google Cloudの、エージェントを動かすためのマネージドな実行環境 Agents CLIは「道具」、ADKは「エージェントを書くためのフレームワーク」、Agent Runtimeは「デプロイ先」です。 今回のアップデートで、ADKの代わりにLangGraphやClaude Agent SDKを選べるようになりました。 何が変わったのか Agents CLIには、フレームワークごとのテンプレートを配る「拡張」の仕組みがあります。 今回、公式のテンプレートとして、LangChain/LangGraph用とClaude Agent SDK用の2つが紹介されました。 どちらもExperimental（試験提供）です。 デプロイ先は、テンプレートによって違います。 LangGraphはCloud RunとGoogle Kubernetes Engine（GKE）、Claude Agent SDKはAgent RuntimeとCloud Runです。 テンプレートからプロジェクトを作れば、フレームワークに関係なく同じコマンドが使えます。 デプロイは agents-cli deploy 、Terraformの生成は agents-cli infra 、評価は agents-cli eval grade です。 チームごとにフレームワークが違っても、デプロイと評価の手順をそろえられるのが、一番の変化だと思います。 落とし穴1：Cloud Shellでは、入れたはずの最新版ではなく古い版が動く Cloud Shellは、gcloudのログインが最初から済んでいて、Linuxなので、すぐに試せます。 ブログのとおり、uvでAgents CLIを入れました。 uv tool install --upgrade google-agents-cli agents-cli --version 表示されたのは agents-cli, version 1.4.2 でした。 ブログで紹介されているのは v1.18.0 です。 ヒントは、インストールのときに出ていた警告でした。 uvは「 ~/.local/bin がPATHに入っていない」と言っています。 なのに agents-cli が動いたということは、別の場所にあるものが呼ばれています。 which -a agents-cli",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "KyoyaNishida"
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2539,
+      "downloads": 34632,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1649,
+      "downloads": 45627,
+      "createdAt": "2026-12-10T21:32:05.000Z",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 4855,
+      "downloads": 175509,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

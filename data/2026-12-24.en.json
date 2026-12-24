@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "id": "hn-177aeaf039ab",
+      "category": "models",
+      "headline": "Hacker News user says OpenAI’s 6.1-Sol declines CTF tasks even with Daybreak enabled",
+      "summary": "A Hacker News user said 6.1-Sol declined a cryptography task in a capture-the-flag challenge with Daybreak enabled. On a second task, the model reportedly stopped analyzing a program after spotting names that suggested cryptographic operations."
+    },
+    {
+      "id": "claudecode-97f4500478ca",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.357 fixes bugs and improves reliability",
+      "summary": "The Claude Code 2.1.357 changelog lists bug fixes and reliability improvements. It gives no details about the affected features or symptoms."
+    },
+    {
+      "id": "codex-8b68d78a2e11",
+      "category": "codex",
+      "headline": "Codex 0.180.0 adds reasoning effort controls to exec and review",
+      "summary": "Users can set reasoning effort with --effort in codex exec and codex review. Local runs also accept --verbosity and --reasoning-summary. The TUI and codex exec now show live progress on long-running MCP tasks."
+    },
+    {
+      "id": "official-7c825765ca73",
+      "category": "tools",
+      "headline": "OpenAI previews how artists can edit individual elements of GPT‑Ada animations",
+      "summary": "OpenAI says GPT‑Ada writes code and uses professional 3D tools to create characters, environments and camera movements. Artists can edit each element independently. Select companies and research organizations get early access through OpenAI Voyager."
+    },
+    {
+      "id": "official-485b3725f878",
+      "category": "tools",
+      "headline": "OpenAI adds company screening and new data sources to ChatGPT for Financial Services",
+      "summary": "OpenAI says Company Screeners let investors find companies that meet their criteria in ChatGPT for Financial Services with GPT-6.3 Astra. The update also adds consensus estimates from LSEG and private company data from Grata Intelligence."
+    },
+    {
+      "id": "hn-ec8ad015e6b1",
+      "category": "oss",
+      "headline": "Project tracks Hacker News sentiment toward AI labs and their models separately",
+      "summary": "The project subtracts the share of negative comments from the share of positive ones, scoring labs and models separately. It says 20 of the 32 latest models that had been available for at least a month scored lower than at launch."
+    },
+    {
+      "id": "hn-a56637d79907",
+      "category": "oss",
+      "headline": "Inferrax runs a 95B MoE model in about 23 GiB on Apple Silicon, project says",
+      "summary": "Inferrax is a text-only inference engine built with Rust and Metal 4.1 for macOS on Apple Silicon. It reads MLX SafeTensors directly. The project reports peak memory use of 23.19 GiB for a 95B-A7B MoE model on an M5 Max."
+    },
+    {
+      "id": "japan-cc41acf536b6",
+      "category": "japan",
+      "headline": "Why does physical AI stall at the proof of concept? Success depends on more than robots",
+      "summary": "ITmedia reports that representatives of NVIDIA, Hitachi and Hitachi Vantara discussed how to demonstrate the value of physical AI. They agreed that the data companies manage themselves plays a major role in whether deployments succeed."
+    },
+    {
+      "id": "japan-7677a0fe02b9",
+      "category": "japan",
+      "headline": "Can physical AI lead to vendor lock-in? The surgical robot market offers lessons",
+      "summary": "ITmedia reports that surgical robot vendors are shifting from one-time equipment sales to ongoing data and software services. One example is AI that identifies blood vessels and nerves in live video and alerts surgeons."
+    },
+    {
+      "id": "japan-65cd89f3f46a",
+      "category": "japan",
+      "headline": "Japan replaces Applied IT exam as eight categories arrive in fiscal 2027, including data and AI",
+      "summary": "According to @IT, IPA will retire the current Applied Information Technology Engineer Examination and advanced exams at the end of fiscal 2026. From April 2027, all eight categories, including the new data management exam, will use computer-based multiple-choice tests."
+    },
+    {
+      "id": "japan-a5262e5b8605",
+      "category": "japan",
+      "headline": "94% lack full trust in AI code as teams face quality and safety checks for critical systems",
+      "summary": "In a SonarSource Japan survey covered by @IT, 94% of respondents said they did not fully trust AI-generated code and 76% said verification lagged behind generation. Only 23% of organizations had AI-specific guidelines or automated checks in place."
+    },
+    {
+      "id": "japan-7e7ed393d4f5",
+      "category": "japan",
+      "headline": "Director Mamoru Hosoda explains why AI pitches leave him cold despite the quality of the ideas",
+      "summary": "Mamoru Hosoda told ITmedia that AI pitches fail to engage him because they lack a connection to his own reasons for making a film. ITmedia reports that staff shortages are driving the use of generative AI in animation even as some productions face backlash on social media."
+    },
+    {
+      "id": "usage-9cf948d0cc3fbd7d",
+      "category": "usage",
+      "headline": "A data analyst reflects on using AI for analysis in December 2026",
+      "summary": "The author reports moving more analysis from remote Jupyter notebooks to local VS Code, where AI writes and runs SQL and Python files. When asked for daily KPIs by user segment, the AI runs queries and plots the results for the analyst to inspect in HTML."
+    },
+    {
+      "id": "usage-603cd06c2f8c3e96",
+      "category": "usage",
+      "headline": "Copilot cloud sessions now support personal skills and custom agents. Here’s how to set them up",
+      "summary": "The author explains how to put a .copilot directory at the root of a dotfiles repository and enable cloud sync for personal skills and custom agents. Copilot applies the settings when a sandbox starts or resumes. Running sandboxes keep their existing settings."
+    },
+    {
+      "id": "usage-bbeb9d3e7e9824ce",
+      "category": "usage",
+      "headline": "A language model takes shape by hand",
+      "summary": "The author reports tasking 100 agents with constructing a Transformer by hand without gradients or fitting weights to examples. After three days, the resulting 1,024-layer network solved 32 of 40 word problems the author wrote after the run."
+    },
+    {
+      "id": "usage-f190aa7af2ef2baf",
+      "category": "usage",
+      "headline": "Agents CLI adds LangGraph and Claude support as Cloud Shell testing reveals pitfalls",
+      "summary": "The author reports running an agent locally from the Agents CLI LangGraph template in Cloud Shell without deploying it. After installation with uv, the CLI reported version 1.4.2, older than the blog’s 1.18.0. The installer had warned that ~/.local/bin was missing from PATH."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-a8aa45452481",
+      "summary": "NVIDIA’s NOCA is an experimental toolkit for studying how AI agents use computers on isolated machines. Its CLI supports tasks across desktop applications, browsers and terminals."
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "The UI/UX skill from nextlevelbuilder works across platforms and frameworks. Its Design System Generator analyzes project requirements and offers guidance on elements such as headings and long strings."
+    },
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "The tool from kalil0321 generates a typed API client for endpoints a website uses as a person or agent browses it. It works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "id": "trending-c133b93b912d",
+      "summary": "The pi toolkit from earendil-works provides a unified LLM API and an agent loop. It also includes a terminal interface and a CLI for a coding agent."
+    },
+    {
+      "id": "trending-c489e6fb5feb",
+      "summary": "Alibaba’s code review CLI combines deterministic checks with an LLM agent to comment on individual lines. Its rules cover thread safety and other issues across multiple languages."
+    }
+  ]
+}

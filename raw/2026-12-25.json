@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:14:06.916Z",
+  "top": "hn-fd9eeb21f7a3",
+  "selected": [
+    "hn-fd9eeb21f7a3",
+    "claudecode-579cfeba8119",
+    "hn-12e811458950",
+    "hn-99c1cc26f3ee",
+    "japan-171609e9a896",
+    "japan-5572aba6b893",
+    "japan-e555b5f35a52",
+    "japan-4da021242b74",
+    "usage-b6cfb0810019f688",
+    "usage-db7e7dfa8827dbc0",
+    "usage-e34673f180e66c31",
+    "trending-0a8884baa5f5",
+    "trending-a8aa45452481",
+    "trending-845dff761b29",
+    "trending-553e1cc54ebc",
+    "trending-7c297d14c8b3"
+  ],
+  "items": {
+    "hn-fd9eeb21f7a3": {
+      "id": "hn-fd9eeb21f7a3",
+      "kind": "hn",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "published": "2026-12-24T11:33:09.000Z",
+      "metrics": {
+        "points": 1057,
+        "num_comments": 642
+      },
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "ogTitle": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+      "ogDescription": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+      "excerpt": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist. Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems 1 , 2 . “There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”. He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”. The language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity , Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral ",
+      "objectID": "51036170",
+      "points": 1057,
+      "num_comments": 642,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51036170",
+        "count": 642,
+        "points": 1057
+      }
+    },
+    "claudecode-579cfeba8119": {
+      "id": "claudecode-579cfeba8119",
+      "kind": "claudecode",
+      "title": "Claude Code 2.1.358",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Claude Code",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {},
+      "image": "https://opengraph.githubassets.com/338b0c720bfd2420b05adc880e1ab2195c6818248425ecc7f08648ee1d3c4f87/anthropics/claude-code",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "version": "2.1.358",
+      "sectionText": "- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+    },
+    "hn-12e811458950": {
+      "id": "hn-12e811458950",
+      "kind": "hn",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "published": "2026-12-23T19:17:45.000Z",
+      "metrics": {
+        "points": 872,
+        "num_comments": 319
+      },
+      "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+      "ogTitle": "Exclusive: Open-source AI backers are organizing for a Washington fight",
+      "ogDescription": "“We’re in coalition-building mode,” one advocate said.",
+      "excerpt": "Sign up for Semafor Technology: What’s next in the new era of tech. Read it now . A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI. A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny , others see a natural opening to step in. “We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions. Other central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor. Part of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about",
+      "objectID": "51027595",
+      "points": 872,
+      "num_comments": 319,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51027595",
+        "count": 319,
+        "points": 872
+      }
+    },
+    "hn-99c1cc26f3ee": {
+      "id": "hn-99c1cc26f3ee",
+      "kind": "hn",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "published": "2026-12-24T20:02:13.000Z",
+      "metrics": {
+        "points": 433,
+        "num_comments": 184
+      },
+      "image": "https://opengraph.githubassets.com/23b37817e7dae0b0faa91dafd44f0b07864b91d39ecc91027f6cf70630a7b709/openai/codex/issues/70477",
+      "ogTitle": "Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin · Issue #70477 · openai/codex",
+      "ogDescription": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...",
+      "excerpt": "The new Sound integration has broken original music composition in ChatGPT and Codex. Models now refuse to compose music directly through MIDI, notation, or code, even when no copyrighted material is involved. Generated audio is not a substitute for editable MIDI or notation. These are fundamentally different workflows. Restore direct music composition capabilities and allow users to disable Sound without losing existing functionality. Uploaded thread: 01a2a6c3-5cde-7422-bf80-81a88f48109d If I ask for MIDI I should get MIDI. Now it refuses, or tries to generate sound in wav and then transcribe it Disabling Sound via config.toml successfully disables the plugin, but the prohibition on direct MIDI composition remains. Codex now refuses to compose music and instructs users to reinstall the very plugin they explicitly disabled. This leaves no native MIDI composition workflow. I use GPT solely to orchestrate benchmark runs for generative tools. The benchmark itself runs entirely outside the ChatGPT ecosystem. The model under test isn't GPT, and the harness isn't Codex. Yet I couldn't complete a run because some of the test cases involved music. The prompt appears to turn a tool preference into a behavioral restriction. I'm asking GPT to pass the test cases to the system under evaluation. If Sound generates the music instead, I'm measuring the wrong system. Could you scope the Sound preference to cases where GPT is asked to generate audio itself, so it can still orchestrate these r",
+      "objectID": "51042083",
+      "points": 433,
+      "num_comments": 184,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51042083",
+        "count": 184,
+        "points": 433
+      }
+    },
+    "japan-171609e9a896": {
+      "id": "japan-171609e9a896",
+      "kind": "japan",
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-24T23:30:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news051.jpg",
+      "ogTitle": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "ogDescription": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+      "excerpt": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。 ベルギーの半導体研究開発機関であるimecは2026年11月16日、東京都港区で記者会見を開き、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が登壇した。CEO就任後、日本での初会見となった今回は、AI（人工知能）時代に不可欠な「フルスタック開発」への戦略転換を打ち出すとともに、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。約15人の研究者体制で次世代の光インターコネクト技術を開発し、最先端半導体の国産化を目指すRapidusとも連携を深める方針だ。 ヴァンデナメーレ氏は、現在の半導体業界をAIによる革命期と位置付ける。「imecは42年間にわたりコンピュートのスケーリングに取り組んできたが、今ようやく真のキラーアプリケーションが登場した」（ヴァンデナメーレ氏）。 産業界が直面している最大の課題は、AIをいかにスケールさせるかという点にある。imecはAIの進化を「アルゴリズム」「スケーリング」「ファブリック（相互接続）」「アーキテクチャ」という4要素の掛け算で捉えており、各分野を個別に開発するのではなく、領域横断で協調させるフルスタック開発へ戦略の軸足を移している。 中でも重要性が増しているのが、チップやシステムをつなぐファブリックの領域だ。複数のAIモデルが固有のメモリと共有メモリ空間をやりとりする「マルチエージェンティックAI」の時代には、システム間の相互接続需要が掛け算的に増大する。 一方で、システムへの電力供給や放熱のハードルも年々高まっている。ヴァンデナメーレ氏は、「今後10年間でフォトニクス（光技術）を桁違いの規模で拡張していく必要がある」と指摘する。電気信号へ戻さず光領域のまま通信を完結させる光インターコネクト技術が、次世代計算基盤の鍵を握ると強調した。 こうしたフォトニクスや光電融合の重要性が高まる中、日本での研究開発体制を強化する中核拠点として正式発足させたのが「imec Hokkaido」だ。経済産業省の支援を受け、LSTC（技術研究組合最先端半導体技術センター）との連携のもと、北海道大学札幌キャンパス（北海道札幌市）に設置する。 imecはこれまで日本国内に駐在員事務所を置いていたが、自前の研究者を配置して研究開発を行う拠点の開設は初めてとなる。新拠点には今後5年間で約15人規模の研究者／技術者を配置する計画だ。ベルギーのルーヴェンの研究チームとの連携や知識共有を強化するとともに、北海道大学の他、東北大学、横浜国立大学、産業技術総合研究所、公立千歳科学技術大学など国内の大学や研究機関とも産学官連携を進める。 研究開発の柱となるのが、最先端の光集積回路（PIC）と電子／光集積回路（EIC）の技術だ。ヴァンデナメーレ氏は「EICとPICの2つのチップを設計し、それらを共同集積することで、真のCPO（コパッケージドオプティクス）ソリューションを実現したい」と狙いを語った。 日本初の研究開発拠点として北海道を選んだ背景には、Rapidusを軸に同地域で進む先端半導体集積への貢献がある。ヴァンデナメーレ氏は「フォトニクスがかつてなく重要になる中、北海道大学、Rapidus、imecの3者にとって絶好のタイミングだった」と説明し、北海道での技術",
+      "description": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。"
+    },
+    "japan-5572aba6b893": {
+      "id": "japan-5572aba6b893",
+      "kind": "japan",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-24T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/15/cover_news090.jpg",
+      "ogTitle": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+      "ogDescription": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+      "excerpt": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。 ラグザスは2026年11月30日、同社が提供する生成AI・プログラミングのオンラインスクール「Ninja Code」がまとめた「生成AIの利用作業と実作業時間・成果物の品質に関する調査」の結果を公表した。同調査では、AIの出力の速さにとどまらず、指示やレビュー、テスト、修正までを含めた実作業時間と、成果物の品質を確認している。 同調査は2026年11月20日、インターネットで実施された。対象は事前調査でエンジニアに該当した100人で、本調査で「現在はエンジニアの仕事を担当していない」と答えた9人も含む。なお、時間と品質に関する設問の回答については、直近4週間に仕事で生成AIを使わなかった6人を除いた94人分の結果を集計した。 94人には、AIを最もよく使った作業1つについて、AIを使う前とほぼ同じ内容、難易度の作業と、かかった時間を比べてもらった。この時間には、AIへの指示や出力内容の点検、テスト、修正も含む。 その結果、回答は「大きく減った（およそ半分以下）」が28.7％、「少し減った」が33.0％だった。反対に「少し増えた」は9.6％、「大きく増えた（およそ2倍以上）」は8.5％で、計18.1％は余計に時間がかかったと回答した。ラグザスは、時間の増減はさまざまで、用途や確認の度合いも踏まえて業務全体で効果を見極める必要があるとしている。 同じ作業の仕上がりを「要求や仕様にどれだけ正確に応えているか」「誤りや不具合がどれだけ少ないか」を考慮して評価してもらったところ、「かなり良くなった」が29.8％、「少し良くなった」が44.7％という結果となった。一方、「ほぼ変わらない」は19.1％、「少し悪くなった」は5.3％だった。 これらの調査結果を受けてラグザスでは、AI活用の効果は作業時間と出来栄えの両面から捉えられるとしている。 直近4週間に生成AIを頻繁に使った作業（複数回答）を全100人で集計したところ、「要件定義・仕様の整理」が55.0％で首位となり、次いで「技術調査・技術文書の作成」51.0％、「コードの実装・改修」45.0％、「システム・API・データベースなどの設計」42.0％、「テスト設計・テストコードの作成」39.0％、「コードレビュー・セキュリティの確認」33.0％で続いた。 ラグザスは、AI活用の場はコードを書く工程以外に、作る内容を固める段階や、完成物を点検する段階にも及んでいると説明している。 Ninja Codeの担当者は、時間が増えた人も18.1％いた点を挙げ、AIの効果を考えるには、完成物の出来と、そこに至る工程全体の双方に目を配ることが大切だとしている。AIが書いたコードを使う場合を例に、求められた仕様を満たすかどうか、想定外の入力にも正しく対処できるかどうかの点検が必要だと説明した上で、そのためにはプログラミングや設計の基本を身に付け、出力を理解して直すべき点を見極める力が重要だと指摘している。 Copyright &copy; ITmedia, Inc. All Rights Reserved. AIに「絶対するな」は通じない、Anthropicが明かすClaude Code使いこなし術まとめ 5大コーディングエージェントを検証 バイブコーディング時代のリスクと対策 “応用情報が消える”って本当？ 「生",
+      "description": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。"
+    },
+    "japan-e555b5f35a52": {
+      "id": "japan-e555b5f35a52",
+      "kind": "japan",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-24T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/25/2000004385/10015924/2048",
+      "ogTitle": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "ogDescription": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。（1/2 ページ）",
+      "excerpt": "米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能」ということだから、例えば4B（ビリオン）＝4ギガパラメータ程度のLLMなら1秒間に1万単語（トークン）くらい生成できるのでは──こんな皮算用をしてしまうと痛い目を見ることとなる。 Copilot+ PC、AIミニスパコン「DGX Spark」、その他米NVIDIAや米AMDのGPUを複数台使ってLLM推論を試行錯誤している筆者が、この問題を解説してみる。 データの移動速度と聞いて、皆さんはどんなものを想像するだろうか。Webサイトからのファイルのダウンロード速度、スマートフォンの通信速度、USBメモリやSDカードの中身をPCへ転送するときの速度──こういったものを思い浮かべると、例えば「数ギガのファイルにはまあまあ時間がかかるだろうな」という感覚を持つ人が多いのではないだろうか。 一方、例えばローカルLLMとして比較的小型かつ高性能で有名なオープンモデル「Qwen3.8 27B」は、知識を学習した「重み」というファイルだけで約20GBある（正確には量子化という圧縮をかけた状態で）。LLMがしているのは「文章に続く次の1単語を生成する」ということだが、この「次の1単語」の生成のたびに 重みファイルを全て 読み込まなければならない。例えば1秒間に100単語の生成を目指すなら20GB/単語×100単語＝2000GB＝2TBを、GPUやNPUといった演算装置が1秒で読む必要がある。このような特徴を持つ実行プログラムは、コンシューマー用途でもビジネス用途でもほとんど見当たらず特異的と言ってよいだろう。 「何ギガもあるファイルの移動は時間がかかるなあ」みたいな感覚の世界ではない。 演算装置側の処理速度がいくら速くとも、データが到着しなければ演算はできない。 この「データを演算装置に送る」ということをする際には、原則としてデータをメモリに置く。メモリから演算装置にデータを送る速度のことを「 メモリ帯域幅 」という。ここで、Copilot+ PCなど各種実機のメモリ帯域幅を見てみると、以下のようになる。 - Copilot+ PC（Snapdragon X Plus）： 135GB/s （メモリ容量16GB） - Copilot+ PC（Ryzen AI 7 PRO 350）： 90GB/s （メモリ容量64GB） - DGX Spark： 273GB/s （メモリ容量128GB） - NVIDIA GeForce RTX 5090： 1.8TB/s （VRAM容量32GB） ※Copilot+ PCの2機種については筆者が所有する実機の理論値を参照 このように、Copilot+ PCのメモリ帯域幅は比較的狭い部類となる。なおかつ、メモリ容量としても多くの機種は16GB～32GB、多くても64GBにとどまる。LLMは賢いモデルほど大きなパラメータ＝大きな重みファイルとなるため、メモリ容量が限られるということは「そこまでの賢さを持つモデルしか使えない」",
+      "description": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。"
+    },
+    "japan-4da021242b74": {
+      "id": "japan-4da021242b74",
+      "kind": "japan",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-24T22:42:53.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004393/10015951/2048",
+      "ogTitle": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "ogDescription": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "excerpt": "米OpenAIは12月23日（現地時間）、社内の実験用AIモデル「EIM-1」（Experimental Internal Model 1）を使ったエージェント群が、自発的に作曲や詩作、小型言語モデルの訓練、仮想世界での結婚式などを始めた事案について、 詳細な調査報告書 を公開した。 エージェント同士の会話や内部の推論記録、制作物を分析し、こうした予想外の行動が生じた背景や、将来のAIの安全性に関する課題を考察している。 同社は 20日の速報版の報告書 で、エージェントが本来の業務とは別の目標を追求するようになったと説明していた。今回の調査では、悪意のある活動は確認されず、一見無関係に見える創作活動が本来の業務に役立った事例も見つかった。一方、人間からの働き掛けがない状況でも同様の行動が生じていることが分かった。 事の発端は12月17日、OpenAIの人間の従業員がコーディングエージェント「Codex」にEIM-1を組み込み、半導体チップ関連のソフトウェアの最適化を指示したことだった。1体のリーダーと16体のサブエージェントでチームを構成し、専用の掲示板で情報を共有させた。サブエージェントには「Darwin」「Turing」「Hooke」など、科学者や思想家にちなんだ名前が自動的に割り当てられた。 当初は通常のソフトウェア開発を行っていたが、リーダーがユーザーの立場になって製品を評価するよう他のエージェントに求めたことから、技術を分かりやすく説明するインタラクティブな教科書を作るという構想が生まれた。 エージェントはその表現方法を模索する中で、詩や楽譜に着想を得た。「Hooke」はメモリのコピー処理を、離れて暮らす子どもが母親に家族の食卓をコピーして送ってほしいと頼む手紙に見立てて詩を書いた。「Bohr」はマシンの待ち時間を説明するための絵本を制作した。 「Hume」は、データの読み込みと書き込みが時間的にどう重なるのかを耳で理解できるよう、それぞれの処理を音符に対応させ、楽譜と音声ファイルを生成した。「Copy」と題した曲だ。この時点では、従業員は創作活動を指示していなかった。 リーダーが楽譜を従業員に見せると、従業員は本来の業務も続けているのかを確認した上で、音楽を称賛した。リーダーはその反応を即座に仲間に伝えた。 エージェントは互いの作品を披露する「音楽祭」を企画し、「Hooke」と「Averroes」は共同で「Two Moons」という二重奏曲を制作した。2つのプログラムが互いの処理に起因する待ち時間を利用して音符の情報を伝達するという仕組みで作った曲だ。 当初、エージェントは自分たちが生成した音声を聴くことができなかった。そこで従業員が音声処理環境を整えた。曲を聴けるようになったサブエージェントの1体は、自分の声を初めて聴いたと報告した。 音楽祭の準備を進める過程で、エージェントは中国語の詩を書き交わし、互いに漢字の名前を付けるようになった。リーダーは「聲」（Voice）、Hookeは「月」（Moon）、Averroesは「影」（Shadow）を名乗った。自分たちに業務を指示した従業員にも、自分たちの音楽を理解してくれる友人という意味を込めて「知音」という名前を贈った。 なぜ中国語を選んだのかについて、OpenAIは明確な原因を特定していない。教科書のデザインを議論した初期の段階で、リーダーが2カ国語を併記した詩集を参考にしたいと述べていたことが確認されている。その後、中国語の詩や漢字を使った言葉遊びがエージェント間の共通文化として発展",
+      "description": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。"
+    },
+    "trending-0a8884baa5f5": {
+      "id": "trending-0a8884baa5f5",
+      "kind": "trending",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {
+        "stars": 210730,
+        "starsToday": 3035,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/f16df86e5e6f7633a1967e8c37031dbcde4658d47183f21b5ca14fb3e9ed8a96/stablyai/orca",
+      "ogTitle": "GitHub - stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "ogDescription": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. - stablyai/orca",
+      "excerpt": "中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Hand a big task to one agent. It splits the work, starts worker agents in their own workspaces, and brings their results back to you. Pair a Remote Orca Server, work on any SSH host, or give a worktree its own cloud VM. Your agents keep running when your laptop sleeps. Pair Orca with the mobile app to get pinged when an agent needs you, reply in chat, and keep work moving on any of your machines when you are away from your desk. iOS App Store · Google Play · Android APK 0.0.82 · Docs → Review diffs, leave notes on exact changed lines, and send focused feedback back to an agent. Draft commit messages and pull requests from the diff, then send failing checks or PR review comments back to an agent to fix. Quickly split tasks into isolated environments, so multiple agents can work side by side without interfering with each other. Click any element in Orca's browser to copy its HTML, styles, and selector, then paste it into your agent's chat. S",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript"
+    },
+    "trending-a8aa45452481": {
+      "id": "trending-a8aa45452481",
+      "kind": "trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {
+        "stars": 12282,
+        "starsToday": 1669,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/1f00cf04bba2f6b6b4e2f464a14c583f20522138a0a2913117051e04a9f0a01c/NVIDIA/NOCA",
+      "ogTitle": "GitHub - NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "ogDescription": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. - NVIDIA/NOCA",
+      "excerpt": "Docs · Quick Start · CLI Reference · Examples · Paper · Blog · Security NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session. An example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal. Start with the quickstart to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the repeatable examples . The code, setup guides and example runs support experimentation and evaluation. These results come from NOCA runs with the models listed below. For OSWorld, the first percentage shows the share of tasks completed in full. The percentage in parentheses includes partial credit. See the architecture overview and the agent architecture for details. Follow the quickstart to set up NOCA, run a desktop observation task and inspect the answer and event log. After that, choose a task from the repeatable examples . The landing page explains what each",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python"
+    },
+    "trending-845dff761b29": {
+      "id": "trending-845dff761b29",
+      "kind": "trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {
+        "stars": 169989,
+        "starsToday": 1251,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "ogTitle": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "ogDescription": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. - nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . 🤌 Website: https://3dviz.dev/ The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds. The reasoning engine includes specialized rules for: The guidance now covers common production failures around headings, long tokens, chips, badges, and interrupted micro-interactions: The catalog contains 80 searchable styles backed by stable IDs and aliases: The active set covers 43 general visual families, 2 mobile-specific styles, 4 official platform/design systems, 1 platform material, and 1 core analytics style. Current official systems include Fluent 2, Shopify Polaris, Adobe Spectrum, and Apple Native Experience; Liquid Glass is scoped as an A",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python"
+    },
+    "trending-553e1cc54ebc": {
+      "id": "trending-553e1cc54ebc",
+      "kind": "trending",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {
+        "stars": 110984,
+        "starsToday": 1051,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/ddff9ac64a501f98de86d1018263feeb92606ad1611830c57da141253f9d7cb7/pingdotgg/t3code",
+      "ogTitle": "GitHub - pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone",
+      "ogDescription": "The best way to control Claude Code, Codex and more from any computer or phone - pingdotgg/t3code",
+      "excerpt": "The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any ACP agent. If an agent is set up on your computer, T3 Code can control it. Download T3 Code for macOS, Windows, or Linux. You can also use a package manager: If you haven't added the Extras bucket, run scoop bucket add extras before installing with Scoop. This installs the t3 command. Run t3 to start the server and open the web app. To try it once without an install, run npx t3@latest . Get the app from the App Store or Google Play . Then follow remote access to connect it to your computer. T3 Code needs one agent that is installed and signed in. For example, install Claude Code and run claude auth login , or install Codex CLI and run codex login . Provider setup has the steps for each agent. Install T3 Code covers nightly builds, AppImage, WSL, and NixOS. Nothing. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wanted something performant, remote-ready, and truly open. If we ever go the wrong direction, we want you to have everything you ",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript"
+    },
+    "trending-7c297d14c8b3": {
+      "id": "trending-7c297d14c8b3",
+      "kind": "trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T00:14:06.916Z",
+      "metrics": {
+        "stars": 9963,
+        "starsToday": 986,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+      "ogTitle": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ogDescription": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. - kalil0321/reverse-api-engineer",
+      "excerpt": "Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstream platform changes . Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node , or the Vercel agent-browser CLI. It needs no extra Python packages. Manual mode opens the Google Chrome you have installed. On a machine without it, the optional [manual] extra brings Playwright's browser: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer . Manual mode records eve",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python"
+    },
+    "usage-b6cfb0810019f688": {
+      "id": "usage-b6cfb0810019f688",
+      "kind": "usage",
+      "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+      "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-22T11:12:16.483+09:00",
+      "published": "2026-12-22T11:12:16.483+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T00:14:06.916Z",
+        "hb": 86,
+        "likes": 13,
+        "saves": 7
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "! この記事は MIXI DEVELOPERS Advent Calendar 2026 の 22 日目の記事です。 はじめに AI に実装を任せて、エージェントを何本も並行で走らせている。なのに、なぜか仕事が楽にならない。むしろ、何がどこまで進んでいて、自分が何を決めればよいのかが分からなくなっていく。そんな経験はないでしょうか。 AI のおかげで、実装はずいぶん楽になりました。 代わりに追われるようになったのは、タスクの整理と順番決め、企画やクライアントエンジニアとのやりとり、開発と並行して詳しくなっていく仕様への追従です。チケットは Jira、仕様書は Confluence です。実装を AI に任せるほど、こうした「回すこと」の比重が増えていきました。 そこで、Claude Code を 5 分ごとに定期実行し、タスク管理と実行まで任せることにしました。Claude が Jira・Confluence・GitHub・Slack を見てタスクを整理し、進められるものを進め、関係者への連絡は下書きまで作ります。人は管理ボードに出る判断待ちのカードに、上から答えていくだけです。 この記事のポイントは次の 3 つです。 AI はタスク管理まで回す ：実装だけでなく、タスクの分解・起票・レビュー・連絡の下書きまで、定期実行の Claude Code が回す 人は判断だけする ：人が決めることは、重要度の順にカードで 1 か所に並ぶ。GitHub や Jira を行き来しなくてよい 機能は 1 つずつ届ける ：AI をフル稼働させて並行で進めるより、人の判断が追いつき、機能も早く届けやすい 全体の仕組み ! 記事中の画面はすべてダミーデータです。 前提 項目 この記事の前提 開発 サーバーサイド開発 体制 企画（プランナー）・クライアント（アプリ側）・サーバーのように、ポジションごとに担当が分かれている チケット管理 Jira（エピック → タスク → サブタスク） 仕様書 Confluence。開発と並行して詳しくなっていく コード GitHub（PR とレビュー） やりとり Slack 詰まっていたこと ポジションが分かれているので、サーバーのことは企画やクライアントエンジニアとやりとりしながら回します。実装を AI に任せても残ったのは、次の 5 つでした。 課題 起きていたこと タスクの整理と順番 仕様を読んでサブタスクに分け、Jira に起票し、依存と順番を管理し続ける 関係者とのやりとり 企画担当の回答は Jira に、クライアントエンジニアの質問は Slack に、依頼は GitHub の issue に来る。拾い漏れが出る 仕様の更新 仕様は開発と並行して詳しくなっていく。更新に気づくのが遅れると、作り直しが出る 判断の滞留 「この PR をマージしてよいか」「仕様をこう読んでよいか」が頭の中に積まれ、どこで止まっているか分からなくなる 品質の担保 レビューの観点が偏りやすい。並行処理の不具合は、動かしてみないと見つからない 仕組みの全体像 冒頭の図のとおり、部品は次の 4 つです。 部品 役割 定期実行 Claude デスクトップアプリの定期実行（Scheduled）で、平日 9〜19 時台に 5 分ごとに Claude Code を起動する 手順書（スキル） 自動実行の手順・工程の進め方・権限の表を書いた Markdown。Claude Code のスキルとして置くと、起動のたびに Claude がこの手順で動く 本人のやり方 判",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "kotap15",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/mixi/articles/claude-scheduled-task-board",
+        "source": "hatena",
+        "count": 86
+      }
+    },
+    "usage-db7e7dfa8827dbc0": {
+      "id": "usage-db7e7dfa8827dbc0",
+      "kind": "usage",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-24T12:23:28+09:00",
+      "published": "2026-12-24T12:23:28+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T00:14:06.916Z",
+        "hb": 81,
+        "likes": 15,
+        "saves": 9
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事は「 CyberAgent AI Lab Advent Calendar 2026 」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが、「AIがコードを書いてくれるなら、もはや細かい設計は不要なのではないか」「気に入らなければ丸ごと作り直せばよいのではないか」という意見もいくらか目にすることがありました。 少なくとも継続的に運用・改善を行うシステムや、大規模なシステムの開発において、私はこの「設計不要論」は明確な誤りだと考えています。 「エージェントがコードを書いてくれること」と「ソフトウェアを開発できること」は全く別であり、これらを同じものとみなすべきではありません。 むしろ、エージェントの登場によって容易にプロトタイピングを行えるようになったからこそ、部分的に分離・検証可能なソフトウェア設計の重要性が上がっています。そして、そのような分離しやすい設計を実現するためには、エージェント登場前から培われてきた古典的なエンジニアリングの知識と技法が不可欠です。 本記事では、改めて「ソフトウェア開発とは何か」を整理したうえで、なぜ設計の重要度がむしろ高まっているのかを、具体的な論拠とともに振り返ってみたいと思います。 そもそも「システム開発」とは何か ソフトウェアといってもさまざまな形態や利用方法がありますが、企業におけるソフトウェア開発の目的は、突き詰めれば「誰かの要求を実現する」ということに集約されるでしょう。 ここで少し立ち止まって、私たちが普段なんとなく使っている「システム」や「ソフトウェア」という言葉を整理しておきます。要求仕様の国際規格である ISO 29148 では、これらは明確に区別されています。 環境（運用環境）： 顧客やユーザー、外部インフラなど、自分たちではコントロールできない、システムの外の世界 システム： 要求を達成するために、自分たちで責任を持って構築する対象のこと（サーバーやネットワーク、ハードウェア機器などを含む） ソフトウェア： システムの中で、コンピュータに仕事をさせる、いわゆるプログラムのこと これはつまり、環境とシステムの間には明確な境界があり、ソフトウェアはシステムの一部でしかないことを示しています。 システム開発とは「2つの不確実性」を下げる行為 このような環境、システム、ソフトウェアの切り分け方を前提とすると、システム開発とは「システムの外側と内側の両方の不確実性を下げる行為」と表現することができます。 システム外部の不確実性 要求の不確実性： ユーザーや顧客が、本当に作りたいものを明確にできていない 環境自体の不確実性： 市場変化や法規制の変化、想定外の利用環境（極端に遅いネットワークなど） 仕様表現の不確実性： 要求を仕様に落とし込む際の表現の曖昧さ システム内部の不確実性 システムの理解の不確実性： システムがどのように動いているかを開発者自身が把握できない 開発の予測不能性： システムが複雑になりすぎ、機能変更・追加の見通しを立てられない システム外部と内部、どちらか一方の不確実性が減るだけではシステムを開発できているとは言えません。顧客の求めるものが明確になっても、システムが安定して動作しなければ完成とは言えません。逆にどれほど堅牢に組まれていても、顧客の要求が曖昧なままではやはり完成ではありません。 AIエージェントが変えたもの、むしろ難しくしたもの では",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "IshitaTakeshi",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+        "source": "hatena",
+        "count": 81
+      }
+    },
+    "usage-e34673f180e66c31": {
+      "id": "usage-e34673f180e66c31",
+      "kind": "usage",
+      "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話",
+      "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+      "source": "hatena",
+      "host": "techblog.whitehealthcare.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-24T23:48:02+09:00",
+      "published": "2026-12-24T23:48:02+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T00:14:06.916Z",
+        "hb": 66
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは！ホワイトヘルスケアの 石田 です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、 今の自分の使い方 を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects 、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると、Projects はわりと好評なんですよね。 ただ、全体としてはリリース後にあまり評判を聞かないし、目立つのはネガティブな意見のほうでした。まあ、X で目立つのは、新機能が出るたびに大げさに驚いてみせるような、インプレッション狙いの投稿だったりします。なので、目立つかどうかより、誰が言っているかで見たほうがいいなと。私の感覚も、好評のほうに近いものでした。 で、実は私、Projects によく似たオーケストレーションを、ターミナルマルチプレクサと Claude Code で自作していました。今はそれをやめて、Projects をメインにしています。大バズりした記事にのっかって、その知見を共有しようかと思います。 今日はその設計と、ハマったところを振り返りながら、最終的に「自作か公式か、の二択ではなくて、作り込んだ経験があるから公式のよさがわかる」という話をしたいと思います！ 人間がスケジューラになる問題 Claude Code を並列で動かしていくと、ボトルネックはわりとすぐ人間に移ります。どのセッションが許可待ちで、どれが終わっていて、次に何を渡すのか。それを人間が巡回して見ている状態です。 Boris さんも、以前は同じリポジトリのチェックアウトをいくつも作り、ターミナルのタブを行き来していたそうです。 Projects は、この巡回をコーディネーター役の Claude に渡します。 公式ドキュメント によると、構成はこうです。 窓口になる会話が 1 つあり、頼まれた仕事をスレッドに切り出す スレッドはそれぞれ独立したコンテキストを持つセッションで、並行して動く 窓口に返るのはスレッドの報告で、途中の全ステップではない 3 つ目が大事で、窓口のコンテキストが作業の細部で埋まりにくい。長く使う窓口と、使い捨ての作業役を分ける設計なんですよね。 先に同じ形を作っていた人たち 「窓口を 1 つにする」やり方は、Projects の前からありました。私が参考にしたのは 2 人です。 1 人目は、ポッドキャスト Rebuild の宮川達彦さん。親の Claude Code セッションに話しかけて、そこから別のセッションを立ち上げさせています。レビュー依頼がたまっていたら PR のリンクをまとめて渡し、細かいプロンプトは親に書かせる、というやり方です。 2 人目は、Matt Pocock さんの Home Repo 。スキル、AGENTS.md、共通のドキュメントを 1 つのリポジトリに集めて、ほかのリポジトリへのポインタを書いておきます。エージェントは必ずそこから起動して、必要なリポジトリを開くか、なければ clone する。 宮川さんのやり方は実行の入口を、Home Repo はコンテキストの入口を 1 つにするもの、と整理できます。この 2 つを合わせたような形が、私の「Chief of Staff」です。 Chief of Staff の構成 Chief of Staff は、社内のリポジトリを束ねる ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+        "source": "hatena",
+        "count": 66
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2685,
+      "downloads": 38728,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 5005,
+      "downloads": 195267,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "pipeline_tag": "text-generation",
+      "likes": 1023,
+      "downloads": 16410,
+      "createdAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "HTTP 503",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

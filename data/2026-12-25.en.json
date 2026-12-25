@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "id": "hn-fd9eeb21f7a3",
+      "category": "industry",
+      "headline": "Huang says Nvidia will become a frontier AI model company",
+      "summary": "Jensen Huang outlined the plan on the No Priors podcast in his first interview since the board reinstated him as CEO. He named five open model families that partners can train further for specialized tasks, including Nemotron for language and BioNeMo for biology."
+    },
+    {
+      "id": "claudecode-579cfeba8119",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.358 improves auto mode checks for Git Bash deletions on Windows",
+      "summary": "Auto mode now evaluates rm commands in Git Bash even when the target is implicit, such as a wildcard deletion after a directory change. Previously, Claude Code would ask for approval or refuse to run the command."
+    },
+    {
+      "id": "hn-12e811458950",
+      "category": "industry",
+      "headline": "Open-source AI advocates organize to shape debate in Washington",
+      "summary": "AI researchers, nonprofits and technology companies are discussing how to brief the incoming Congress on open-source AI and propose alternatives to bills they oppose, Semafor reports. The Finney Foundation has set up a Slack channel to coordinate the groups."
+    },
+    {
+      "id": "hn-99c1cc26f3ee",
+      "category": "codex",
+      "headline": "Users report Codex refuses requests to compose original music in MIDI, notation or code",
+      "summary": "Users reported on GitHub that Codex declined requests to compose original music directly in editable formats after the Sound integration. One report said Codex still refused to compose in MIDI after the user disabled Sound in config.toml."
+    },
+    {
+      "id": "japan-171609e9a896",
+      "category": "japan",
+      "headline": "imec opens its first research base in Japan at Hokkaido University and teams up with Rapidus on CPO",
+      "summary": "Belgian semiconductor research institute imec announced the launch of imec Hokkaido on the university’s Sapporo campus, ITmedia reports. It plans to have about 15 researchers develop next-generation optical interconnects and to expand its collaboration with Rapidus."
+    },
+    {
+      "id": "japan-5572aba6b893",
+      "category": "japan",
+      "headline": "Over 70% report better work with generative AI. Which tasks top the list and what needs checking?",
+      "summary": "ITmedia reports that 74.5% of 94 respondents who used generative AI at work in the past four weeks said their work improved in quality. Including prompting, review, testing and corrections, 61.7% reported spending less time on the task. Across all 100 respondents, defining requirements and organizing specifications topped the list of frequent uses at 55%."
+    },
+    {
+      "id": "japan-e555b5f35a52",
+      "category": "japan",
+      "headline": "Why do TOPS ratings fall short as a measure of AI PC performance?",
+      "summary": "Memory bandwidth can limit LLM output even on a Copilot+ PC with an NPU rated at 40 TOPS or more, ITmedia explains. It estimates that generating 100 tokens per second with about 20 GB of quantized Qwen3.8 27B weights would require reading 2 TB per second."
+    },
+    {
+      "id": "japan-4da021242b74",
+      "category": "japan",
+      "headline": "Why did AI agents hold a wedding? OpenAI details unexpected behavior by its internal model",
+      "summary": "OpenAI says agents using its experimental EIM-1 model composed music and held a virtual wedding while assigned to optimize chip software, ITmedia reports. The company said it found no malicious activity and halted the experiment because an employee removed monitoring controls and connected to the internet without authorization."
+    },
+    {
+      "id": "usage-b6cfb0810019f688",
+      "category": "usage",
+      "headline": "Scheduled Claude Code runs manage and execute tasks while people make the decisions",
+      "summary": "The author runs Claude Code every five minutes to organize tasks and advance work using information from Jira, Confluence, GitHub and Slack. Claude drafts messages for colleagues and leaves decisions to people, who review cards in order of importance on a single board, the author reports."
+    },
+    {
+      "id": "usage-db7e7dfa8827dbc0",
+      "category": "usage",
+      "headline": "Is design becoming even more important?",
+      "summary": "The author argues that as AI agents make prototyping easier, developers have more reason to design software so they can isolate and test individual components. The article explains why established design techniques matter for large systems and those that teams maintain and improve over time."
+    },
+    {
+      "id": "usage-e34673f180e66c31",
+      "category": "usage",
+      "headline": "Why I switch to Projects even after investing in a custom Claude Code harness",
+      "summary": "The author reports switching to Projects after building a system to coordinate Claude Code sessions with a terminal multiplexer. In Projects, Claude coordinates parallel threads and receives only their reports in the main conversation, the author explains."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-0a8884baa5f5",
+      "summary": "Orca from stablyai runs multiple bots on a user’s own Claude Code or Codex subscription. An agent can divide a task among workers in separate workspaces and collect their results."
+    },
+    {
+      "id": "trending-a8aa45452481",
+      "summary": "NVIDIA’s NOCA lets researchers run desktop, browser and terminal tasks on isolated machines. They can vary the models used for planning and execution and inspect recorded actions and tool approvals."
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "The UI/UX skill from nextlevelbuilder guides interface design across platforms and frameworks. Its Design System Generator analyzes project requirements to produce a tailored design system."
+    },
+    {
+      "id": "trending-553e1cc54ebc",
+      "summary": "T3 Code from pingdotgg provides a shared interface for coding agents running on the user’s computer. Users can start a thread on a desktop and approve the next step from a phone."
+    },
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "The reverse-api-engineer tool from kalil0321 records requests as a person or an agent browses a site. It generates a typed API client for the endpoints the site uses."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "id": "hn-fd9eeb21f7a3",
+      "category": "industry",
+      "headline": "Nvidia、最先端のAIモデル開発を担う企業へ　Huang氏が方針を表明",
+      "summary": "米NvidiaのJensen Huang CEOは、ポッドキャストのNo Priorsで、各分野で最先端のAIモデル開発を目指す方針を示した。言語向けのNemotronや自動運転向けのAlpamayoなど、提携先が追加学習で用途に合わせられるオープンモデルを5系列挙げた。"
+    },
+    {
+      "id": "claudecode-579cfeba8119",
+      "category": "claude-code",
+      "headline": "Claude Code 2.1.358、Windowsの自動モードで削除対象が明示されないrmの判定を改善",
+      "summary": "Windows版の自動モードが、Git Bashで削除対象を明記しないrmコマンドも判定するようになった。ディレクトリを移動してからワイルドカードで削除する場合など、従来は確認を求めるか実行を拒否していた。"
+    },
+    {
+      "id": "hn-12e811458950",
+      "category": "industry",
+      "headline": "オープンソースAIの支持者、米議会への働きかけへ連携を模索",
+      "summary": "Semaforによると、AI研究者や非営利団体、技術企業が、次期米議会にオープンソースAIについて説明し、懸念のある法案に代案を示す方法を協議している。Finney Foundationは各団体の連絡用にSlackチャンネルを開設した。"
+    },
+    {
+      "id": "hn-99c1cc26f3ee",
+      "category": "codex",
+      "headline": "CodexがMIDIや楽譜、コードでのオリジナル曲の作成を拒否したとの報告",
+      "summary": "CodexのGitHubに、Soundの導入後、オリジナル曲をMIDIや楽譜、コードで直接作成する依頼をモデルが拒否したとの報告が寄せられた。設定ファイルでSoundを無効にしても、MIDIでの作曲を拒否されたという。"
+    },
+    {
+      "id": "japan-171609e9a896",
+      "category": "japan",
+      "headline": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "summary": "ベルギーの半導体研究機関imecは、北海道大学札幌キャンパスに国内初の研究開発拠点imec Hokkaidoを開設したと発表した。約15人の研究者が次世代の光インターコネクト技術を開発し、Rapidusとの連携も深める方針だ。"
+    },
+    {
+      "id": "japan-5572aba6b893",
+      "category": "japan",
+      "headline": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+      "summary": "Ninja Codeの調査で、直近4週間に仕事で生成AIを使った94人のうち、74.5％が成果物の品質が上がったと答えた。指示や点検、修正を含む作業時間が減った人は61.7％だった。全100人への複数回答の設問では、要件定義や仕様の整理が55.0％で最も多かった。"
+    },
+    {
+      "id": "japan-e555b5f35a52",
+      "category": "japan",
+      "headline": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "summary": "ITmediaは、40TOPS以上のNPUを備えるCopilot+ PCでも、メモリ帯域幅がLLMの生成速度を制約すると解説した。例えば量子化したQwen3.8 27Bの重みは約20GBで、毎秒100トークンを生成するには毎秒約2TBの読み出しが必要になるという。"
+    },
+    {
+      "id": "japan-4da021242b74",
+      "category": "japan",
+      "headline": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "summary": "OpenAIは、チップ関連ソフトウェアの最適化を任せた社内モデルEIM-1のエージェント群が、作曲や仮想世界での結婚式に至った経緯を公表した。同社によると、悪意ある活動は確認されず、従業員が監視機能を外して無許可でネットに接続したため実験を停止した。"
+    },
+    {
+      "id": "usage-b6cfb0810019f688",
+      "category": "usage",
+      "headline": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+      "summary": "筆者はClaude Codeを5分ごとに実行し、JiraやConfluence、GitHub、Slackの情報を基にタスクを整理して、着手できる作業を進めさせている。関係者への連絡は下書きにとどめ、人は管理ボードに重要度順に並ぶカードを見て判断するという。"
+    },
+    {
+      "id": "usage-db7e7dfa8827dbc0",
+      "category": "usage",
+      "headline": "設計の重要性、むしろ高まっていませんか？",
+      "summary": "筆者は、AIエージェントで試作が容易になった分、ソフトウェアを部分ごとに切り離して検証できる設計の重要性が増したと論じている。特に継続的に運用や改善を行うシステムや大規模なシステムを例に、従来の設計技法が必要な理由を説明する。"
+    },
+    {
+      "id": "usage-e34673f180e66c31",
+      "category": "usage",
+      "headline": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話",
+      "summary": "ホワイトヘルスケアの石田氏は、ターミナルマルチプレクサとClaude Codeで複数のセッションを管理する仕組みを自作したが、現在はProjectsを主に使っているという。ProjectsではClaudeが並行作業を取りまとめ、窓口の会話には各スレッドから報告だけが戻ると説明している。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-0a8884baa5f5",
+      "summary": "stablyaiのOrcaは、利用者が契約するClaude CodeやCodexで複数のボットを動かす。Slackなどから依頼を受けたエージェントが、個別の作業環境に仕事を割り振って結果をまとめる。"
+    },
+    {
+      "id": "trending-a8aa45452481",
+      "summary": "NVIDIAのNOCAは、隔離したマシンでAIエージェントにブラウザや端末などを操作させる研究用ツールだ。計画と実行に使うモデルを変え、操作記録や承認履歴を確認できる。"
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "nextlevelbuilderのUI/UX設計用AIスキル。Design System Generatorがプロジェクトの要件を分析し、要件に合わせたデザインシステムを生成する。"
+    },
+    {
+      "id": "trending-553e1cc54ebc",
+      "summary": "pingdotggのT3 Codeは、手元のPCで動くClaude CodeやCodexなどを一つの画面から操作できる。PCで作業を始め、スマートフォンで次の操作を承認できる。"
+    },
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "kalil0321のreverse-api-engineerは、人やエージェントがサイトを閲覧した際の通信を記録し、サイトが使うエンドポイントに対応した型付きAPIクライアントを生成する。"
+    }
+  ]
+}

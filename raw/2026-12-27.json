@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T23:39:55.837Z",
+  "top": "hn-45cdc552181d",
+  "selected": [
+    "hn-45cdc552181d",
+    "japan-cdf6a80bb2d3",
+    "japan-1d7aab7addd3",
+    "japan-d66a7d07b6b0",
+    "japan-04d0f0b08ee0",
+    "japan-b7d462fa592e",
+    "usage-9412ca46d9d9d8ec",
+    "usage-97f6504c2a7fee17",
+    "usage-4be4aacc894c0040",
+    "trending-7c297d14c8b3",
+    "trending-eeed1c410282",
+    "trending-845dff761b29",
+    "trending-f24acf4da159",
+    "trending-9dd1adbb78c7"
+  ],
+  "items": {
+    "hn-45cdc552181d": {
+      "id": "hn-45cdc552181d",
+      "kind": "hn",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "published": "2026-12-26T16:19:19.000Z",
+      "metrics": {
+        "points": 688,
+        "num_comments": 288
+      },
+      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "ogTitle": "Laptop-sized open models match frontier 11 months later",
+      "ogDescription": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+      "excerpt": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use. We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027). Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license. Open-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-20",
+      "objectID": "51062875",
+      "points": 688,
+      "num_comments": 288,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51062875",
+        "count": 288,
+        "points": 688
+      }
+    },
+    "japan-cdf6a80bb2d3": {
+      "id": "japan-cdf6a80bb2d3",
+      "kind": "japan",
+      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-26T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news035.jpg",
+      "ogTitle": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "ogDescription": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "excerpt": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。 社内の問い合わせ窓口が業務領域ごとに分かれていると、従業員は相談先を探す必要がある。窓口を運用する部門では、ツール費用や有人対応の工数をいかに抑えるかが課題になる。 広告大手の電通は、従業員向けサービス基盤「PKSHA AIバックオフィス」を導入し、電通グループおよびdentsu Japan各社の約2万2600人が使うITの問い合わせ窓口と、電通の経理、法務、総務の窓口をコラボレーションツール「Microsoft Teams」（以下、Teams）上に一本化した。既存ツールや領域別の窓口を置き換え、AIの一次対応から有人対応までを1つの画面で受けられるようにした。 従来は問い合わせ窓口が領域ごとに分かれ、従業員は質問の前に相談先を探し、整備されたナレッジも自ら探す必要があった。ITサービスデスクだけでもメールや電話を含め月間約3000件の問い合わせがあり、既存ツールのライセンス費用や有人対応の人件費が増えていた。大型のシステム刷新に伴う問い合わせの増加も見込まれていたため、AIを前提に窓口を再構築した。 導入したのは、PKSHA AIバックオフィス上で問い合わせ対応を担うAIエージェント「PKSHA AIヘルプデスク」（dentsu Japanでのサービス名称は「NaviDesk」）だ。PKSHA AIヘルプデスクは2026年10月に電通の経理、法務、総務の窓口として稼働を開始した。同年11月にはdentsu Japan各社を対象とするITサービスデスクの窓口も、有人対応を含めて移行した。窓口は、グループ国内主要会社のコーポレート業務を一元的に担う電通コーポレートワンが運用する。 電通コーポレートワンの平林氏は選定理由の一つに「AIによる無人対応から担当者による有人対応まで、一貫したインタフェースで利用できる点」を挙げた。従業員が問い合わせ方法を意識せず、迷わず相談できる「ユーザー体験に大きな魅力を感じた」とコメントしている。 既存ツールのFAQや社内文書をナレッジとして取り込んでおり、従業員はTeams上の1つの入り口から質問する。PKSHA AIヘルプデスクは登録済みFAQから回答し、FAQで答えられない内容は社内文書を横断的に参照して生成AIで回答を作成する。その際、質問があいまいな場合は聞き返して意図を確かめる。それでも解決しない場合は、有人対応を担う一次窓口の担当者へ引き継ぐ。クラウドベースのIDおよびアクセス管理サービス「Microsoft Entra ID」と連携して所属会社を判別し、会社ごとに回答を変える仕組みも備える。 一次対応をAIが担う体制への切り替えによって、ツール費用を抑えつつ有人対応の工数削減を図る。2026年12月からは人事などの領域にも順次対象を広げる。今後は対話ログを基にナレッジを継続的に更新し、従業員の自己解決率や有人対応の削減率などを指標に改善を進める。 本稿は、PKSHA Technologyが2026年12月23日に公開した プレスリリース を基に作成しました。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰",
+      "description": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。"
+    },
+    "japan-1d7aab7addd3": {
+      "id": "japan-1d7aab7addd3",
+      "kind": "japan",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-26T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news010.jpg",
+      "ogTitle": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "ogDescription": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "excerpt": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月16日、文中の記述は掲載当時のまま。 生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。 インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。 2030年に「フィジカルAI」市場は20兆円市場へ──。生成AIの次に覇権を握ると目される「フィジカルAI」は、日本企業に勝機をもたらすのか。 IT各社が開発を急ぐ中、日立製作所のアプローチは一線を画す。 阿部淳副社長は「狙うのは鉄道、電力、製造といった社会インフラの“現場”そのものを一つのシステムと捉え、熟練者の暗黙知や設備の挙動を丸ごとAIで最適化する世界」と断言する。 米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。ITと制御（OT）、そしてプロダクトを持つ日立だからこそ描ける、労働人口減少時代の「現場の変革」とは？ 【 日立・阿部副社長に聞く“最高益”更新の舞台裏 巨額赤字から組織を復活させた変革とは？ 】に引き続き、阿部副社長にインタビューした。 ――AIで社会インフラの革新を目指す次世代ソリューション群であるHMAXに関連して、日立が考える「フィジカルAI」について伺います。他社はIT側からのアプローチが中心に見えますが、ハードを含めた事業を持つ日立では、フィジカルAIをどう定義していますか。 フィジカルAIの市場規模は、AIエージェント、いわゆるエージェンティックAIの3倍程度になるとか、2030年には20兆円規模になるといった見立てもあります。それだけ大きなマーケットなので、同業他社で多様なアプローチが出てくるのは自然なことです。 その上で、私たちが考えるフィジカルAIというのは、センサーや（電気・空気圧・油圧などのエネルギーを、直進運動や回転運動といった機械的な動きに変換する）アクチュエーターなどから現場のデータを取得し、それを基に価値を生み出していく発想がベースにあります。 分かりやすい例として、ヒューマノイド型ロボットが人間の代わりにどこまで作業できるかといった「テクノロジーとしてのフィジカルAI」の議論が多いように感じています。ですが、私たちの捉え方は少し違います。どちらかというと人をサポートする、社会インフラの安定稼働につなげるといった観点からフィジカルAIを位置付けています。 日立はもともとハードの会社であり、制御もITも持っています。しかし前提としているのは自社のハードだけではありません。パートナー企業のハードも含め、顧客が実際に使っている設備や機器を全て含めた全体のシステムを対象にしています。ITのシステムだけをシステムと言っているのではなく、フィジカルを含めた全体を一つのシステムとして捉え、その中でAIをどう使うかを考えるのが私たちのスタンスです。 Copyright &copy; ITmedia, Inc",
+      "description": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。"
+    },
+    "japan-d66a7d07b6b0": {
+      "id": "japan-d66a7d07b6b0",
+      "kind": "japan",
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-26T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news008.jpg",
+      "ogTitle": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "ogDescription": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "excerpt": "2026年、半導体メモリ大手のキオクシアホールディングス（以下、キオクシア）が大きな注目を集めた。時価総額が一時60兆円を突破し、トヨタ自動車を抜いて国内首位に浮上したタイミングもあった。2026年の「新語・流行語大賞」にノミネートされるなど、存在感を放っている。 同社は、東芝のメモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。ITmedia ビジネスオンラインは、四半期決算や技術説明会などで、キオクシアのビジネス戦略を取材してきた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。 キオクシアが急成長を遂げられた理由や、半導体メモリの需要が増加しているワケなど、キオクシアを理解するための基礎ポイントを解説している。 注目を集める半導体メモリ大手のキオクシア。同社はなぜAI需要を取り込めたのか。いま押さえたい基礎知識を解説する。 『会社四季報』で「爆益」と書かれているキオクシア。IT記者が『会社四季報』の行間を読み解き、キオクシアを取り巻く市場の変化を探る。 キオクシアホールディングスは上場からわずか1年半で、時価総額がトヨタ自動車を抜いて一時国内2位を記録した。この会社の前身は、8年前に債務超過に沈む東芝が手放した「東芝メモリ」である。 データセンター需要を追い風に、過去最高益を更新したキオクシアとフジクラ。しかし市場の評価は真逆だった。時価総額45兆円へ駆け上がったキオクシアと、高値から半値近くまで売り込まれたフジクラ。両社の差は何か。 決算説明会では「on-GAAP純利益は前年同期比2990％増」など記録的な数字が並んだ。成長の背景にあるビジネス戦略について、キオクシアの社長や最高財務責任者（CFO）などが語っている。 半導体メモリメーカーのキオクシアホールディングスが5月15日に発表した2026年1～3月期の売上収益は1兆29億円、Non-GAAP純利益は前年同期比2990％増の4099億円となり、「記録的な増収増益」を達成。好決算の背景にある生成AIブームに伴うストレージ需要拡大や好調の要因を詳報する。 時価総額ランキング国内3位に躍り出たキオクシアHD。社長は「市場からの評価と信頼の表れだ」とする。さらなる成長戦略をどう描くのか。 キオクシアHDは、2026年4～6月のNon-GAAP営業利益が1兆3262億円で、直近1年間の営業利益を上回ったと説明した。7～9月の売上収益は、2兆3900億円を見込む。経営幹部からは力強い言葉が続いた。 キオクシアHDは、2027年3月期の中間決算を発表した。純利益は2.2兆円。第2四半期の3カ月だけで前年通期の売り上げを上回った。好決算を受けて上場後初となる配当を実施する。 キオクシアHDは、2027年3月期Q3の見通しを「売上収益が2兆5000億円」と発表した。しかし前期比1.0％増にとどまっており、2桁成長からの転換について投資家から質問が上がった。質疑応答の内容を紹介する。 半導体メモリ大手のキオクシアは、2027年の生産能力が全て“完売”だと明かした。AIブームによる旺盛なメモリ需要に答えるため、年5000億円弱を投じて新工場を建設する。 株主総会や技術説明会では、同社のキーパーソンがビジネス戦略や技術戦略を説明した。キオクシアはAIブームをどのように見通し、顧客の需要をどう満たそうとしているのか。 AI需要を追い風に躍進を続ける、半導体メモリ大手のキオクシアホールディングス。シェア1位奪取を見据える同社の経営陣が、今後の市況や競合との",
+      "description": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。"
+    },
+    "japan-04d0f0b08ee0": {
+      "id": "japan-04d0f0b08ee0",
+      "kind": "japan",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-26T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/27/cover_news009.jpg",
+      "ogTitle": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "ogDescription": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "excerpt": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月13日、文中の記述は掲載当時のまま。 生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。 インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。 2026年の幕開けとともに、AIの潮流はデジタル空間から現実世界へ──。ついに「フィジカルAI」の時代が到来した。空間を認識し、自律的に動くロボットや産業機械。それはかつて「モノづくり」で世界を席巻した日本企業にとって、復権をかけた最大の好機でもある。 その最前線に立つのが富士通だ。2025年10月、米NVIDIAとの戦略的提携を発表。時田隆仁社長（隆は「生」の上に「一」が入る）はジェンスン・フアンCEOと手を組み、フィジカルAIの「脳」を作り上げると宣言した。 創立90周年を迎え、ジョブ型雇用への転換など、組織のOS（基本ソフト）も書き換え続ける時田社長。キーワードは「あいまいさのマネジメント」だ。次の中期経営計画も、2026年4月に始まる。 世界で約11万人を抱える巨大企業・富士通。変革の山を「まだ5合目」と語るリーダーに、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。 まずは足元の現在地を見ておきたい。富士通の2024年度（2024年4月～2025年3月）の決算を見ると、売上高は前年比2.1.％増の3兆5501億円、営業利益は同77.5％増の2650億円の増収増益だった。中核事業であるサービスソリューションの売上高は、同5.1％増の2兆2459億円。うち同社が注力する事業モデル「Uvance」の売上高は同31.2％増の4828億円となり、大きく成長していることが分かる。 中期経営計画が2026年3月末で終了する。時田社長は「あと四半期残っていますが、中期経営計画の最終年度という仕上げの年です。目標だった事業ポートフォリオの変革、モダナイゼーションの拡大、海外ビジネスの収益改善について、しっかりと取り組むことができました」と振り返った。 事業改革が市場に評価され、株価も時価総額も増加。時田社長は「コアの事業を絞り込んだので、今後は、言い訳ができません。まさにコアの力が試されます。そういう意味で、より厳しい状況になるということでしょうね」と話す。経営のハードルが上がることを想定しており、より一層気を引き締めるようだ。 仕上げのその先に見据えるのが、2025年10月に発表したNVIDIAとの提携だ。 「フィジカルAIの重要性を叫んでいたのはジェンスン・フアンCEOの方で、私がそれに共感したのです。正直に言えば、私は漠然と考えていただけでしたが、フアンCEOは『フィジカルAIの未来が来るから一緒に作ろう』と言ってくれたわけです。いい機会を得たと思います」 富士通におけるフィジカルAIとは、空間を学習・認知し、物理的な状況を理解した上で自律的に動くロボットのことだ。日本風にいえば『ドラえ",
+      "description": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。"
+    },
+    "japan-b7d462fa592e": {
+      "id": "japan-b7d462fa592e",
+      "kind": "japan",
+      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
+      "source": "＠IT",
+      "published": "2026-12-26T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/27/cover_news004.jpg",
+      "ogTitle": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+      "ogDescription": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。",
+      "excerpt": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。 生成AIの活用は、アプリケーション開発だけでなく、ITインフラの領域にも広がっています。AIは、コード生成にとどまらず、ネットワーク設計の問題点の指摘や、障害の原因分析にも活用されるようになりました。 一方で、AIが生成したコードのレビュー不足やガバナンス整備の遅れといった新たな課題も表面化しています。また、企業ネットワークには、AIが監視も制御もできない領域が残ります。 本稿では、設計、構築、統制、運用・保守という4つの観点から、AIがインフラエンジニアの仕事をどう変えるのか、人間が担うべき役割は何かを整理します。 Cisco Systems（以下、Cisco）は2026年10月、開発者やネットワークエンジニア向けに提供する「Cisco DevNet」の検証環境（サンドボックス）のネットワーク再設計に、生成AIを活用した事例を公式ブログで紹介しました。 Cisco DevNetのプリンシパルエンジニアであるAdrian Iliesiu（アドリアン・イリエシウ）氏は、機器の配線作業に着手する前に、自身が考えたネットワーク構成を生成AI「Claude」に提示し、設計の妥当性を尋ねました。 しかし、Claudeの回答は、設計に同意する程度だろうという同氏の予想とはまるで異なるものでした。 同氏の考える構成は、インターネットとの接続部分にファイアウォールとルーターをそれぞれ2台配置し、その配下にスパイン・リーフ型のネットワークを構築するというものでした。 Claudeがまず指摘したのは、ルーターをスパインスイッチに直接接続している点でした。一般的なスパイン・リーフ構成では、外部との接続には専用のリーフスイッチ（ボーダーリーフ）を使います。加えて、ルーターとスパインスイッチではポートの仕様が異なり、接続にはブレークアウトケーブルやアダプターが必要になるとも指摘しました。同氏はこれを受けて、ボーダーリーフが外部接続を担う構成に見直しています。 次にClaudeは、そもそもルーターに何を担わせるのかを尋ねました。想定していた環境では、BGP（Border Gateway Protocol）による外部との経路交換は不要で、インターネット接続はファイアウォールのデフォルトルートで足ります。VLAN間ルーティングをルーターに任せる案にも、Claudeは否定的でした。採用予定のスイッチはハードウェアでL3転送処理ができるため、ルーターを経由させると余計な経路が生じ、性能上のボトルネックにもなり得るからです。 さらにClaudeは、1つのVLANを複数のリーフスイッチにまたがって構成する必要があるかどうかを確認しました。オーバーレイ技術を使わずにこの要件を満たすなら、スパイン・リーフ構成よりも、Ciscoの「vPC」（Virtual Port Channel）を使った2層構成の方が適していると判断したのです。同氏はこの提案を受け入れました。ルーター2台は通信経路から外し、予備機や将来のWAN接続用に確保することになりました。 イリエシウ氏は、この経験から、以下の3つの教訓を得たといいます。 実際、同氏はClaudeが指摘したポートの仕様を自身で確認しています。設計を抜本的に見直すきっかけになったのも、VLANの構成に関するシンプルな質問に、要件を正確に答えた",
+      "description": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。"
+    },
+    "trending-7c297d14c8b3": {
+      "id": "trending-7c297d14c8b3",
+      "kind": "trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "published": "2026-12-26T23:39:55.837Z",
+      "metrics": {
+        "stars": 12841,
+        "starsToday": 1377,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+      "ogTitle": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ogDescription": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. - kalil0321/reverse-api-engineer",
+      "excerpt": "Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstream platform changes . Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node , or the Vercel agent-browser CLI. It needs no extra Python packages. Manual mode opens the Google Chrome you have installed. On a machine without it, the optional [manual] extra brings Playwright's browser: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer . Manual mode records eve",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python"
+    },
+    "trending-eeed1c410282": {
+      "id": "trending-eeed1c410282",
+      "kind": "trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "published": "2026-12-26T23:39:55.837Z",
+      "metrics": {
+        "stars": 19555,
+        "starsToday": 1295,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/ebfaad3d70f16231e950df4e6c95d1503c6d47870c8bd220b85faffbbd31c911/Thysrael/Horizon",
+      "ogTitle": "GitHub - Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "ogDescription": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+      "excerpt": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English · 简体中文 · 日本語 · Français Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write. Pin a profile to a source, pass a candidate list, or let AI choose automatically. Want your own criteria? Copy a profile folder and edit Markdown—no Python changes required. Customize a profile → Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP ( client setup ). With Node.js 22.20+, instal",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python"
+    },
+    "trending-845dff761b29": {
+      "id": "trending-845dff761b29",
+      "kind": "trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-26T23:39:55.837Z",
+      "metrics": {
+        "stars": 172954,
+        "starsToday": 1280,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "ogTitle": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "ogDescription": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. - nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . 🤌 Website: https://3dviz.dev/ The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds. The reasoning engine includes specialized rules for: The guidance now covers common production failures around headings, long tokens, chips, badges, and interrupted micro-interactions: The catalog contains 80 searchable styles backed by stable IDs and aliases: The active set covers 43 general visual families, 2 mobile-specific styles, 4 official platform/design systems, 1 platform material, and 1 core analytics style. Current official systems include Fluent 2, Shopify Polaris, Adobe Spectrum, and Apple Native Experience; Liquid Glass is scoped as an A",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python"
+    },
+    "trending-f24acf4da159": {
+      "id": "trending-f24acf4da159",
+      "kind": "trending",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "GitHub Trending",
+      "published": "2026-12-26T23:39:55.837Z",
+      "metrics": {
+        "stars": 10764,
+        "starsToday": 736,
+        "language": "JavaScript"
+      },
+      "image": "https://opengraph.githubassets.com/5995e84771ed5f0a8f06ef8cd2efd5771124e6ddaada8b54ad446698cbc6df86/google-gemini/demolab",
+      "ogTitle": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "ogDescription": "Skills, prompts, and scripts used to build and reproduce Gemini model demos - google-gemini/demolab",
+      "excerpt": "A library of creative, frontend, and experimental agent skills from the Gemini team. Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. You can install individual skills or the full DemoLab plugin across your preferred AI coding assistants and package managers: Install via the editor command: Looking for skills covering the Gemini API, Live API, and official SDKs? Check out google-gemini/gemini-skills and the coding agents setup guide . This repository is licensed under the Apache 2.0 License . This is not an officially supported Google product. This project is not eligible for the Google Open Source Software Vulnerability Rewards Program .",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript"
+    },
+    "trending-9dd1adbb78c7": {
+      "id": "trending-9dd1adbb78c7",
+      "kind": "trending",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "GitHub Trending",
+      "published": "2026-12-26T23:39:55.837Z",
+      "metrics": {
+        "stars": 6463,
+        "starsToday": 698,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/fae1818b0682df008893f00713360fb9ee72d9517850c6fb7482e4935a5b92c2/future-agi/future-agi",
+      "ogTitle": "GitHub - future-agi/future-agi: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "ogDescription": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. ...",
+      "excerpt": "Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. Start on Cloud (free) · Self-host · Docs · Discord SDKs: Python · TypeScript · Java · Go · C# · Platform SDK · Gateway SDK English · 简体中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent. Around the loop, Build gives you Prompts, Agent Playground, Knowledge bases, Falcon AI, an MCP server and team workspaces. Start with any one part. They all work on the same traces, datasets and evals, so you can add the next one when you need it. 1. Get your keys. Create a free Cloud account , or run it on your machine with Docker (Compose v2.24+, 2 vCPUs and 4 GB for Docker): The installer writes this install's secrets to .env , prompts for your initial admin account, pulls the images (about 800 MB) and runs first-boot database migrations (typically 10–15 minutes, up to 20 minutes on minimum hardware). When the installer finishes, sign in at http://localhost:3000 . In either case, open Keys in the sidebar, select Add API Key , and copy the API key and secret key before you close the dialog. 2. Install the SDK and set your keys. Future AGI Cloud (default endpoint https://api.futureagi.com ): S",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python"
+    },
+    "usage-9412ca46d9d9d8ec": {
+      "id": "usage-9412ca46d9d9d8ec",
+      "kind": "usage",
+      "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする",
+      "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+      "source": "hatena",
+      "host": "migawari-iv.hatenablog.com",
+      "language": "ja",
+      "publishedAt": "2026-12-25T21:30:21+09:00",
+      "published": "2026-12-25T21:30:21+09:00",
+      "metrics": {
+        "observedAt": "2026-12-26T23:39:55.837Z",
+        "hb": 283
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T23:58:34.339Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAreCAPTCHA 2. The Ghost Stream 3. FlareOn13.doc 4. ToxicMiner 5. CatThief 6. ThreatInvaders 7. FlareCalc 8. crux 9. NeonOutRun Slop を Writeup って書いて転記して恥ずかしくないのか? そもそもマルウェア解析の仕事ってそんなにあったんですか? 今マルウェアアナリストに求められていること おわりに はじめに 昨年の今頃、このブログでこんな記事を書きました。 migawari-iv.hatenablog.com 記事の最後の方で「あと2~3年したらこれらの課題もクリアしてほぼ全自動で解析できる日が来そうな気がしています」などと書いていたようなのですが、残念ながらその予想は綺麗に外れました。本投稿は、Flare-On Challenge というリバースエンジニアリングに関連するチャレンジの結果をもとに、マルウェア解析のゲームチェンジと自分のようなアナリストの成れの果てがどうなってしまったのかについて書き残したいと思います。 Flare-On Challenge ってなんぞ?? Flare-On Challenge は Mandiant の FLARE チームが毎年秋に開催している、その年に出現したマルウェアやフォレンジックの題材を CTF の問題形式に落とし込んだ個人戦のリバースエンジニアリングチャレンジです。一言で表現するならば「マルウェア解析の実践に近い問題が出題されるコンテスト」で、毎年4,000~5,000人近い解析者が参加しています。チャレンジは毎年10問前後あり、すべてのチャレンジをクリアできる人は数パーセントでそう多くありません(でした)。どんな問題が出るのか気になる方は、昨年世界6位だった GMOサイバーセキュリティ byイエラエの SuperFashi さんの Flare-On 12 Write-Up を読んでみてください。 学生時代から CTF の Rev. 問題を解いていた筆者は「いつか Flare-On を全部解けるくらいの技術力を身に着けるぞ!!」と意気込んで社会人になってからも毎年参加していたのですが、今年初めて全9問を攻略することに成功し、賞品のチャレンジコインをもらいました。 Flare-On って全完するとチャレンジコインもらえるのか。初めてもらった、やったぜ pic.twitter.com/R5tjuRSw19 — MigawariIV (@strinsert1Na) 2026年11月9日 初めて全問解けた筆者の Writeup (解き方)をここに残しておきます。 Flare-On Challenge 13 Writeup 以下、筆者が Obsidian に書き残していたメモをほぼそのままの形で貼り付けます。 1. FLAreCAPTCHA 渡されるのは HTML ファイルが1つ。偽の CAPTCHA を突破する問題。 中を読んでいくと、右クリックを2秒",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+        "source": "hatena",
+        "count": 283
+      }
+    },
+    "usage-97f6504c2a7fee17": {
+      "id": "usage-97f6504c2a7fee17",
+      "kind": "usage",
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-25T11:21:41.821+09:00",
+      "published": "2026-12-25T11:21:41.821+09:00",
+      "metrics": {
+        "observedAt": "2026-12-26T23:39:55.837Z",
+        "hb": 129,
+        "likes": 49,
+        "saves": 20
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-26T23:39:55.837Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 2026年9月17日に Claude Project がアップデートされました。僕も普段から、個人開発している ToDo アプリのタスクを全部そのまま投げるくらいヘビーユースしています。概要と使い方、実際にサンプルのアプリを作った手順と感想をシェアします。 https://claude.com/resources/articles/projects-redesigned 触っていて感じたのは、作業の振り分けや進捗管理を Claude がよしなにやってくれる機能になっているということです。 Claude のプロジェクト機能をまだ使ったことがないという方や、新しくなって何が変わったのかを知りたいという方は、ぜひご覧ください。 Claude Project とは Claude Project は、アップデートされた Claude のプロジェクト機能です。プロジェクトはずっと続く1つの会話になっていて、頼みたいことをその都度会話に送ると、Claude が作業ごとに担当を分けて並行して進めます。 これまでの Claude Project はチャットと資料・指示をまとめておくフォルダのようなもので、チャットは自分で1つずつ始めるものでした。この形は「classic」として残っています。 https://code.claude.com/docs/ja/claude-projects#classic-projects Claude Project は、2026年12月時点で Pro・Max・Ultra・Team・Enterprise プラン向けのベータ版です。まだ使えない場合は、ウェイトリストに登録できます。 https://claude.com/form/projects スナガク流 Claude Project の使い分け 僕は、Claude Code デスクトップの通常のチャットと、次のように使い分けています。 Claude Project ：個人開発のアプリのように、まとまった作業を継続して進めるとき 通常のチャット ：1回で終わる質問やタスクを頼むとき Claude Project のメリットは、沢山のコンテキストを長時間保持できるところだと思っているので、そのメリットが活きるかどうかで分けています。 Codex から Claude Code を呼び出すときや、コードをレビューさせるときは、CLI 経由で使っているので、Claude Project 自体は使わないことが多いです。 この記事に出てくる主な用語 この記事に出てくる6つの用語について、先に説明します。 用語 意味 プロジェクトの会話 プロジェクトを開くと左側のパネルに表示される、Claude との会話画面です。依頼はすべてここに送ります。 プロジェクトコーディネーター プロジェクトの会話で応答する Claude のことです。ユーザーが何かを依頼すると、その場で答えるか、スレッドに回すかを決めます。イメージとしては、タスクを担当に割り振るまとめ役です。 スレッド 1つの作業だけを担当する、Claude との別の会話です。複数のスレッドが並行して動き、終わるとプロジェクトの会話に結果を報告します。 プロジェクトの指示 すべてのスレッドとプロジェクトコーディネーターに渡される、共通のルールです。 「概要」パネル 会話画面の右側にあるパネルで、スレッドを状態ごとにまとめて表示します。 「コンテキスト」タブ 「概要」パネルの中にあるタブで、自分で追加したファイルと、スレッドが作ったファイルが",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "sunagaku",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/gemcook/articles/claude-projects-intro",
+        "source": "hatena",
+        "count": 129
+      }
+    },
+    "usage-4be4aacc894c0040": {
+      "id": "usage-4be4aacc894c0040",
+      "kind": "usage",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-26T17:42:17.362+09:00",
+      "published": "2026-12-26T17:42:17.362+09:00",
+      "metrics": {
+        "observedAt": "2026-12-26T23:39:55.837Z",
+        "hb": 117,
+        "likes": 36,
+        "saves": 22
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-26T23:39:55.837Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Boris氏の現在の開発スタイルが話題 https://x.com/bcherny/status/2135821781680509089?M5=n0jzGkVLJyxWJ4Y6jHU&s=20 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルで claude をCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上がった という構造変化です。 このBoris氏の投稿をきっかけに、私もProjectsを使い始めたのですがかなり使い勝手がよいので感動している。もうこれで全部やるのでいいかも。 https://code.claude.com/docs/ja/claude-projects ! (Codexにも似たような仕組みがあるが若干違うので、そこはめんどくなるかも) 使ってる様子 ! スマホでの操作や音声入力もしやすくなってる Projectsはクラウド進行管理基盤へ変わった 今までProjectsがたいして話題にならずノーマークだったのは、2024年の初期仕様（現在はClassic Projects）が単なる静的なファイル置き場だったからです。 Anthropicは2026年9月から12月にかけてProjectsをClaude Codeのクラウド実行基盤と統合し別物へ作り直しました。 ! 知らんうちに別物になってる。。。 公式の一文がその構造を端的に表しています。 Threads do the work, Claude directs it. 実作業はスレッドが担い、Claudeがそれを指揮する。 単発の claude --cloud はターミナルの1タブをクラウドへ移しただけですが、新しいProjectsは扱う単位を「案件そのもの」へ引き上げています。 メイン会話のProject Coordinatorへゴールを渡すと、自動で要件を分解して複数のクラウドスレッドを並列起動します。 ここで重要なのは Coordinator（project chat）自身はリポジトリのcloneを持たず全体調整やプロジェクト指示の管理に徹し、実作業を行うスレッド側がリポジトリのcloneを持って調査・実装・テスト・PR作成を担う という非対称な役割分担です。 各スレッドはDockerやPostgreSQL、Redisを備えた隔離Ubuntu VMと専用ブランチ上で動きローカルのポート競合やDB汚染が起きません。 Setup script はスナップショットとしてキャッシュされるため並列起動も速く、既存の CLAUDE.md や .claude/skills/ やHooksもそのまま動きます。 さらに全スレッドが CLAUDE.md に加え、複数リポジトリの設計書を自動RAGで引けるProject Knowledgeと、会話中の指摘を蓄えるProject Memoryの3階層を共有します。 人間によるタブ間のコピペもそもそも不要になりました。 「手順の指示」を手放し「ゴール・原則・検証条件」で回す 画面から離れてマネジメントする鍵は、細かい",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "karamage",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/0ef44d8437e7b7",
+        "source": "hatena",
+        "count": 117
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2848,
+      "downloads": 49818,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "pipeline_tag": "text-generation",
+      "likes": 1145,
+      "downloads": 20602,
+      "createdAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 527,
+      "downloads": 8989,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

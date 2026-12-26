@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:58:34.339Z",
+  "top": "hn-62f77d4ddf9d",
+  "selected": [
+    "hn-62f77d4ddf9d",
+    "hn-977dd5f6b313",
+    "hn-1259f653ad58",
+    "japan-20c7587e3768",
+    "japan-b9a97fa6951c",
+    "japan-9eb54add9b7a",
+    "japan-a0d3b62bb4e9",
+    "japan-84390630226c",
+    "usage-e7879a59f46fd1c7",
+    "usage-870349d1fece9ece",
+    "usage-e4634d6e481fec57",
+    "usage-7417e680d13a51ca",
+    "trending-52ed5fcd54e4",
+    "trending-845dff761b29",
+    "trending-7c297d14c8b3",
+    "trending-553e1cc54ebc",
+    "trending-eeed1c410282"
+  ],
+  "items": {
+    "hn-62f77d4ddf9d": {
+      "id": "hn-62f77d4ddf9d",
+      "kind": "hn",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "published": "2026-12-25T15:49:54.000Z",
+      "metrics": {
+        "points": 263,
+        "num_comments": 99
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.",
+      "excerpt": "The Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective .",
+      "objectID": "51050669",
+      "points": 263,
+      "num_comments": 99,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51050669",
+        "count": 99,
+        "points": 263
+      }
+    },
+    "hn-977dd5f6b313": {
+      "id": "hn-977dd5f6b313",
+      "kind": "hn",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "published": "2026-12-25T15:34:21.000Z",
+      "metrics": {
+        "points": 238,
+        "num_comments": 162
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? 238 points by dmitriisn 8 hours ago | past | favorite | 162 comments Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions. help k0dyn 7 hours ago | next [–] Genuine question - Is there any evidence, other than pricing relative to API usage, to suggest that the subscription plans are subsidized/loss-leader? I see this being apparently taken as fact in a great many places, but I haven't seen any justification that doesn't boil down to speculation about inference costs vs API rates? To be clear, I could readily believe that they're running them as a loss-leader - I'm just not sure where the conviction that's the case is coming from. reply redox99 6 hours ago | parent | next [–] No, there's not. Also do note that it's likely that if you max out your limits every week, it is a loss leader. But in average it breaks even, or outright makes a profit, because not all users max out their subs every week. A lot of ser",
+      "objectID": "51050528",
+      "points": 238,
+      "num_comments": 162,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "count": 162,
+        "points": 238
+      }
+    },
+    "hn-1259f653ad58": {
+      "id": "hn-1259f653ad58",
+      "kind": "hn",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "published": "2026-12-25T19:58:31.000Z",
+      "metrics": {
+        "points": 143,
+        "num_comments": 92
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51053188",
+      "points": 143,
+      "num_comments": 92,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51053188",
+        "count": 92,
+        "points": 143
+      }
+    },
+    "japan-20c7587e3768": {
+      "id": "japan-20c7587e3768",
+      "kind": "japan",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-25T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news034.jpg",
+      "ogTitle": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "ogDescription": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "excerpt": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。 AIエージェントにどの範囲まで権限を委ね、人間の承認をどこに残すかは、導入を担うIT部門にとって、投資対効果に関わる設計上の課題になる。 ペンシルベニア大学ウォートン校の研究機関Wharton Human-AI Researchと、調査やコンサルティングを手掛けるGBK Collectiveは2026年10月13日（現地時間）、企業のAI導入と投資対効果（ROI）に関する年次調査レポート「2026 AI Adoption Report」（注1）を公開した。調査は2026年7月9～29日に、従業員1000人以上の米国企業に勤める約1400人を対象にオンラインで実施した。 管理職以上の回答者の約3分の2が、所属部門でAIエージェントを利用していると答えた。一方、人間が各ステップを承認しなくてもAIエージェントがタスクを完了できるようにしている部門は17％にとどまった。この17％には、人間が事後に出力を抜き取りで確認する部門や、リアルタイムの監視とガードレールで管理する部門が含まれる。 GBK Collectiveのブライアン・スミス（Brian Smith）氏（AI、クラウド、エンタープライズテクノロジー部門エグゼクティブバイスプレジデント）は「ほとんどの企業は、人間が監督する中間的な運用にとどまり、自律的に動作するAIエージェントに費用を払いながら、全ての行動をレビューしている。リターンが最も弱いのはそこだ」と述べた。 レポートは、AI活用で成果を上げている組織に見られる取り組みを5つ挙げた。以下の「強いプラスのROI」は、明確で大きな財務的リターンを指す。 ウォートン校教授のソニー・タンベ（Sonny Tambe）氏は「より強いリターンを得ている企業は、ワークフローを再設計し、責任の所在とガバナンスを明確にして、成長につながる成果を基準にAIを評価している」と述べた。 （注1） 2026 AI Adoption Report （Knowledge at Wharton、2026年10月13日） Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。"
+    },
+    "japan-b9a97fa6951c": {
+      "id": "japan-b9a97fa6951c",
+      "kind": "japan",
+      "title": "「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」 生成AIが炙り出す開発・運用の従前課題",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/26/news004.html",
+      "source": "＠IT",
+      "published": "2026-12-25T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/26/cover_news004.jpg",
+      "ogTitle": "「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」 生成AIが炙り出す開発・運用の従前課題",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 「Windows 11」の使い勝手改善から、生成AIを活用した開発プロセスの変革、重大な脆弱（ぜいじゃく）性や委託先リスクといったセキュリティの話題まで、現場の課題に直結するテーマが幅広く注目されました。 特に、コードの9割以上を「Gemini」で書くJR九州の取り組みや、1日当たり2TBずつ増加する「Microsoft SharePoint」のデータを4割削減した富士フイルムグループの事例など、大手企業による実践的なノウハウに高い関心が寄せられています。最新AIモデルが苦手とするプログラミング言語の検証結果や、テスト自動化フレームワークの勢力図の変化など、開発の「当たり前」を見直す動きも顕著です。 本稿では2026年12月7～13日に＠ITで公開された記事の中から、特に注目された10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 Windows 11の右クリックメニューは、アプリが増えるほど項目が縦に長くなり、使いにくさを感じていた人も多いはずだ。2026年11月の更新プログラムで追加された新機能を使えば、レジストリ編集なしで不要な項目を非表示にしたり、アプリ拡張機能をまとめたりできる。設定手順やおすすめ構成を分かりやすく解説する。 OpenAIは、COBOLやFortranなど学習リソースの少ないプログラミング言語で、AIモデルのコーディング能力を測る2つの評価を開発し、その結果を公開した。COBOLのプログラムを別の言語に移行する評価では、「GPT-6.1 Sol」の正解率が97.9％に達した。 JetBrainsは2026年のテスト自動化フレームワーク調査を公開した。1位になったフレームワークと、その要因、他のフレームワークとの比較、フレームワーク選定における7つの基準などを解説している。 生成AIの活用を全社に広げる中で、従業員の利用状況にばらつきがあるという課題に直面したJR九州。導入した生成AIを一部の従業員だけのものにせず、現場の業務改善につなげるには何が必要なのか。 「SharePointのデータが増え続け、ストレージの追加購入が避けられない」「サイトの乱立やアクセスログの準備で管理者に負担が集中している」――。富士フイルムグループは、こうした課題をどう解決したのか。 開発会社と連絡が取れず、仕様書もないシステムの障害発生時に備えて、何をしておけばよいのか。応急対策やシステムの延命・刷新を判断する目安をまとめた資料を、エム・システムが無料公開した。その内容とは。 Searchlight CyberはOpenAIのAIモデルを活用し、Microsoft IISとASP.NETの認証前RCE脆弱性「NemesIIS」を発見した。デフォルト構成でも単一のHTTPリクエストで悪用可能だという。 コーディングへの生成AI活用が広がる中、ITフリーランスを取り巻く状況は厳しくなっている。一方で需要が高まっている仕事もあるという。それは何なのか。ギークスの調査から探る。 従来のVLANによるネットワーク分離には、識別子の数や設定・管理の面で制約がありました。それを解決する技術の一つが、約1600万通りの識別空間を持つ「I-SID」です。ネットワーク技術「Fabric」を支えるI-SIDの仕組みと、運用性や拡張性を高める仕組みを解説します。 不正ログインを防ぐためのセキュリティサービスが、今度は攻撃者の標的に",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-9eb54add9b7a": {
+      "id": "japan-9eb54add9b7a",
+      "kind": "japan",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-25T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/26/cover_news007.jpg",
+      "ogTitle": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "ogDescription": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "excerpt": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月9日、文中の記述は掲載当時のまま。 生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。 インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。 2026年の幕が開けた――。AIがデジタル空間を飛び出し、実社会そのものを変革する「フィジカルAI」の覇権争いが、いよいよ本格化する。NECの強みは、2025年の大阪・関西万博で世界に示された、世界トップレベルの「顔認証」技術にある。 実社会（フィジカル）に対して、この「顔認証」や本人主権の「セキュリティ」の仕組みといったデジタル技術を融合させること――。NECはこの独自の戦略を武器に、2025年に将来目標として「AI・DX事業で売上高1兆円」という野心的な目標を掲げた。 その核となるのが、2024年5月に始動した価値創造モデル「BluStellar」（ブルーステラ）だ。競合他社もDXブランドを打ち出す中、NECは自らを実験台とする「クライアントゼロ」の実践知を徹底。きれいごとではない現場の変革を推し進めている。2025年度のAI・DX事業売上高の目標は、前年同期比15％増の6420億円。真の勝負はここからだ。 なぜNECは「実世界」にこだわるのか。BluStellarがもたらす社内の変化と1兆円への道のり、そして万博を経て「顔認証」が拓（ひら）く新たな展望について、森田隆之社長に聞いた。 ――将来目標として「AI・DX事業で売上高1兆円」を目標にしています。手応えはどうですか。 足元の進捗だけを見ると「1兆円に対して物足りないのではないか」と言われることもあります。とはいえ実態としては堅調に伸びていて、中身を見ても質の面で当社の独自性や特徴が、以前より明確になってきていると感じています。加えて、NECの実践知を集約し体系化したBluStellar Scenario（シナリオ）も、だいぶ充実してきています。ここから業種別を含めて、シナリオがさらに広がり、進化していく余地が大きいので、その意味でも手応えはあります。 ――他社もDXブランドを打ち出す中で、BluStellarの差別化や他社にない強みをどう考えていますか。 差別化の1つ目は、「クライアントゼロ」です。これは私がCFOの頃から構想としてずっと言ってきたのですが、当時NECは顔認証も含めて、いろいろなITシステムを自社の中で十分に使い切れていない部分がありました。それではおかしいだろうということで、自社をゼロ番目のクライアントとして先駆けて実装し、その実践知を顧客に還元することを徹底してきました。 NEC自身で社内DXを実践し、そこで得た知見を社会や顧客のDXに還元する考え方は、当社が対外的にも明確に位置付けている取り組みです。 実際に自社でシステムを使おうとすると、当社の技術だけでは完結しません。グローバルパートナーのテクノロジー",
+      "description": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。"
+    },
+    "japan-a0d3b62bb4e9": {
+      "id": "japan-a0d3b62bb4e9",
+      "kind": "japan",
+      "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-25T03:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news027.jpg",
+      "ogTitle": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "ogDescription": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
+      "excerpt": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。 本稿は、日立ヴァンタラが主催したイベント「Hitachi Vantara Exchange Japan 2026」（開催日：2026年11月13日）でAIST Solutionsの和泉憲明氏（Vice CTO《副最高技術責任者》 兼 デジタル庁 シニアエキスパート）とみずほフィナンシャルグループの水菓子省治氏（執行役員 グループ副CIO《グループ副最高情報責任者》）、日立ヴァンタラの志賀賢太氏（執行役員 兼 Hitachi Vantara 副CPO《副最高製品責任者》）、日経BP 総合研究所の桔梗原富夫氏（フェロー）が「データ主導権 ― 競争力と利活用を両立するための視点」というテーマで議論した内容を再構成したものだ。 生成AIやAIエージェントが業務に入り込むほど、企業の競争力は、どんなAIを使うかより、そのAIに供給するデータをどう確保するかで決まりつつある。 日立ヴァンタラが開催したイベントのセッションに、産業技術総合研究所の子会社であるAIST Solutionsの和泉憲明氏、みずほフィナンシャルグループの水菓子省治氏、日立ヴァンタラの志賀賢太氏が登壇した。モデレーターは日経BP 総合研究所の桔梗原富夫氏が務めた。 議論から浮かび上がったのは、守りの土台を固めた上で、データを経営の「資本」として運用し続けられるかが勝敗を分けるという視点だ。 桔梗原氏が最初に投げかけたのは、AIエージェントの活用が広がる中で、日本企業が競争力を保つための経営課題は何かという問いだった。経済産業省時代に「DXレポート」（注1）をまとめた和泉氏は、戦国時代の合戦に例えて答えた（以下、発言者名は敬称略）。 同氏が挙げたのは「長篠の戦い」だ。敗れた武田軍は鉄砲を相当数持っていたが、従来の戦い方を変えず、鉄砲を補助的に使うにとどまったという。一方の織田軍は、雨の日に使えない、発射間隔が長いといった弱点を前提にしつつ、鉄砲を中心に隊列を組み替えたと和泉氏は説明した。 和泉 AIが鉄砲なら、火薬と鉛がデータです。一発撃って終わりではなく、データを供給し続けられるかどうか。AIを少し使い出して満足している企業は、“小国”に天下統一されてしまいます。 和泉氏によれば、問われているのはデータを「資産」ではなく「資本」として運用できているかだ。ためておくだけなら、減価償却するコストにすぎない。どこにどんなデータがあり、どれが経営の源泉なのかを、CEOが現金や投資の所在と同じように把握しているかが分かれ目だという。 水菓子 みずほには2200万人以上の個人のお客さまと、150万社以上の法人のお客さまがいます。住宅ローンでいただく年収や家族構成、法人の決算データなど、資産としてのデータはたくさん持っていますが、それを“資本化”できているかというと、できていません。個別最適で守ってきたやり方はスケールしないので、本年度から「DAICHI（ダイチ）」という名前で統合データ基盤づくりを始めました。 ここで和泉氏が言葉を挟んだ。FISC（金融情報システムセンター）の安全対策基準をはじめ、厳しいルールの下でデータを預かってきた金融機関は、トラスト（信頼）を実直に積み上げてきた例であり、資本化への登り口が違うだけだという指摘だ。 志賀 AI",
+      "description": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。"
+    },
+    "japan-84390630226c": {
+      "id": "japan-84390630226c",
+      "kind": "japan",
+      "title": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news047.html",
+      "source": "＠IT",
+      "published": "2026-12-25T02:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/25/cover_news047.jpg",
+      "ogTitle": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
+      "ogDescription": "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。",
+      "excerpt": "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。 AIの活用によって、レガシーシステム刷新の期間短縮やコスト削減が期待される一方、コード変換の品質をどう担保するか、刷新後の保守・改修をどう効率化するかといった課題もある。 こうした課題を見据え、AI駆動開発プラットフォームを手掛けるROUTE06は2026年12月23日、レガシーシステムの診断から「Java」への移行、刷新後の内製化までを一貫して支援する「Acsimレガシーシステム刷新・内製化サービス」の提供を開始した。 同サービスは、「Visual Basic 6.0（VB6）」「PHP」「COBOL」「C」「RPG」などで構築された30万～100万ステップ程度のシステムを対象とする。 Acsimレガシーシステム刷新・内製化サービスではROUTE06の要件定義向け生成AIプラットフォーム「Acsim（アクシム）」を活用し、30万ステップ規模なら診断から受け入れテストまでを約3カ月で完了させる。刷新と並行し、発注企業がAIを用いて保守・改修を担える内製化体制の構築までを支援する。 長年稼働する業務システムでは、設計書が未更新のまま改修が重なり、担当者の異動や退職で仕様を把握しにくくなる例がある。PHP 8.2が2026年12月31日にサポート終了を迎えるなど、刷新の検討を迫られる企業も少なくない。 一方、必要性を感じても着手できない企業もある。ROUTE06が2026年3月に実施した 「モダナイゼーションの実態調査」 では、刷新が未進行の事業会社の50.0％が理由に「移行期間やコストを見積もれない」を挙げた。また外部委託で刷新しても、改修のたびに依頼や受け入れテストが発生し、自社で主体的に運用しにくい状態が続く。ROUTE06は診断から刷新、内製化までの工程を一本化してこの課題に対応する。 対象言語はVB6、PHP、COBOL、C、RPGなどで順次拡充する。診断工程ではAcsimの 「レガシーシステム診断サービス」 で現行システムを可視化し、結果をもとに次の3パターンから進め方を選べる。 コード変換では、旧設計書からの画面・処理設計とJavaへの書き換えを定型ルールに基づくプログラムで実行し、AIの活用をルール外の補完や確認に限定する。同社は全面AI任せの方式に比べて品質のばらつきを抑えることで、AIの利用コストが約50分の1になるとしている。変換後は同一の入力とデータで新旧の画面、データベース、応答を比較する。作成した設計書、コード、テスト結果は構造化データとしてAcsimに蓄積し、刷新後の保守・改修に利用できる。 30万ステップ規模の場合、診断から受け入れテストまで約3カ月での完了を計画する。各工程の期間と税別の参考費用は次の通り。 合計費用の目安は税別2750万円から（規模や言語、構成に応じて個別に見積もり確定）。本格実施前に3万ステップ程度を対象として約1カ月で品質を確認するお試しプランも用意する。 Copyright &copy; ITmedia, Inc. All Rights Reserved. AIに「絶対するな」は通じない、Anthropicが明かすClaude Code使いこなし術まとめ 5大コーディングエージェントを検証 バイブコーディング時代のリスクと対策 “応用情報が消える”って本当？ 「生成AIパスポート」って何？ IT資格の今を読む 「光ファイバーはも",
+      "description": "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。"
+    },
+    "trending-52ed5fcd54e4": {
+      "id": "trending-52ed5fcd54e4",
+      "kind": "trending",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T23:58:34.339Z",
+      "metrics": {
+        "stars": 77587,
+        "starsToday": 2386,
+        "language": "Dart"
+      },
+      "image": "https://opengraph.githubassets.com/b3bd0e8ea35d7c79a55435f433812431a5e2faa99d46458c4fa95616add6c8ed/ccch1mneyyy/dsh-Go",
+      "ogTitle": "GitHub - ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "ogDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 - ccch1mneyyy/dsh-Go",
+      "excerpt": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed. Put the agents on your phone, Windows PC, Mac, and Linux servers onto one honeycomb map. There is no fixed boss — every agent talks on equal footing. Start a room to Split work on a shared task board or let everyone Think independently , with per-seat permissions and one queue for commands waiting on you. A full-screen Live2D room whose memory stays on your phone. Chat casually, or ask her to open a Hive room on your computer and let you know when it wraps up. Visit friends' companions and trade postcards on the Porch , claim a 3D Whale Island diorama, or hide any extra module anytime in Simple mode . Six color accents, wallpaper tinting, four app icons, and three icon styles. Deepy and Whale girl code, flip, and nap alongside your runs, and can follow you onto the home screen. On first launch you c",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart"
+    },
+    "trending-845dff761b29": {
+      "id": "trending-845dff761b29",
+      "kind": "trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T23:58:34.339Z",
+      "metrics": {
+        "stars": 171736,
+        "starsToday": 1963,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "ogTitle": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "ogDescription": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. - nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance . 🤌 Website: https://3dviz.dev/ The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds. The reasoning engine includes specialized rules for: The guidance now covers common production failures around headings, long tokens, chips, badges, and interrupted micro-interactions: The catalog contains 80 searchable styles backed by stable IDs and aliases: The active set covers 43 general visual families, 2 mobile-specific styles, 4 official platform/design systems, 1 platform material, and 1 core analytics style. Current official systems include Fluent 2, Shopify Polaris, Adobe Spectrum, and Apple Native Experience; Liquid Glass is scoped as an A",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python"
+    },
+    "trending-7c297d14c8b3": {
+      "id": "trending-7c297d14c8b3",
+      "kind": "trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T23:58:34.339Z",
+      "metrics": {
+        "stars": 11489,
+        "starsToday": 1522,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+      "ogTitle": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ogDescription": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. - kalil0321/reverse-api-engineer",
+      "excerpt": "Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. No more manually opening DevTools, copying cURL commands, and gluing together a client. Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstream platform changes . Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node , or the Vercel agent-browser CLI. It needs no extra Python packages. Manual mode opens the Google Chrome you have installed. On a machine without it, the optional [manual] extra brings Playwright's browser: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer . Manual mode records eve",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python"
+    },
+    "trending-553e1cc54ebc": {
+      "id": "trending-553e1cc54ebc",
+      "kind": "trending",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T23:58:34.339Z",
+      "metrics": {
+        "stars": 112228,
+        "starsToday": 1283,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/5726d8fef241a8e17388797fb5af06e43e8fe6c32f4c41e11fb5ac9a025bedb1/pingdotgg/t3code",
+      "ogTitle": "GitHub - pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone",
+      "ogDescription": "The best way to control Claude Code, Codex and more from any computer or phone - pingdotgg/t3code",
+      "excerpt": "The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any ACP agent. If an agent is set up on your computer, T3 Code can control it. Download T3 Code for macOS, Windows, or Linux. You can also use a package manager: If you haven't added the Extras bucket, run scoop bucket add extras before installing with Scoop. This installs the t3 command. Run t3 to start the server and open the web app. To try it once without an install, run npx t3@latest . Get the app from the App Store or Google Play . Then follow remote access to connect it to your computer. T3 Code needs one agent that is installed and signed in. For example, install Claude Code and run claude auth login , or install Codex CLI and run codex login . Provider setup has the steps for each agent. Install T3 Code covers nightly builds, AppImage, WSL, and NixOS. Nothing. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wanted something performant, remote-ready, and truly open. If we ever go the wrong direction, we want you to have everything you ",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript"
+    },
+    "trending-eeed1c410282": {
+      "id": "trending-eeed1c410282",
+      "kind": "trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "published": "2026-12-25T23:58:34.339Z",
+      "metrics": {
+        "stars": 18013,
+        "starsToday": 1026,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/452ccaef17bbe4be444c7ae146b543e5af551f67080191b7890eb3ca74feb131/Thysrael/Horizon",
+      "ogTitle": "GitHub - Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "ogDescription": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+      "excerpt": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write. Pin a profile to a source, pass a candidate list, or let AI choose automatically. Want your own criteria? Copy a profile folder and edit Markdown—no Python changes required. Customize a profile → Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP ( client setup ). With Node.js 22.20+, install the Horizon skill",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python"
+    },
+    "usage-e7879a59f46fd1c7": {
+      "id": "usage-e7879a59f46fd1c7",
+      "kind": "usage",
+      "title": "最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた",
+      "url": "https://vector.hateblo.jp/entry/2026/12/24/081628",
+      "source": "hatena",
+      "host": "vector.hateblo.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-24T08:16:28+09:00",
+      "published": "2026-12-24T08:16:28+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T23:58:34.339Z",
+        "hb": 44
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&しばらく運用しての振り返り） 翻訳ベンチ 要約ベンチ ゲームの雰囲気をくみ取った歴史紹介 ショートショート 小説：プロットから執筆 やれていないこと 更新 ベンチマークをつくってわかった傾向と考察 yayugu.github.io きっかけ このベンチをつくりはじめたのは「なんか最近のAI、文章ヘタになってないか？」という疑問から。 今でこそみんな知っていることだが最新のモデルというのはすべてが進歩しているわけではない。古くはGPT-5になったときに4oに比べてあんまりにも微妙すぎるチャットの返答に困惑したし、個人的にはOpus 4.7, 4.8あたりで「コーディング性能上がったって言ってるけど返答怪しくなってるし本当か？」と疑問になり、態度が傲慢なのに実性能が悪いOpus 5で完全に劣化していると確信した。 そういうときにチェックするのがベンチマークである。ただし文章、特に日本語についてはあんまり網羅的なやつがなく、あっても更新が止まっていたり自分の測定したい内容とはズレているものがほとんどだった。 あとAIでアドベンチャーゲームをつくったらおもしろいんじゃないかと思っていたのもある（おもしろくならず完全に挫折）。そのためにはどのモデルが良さそうか判定する基準が必要だった。 ほな自分でつくってみるかーとやってみたわけだ。 ベンチマーク内容 （&しばらく運用しての振り返り） つくった時点（2026/09）のLLMがうまくできないであろうタスクをつくったら見事にうまくできなかったので採用している。自分がソフトウェアエンジニアでそういう文章を良く読み書きするのと、前述したようにゲームを作ろうとしていた関係でその辺でうまくやれない部分を拾って5つの問題をつくっている。 翻訳ベンチ 昔の大障害であわてて書かれたわりとしんどい障害報告書を自然な日本語にうまく訳せるかという課題。翻訳というのはかなり簡単そうであるが、人間が読めるものとなると話は別で、たとえばこれでめちゃ低いスコアをとったSonnet 5.5はこんな感じの訳を出す 通常、そのような場合pg_basebackupはエラーを出力しますが、当該エンジニアは何が起きているのかよく分かりませんでした。後になって、(当時不在だった)別のエンジニアにより、これは通常の動作であることが明らかになりました。pg_basebackupは、プライマリがレプリケーションデータの送信を開始するのを待ち、それまでは何も出力せずにじっと待機します。残念ながら、このことはエンジニア向けのランブックにも、公式のpg_basebackupのドキュメントにも明確に記載されていませんでした。 元の文が褒められたものではないとはいえ、これは人間が読めるものではない。一方でこの項目で最高スコアをとっているGPT-6.2 Solだとこうなる 通常、そのような場合には pg_basebackup がエラーを出力しますが、このエンジニアは何が起きているのか把握しきれていませんでした。その場にいなかった別のエンジニアにより、後になって、出力がないのは正常な動作だと判明しました。pg_basebackup は、プライマリがレプリケーション用のデータを送信",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/vector.hateblo.jp/entry/2026/12/24/081628",
+        "source": "hatena",
+        "count": 44
+      }
+    },
+    "usage-870349d1fece9ece": {
+      "id": "usage-870349d1fece9ece",
+      "kind": "usage",
+      "title": "AI エージェントを何体も同時に動かして、爆速の開発と返信でチームメンバーをびびらせよう！",
+      "url": "https://zenn.dev/mixi/articles/0c2e03581ff7cb",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-23T00:00:11.257+09:00",
+      "published": "2026-12-23T00:00:11.257+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T23:58:34.339Z",
+        "hb": 17,
+        "likes": 10,
+        "saves": 9
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "! この記事は MIXI DEVELOPERS Advent Calendar 2026 の 23 日目の記事です🎅 こんにちは！ mixi2 エンジニアの久野です📓 AI エージェントと worktree で並列開発をしてみて、『これ、人間にはまだ早くない…？』と思ったことはありませんか？ 自分は何回か試したものの、並列で考えられるのは 3〜5 個が限界でした。脳が溶けるかと思いました。 でも、家で動かしている AI 秘書 [1] の方は、何個でも並列で指示できています。なんで仕事だと 3〜5 個が限界なのに、AI 秘書の方は平気なんだろう…と考えてみました。 自分で AI を何個も動かすと、終わったかどうかは一応それぞれ教えてくれるものの、1 個ずつ見て次の指示を出すことになって、マイクロマネジメントになってしまいます。 でも秘書なら、『これ良い感じにしといて‼️』と頼んだら、あとは忘れて良くて、秘書が間に入って全部取りまとめ、終わったら報告してくれるので、いくらでも頼めるのかなと思いました。 仕事でも、間に入って取りまとめてくれる秘書のような存在がいたら、もう少し並列でいけるんじゃないか。そう思って、11 月 2 日から worklog という自分専用のリポジトリで、AI エージェントに仕事の取りまとめを任せ始めました！ worklog リポジトリを作って 1 ヶ月半ほど経ちました。今回は、作業ログのリポジトリで工夫したことと、それでよかったことをセットで紹介します！ どんなリポジトリか 作業ログのリポジトリは、自分のノート PC の中だけに置いている個人用のリポジトリです。 1 日 1 ファイルの HTML で日記をつける [2] 書き方や運用のルールは AGENTS.md にまとめて、エージェントにはそれを読んでから作業してもらう 日記はエージェントに書いてもらい、自分は話しかけるだけ やったこと、考えたこと、レビューした PR、だれの返事待ちか……と仕事の中身がそのまま入るので、 リモートには push せず、ノート PC の中だけで使っています 🔒 Claude Code Projects を知っている人だと、「それに近いものを自分で作ったのかな」と思うかもしれません。日付ごとに分けて日記をつけたり、待ちを分類して見える化したりと、自分用のルールを細かく書けるようにしています。Codex、Claude Code、Cursor のどれからでも、同じ日記とルールを読んで続きから再開できるのも、タスクに合わせていろいろなモデルを使いたい自分には合っていました。 1 日を 1 つのチャットから始める 工夫したこと：1 日 1 つ、何でも話しかけるチャットを作る 使い方の中心は、日付ごとにこのリポジトリのチャットを 1 つ作って、その日の相談も記録も、まずそこに話しかけることです。 前の日の終業時に、次の勤務日のチャットが用意される 前の日に「今日はここまで」と言うと、終業時刻を記録して、次の勤務日のチャットと日記を用意してくれます。 次の朝、用意されたチャットで「おはよう」と送ると、次のことをまとめてやってくれます🌞 前の勤務日の残タスクを案内して、日記の待ちや候補に入れる 自分宛てのレビュー依頼と、Linear [3] の今のスプリントの担当タスクを取ってきて、作業候補を理由付きで提案する 朝会で話す内容を 3 つくらいにまとめる 日中は「これやった」「これ記録して」と話しかけるだけで、日記に追記してくれます。 レビュー依頼は、いまは C",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "kuno",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/mixi/articles/0c2e03581ff7cb",
+        "source": "hatena",
+        "count": 17
+      }
+    },
+    "usage-e4634d6e481fec57": {
+      "id": "usage-e4634d6e481fec57",
+      "kind": "usage",
+      "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+      "source": "hn",
+      "host": "www.xda-developers.com",
+      "language": "en",
+      "publishedAt": "2026-12-21T15:30:17Z",
+      "published": "2026-12-21T15:30:17Z",
+      "metrics": {
+        "observedAt": "2026-12-25T23:58:34.339Z",
+        "hb": 0,
+        "hnPoints": 197,
+        "hnComments": 121
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T23:58:34.339Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "By Adam Conway Published Dec 21, 2026, 10:30 AM EST I’m Adam Conway, an Irish technology fanatic with a BSc in Computer Science and I'm XDA’s Lead Technical Editor. My Bachelor’s thesis was conducted on the viability of benchmarking the non-functional elements of Android apps and smartphones such as performance, and I’ve been working in the tech industry in some way or another since 2017. In my spare time, you’ll probably find me playing Counter-Strike or VALORANT, and you can reach out to me at adam@xda-developers.com , on Twitter as @AdamConwayIE , on Instagram as AdamConwayIE , or u/AdamConwayIE on Reddit. Sign in to your XDA account Pangram advertises a false-positive rate of just 1 in 10,000. I randomly selected 19 articles of my own writing in 2025, and six contained passages it identified as AI-generated. In our testing, we discovered that changing a single year, replacing apostrophes, or copying and pasting text using Pangram's own copy button could dramatically change the results. Over three months, I built my own AI detectors using parts of Pangram's published methodology. I discovered that both inadvertently learned to use chronological information in their assessment of authorship. I was able to use these to predict some of Pangram's behaviour, and they made it possible for me to demonstrate how an 806-word article copied directly from ChatGPT could be identified as 100% human-written with high-confidence. Pangram understandably prefers false negatives over false ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Adam Conway",
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51023662",
+        "source": "hn",
+        "count": 121,
+        "points": 197
+      }
+    },
+    "usage-7417e680d13a51ca": {
+      "id": "usage-7417e680d13a51ca",
+      "kind": "usage",
+      "title": "「脆弱性の Issue は上がるのに直す時間がない」を仕組みで解決する ── Trivy と Claude Code による自動修正",
+      "url": "https://qiita.com/hikaruakashi0730/items/80805dfc92cc2cfb6001",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-21T11:01:19+09:00",
+      "published": "2026-12-21T11:01:19+09:00",
+      "metrics": {
+        "observedAt": "2026-12-25T23:58:34.339Z",
+        "hb": 15,
+        "likes": 7,
+        "saves": 3
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-25T00:14:06.916Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "この記事でわかること 脆弱性の Issue が上がっても対応が進まない理由 Trivy を GitHub Actions で毎日実行し、脆弱性ごとに Issue を同期する仕組み Claude Code のスケジュール済みタスクで Issue を 1 件ずつ直し、ドラフト PR にする流れ AI の修正を確かめられる形で受け取るために、修正スキル sec-fix-dependencies に書いたこと はじめに 依存パッケージの脆弱性は、スキャナを入れれば見つかります。難しいのはその後——見つかった脆弱性を、本業の開発と並行して直し続けることです。 この記事では、脆弱性の Issue が上がっても対応が追いつかない状況を課題として整理し、検知から修正 PR の作成までを自動で進む仕組みにした事例を紹介します。 状況と課題 脆弱性への最も素直な対応は、スキャナで見つけて Issue を作り、開発チームに知らせて人が直すことです。検出が少ないうちは、これで十分機能します。しかし、アプリと依存パッケージが増えるにつれて、Issue は上がっても対応が追いつかなくなります。 検知が遅れる 脆弱性は日々公開されます。スキャンの間隔が長いと、公開されてから検知するまでの間、脆弱な版が使われ続けることになります。 ここで解消したいのは、 公開から検知までの間が空く という課題です。 検出結果から作業を始められない スキャナの出力は、検査した対象（lock ファイルやディレクトリ）ごとにまとまっています。1 つの脆弱性が複数の場所で見つかることもあれば、1 つの lock ファイルに複数の脆弱性が並ぶこともあります。 この形のままでは、「何をどの版に上げれば終わりか」「どれが直ったか」を人が読み解くことになります。対象ごとに Issue を作ると、1 件の中に別々の作業が混ざり、何をどう直したかを追えません。 ここで解消したいのは、 検出結果が、そのまま作業の単位になっていない という課題です。 直す時間が本業と取り合いになる 脆弱性を 1 件直すには、検出の再現、影響範囲の調査、版上げ、ビルドとテスト、PR の作成が要ります。どの作業にも、本業の開発とは別に時間を取る必要があります。 締め切りのある機能開発と並ぶと、脆弱性の対応は後回しになります。Issue が溜まるほど、どこから手を付けるかを決めるだけでも時間がかかります。 ここで解消したいのは、 修正が人の空き時間に依存している という課題です。 AI に直させても、確かめ直す負担が残る 修正を AI に任せれば、手は空きます。しかし、「本当に直ったのか」「ほかを壊していないか」を人が一から確かめ直すなら、負担は修正からレビューに移るだけです。 AI の「直しました」「テストが通りました」という報告だけでは、レビューする側は根拠を自分で確かめ直すしかありません。 ここで解消したいのは、 AI の修正を、確かめられる形で受け取れない という課題です。 まとめると 課題 素直なやり方で起きること 検知が遅れる 公開から検知まで、脆弱な版が使われ続ける 検出結果から作業を始められない 何をどう直せば終わりかを、人が読み解く 直す時間が本業と取り合いになる 本業が忙しいと後回しになり、Issue が溜まる AI の修正を確かめられない 修正の負担がレビューに移るだけになる 4 つの課題は、検知から修正までのどの段も人が時間を割くことを前提にしている——という同じ構造から生まれています。 打った手 検知から修正 P",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "hikaruakashi0730",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/hikaruakashi0730/items/80805dfc92cc2cfb6001",
+        "source": "hatena",
+        "count": 15
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2777,
+      "downloads": 47052,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "pipeline_tag": "text-generation",
+      "likes": 1091,
+      "downloads": 18818,
+      "createdAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 5098,
+      "downloads": 210061,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "ok",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    }
+  ]
+}

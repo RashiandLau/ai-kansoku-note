@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "id": "hn-45cdc552181d",
+      "category": "models",
+      "headline": "ノートPCで動くオープンウェイトモデル、平均11.2カ月で最先端モデルの性能に追いつく",
+      "summary": "Epochの分析によると、2024年1月以降、メモリ48GBのMacBook Proに収まるオープンウェイトモデルのうち、性能が最も高いものが最先端モデルの水準に達するまでに平均11.2カ月かかった。性能はEpoch Capabilities Indexで比較した。分野別ではエージェントによるコーディングで差が小さく、外部情報を参照せずに世界の知識を問う課題で差が大きかった。"
+    },
+    {
+      "id": "japan-cdf6a80bb2d3",
+      "category": "japan",
+      "headline": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "summary": "ITmediaによると、電通は電通グループとdentsu Japan各社の約2万2600人が使うIT窓口と、電通の経理、法務、総務の窓口をMicrosoft Teamsに集約した。従業員はAIによる一次対応から担当者への相談までを同じ画面で行える。"
+    },
+    {
+      "id": "japan-1d7aab7addd3",
+      "category": "japan",
+      "headline": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "summary": "ITmediaは1月16日初出の日立製作所の阿部淳副社長へのインタビューを再掲した。阿部氏は鉄道や電力などの現場全体を一つのシステムと捉え、熟練者の暗黙知と設備の挙動をAIで扱い、現場の最適化を目指すと語った。"
+    },
+    {
+      "id": "japan-d66a7d07b6b0",
+      "category": "japan",
+      "headline": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "summary": "ITmediaは、東芝のメモリ事業を前身とするキオクシアの成長を追った2026年の取材記事をまとめた。データセンター向け需要を背景に最高益を更新した経緯や、時価総額が一時60兆円を超えて国内首位に立ったことを紹介している。"
+    },
+    {
+      "id": "japan-04d0f0b08ee0",
+      "category": "japan",
+      "headline": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "summary": "ITmediaは富士通の時田隆仁社長に日本のフィジカルAI戦略を聞いた1月13日の記事を再掲した。富士通は2025年10月にNVIDIAとの戦略的提携を発表し、時田氏は両社でフィジカルAIの中核を開発する方針を示した。"
+    },
+    {
+      "id": "japan-b7d462fa592e",
+      "category": "japan",
+      "headline": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+      "summary": "＠ITは、Ciscoのエンジニアが検証環境の配線前にネットワーク設計をClaudeに見せた事例を紹介した。Claudeがルーターとスパインスイッチの直結を指摘し、エンジニアは外部接続に専用のリーフスイッチを使う構成に改めた。"
+    },
+    {
+      "id": "usage-9412ca46d9d9d8ec",
+      "category": "usage",
+      "headline": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする",
+      "summary": "筆者はリバースエンジニアリングの競技会Flare-On Challengeの結果をもとに、マルウェア解析の仕事の変化を報告している。現在のアナリストの役割は、AIが安全にフォレンジックを行える環境を整えることだと述べている。"
+    },
+    {
+      "id": "usage-97f6504c2a7fee17",
+      "category": "usage",
+      "headline": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "summary": "筆者は個人で開発するToDoアプリのタスクをすべてClaude Projectに送っていると報告している。継続する会話に依頼を追加すると、Claudeが作業を振り分け、並行して進めながら進捗を管理するという。"
+    },
+    {
+      "id": "usage-4be4aacc894c0040",
+      "category": "usage",
+      "headline": "さよならローカルCLI、Claude Projectsへようこそ",
+      "summary": "筆者はBoris氏の投稿をきっかけにClaude Projectsを使い始め、スマートフォンでの操作や音声入力がしやすくなったと報告している。メインの会話で目標を伝えると、Project Coordinatorが要件を分解し、クラウド上で複数のスレッドを並列に起動するという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "kalil0321のreverse-api-engineerは、Webサイトが実際に使うエンドポイントに対応した型付きAPIクライアントを生成する。Claude CodeやCodexなどで使える。"
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "ThysraelのHorizonはフィードやフォーラムから記事を集め、重複を取り除く。背景情報やコミュニティの議論を添え、英語と中国語で毎日のニュースをまとめる。"
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "nextlevelbuilderのui-ux-pro-max-skillは、複数のプラットフォームに対応するUI設計用のAIスキル。プロジェクトの要件を分析し、デザインシステムを生成する。"
+    },
+    {
+      "id": "trending-f24acf4da159",
+      "summary": "google-geminiのdemolabはGeminiのデモを作成、再現するためのスキルやプロンプト、スクリプトを収録する。スキルは個別にもプラグイン一式でも導入できる。"
+    },
+    {
+      "id": "trending-9dd1adbb78c7",
+      "summary": "future-agiのFuture AGIは、LLMやAIエージェントを使うアプリの動作を追跡し、評価やシミュレーションを行う。自前の環境で運用できる。"
+    }
+  ]
+}

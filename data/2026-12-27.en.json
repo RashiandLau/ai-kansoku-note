@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "id": "hn-45cdc552181d",
+      "category": "models",
+      "headline": "Laptop-sized open models match frontier AI performance after 11.2 months on average",
+      "summary": "Epoch reports that since January 2024, the best open-weight models that fit on a 48GB MacBook Pro took an average of 11.2 months to match frontier scores on the Epoch Capabilities Index. The gap was smaller in agentic coding than in tests of world knowledge without online access."
+    },
+    {
+      "id": "japan-cdf6a80bb2d3",
+      "category": "japan",
+      "headline": "How Dentsu brings employee inquiries into Teams with AI support for about 22,000 people",
+      "summary": "ITmedia reports that Dentsu combined an IT help desk serving about 22,600 people with its accounting, legal and general affairs desks in Microsoft Teams. Employees can get an initial AI response and speak to a staff member on the same screen."
+    },
+    {
+      "id": "japan-1d7aab7addd3",
+      "category": "japan",
+      "headline": "Hitachi vice president Abe discusses a 20 trillion yen physical AI market and passing on tacit knowledge",
+      "summary": "ITmedia republished its Jan. 16 interview with Hitachi vice president Abe. He said Hitachi aims to use AI to optimize operations at sites such as railways and power facilities by treating each site as a single system that incorporates expert knowledge and equipment behavior."
+    },
+    {
+      "id": "japan-d66a7d07b6b0",
+      "category": "japan",
+      "headline": "Why Kioxia, formerly Toshiba Memory, draws attention and posts record profits, in a roundup of reports",
+      "summary": "ITmedia collected its 2026 reporting on how Kioxia grew as AI drove demand for memory. The coverage traces record profits fueled by data center demand and a market value that briefly topped 60 trillion yen, the highest in Japan."
+    },
+    {
+      "id": "japan-04d0f0b08ee0",
+      "category": "japan",
+      "headline": "Fujitsu president sees physical AI as Japan’s opportunity and teams up with NVIDIA to build its brain",
+      "summary": "ITmedia republished a Jan. 13 interview with Fujitsu president Tokita on Japan’s prospects in physical AI. Fujitsu announced a strategic partnership with NVIDIA in October 2025, and Tokita said the companies would jointly develop the core technology for physical AI."
+    },
+    {
+      "id": "japan-b7d462fa592e",
+      "category": "japan",
+      "headline": "What work and technical skills remain for infrastructure engineers as AI takes on more tasks?",
+      "summary": "According to @IT, a Cisco engineer asked Claude to review a network design before wiring a test environment. After Claude flagged direct connections between routers and spine switches, the engineer revised the design to use dedicated border leaf switches for external connections."
+    },
+    {
+      "id": "usage-9412ca46d9d9d8ec",
+      "category": "usage",
+      "headline": "I feel like AI has already taken the malware analysis work I relied on for a living",
+      "summary": "The author draws on results from the Flare-On Challenge to describe how malware analysis has changed. In the author’s view, analysts now need to create an environment where AI can safely conduct forensic investigations."
+    },
+    {
+      "id": "usage-97f6504c2a7fee17",
+      "category": "usage",
+      "headline": "I revisit Claude Project after its update and explain how to use it",
+      "summary": "The author reports sending every task for a personal to-do app to Claude Project. As requests arrive in one ongoing conversation, Claude divides up the work, runs tasks in parallel and tracks progress, the author says."
+    },
+    {
+      "id": "usage-4be4aacc894c0040",
+      "category": "usage",
+      "headline": "Goodbye, local CLI. Hello, Claude Projects",
+      "summary": "The author tried Claude Projects after reading a post by Boris and found it easier to work on a phone and use voice input. According to the author, the Project Coordinator breaks a goal from the main conversation into requirements and starts multiple cloud threads in parallel."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-7c297d14c8b3",
+      "summary": "According to kalil0321, reverse-api-engineer generates a typed API client for the endpoints a website uses. It works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "Thysrael’s Horizon collects and filters stories from feeds and forums, removing duplicates. It produces daily briefings in English and Chinese with background information and community discussion."
+    },
+    {
+      "id": "trending-845dff761b29",
+      "summary": "The ui-ux-pro-max-skill project from nextlevelbuilder supports interface design across platforms and frameworks. Its Design System Generator analyzes project requirements and creates a design system to match."
+    },
+    {
+      "id": "trending-f24acf4da159",
+      "summary": "The Gemini team’s demolab repository contains skills, prompts and scripts for building and reproducing Gemini demos. Developers can install individual skills or the full DemoLab plugin."
+    },
+    {
+      "id": "trending-9dd1adbb78c7",
+      "summary": "The future-agi project provides tracing, evaluations and simulations for applications that use language models and AI agents. Teams can host the open-source platform themselves."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T23:50:48.868Z",
+  "top": "hn-eff873841054",
+  "selected": [
+    "hn-eff873841054",
+    "hn-460595537776",
+    "hn-3cfe295f2302",
+    "japan-60835ab1d780",
+    "japan-f4a5ec3b6108",
+    "japan-84f86292c71d",
+    "japan-db3c5541ce37",
+    "usage-a2e454f5d15b4ecb",
+    "usage-f1090ddab4962356",
+    "usage-3e6eec9516283fe2",
+    "trending-b6bb9341088f",
+    "trending-eeed1c410282",
+    "trending-a00764589e23",
+    "trending-359808d7ce0b",
+    "trending-66b92a445ef3"
+  ],
+  "items": {
+    "hn-eff873841054": {
+      "id": "hn-eff873841054",
+      "kind": "hn",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "published": "2026-12-27T09:16:39.000Z",
+      "metrics": {
+        "points": 491,
+        "num_comments": 246
+      },
+      "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+      "ogTitle": "Outsmarted by AI? “Gyurareru” Selected as One of Japan’s Words of 2026 | Nippon.com",
+      "ogDescription": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
+      "excerpt": "Author: Nippon.com Staff + Published: Dec 17, 2026 Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI. Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI. The verb gyurareru combines the gyu sound from the second syllable of “singularity,” the theoretical point where AI surpasses all human intelligence, with the Japanese passive verb suffix - rareru , which implies being on the receiving end of an (often unwanted) action. The term recently gained traction as internet slang. AI’s rapid improvement has increased its presence in people’s daily lives. Search for something online, and it anticipates users’ needs, offering up more information than they asked for. Tasked with crunching data or putting together a presentation, go the promises, it can get the job done faster and more efficiently than a human ever could. The dictionary editors offered the following example sentences: ( Sonnan ja, AI ni mata gyurareru zo. ) Keep working like that, and AI is going to show you up again. いくらプログラミングを学んで手に職を付けたとしても詰まるところギュられるだけだ ( Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da .) No matter how much programming you learn to build a marketable skil",
+      "objectID": "51072023",
+      "points": 491,
+      "num_comments": 246,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51072023",
+        "count": 246,
+        "points": 491
+      }
+    },
+    "hn-460595537776": {
+      "id": "hn-460595537776",
+      "kind": "hn",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "published": "2026-12-27T13:29:24.000Z",
+      "metrics": {
+        "points": 333,
+        "num_comments": 264
+      },
+      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "ogTitle": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "ogDescription": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+      "excerpt": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it. We used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft . Growth in Nvidia chips’ EUV use has slowed each year, from more than 4× in 2024 to an estimated 1.7× in 2026, but remains well ahead of the growth in the world’s EUV capacity (1.25× in 2026). Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license. The chart shows the estimated share of the world’s EUV litho",
+      "objectID": "51073598",
+      "points": 333,
+      "num_comments": 264,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51073598",
+        "count": 264,
+        "points": 333
+      }
+    },
+    "hn-3cfe295f2302": {
+      "id": "hn-3cfe295f2302",
+      "kind": "hn",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News",
+      "published": "2026-12-27T19:28:49.000Z",
+      "metrics": {
+        "points": 143,
+        "num_comments": 75
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51077249",
+      "points": 143,
+      "num_comments": 75,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51077249",
+        "count": 75,
+        "points": 143
+      }
+    },
+    "japan-60835ab1d780": {
+      "id": "japan-60835ab1d780",
+      "kind": "japan",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-27T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/28/cover_news019.jpg",
+      "ogTitle": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "ogDescription": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 ＠ITでは、アプリケーション開発やAI、セキュリティ、クラウド、ネットワーク、サーバ＆ストレージなど、ITに関わるさまざまなテーマの記事を日々取り上げています。こうした中で、どのような動向や技術が関心を集めたのでしょうか。 本稿では2026年に公開された記事の中から、「AI」分野で特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 Googleは、実験的AIブラウザ「Disco」と「Gemini 3」でタスク支援Webアプリを自動生成する「GenTabs」機能を発表した。 「技育祭2025【秋】」にひろゆき氏が登壇。学生からの「AIに職を奪われるか」「SIerはオワコンか」といった質問に、現役エンジニアの視点で回答した。「コーディングはAIができる」「大企業を目指せ」など、生成AI変革期におけるキャリア形成について語られた、忖度（そんたく）なしのリアルな助言をレポートする。 Gemma 4を手元で使ってみると、翻訳や要約ならローカルLLMでも十分に実用的だと感じた。モデル選び、GPU選び、Macや専用AIマシンの価格感まで、個人が無理なく始めるための判断材料を整理する。 Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。 全社にAIを導入しても、実際に使われなければ効果は生まれない。「Microsoft 365 Copilot」を社内導入した富士通は、どのようにしてAI活用を全社に定着させ、日常業務の変革につなげたのか。 2026年上半期に＠ITで公開された記事の中から、AI系の話題で特に注目を集めた5本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 生成AIとの対話で「期待通りの回答が得られない」原因の多くは指示の曖昧さにある。本Tech TIPSでは、Google Geminiから的確な回答を引き出すためのフレームワーク「RSFC（役割・状況・形式・条件）」を解説する。基本構成に加え、思考プロセスの指定や自己チェックなど、実務ですぐに役立つ実践的なテクニックを紹介しよう。 ソニー生命保険が全国の中高生1000人を対象に実施した「中高生が思い描く将来についての意識調査2026」の結果を公表した。中高生の将来なりたい職業の上位10位などが明らかになった。 Anthropicのオンライン講座「Anthropic Academy」に、Claude Codeの重要機能「エージェントスキル（Agent Skills）」を解説する新コースが追加された。約22分の動画で、AIエージェントの新しい開発スタイルを学べる講座の内容を整理し、技術の背景も含めて紹介する。 GPT-5.5は、ベンチマークだけを見れば絶対王者ではない。それでも開発者が熱狂する理由を、Codexとの組み合わせ、トークン効率、そして“最後まで自走する力”から整理する。 2026年には、生成AIの技術動向に加えて、AIがこれまでのIT関連業務に及ぼす影響にも関心が集まりました。エンジニアやIT担当者にとって重要なのは、新しいAIの機能や性能を知るだけではなく、AIを自社の業務にどう生かすか、AIの影響を踏まえて自身のキ",
+      "description": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-f4a5ec3b6108": {
+      "id": "japan-f4a5ec3b6108",
+      "kind": "japan",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-27T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news105.jpg",
+      "ogTitle": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "ogDescription": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+      "excerpt": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。 「新しい技術を生み出すことと、これを社会の中で安全に使い続けられるということは全く違います」 公共システムのエンジニアとして長く働いた日立製作所（以下、日立）の細矢良智氏（執行役常務、AI＆ソフトウェアサービスビジネスユニットCEO）は、自身の経験からこう語った。AIが設備を自律的に動かすようになると、サイバー攻撃の被害は情報漏えいだけでは済まず、設備や社会インフラの停止に及ぶ。AIの活用だけでなく、守りの強化も必要なのはこのためだと細矢氏は話す。 変圧器などの電力設備や鉄道車両を手掛ける日立は2026年12月11日、報道関係者向けの説明会「AI & Security Strategy Update Session」を会場とオンラインで開いた。現場の自律化を促すフィジカルAIを成長を切り開く「剣」、サイバーセキュリティを社会インフラを守る「盾」と呼び、両輪で強化する方針を示した。同日にはAIスタートアップのSakana AIとの提携も発表した。 フィジカルAIとサイバーセキュリティの成果は、デジタルサービス群「HMAX」に取り込む。HMAXは、日立が自社の工場や鉄道事業で試して得た知見を顧客向けに仕立てたサービス群だ。HMAX事業の2026年度の売上収益は前年度比70％増の5100億円、調整後EBITA率は22％を見込む。 「AIがこれほど電気を使って、電力は足りるのか」――。2025年の説明会でこう問われ、自身も同じ疑問を抱いたと明かすのが黒川亮氏（Chief Lumada Business Officer 兼 HMAX戦略統括室長 兼 VP AI Strategy）だ。 この1年、工場の自動化や自律化の投資効果を検証するため、欧州を中心に日立グループの工場を回った。そこで見たのは、変圧器や開閉装置の注文が途切れない現場だった。これらを手掛ける日立のエナジー事業は、10兆5000億円の受注残を抱える。 「問題は、AIを使ってどう注文をさばくか。工場のエグゼキューションです」（黒川氏） 日立が工場で重視する指標は、一定時間内にどれだけの製品を送り出せるかを表すスループットだ。エナジー事業では20％の向上を掲げ、搬送、組み立て、検査にまたがる生産改革を進めている。 黒川氏は、スイスの工場で生産に支障が出た場合に、AIエージェントがスウェーデン、ベトナム、韓国の拠点と連動して生産を指示する例を挙げた。 日立が世界に持つ製造拠点は200以上ある。大みか事業所（茨城県）や米国のヘイガーズタウン、オクラホマの各工場で培ったロボットによる品質検査や、現場を仮想空間に再現するデジタルツインの技術を、他工場でも使えるようにしている。 金属加工機械メーカーのアマダとは、生産スケジュールの立案や設備サポートをAIエージェントに任せる検証を進める。 ロボットの腕が障害物をよけて作業を続ける。人身事故につながりかねない場面になると、即座に停止する。黒川氏が見せた映像の一場面だ。 「安全は品質や需要やコストの全てに勝り、最優先される」（黒川氏） 日立はロボットを動かす制御系統と、安全を確保する系統を設計段階から分けている。通常はAIが出す指令を「制御バリア」が監視し、安全な範囲を外れそうなら動作を補正する。それでも危険が迫れば、AIから独立した安全装置が機械を止める",
+      "description": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。"
+    },
+    "japan-84f86292c71d": {
+      "id": "japan-84f86292c71d",
+      "kind": "japan",
+      "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-27T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/28/cover_news030.jpg",
+      "ogTitle": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "ogDescription": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+      "excerpt": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。 「Microsoft 365」の利用が社内に広がるにつれて、「Microsoft Teams」のチームや「SharePoint」のサイトの申請対応、作成、棚卸しといった管理業務の負担がIT部門の課題になる。 電力大手の九州電力は、約1万6000人が利用するMicrosoft 365の管理を自動化し、利用申請を受けてチームやサイトを用意する管理者の作業時間を月80時間から月20時間へ約75％削減した。AvePoint Japanの運用管理製品「AvePoint Cloud Governance」と「AvePoint Policies」を導入した。2026年8月20日時点で、Teamsのチーム数は約3200、SharePointのサイト数は約4400に上る。 AvePoint Japanの発表によると、九州電力では利用の拡大に伴い、「Microsoft Excel」をベースとした申請や台帳管理の負荷が増加していた。申請、承認、棚卸し、設定の統制は、属人的な管理や手作業に依存していた。利用者が申請してから使い始めるまでに、最大11日かかっていた。 九州電力は、権限の管理を強化しながら運用を効率化するため、2つの製品を採用した。Cloud GovernanceはTeamsやSharePointの申請、承認、作成、棚卸しなどを自動化する。Policiesは設定や権限を継続して監視し、組織のポリシーに沿わない設定を検知、修正する。 申請の窓口は「MyHub」に一本化した。TeamsやSharePointの申請、承認から作成、所有者の管理、メンバーやゲストの棚卸しまでを仕組み化し、承認後の払い出し（申請されたチームやサイトを作成して利用者に提供する作業）を自動化した。 この結果、払い出しにかかる管理者の作業時間は月80時間から月20時間に減った。申請から利用開始までに最大11日かかっていたが、導入後は即時に対応できるようになったという。 九州電力は2025年から生成AIアシスタント「Copilot」を全社で導入している。AIエージェントを全社で作成できるように「Copilot Agent Builder」の展開も検討していたが、エージェントの共有に伴ってSharePointのアクセス権が広がるなど、セキュリティのリスクへの対応が必要だった。 AvePoint Japanによると、九州電力はSharePointやTeamsのアクセス権を管理、統制することで、この課題に対処した。Copilot Agent Builderの展開開始から約1カ月半で、約2000のCopilotエージェントが作成された。 九州電力の情報通信本部共通システム改革グループは、ガバナンスを継続的に実践、維持できる仕組みとして定着させられたとし、「AIが参照するデータへのアクセス権がしっかり管理されているという安心感を得られた」とコメントしている。 九州電力は今後、「Microsoft Power Platform」やAIエージェントの利用拡大を見据え、ガバナンスの強化を検討する予定だ。 本稿は、AvePoint Japanが2026年12月22日に公開した プレスリリース を基に作成しました。 Copyright &copy; ITmedia, In",
+      "description": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。"
+    },
+    "japan-db3c5541ce37": {
+      "id": "japan-db3c5541ce37",
+      "kind": "japan",
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-27T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004409/10016025/2048",
+      "ogTitle": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "ogDescription": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。（1/2 ページ）",
+      "excerpt": "2026年も残すところあとわずかとなった。年末年始をゆっくり過ごすのも良いが、まとまった時間を使って、日々進化するAI技術や活用法を学んでみるのはいかがだろうか。 本記事では、26年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。 東京大学の松尾・岩澤研究室は、 LLMの概要や学習手法を解説した講義資料 を期間限定で無料公開している。25年10～11月にかけて開催した講義「大規模言語モデル（LLM）講座 2025 基礎編」で使ったもの。なお、公開終了日は明らかにしていない。 （関連記事： 東大松尾研が「LLM講座 基礎編」の講義資料を無料公開 期間限定で ） さくらインターネットも、 AIの基礎や同社のAIサービスについて学べる教材 を無料で公開している。独自検定「さくらのAI検定」向けのもので、教育・研修サービスなどを手掛けるzero to one（宮城県仙台市）のオンライン学習プラットフォームで提供する。 （関連記事： さくら、「AI検定」を開始 基礎を学べる教材も無料公開 ） 国立情報学研究所（NII）は、26年11月に開催した「第2回オープン大規模言語モデルシンポジウム」の 講演動画や資料 を公開している。NIIが手掛けるAIモデル「LLM-jp」の開発手法などを解説している。 （関連記事： 「オープンなAIモデル」に関する資料を無料公開、NII 「LLM-jp」の開発手法など解説 ） Preferred Networksが公開しているのは、同社のAIモデル「PLaMo 3.0 Prime」β版の 開発手法をまとめた資料 だ。同モデルを開発した際の工夫などを紹介している。 （関連記事： 初の“長考できる”国産LLM、どう開発？ 「PLaMo 3.0 Prime」の資料公開、PFN ） ITmedia AI＋の特集 「LLMはどこまで『国産』であるべきか？」 では、「国産」と呼ばれるAIモデルを取り上げた。第1回では、LLMのアーキテクチャやウェイト、学習などを解説し、国内ベンダーの立ち位置を整理している。 （関連記事： 「フルスクラッチ開発」って何？──LLMを“骨格”と“筋肉”に例えて国産モデルの現在地を整理する ） 米Anthropicは、「Claude Code」や「Claude Cowork」の使い方を学べる無料サイト 「Claude Academy」 を公開している。翻訳機能もあり、日本語にも対応している。 （関連記事： 「Claudeの使い方」を無料で学べる公式サイト登場 「Code」「Cowork」などサービスごとに解説 ） MIXIも、業務でAIを活用するための基本をまとめた 新卒エンジニア向けの研修資料 を公開している。26年度の技術研修で使ったもので、一部の講義は動画でも視聴できる。 （関連記事： MIXI、新卒エンジニア向け研修資料＆動画を無料公開 「実践的なAI活用術」を12科目で紹介 ） ディー・エヌ・エーとGO（東京都港区）、GOドライブ（東京都千代田区）は、 3社合同のAI勉強会の資料 を特設サイトで公開している。4月27日時点で100件以上を掲載していた。 （関連記事： DeNAやGOなど、AI勉強会の資料を無料公開中 累計100件超 ） サイバーエージェントが公開しているのは、論文の執筆にAIを活用する方法などを解説した AI研究に関する研修資料3種類 だ。同社の研究開発組織「AI Lab」が25年の研修で使ったものをまとめている。 （",
+      "description": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。"
+    },
+    "trending-b6bb9341088f": {
+      "id": "trending-b6bb9341088f",
+      "kind": "trending",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "published": "2026-12-27T23:50:48.868Z",
+      "metrics": {
+        "stars": 126627,
+        "starsToday": 1925,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/53bc19917dcbf7dfc190ff494d9aaf1a05766e9ef53880ccd775ee3f56452106/Panniantong/Agent-Reach",
+      "ogTitle": "GitHub - Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "ogDescription": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. - Panniantong/Agent-Reach",
+      "excerpt": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 English 日本語 한국어 Español Português (Brasil) العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎： 接上 Agent Reach 之后，你不用记任何命令，直接用大白话问 AI： 把这句话直接发给你的 Agent（安装和升级都是这一句话）： 支持远程 MCP 的 Agent，直接把这句话发给它——它会为你准备好配置并打开授权页面，由你确认授权后先做一次免费的连接检查（不会自动发起收费查询）： 用的是 ChatGPT / Claude 网页或 App 等不支持自动改配置的客户端？在平台的「连接器 / Apps」设置里手动添加远程 MCP 地址 https://agent-reach.ai/mcp/ 并完成 OAuth 授权即可，详见 网页版 Agent 接入指南 （也支持 HTTP API Key）。 需要抖音、TikTok、微信公众号/视频号等更多平台，或不想维护本地环境？ Agent Reach Cloud 额外提供 60+ 云端数据源 → 查看完整平台清单 。 关于登录：部分平台会直接复用你电脑上已有的登录。想换成某个特定账号（比如小号），跟 Agent 说一声就行。Agent 从不替你登录，也不会要你的密码。 ⚠️ PyPI 上叫 agent-reach 的包不是本项目，请勿从 PyPI 安装，只用 install.md 里的 GitHub 地址。 Agent Reach 装的所有东西（各渠道的工具、登录、设置）都放在你电脑上同一个文件夹里（ ~/.agent-reach/ ），不散落到别处。所以升级、管理、删除都很省事，一句话就行。 出了问题，Agent 会告诉你是哪个平台、什么原因、下一步怎么做。常见问题见 troubleshooting.md 。 跟 Agent 说\"卸载 Agent Reach\"。它会先列出要删的东西，你确认后再删。只删 Agent Reach 自己装的东西，你的其他文件和浏览器都不动。最后它会告诉你怎么删掉程序本身。 OpenCLI · bili-cli · boss-agent-cli · yt-dlp · Jina Reader · Exa 有相关合作，或者想加交流群，加我微信，或直接加入 Discord 社区： Bug 反馈和功能请求请用 GitHub Issues ，更容易跟踪。 Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。 Agent Skills Hub — 找 Claude 技能和 MCP 服务器，不用猜哪个安全：133,000+ 个条目全部安全分级、质量评分，每 8 小时刷新。 AtomGit 镜像 — Agent Reach 的 AtomGit 同步镜像，便于国内访问与克隆。",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python"
+    },
+    "trending-eeed1c410282": {
+      "id": "trending-eeed1c410282",
+      "kind": "trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "published": "2026-12-27T23:50:48.868Z",
+      "metrics": {
+        "stars": 20985,
+        "starsToday": 1578,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/3e6da1709c119dfec729ae61cf0ae1e3678551052fcda9bdab9ec6fe71f6afb3/Thysrael/Horizon",
+      "ogTitle": "GitHub - Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "ogDescription": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+      "excerpt": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English · 简体中文 · 日本語 · Français Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write. Pin a profile to a source, pass a candidate list, or let AI choose automatically. Want your own criteria? Copy a profile folder and edit Markdown—no Python changes required. Customize a profile → Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP ( client setup ). With Node.js 22.20+, insta",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python"
+    },
+    "trending-a00764589e23": {
+      "id": "trending-a00764589e23",
+      "kind": "trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "published": "2026-12-27T23:50:48.868Z",
+      "metrics": {
+        "stars": 87140,
+        "starsToday": 962,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c",
+      "ogTitle": "GitHub - opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ogDescription": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. - opendatalab/MinerU",
+      "excerpt": "Make complex documents AI-ready English · 简体中文 | Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro | Community Discord · WeChat Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data . Try the web demo or run MinerU locally . To choose between flash , basic , standard , and advanced , see the MinerU 4.x Parsing Tiers Guide for guidance on quality, speed, and resource trade-offs. Try MinerU in your browser without installing it locally: Ask your agent to read long documents a few pages at a time, check tables and formulas against the original, and cite the page or passage behind each answer. You can also convert a folder of PDFs, scans, and Office files to Markdown or structured JSON. Copy this request into your agent's chat. You can also install the Skill from your terminal. If npx is unavailable, save SKILL.md as mineru/SKILL.md in your agent's global skills directory. The Skill guides your agent through document tasks. The MinerU CLI runs them. To make MinerU your default for reading local documents, add that preference separately in your agent's settings. For one-time conversions, mineru-kit parse processes all PDF pages by default and needs no library service. The first run may download models. For library commands, start Doclib with mineru server start . The local parse server is initially disabled. For default-quality PDF and image reading, check mineru server status --json for standard or basic . If neither is available,",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python"
+    },
+    "trending-359808d7ce0b": {
+      "id": "trending-359808d7ce0b",
+      "kind": "trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published": "2026-12-27T23:50:48.868Z",
+      "metrics": {
+        "stars": 8934,
+        "starsToday": 770,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/3af10e86ea2424fbed7a4ad00675fc0d5a86f58dddf95ffa613d842b4c57ec45/0x0funky/agent-sprite-forge",
+      "ogTitle": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ogDescription": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+      "excerpt": "Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog ▶ Films: what is new in v1.1 (75 s) · what each AI can do (66 s) · the three games above (1:43) Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X or write to hello@suixu.ai . Codex, Grok or Antigravity can each do it alone. Claude Code directs very well but cannot paint, so it needs one of them beside it. Here four set-ups got the same finished sprite and the same request, a flying side kick. All they had to go by was ASF's guides: One sentence is enough as well. Each of these two otters, sprite and blow, was made by one AI alone from \"A stout otter lumberjack in a checked shirt with a big axe, true pixel art for a side-view action game: standing and breathing, and one heavy blow with the axe.\" Codex: 5 pictures, 13 minutes. Grok: 6 pictures and a clip, 30 minutes. One run each, so this shows what each set-up can do and is no ranking. The stage, the posts and logs, the light, the blow effects and the slow motion were added by us. To get our pick , sign",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python"
+    },
+    "trending-66b92a445ef3": {
+      "id": "trending-66b92a445ef3",
+      "kind": "trending",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-27T23:50:48.868Z",
+      "metrics": {
+        "stars": 8029,
+        "starsToday": 679,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979",
+      "ogTitle": "GitHub - sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "ogDescription": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from yo...",
+      "excerpt": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too? The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook . Same voice engine, same approve-before-publish flow. Pick whichever way you use Claude Code or Codex: To test a local clone before publishing changes: Note: Skills/Plugins require a paid Claude plan (Pro, Max, Team, or Enterprise) with code execution enabled. The tab switch in steps 5 and 7 is the part that trips people: syncing a marketplace puts the plugin in the catalog ( Discover ), not in your installed list ( Yours ). The + in step 6 sits on the plugin card itself, not beside a section heading. Or clone the repo and open it as your working directory — the skills activate with no plugin install, which is the route to use where /plugin is unavailable: The repo ships a .claude/skills/ mirror of symlinks, so Claude Code finds all 12 skills on its own. On Windows those symlinks check out as twelve one-line text files unless git can create them, which needs Developer Mode or an elevated shell plus git config core.symlinks true . Without that, a plain clone loads no skills at all. Either clone with symlinks enabled, or replace the mirror with directory junctions, which need no admin rights: Hermes",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python"
+    },
+    "usage-a2e454f5d15b4ecb": {
+      "id": "usage-a2e454f5d15b4ecb",
+      "kind": "usage",
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-26T01:10:17.381+09:00",
+      "published": "2026-12-26T01:10:17.381+09:00",
+      "metrics": {
+        "observedAt": "2026-12-27T23:50:48.868Z",
+        "hb": 83,
+        "likes": 49,
+        "saves": 11
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-26T23:39:55.837Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さなくなるための決定論的な仕組みと検証ループの話を私はしたかったんだ、と言いたいらしい。 poteto氏の話は一理あるが、それでも全自動でいい感じのプロダクトが完成する夢の話をしたいよね、という文脈でダークファクトリーという言葉が誕生したようです。 ダークとは、無人のため照明を消しても問題ない工場、という意味があるそうです。 この記事ではダークファクトリーについて最近考えている事をまとめます。 狭義のソフトウェアファクトリーはpoteto氏が存分に語ってくれている一方、ダークファクトリーの具体的な実装例はないので。 何故ダークファクトリーは実在しないのか 大前提poteto氏の意見の通りです、誰かが作ってくれたソフトウェアファクトリーなるプロダクトを導入しただけで全てが解決できる日はまだ来ていません。 その話は充分すぎるほどまとまっているので、私の意見をこの記事に書きます。 業務の完全自動化システムを具現化するには個々人の業務内容、こだわりと理想、培ってきた経験が異なるため、議論が成り立たない事にあるのではと考えています。 個々人の仕事は何が違うのか 個々人の業務内容、こだわりと理想、培ってきた経験は違う、という事は、それを設定可能な項目に落とし込んだ共通基盤を作れば、皆が使える自動業務推進システムが出来上がる事になります。 職業柄ソフトウェアエンジニアの例え話に寄りますが、仕事を抽象化して設定項目として定義する事を考えてみました。 この記事では各々が自分の仕事の自動化比率を向上させるための視座で考えています。 組織に適用させる上では考えかたが異なるかもしれません。 work profile まず、個々人の仕事はロールからして違います。 ソフトウェアエンジニアなのか、マネージャーなのか、経営層なのか、コーポレートスタッフなのか。 これらの違いをwork profileと呼ぶ事にします、work profileには下記のようなパラメータがあります。 ロール ソフトウェアエンジニアなのか、マネージャーなのか、具体的なプロダクトや業務内容を示しても良いです。 タスクの出どころ ソフトウェアエンジニアならGitHubでしょうか。 Slackでいい感じにやるように頼まれるかもしれません。 どこから仕事が舞い込んでくるのかを定義する事が全てのはじまりです。 ルーチン 毎週、毎日の定期的なルーチンワークがあるなら書いても良いでしょう。 任せてよい事、任せない事 チームの規模間によって、要件定義しながら実装する人もいれば、実装に専念する人もいるはずです。 作業ディレクトリ AIエージェントに任せるうえではgit cloneしたソースコードがどこに置いてあるかをメモしておくと良いです。 自走方針 会社の社風、組織の現状、自分のロールによって異なるはずです。 AIが本番環境へのデプロイ可否まで判断するのか、個々のPRのマージは人間が責任を持つのか。 コードレビューは人間の仕事なのか、CIで動いているエージェントの仕事なのか、 人間の代わ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "ito",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/ito/articles/a1631a5b666a67",
+        "source": "hatena",
+        "count": 83
+      }
+    },
+    "usage-f1090ddab4962356": {
+      "id": "usage-f1090ddab4962356",
+      "kind": "usage",
+      "title": "【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう",
+      "url": "https://techblog.ap-com.co.jp/entry/2026/12/25/175147",
+      "source": "hatena",
+      "host": "techblog.ap-com.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-25T17:51:47+09:00",
+      "published": "2026-12-25T17:51:47+09:00",
+      "metrics": {
+        "observedAt": "2026-12-27T23:50:48.868Z",
+        "hb": 42
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-26T23:39:55.837Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに この記事を書くきっかけ 前提事項 ターミナルで長い情報を確認するのは大変 Copilot CLIの会話をHTMLで見返す 調査結果をHTMLのレポートで読む IssueやPull RequestでもHTMLを共有する Issue artifacts Pull Request artifacts HTMLの活用で開発フローはどう変わる？ 1. 個人で調査し、内容を確認する 2. Issueで着手前の認識を揃える 3. Pull Requestでレビューに必要な情報を共有する 4. チームで使いやすい形式に育て、共有する Agent Skillsをチームで共有する 1. Copilot plugins 2. Agent Package Manager (APM) どちらを選ぶ？ まとめ ACS事業部のご紹介 はじめに こちらは エーピーコミュニケーションズ Advent Calendar 2026 21日目 の記事です。 （投稿が遅くなってしまいました…反省…） さて、GitHub Copilotに調査や実装をお願いすると、たくさんの情報を整理してくれます。自分では気づかなかった観点を提示してくれることもあり、とても便利ですよね。 一方で、情報が増えてくると、確認する側の私たちが大変になることもあります。長い会話をターミナルでさかのぼったり、IssueやPull Requestのコメントから必要な情報を探したりしているうちに、「もう少し見やすくならないかな」と思うことがありました。 そこで今回は、GitHub CopilotやGitHubの機能を使って、会話・調査結果・開発に関する情報をHTMLで見やすくする方法を紹介します。 さらに、それらをチームでの情報共有やレビューにつなげると、開発フローをどのように改善できそうかも考えてみます。 この記事を書くきっかけ AIを活用した情報の整理や共有について調べていたときに、以下の記事を拝見しました。 AIエージェントの作業結果、マークダウンで読むの辛くない？ →「HTML共有くん」を作りました Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 どちらも、AIの作業結果をHTMLにすることで「人が見やすい」「確認しやすい」形にする工夫が紹介されている記事です。この記事を考えるきっかけになりました。ありがとうございます。 それぞれの記事には、ここでは紹介しきれない活用例や工夫もありますので、ぜひ合わせてご覧ください。 前提事項 この記事では、Windows PC上のWSLでGitHub Copilot CLIを利用している前提でブログを記載していますが、Copilot ChatやCopilot Appでも利用可能な機能がほとんどです。 また、GitHub Copilot CLIの画面やコマンド、GitHubのプレビュー機能は、利用するバージョンや時期によって変わる場合があります。 また、組織の設定や権限によって利用できる機能が異なります。試す際は、最新の公式ドキュメントも確認してください。 ターミナルで長い情報を確認するのは大変 GitHub Copilot CLIを使っていると、調査結果や作業内容の説明、IssueやPull Requestの文案など、まとまった文章を確認する場面があります。 短いやり取りならターミナルでも十分ですが、長くなってくると、確認したい場所までさかのぼったり、情報のまとまりを探したりするのが少し大変です。 HTMLベース",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/techblog.ap-com.co.jp/entry/2026/12/25/175147",
+        "source": "hatena",
+        "count": 42
+      }
+    },
+    "usage-3e6eec9516283fe2": {
+      "id": "usage-3e6eec9516283fe2",
+      "kind": "usage",
+      "title": "【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
+      "url": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-22T14:53:32+09:00",
+      "published": "2026-12-22T14:53:32+09:00",
+      "metrics": {
+        "observedAt": "2026-12-27T23:50:48.868Z",
+        "hb": 0,
+        "likes": 49,
+        "saves": 22
+      },
+      "route": "B",
+      "firstQualifiedAt": "2026-12-23T00:28:28.000Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに 生成AIのAPIは、使った分だけ料金がかかります。 だから、バグで呼びすぎても、請求を見るまで気づけないかもしれません。 そこで、Amazon Bedrockの呼び出しをNew Relic AI Monitoringで記録して、わざとコストを暴走させてみました。 暴走を始めてから約4分で、アラートのメールが届きました。 原因を直すとコストは約91%減り、モデルも変えると約95%減りました。 ただ、最初の暴走ではメールが届かず、その日はあきらめて寝ています。 うまくいった話と一緒に、メールが来なかった理由も書きます。 試したこと AWS CloudShellでPythonのスクリプトを動かし、Amazon Nova Liteを呼びました。 New Relicは無料アカウントです。 スクリプトには、3つの動きを用意しました。 動き 内容 回数 平常時 短い質問を15秒おきに投げる 40回 暴走 要約のたびに、それまでの会話履歴を全部送り直す 30回 修正後 同じ要約を、履歴なしで投げる 30回 暴走は、会話履歴を消し忘れたバグのつもりです。 計測のために足したコードは少しだけです。 New RelicのPythonエージェントを初期化してから、boto3を読み込みます。 import newrelic.agent newrelic . agent . initialize () import boto3 # エージェントの初期化後に読み込む @newrelic.agent.background_task ( name = \" bedrock-summary \" ) def call ( client , messages ): # どの機能の呼び出しかを、あとで見分けるための目印 newrelic . agent . add_custom_attribute ( \" llm.feature \" , \" summary-batch \" ) return client . converse ( modelId = \" amazon.nova-lite-v1:0 \" , messages = messages , inferenceConfig = { \" maxTokens \" : 500 }, ) llm.feature という目印を付けておくと、使ったお金を機能ごとに集計できます。 あとで原因を探すときに使います。 すぐ終わるスクリプトでは、最初に register_application() 、最後に shutdown_agent() も呼びます。 接続を待たずに終わると、データを送れないことがあるためです。 191回の呼び出しが、全部記録されていた AI MonitoringのAI Tracesを開くと、呼び出しが1回ずつ並んでいました。 合計は191件で、全部の実験で呼んだ回数と一致しました。 トークンの多い順に並べると、1回で35,325トークンも使った呼び出しが一番上に来ます。 RequestとResponseが空欄なのは、不具合ではありません。 Pythonエージェントのv14.3.0からAI Monitoringは最初から有効ですが、プロンプトと応答の本文は、設定を変えない限り送られません。 中身を外へ出さなくても、使った量はわかります。 金額は、NRQLで計算する 私が見た画面と公式ドキュメントの範囲では、AI Monitoringに出るのはトークン数で、ドルの金額ではありませんでした。 だから、New Relicのクエリ言",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "KyoyaNishida"
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 2959,
+      "downloads": 52407,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 625,
+      "downloads": 12050,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "pipeline_tag": "text-generation",
+      "likes": 1222,
+      "downloads": 22136,
+      "createdAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    }
+  ]
+}

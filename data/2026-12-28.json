@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "id": "hn-eff873841054",
+      "category": "industry",
+      "headline": "三省堂、AIに追い抜かれることを表す「ギュられる」を2026年の言葉に選出",
+      "summary": "Nippon.comによると、三省堂の辞書編集者が2026年の言葉にギュられるを選んだ。シンギュラリティのギュに受け身のられるを付けた動詞で、AIに先を越されることを指す。"
+    },
+    {
+      "id": "hn-460595537776",
+      "category": "industry",
+      "headline": "NvidiaのAIチップ、世界のEUV露光能力の6〜9％を使用とEpochが推計",
+      "summary": "Epochの推計によると、NvidiaのAIチップ生産が世界のEUV露光能力に占める割合は、2023年の約1％から2026年には6〜9％に上昇した。露光回数は約70万回から約1300万回に増え、増加分の約6割を広帯域メモリ（HBM）が占めた。"
+    },
+    {
+      "id": "hn-3cfe295f2302",
+      "category": "industry",
+      "headline": "AI関連債務の保険料が急騰し、過去最高に",
+      "summary": "FTによると、AI関連の債務に保険をかける費用が急騰した。保険料は過去最高水準に達したという。"
+    },
+    {
+      "id": "japan-60835ab1d780",
+      "category": "japan",
+      "headline": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "summary": "＠ITは、2026年に公開したAI関連記事からアクセスや反響を基に10本を選び、ランキングにまとめた。学生からの質問にひろゆき氏が答えたキャリア相談や、富士通がMicrosoft 365 Copilotを社内に定着させた事例を紹介している。"
+    },
+    {
+      "id": "japan-f4a5ec3b6108",
+      "category": "japan",
+      "headline": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "summary": "ITmediaによると、日立製作所は12月11日にSakana AIとの提携を発表し、フィジカルAIとサイバーセキュリティをともに強化する方針を示した。ロボットの制御系統と安全系統を分け、危険が迫るとAIから独立した安全装置が機械を止める。"
+    },
+    {
+      "id": "japan-84f86292c71d",
+      "category": "japan",
+      "headline": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "summary": "AvePoint Japanによると、九州電力は申請窓口をMyHubに集約し、承認後にTeamsのチームやSharePointのサイトを自動で作成するようにした。管理者が作成に費やす時間は月80時間から20時間に減ったという。"
+    },
+    {
+      "id": "japan-db3c5541ce37",
+      "category": "japan",
+      "headline": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "summary": "ITmedia AI＋は、年末年始にAIを学べる無料の資料や動画を12点紹介した。東京大学の松尾・岩澤研究室が期間限定で公開するLLMの講義資料や、国立情報学研究所がLLM-jpの開発手法を解説する講演動画などを取り上げた。"
+    },
+    {
+      "id": "usage-a2e454f5d15b4ecb",
+      "category": "usage",
+      "headline": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "summary": "筆者は、業務の完全自動化を難しくする要因として、個人ごとに仕事内容や経験、理想が異なる点を挙げている。ソフトウェアエンジニアを例に、こうした違いを共通基盤の設定項目として表す方法を考察している。"
+    },
+    {
+      "id": "usage-f1090ddab4962356",
+      "category": "usage",
+      "headline": "【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう",
+      "summary": "筆者はGitHub Copilot CLIでの長い会話や調査結果をHTMLで読み返す方法を紹介している。GitHubのIssueやPull RequestでHTMLを共有し、着手前の確認やレビューに使う手順も説明している。"
+    },
+    {
+      "id": "usage-3e6eec9516283fe2",
+      "category": "usage",
+      "headline": "【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
+      "summary": "筆者はAmazon Bedrockで要約のたびに会話履歴を全て送り直し、コストが急増する状況を再現した。初回は通知が届かなかったが、再試行では約4分でNew Relicの警告メールが届き、履歴の再送をやめるとコストが約91％減ったと報告している。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-b6bb9341088f",
+      "summary": "PanniantongのAgent-Reachは、AIエージェントがYouTubeやRedditなどを検索し、内容を読み取るためのCLI。Claude CodeやCodexにローカルで導入できる。"
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "ThysraelのHorizonは、フィードやフォーラムから記事を集め、重複を除いて英語と中国語の日報を作る。記事の種類ごとに評価基準や出力形式をMarkdownで設定できる。"
+    },
+    {
+      "id": "trending-a00764589e23",
+      "summary": "opendatalabのMinerUは、PDFや画像、Office文書をMarkdownや構造化したJSONに変換する。CLIでフォルダ内の文書をまとめて処理できる。"
+    },
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "0x0funkyのagent-sprite-forgeは、文章の指示から2Dゲームのキャラクターや動き、マップを作るエージェント向けスキル集。ブラウザで遊べるゲームも生成する。"
+    },
+    {
+      "id": "trending-66b92a445ef3",
+      "summary": "sergebulaevのlinkedin-skillsは、LinkedInの投稿やコメント、返信を下書きするClaude CodeとCodex向けのスキル12種を収録する。公開前に利用者の承認を待つ。"
+    }
+  ]
+}

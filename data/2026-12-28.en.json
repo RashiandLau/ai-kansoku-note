@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "id": "hn-eff873841054",
+      "category": "industry",
+      "headline": "Sanseidō picks ‘gyurareru,’ meaning to be outdone by AI, as its 2026 word of the year",
+      "summary": "Nippon.com reports that editors at dictionary publisher Sanseidō chose a verb that describes being overtaken by AI. It combines the second syllable of the Japanese term for singularity with the passive suffix -rareru."
+    },
+    {
+      "id": "hn-460595537776",
+      "category": "industry",
+      "headline": "Epoch estimates Nvidia AI chips use 6% to 9% of global EUV capacity in 2026, up from about 1% in 2023",
+      "summary": "Epoch estimates that making Nvidia AI chips took about 13 million extreme ultraviolet exposures in 2026, up from about 700,000 in 2023. It attributes about 60% of the increase to high-bandwidth memory."
+    },
+    {
+      "id": "hn-3cfe295f2302",
+      "category": "industry",
+      "headline": "Cost of insuring AI debt surges to a record high",
+      "summary": "The FT reports a sharp rise in the cost of insuring AI debt. The cost has reached its highest level on record, the report says."
+    },
+    {
+      "id": "japan-60835ab1d780",
+      "category": "japan",
+      "headline": "AI reshapes IT careers as ‘SIers will decline’ and Fujitsu’s 90%-plus Copilot use draw attention",
+      "summary": "Japanese publication @IT ranked 10 of its 2026 AI stories by traffic and reader response. They include career advice for students from Hiroyuki and an account of how Fujitsu made Microsoft 365 Copilot part of daily work."
+    },
+    {
+      "id": "japan-f4a5ec3b6108",
+      "category": "japan",
+      "headline": "Why Hitachi teams up with Sakana AI and how it guards against shutdowns in physical AI systems",
+      "summary": "ITmedia reports that Hitachi announced a partnership with Sakana AI on December 11 and outlined plans to strengthen physical AI and cybersecurity. Hitachi separates robot controls from safety systems so an independent device can stop machinery if danger persists."
+    },
+    {
+      "id": "japan-84f86292c71d",
+      "category": "japan",
+      "headline": "Kyushu Electric automates Microsoft 365 administration for 16,000 users and cuts work time by 75%",
+      "summary": "AvePoint Japan says Kyushu Electric centralized requests in MyHub and automated the creation of teams and sites in Microsoft Teams and SharePoint after approval. It says administrators now spend 20 hours a month on that work, down from 80."
+    },
+    {
+      "id": "japan-db3c5541ce37",
+      "category": "japan",
+      "headline": "ITmedia rounds up free AI study materials for the 2026 year-end and New Year holidays",
+      "summary": "ITmedia AI＋ lists 12 free resources for studying AI. They include University of Tokyo lecture materials on large language models available for a limited time and videos from the National Institute of Informatics on how it developed LLM-jp."
+    },
+    {
+      "id": "usage-a2e454f5d15b4ecb",
+      "category": "usage",
+      "headline": "Author outlines a mental model and implementation examples for building a dark factory",
+      "summary": "The author argues that differences in tasks, experience and expectations complicate efforts to fully automate work. Using software engineers as an example, the author explores how a shared system could represent those differences as settings."
+    },
+    {
+      "id": "usage-f1090ddab4962356",
+      "category": "usage",
+      "headline": "GitHub Copilot and GitHub’s HTML features help make development workflows easier to follow",
+      "summary": "The author explains how to review long GitHub Copilot CLI conversations and research findings in HTML. The article also describes sharing HTML in GitHub issues and pull requests to agree on work before it starts and support code reviews."
+    },
+    {
+      "id": "usage-3e6eec9516283fe2",
+      "category": "usage",
+      "headline": "Author spots a deliberate Bedrock cost spike in 4 minutes with New Relic and cuts costs by about 91%",
+      "summary": "The author deliberately drove up Amazon Bedrock costs by resending the full conversation history with every summary request. The author reports that no email arrived on the first attempt, but New Relic sent an alert about four minutes into a later test. Omitting the history cut costs by about 91%, according to the author."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-b6bb9341088f",
+      "summary": "Panniantong’s Agent-Reach gives AI agents a single CLI to search and read content on services including YouTube and Reddit. It supports local installation for Claude Code and Codex."
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "Thysrael’s Horizon collects stories from feeds and forums, removes duplicates and produces daily briefings in English and Chinese. Users can edit Markdown files to set scoring rules and output formats for each type of story."
+    },
+    {
+      "id": "trending-a00764589e23",
+      "summary": "MinerU from opendatalab converts PDFs, images and Office documents into Markdown or structured JSON. Its CLI can process a folder of documents in one batch."
+    },
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "The agent-sprite-forge skills from 0x0funky turn text requests into characters, moves and maps for 2D games. They can also generate complete games that run in a browser."
+    },
+    {
+      "id": "trending-66b92a445ef3",
+      "summary": "The linkedin-skills collection from sergebulaev includes 12 skills for Claude Code and Codex. They draft LinkedIn posts, comments and replies and wait for user approval before publishing."
+    }
+  ]
+}

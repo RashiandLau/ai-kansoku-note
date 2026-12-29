@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T02:57:08.854Z",
+  "top": "hn-cd9c7ff0f350",
+  "selected": [
+    "hn-cd9c7ff0f350",
+    "official-bb655b0433d7",
+    "hn-0032b46613aa",
+    "hn-7454ec2c90fa",
+    "hn-098daeb30475",
+    "japan-c9278811e2bc",
+    "japan-17345b9c1e78",
+    "japan-50d7222a6e2f",
+    "japan-affa47094824",
+    "japan-72ab5c93a930",
+    "usage-9393fd1eda0cd5e7",
+    "usage-651f81fc60faad23",
+    "usage-da169e62f624ff01",
+    "trending-b6bb9341088f",
+    "trending-eeed1c410282",
+    "trending-3aa32745f514",
+    "trending-359808d7ce0b",
+    "trending-a00764589e23"
+  ],
+  "items": {
+    "hn-cd9c7ff0f350": {
+      "id": "hn-cd9c7ff0f350",
+      "kind": "hn",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "published": "2026-12-28T12:36:17.000Z",
+      "metrics": {
+        "points": 1866,
+        "num_comments": 543
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51086611",
+      "points": 1866,
+      "num_comments": 543,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51086611",
+        "count": 543,
+        "points": 1866
+      }
+    },
+    "official-bb655b0433d7": {
+      "id": "official-bb655b0433d7",
+      "kind": "official",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "published": "2026-12-28T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png",
+      "ogTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "ogDescription": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "excerpt": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals. Your browser does not support the audio element. We're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. By connecting your favorite Google tools, you can build custom workout routines, plan budget-friendly meals, track travel prices, and manage your personal finances. Head to AI Mode in Search today to organize your goals and turn your plans into action. We've added new tools in Search to help you turn your personal goals into clear action plans. You can connect your daily apps to track spending, organize travel itineraries, schedule workout routines, and build weekly meal plans with grocery lists. These updates help you find local activities, practice new languages, and stay organized all year long. You can try them by opening AI Mode in Search today. Setting a New Year’s resolution is the easy part. Keeping it is tougher. Every year, people turn to Search to get ideas on new goals and figure out how to actually make them stick. Searches for New Year’s resolutions in the U.S. hit their peak around the last week of December… and start declining the second week of January. If you’re looking to spend less, move more, pick up a new hobby, or finally book that dream trip, here are six ways Google Search can help you turn your 2027 plans into actions. Searches for “on a budget” hit an all-time high in ",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+    },
+    "hn-0032b46613aa": {
+      "id": "hn-0032b46613aa",
+      "kind": "hn",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:36:56.000Z",
+      "metrics": {
+        "points": 730,
+        "num_comments": 257
+      },
+      "image": "https://opengraph.githubassets.com/b38964ec1c73b008789e99ef5768a47f4abb58bb3cde970b3e3bc2855013ff3f/LayoutXML/Umber-Finch-check",
+      "ogTitle": "GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "ogDescription": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
+      "excerpt": "Did Claude Desktop's hidden device check run on your computer? Made by Rokas , who is also making Nopular , a free daily game launching on 10 January. In December 2026, LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off. Version 20.3155.2 removed it. This script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the module starts. It then tells you how far the check got: no trace, started, activated, or report accepted by the server. It also lists which affected versions appear in your logs, and when. Download umber_finch_check.py , read it, then run it with Python 3.9 or newer: The script only reads files and doesn't use the network. The module shipped between 15 and 28 December 2026, in four series: 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 20.3155.0 and 20.3155.1. It was removed in 19.39161.8 and 20.3155.2. Having one of these versions doesn't mean the check ran. Sources: SteamDB and ZeroTB looked inside the installers for each series, XenoSpectrum and AI Game Dev traced the first version, and LiteLoaderCC confirmed the removal in 20.3155.2. The app keeps small records in its data folder and writes a log line when it ",
+      "objectID": "51093851",
+      "points": 730,
+      "num_comments": 257,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51093851",
+        "count": 257,
+        "points": 730
+      }
+    },
+    "hn-7454ec2c90fa": {
+      "id": "hn-7454ec2c90fa",
+      "kind": "hn",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:39:57.000Z",
+      "metrics": {
+        "points": 422,
+        "num_comments": 87
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+      "excerpt": "",
+      "objectID": "51093899",
+      "points": 422,
+      "num_comments": 87,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51093899",
+        "count": 87,
+        "points": 422
+      }
+    },
+    "hn-098daeb30475": {
+      "id": "hn-098daeb30475",
+      "kind": "hn",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:51:59.000Z",
+      "metrics": {
+        "points": 319,
+        "num_comments": 178
+      },
+      "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+      "ogTitle": "Inside the Mind of a DeepSeek Engineer",
+      "ogDescription": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age",
+      "excerpt": "Today, I came across a year-end reflection by Liu Shengyu (刘胜与) , a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. Liu is the former captain of Peking University’s Weiming Supercomputing Team. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1. In September, Liu published a widely read essay titled I Had to Bury My Talent in Yesterday (《我不得不把才华埋葬在昨天》). Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of Cyberpunk 2077 . He reserved some particularly harsh words for Anthropic: To put it a little dramatically, the prospect of Anthropic possessing the most advanced AI, or AGI, is no less alarming than that of Hitler acquiring atomic bomb technology before the Allies. In the essay below, Liu reflects further on how AI might reshape human society, what he calls the “Big Sleep Theory,” and why he has chosen to stay at DeepSeek even as the technology he is helping build steadily renders his own expertise obsolete. What I particularly love about Liu’s writing is his optimistic spirit. It reminds me of a couplet by the Tang dynasty poet Liu Yuxi: A thousand sails glide ",
+      "objectID": "51093131",
+      "points": 319,
+      "num_comments": 178,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51093131",
+        "count": 178,
+        "points": 319
+      }
+    },
+    "japan-c9278811e2bc": {
+      "id": "japan-c9278811e2bc",
+      "kind": "japan",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news014.jpg",
+      "ogTitle": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "ogDescription": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+      "excerpt": "AI半導体を巡って、AI企業やIT大手が争奪戦を繰り広げている。これにより、チップの供給逼迫（ひっぱく）や価格上昇が続いている状況だ。 こうした中、創業後わずか約2年半で大量のチップを確保した日本企業がある。2024年8月創業のai&（エーアイ・アンド、横浜市、会社設立は2026年3月）だ。同社は、国内で複数のデータセンターを運営し、AI基盤を提供している。 「（カナダのAI半導体メーカー）Tenstorrentのチップを世界で最も多く持っているのは、おそらくわれわれだ」 （9月末時点）――こう語るのは、ai&のデビット・ベネット共同創業者兼CEOだ。 ai&は、日本が主権を持って管理・利用できる「ソブリンAI」を掲げている。国内のデータセンターに構築したAI基盤と、自社開発したアプリケーションを組み合わせたAI推論プラットフォーム「ai& inference」を、NECなどに提供。3月時点で、インフラ構築資金として3000億円超を確保している。 資金があってもAI半導体の調達が難しいといわれる中、同社の原信平氏（共同創業者兼President）は「半導体をかなり確保できている」と自信を見せる。なぜか。同氏は「ベネットCEOが培ってきた半導体企業とのつながりがアドバンテージだ。だから政府関連でも、大手企業でもないのに確保できている」と説明する。 ai&を立ち上げたベネットCEOは、特異な経歴を持つ人物だ。トロント大学大学院を修了後、来日して早稲田大学などで日本古典文学を研究した。その後、 半導体大手の米AMD に10年在籍し、コーポレートバイスプレジデントなどの要職を歴任。2018年からレノボ・ジャパンおよびNECパーソナルコンピュータの社長を、2021年からサンリオの社外取締役を務める。2022年からは カナダのAI半導体スタートアップ、Tenstorrent（テンストレント） でCCO（最高顧客責任者）として活躍してきた。 米NVIDIA とのコネクションも持っているといい、こうした人脈を生かしてAI半導体を確保している。 Tenstorrentは、半導体業界で“伝説のエンジニア”と称されるジム・ケラー氏が立ち上げた企業だ。ケラー氏は、AMD、米Apple、米Tesla、米Intelなどで半導体チップの設計を手掛けてきた。 ベネットCEOは「Tenstorrentのチップを世界で最も多く持っているのは、おそらくわれわれだ」と明かす（9月末時点）。 Tenstorrentは、 6月のニュースリリース で「最大の顧客はai&だ」と公表している。Tenstorrent製チップの引き合いはai&以外にもあるようで、ケラー氏は「多くの企業がNVIDIAに1億ドルの注文をしていたのですが、NVIDIAは1年間出荷しないため、はるかに安価な2000万ドルのTenstorrent製マシンを採用したのです」と述べている。 ベネットCEOの人脈に加え、ai&が目指す「日本国内での主権あるAI基盤」という構想に対して「NVIDIAもAMDも賛同してくれている。だから支援してくれている」（原氏）という側面があるようだ。 関連記事： 日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？ Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録",
+      "description": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。"
+    },
+    "japan-17345b9c1e78": {
+      "id": "japan-17345b9c1e78",
+      "kind": "japan",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/29/2000004430/10016071/2048",
+      "ogTitle": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "ogDescription": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+      "excerpt": "総務省が2026年7月に公表した「令和8年版 情報通信白書」によると、日本の企業向け調査で、自社の何らかの業務で生成AIを利用していると回答した割合は86.4％に上った。前年度調査の55.2％から大幅に上昇している。業務で生成AIを使うことが当たり前になった26年、「ITmedia AI＋」の読者は何を知りたがっていたのか。 ITmedia AI＋編集部は、26年に公開した記事のうち取材や分析を伴う独自コンテンツを対象に、年間のページビューランキングを集計した（集計期間は1月1日～12月23日）。上位50本からは、読者の関心を集めた2つの問いが浮かび上がる。AIの「効果は出ているのか」、そして、AIを「どこに置くのか」だ。 1位は、セブンイレブン店頭の「AIポップ」（AI生成の掲示物）を巡る記事だ。絵柄の不自然さなどを指摘する投稿がXで相次いだことを受け、セブン-イレブン・ジャパンに取材した。同社は「一部店舗が掲示物作成にAIを利用していることを確認している」と回答。本部が加盟店に配布する掲示物にはAIを使っていないと説明した。 2位は、ドル建てで契約していた「ChatGPT」の有料プランが、契約し直すと円建てに変わることを記者が自ら確かめた記事。3位は、AI活用を推進するコロプラに、クリエイターの作品を生成AIの「無断学習」から守るアプリを開発した理由を聞いた記事だった。 一方、ランキング全体を見渡すと、繰り返し現れるテーマが2つある。AIを導入して得られる「効果」と、AIをどこで動かし、どこまで自前で持つかという「置き場所」だ。トップ10でも、半数（5位、6位、8位、9位、10位）がこのどちらかを扱っている。 AI導入の「効果」を扱う記事では、期待と現実の差を確かめるものが上位に入った。8位と9位は、「Microsoft 365 Copilot」（以下、Copilot）の活用を推進する専門家3人による座談会の前後編だ。前編（9位）は、「ポンコツ」と言われた時期もあるCopilotの評価の転換点を議論した。後編（8位）は、他社のAIサービスからも「Microsoft 365」のデータにつなげられる中、追加料金を払ってCopilotを使う必要があるのかという疑問を取り上げた。 10位は、「AIにオールイン」を宣言したDeNAの1年後を伝えた記事だ。南場智子会長は、開発プロジェクトの一部で作業の95％をAIが代替したことを成果に挙げる一方、「新規事業への人材のシフトが思ったほどできていない」と明かした。従業員が、AIで浮いた時間を既存事業の仕事に充てていたためだ。 個人の効率化が組織の成果に結び付かないという指摘は、11位以下の記事にも見られる。ITエンジニアの転職支援を手掛けるファインディでは、コーディング支援AIの導入でテックリードのプルリクエスト（コード変更の提案）作成数が1.5倍以上に増えた。しかし 組織全体ではほぼ変わらなかった という（25位）。パーソル総合研究所の小林祐児氏（主席研究員）も、個人が効率化を実感していても、 組織全体の生産性向上にはつながっていない と指摘した（49位）。同研究所の調査では、AIで削減できた時間の6割が仕事に再投下されていたという。 成果や費用を厳しく問う動きを伝えた記事も上位に入った。顧客の現場に常駐し、AIの導入から成果創出まで担う新職種「FDE」（Forward Deployed Engineer）について アクセンチュアに聞いた記事 （15位）では、同社が稼働工数ではなく成果を基準に対価を受け取る",
+      "description": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。"
+    },
+    "japan-50d7222a6e2f": {
+      "id": "japan-50d7222a6e2f",
+      "kind": "japan",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/29/cover_news008.jpg",
+      "ogTitle": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "ogDescription": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+      "excerpt": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。 AIエージェントを導入しても利用が一部の従業員にとどまる場合、原因はツールを選定する段階にある可能性がある。 IT市場調査を手掛けるLightResearch（ライトリサーチ、旧ノークリサーチ）は2026年12月21日、年商500億円未満の中堅・中小企業1300社を対象に、AIエージェントの費用対効果と導入課題を調べた結果を発表した。 AIエージェントの課題を複数回答で尋ねた設問では、導入済みの企業（有償と無償の合計、318社）の27.0％が「利用者が一部に偏り、全社に展開、普及しない」を挙げ、「業務の中でどう活用すれば良いかが分からない」の18.6％を上回った。導入予定の企業（121社）でも、前者が34.7％、後者が15.7％だった。 LightResearchは、この課題は「誰がAIエージェント活用を担う主体であるか」と深く関連していると指摘する。AIエージェントを導入済みの企業に、導入を主導したのは誰かを複数回答で尋ねた設問では、ツールの比較や選定の段階で「当該ツールの開発元」を挙げた企業が45.6％、「自社（現場部門）」が25.8％だった。構築や配備の段階では「当該ツールの開発元」が21.1％に下がり、「自社（現場部門）」が32.1％で上回った。 LightResearchは、構築や配備の実作業は現場部門が主導している一方で、ツールの比較や選定は開発元が提供する情報によって決められている実態がうかがえるとしている。その結果、現場部門のスキルレベルとツールが合わないなど、利用が広がりにくい状況を生む要因の一つになっていると同社はみている。 有償でAIエージェントを導入した企業（190社）に、業務の品質や基盤の改善について、得られた効果や期待する効果を複数回答で尋ねた設問では、「人的ミスの減少」が42.6％で最も多かった。「人手不足の解消」は34.2％、「生産性の向上」は26.8％、「業務の標準化」は21.1％だった。 導入時の初期費用（OSやハードウェアなどのインフラを除く）は、「人手不足の解消」を挙げた企業の方が「人的ミスの減少」を挙げた企業よりも高額だった。LightResearchは、回答割合と初期費用の両面から、「人手不足の解消」よりも「人的ミスの減少」の方が費用対効果が高いと説明している。 有償でAIエージェントを導入している企業の割合は、年商5億円未満で5.5％、年商300億～500億円で31.0％と、年商規模によって差があった。 同調査は2026年7～8月に、情報システムの導入や運用・管理、または製品・サービスの選定・決裁の権限を持つ担当者を対象に実施された（有効回答1300社、1社1レコード）。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。 メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。"
+    },
+    "japan-affa47094824": {
+      "id": "japan-affa47094824",
+      "kind": "japan",
+      "title": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/29/news020.html",
+      "source": "＠IT",
+      "published": "2026-12-28T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/29/cover_news020.jpg",
+      "ogTitle": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
+      "ogDescription": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 2026年は、生成AIの業務浸透が当たり前になる中、セキュリティの前提と攻撃のスピードが劇的に変化した一年でした。LLM（大規模言語モデル）による自動化で「Amazon S3」を侵害してからわずか8分で管理者権限を奪取されるような高度な攻撃が登場し、従来の常識が通用しない局面に私たちは直面しています。 一方、「Google Chrome」の拡張機能や「Windows」の保護空白期間、PHPの重大な脆弱（ぜいじゃく）性「php2shell」といったリスクへの対応など、足元の基礎的な防御を見直す動きも顕著です。技術と運用の双方で、今まさに押さえておくべき論点が凝縮されたラインアップとなりました。 本稿では2026年1月1日～12月20日に＠ITで公開された記事の中から、特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 ESETは、ChatGPTの利用に伴うセキュリティとプライバシーのリスクをまとめた包括的なガイドを公開した。7つの大きなリスクや共有禁止情報の「レッドリスト」、10の保護習慣を解説している。 孫請け企業が雇った有期雇用エンジニアが元請け企業に転職希望のメッセージを送っていたために、契約を解約された下請け企業（ややこしい）。「ならばうちも」と孫請け企業との契約を解除したら訴えられてしまった。なぜだ！！！。 パスワード管理や翻訳ツールなどの便利な「Chrome拡張機能」を愛用している人も多いのではないでしょうか。しかし、ある日突然、拡張機能がマルウェア化してしまう、という事件が起きています。なぜこのような事態が起きるのか、そして私たちはどう身を守ればよいのか。その仕組みと対策について解説します。 パスワードに代わる認証手段として普及が進むパスキー。しかし、研究者が公表した新たな攻撃手法は、その安全性を支える“別の仕組み”に着目していた。暗号技術そのものを破らず、Google Password Manager利用者の認証情報に到達する手法とは。 Sysdigは、LLMを活用してAWS環境への侵入を自動化する攻撃を観測した。攻撃者は約8分で管理者権限を奪取し、19個のAWSプリンシパルを横断的に侵害した。 PHPに深刻度9.2の重大脆弱性「php2shell」が見つかった。外部から任意のコードを実行される恐れがあり、PHP開発チームは2026年10月21日23時に修正パッチを公開する予定だ。パッチを待つ間、企業は何をすべきか。GMO Flatt Securityは独自分析を基に暫定策と緊急対応の指針を示した。 Webアプリケーションセキュリティの定番『徳丸本』が8年ぶりに改訂するという。2026年7月に開催された「Hack Fes. 2026」で、第3版の改訂ポイントを著者・徳丸浩氏が解説した。 Absolute Securityが公表したサイバーレジリエンスに関する調査結果によれば、企業ではエンドポイントセキュリティ機能が約20％も適切に機能しないなど、深刻なリスクにさらされている。 「curl」プロジェクトの開発者であるダニエル・ステンバーグ氏は、AnthropicのAIモデル「Mythos」による脆弱性分析レポートを受領し、その結果を共有した。 Cisco Talosは、AIワークフロー自動化プラットフォーム「n8n」を悪用したフィッシングキャンペーンの増加を確認した。攻撃者は正規サー",
+      "description": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-72ab5c93a930": {
+      "id": "japan-72ab5c93a930",
+      "kind": "japan",
+      "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-28T22:00:00.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/29/2000004436/10016084/2048",
+      "ogTitle": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "ogDescription": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+      "excerpt": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。 海外から届く問い合わせは、顧客の関心や新たな市場ニーズを知る手掛かりになる。ただし、言語も内容も異なる問い合わせを翻訳し、企業情報を調べて担当部門に引き継ぐには、相応の手間がかかる。 ダイキン工業の化学事業部では、年間約4000件の問い合わせを整理する作業に時間を取られていた。そこでAIを使った情報処理の仕組みを整え、翻訳や要約、企業調査にかかる工数を月間約75時間削減した。浮いた時間を顧客ニーズの分析や用途、商品開発に向けた情報収集に振り向けている。 ダイキン工業の化学事業は、フッ素化学技術を基盤に、空調用冷媒から高機能材料まで幅広い製品を展開する。半導体や情報通信、自動車、医療などの先端産業を顧客に持ち、世界各地のWebサイトには年間約4000件の問い合わせが寄せられる。技術相談やサンプル、見積もりの依頼、新規用途に関する相談には、顧客の課題や市場の動きを知る情報が含まれている。 従来、問い合わせはマーケティングオートメーション（MA）システムで管理していた。担当部門に引き継ぐ前に、事務局が内容を翻訳、要約し、問い合わせ元企業の事業内容や概要をWebサイトで調べていた。言語や文章量が異なる問い合わせを一件ずつ整理するため、担当者の作業負担は小さくなかった。 また、情報のまとめ方が担当者の経験や専門分野によって異なると、営業担当者が受け取る情報にもばらつきが出る。問い合わせの内容を共通の形式に整え、担当者が顧客対応に使いやすい状態で渡すことも課題だった。 こうした作業を見直すため、同社は「Oracle Cloud Infrastructure（OCI）Enterprise AI」と「Oracle Integration」を組み合わせた仕組みを導入した。 Oracle Integrationが既存システムから問い合わせ情報を取得し、OCI Enterprise AIが翻訳、要約、企業調査を実施する。処理結果は問い合わせ記録に追記され、既存の顧客関係管理（CRM）システムにも連携される。各地域の担当者は、整理済みの情報を案件の振り分けや顧客対応の準備に利用できる。営業担当者は顧客と接する前にAIの生成結果を確認する。 新しい仕組みでは、問い合わせ情報を日本語と英語の両方で扱えるようになった。翻訳や要約、企業情報の整理を共通化したことで、担当者による作業のばらつきも抑えやすくなった。関連業務の工数は月間約75時間減少したという。 削減できた時間は、単に問い合わせ処理を早めるためだけに使うのではない。問い合わせ内容を分析し、顧客が関心を寄せる分野や市場ニーズを探るためにも活用する。技術相談や新規用途の問い合わせから得られる情報を、営業活動や用途、商品開発に役立てる考えだ。 化学事業部営業部の池田貴則課長は、問い合わせから得た知見を蓄積して活用し、迅速で的確な顧客対応や新たな価値を提供する機会の発掘につなげたいと説明する。 今回の仕組みの設計と構築は、日本オラクルのカスタマー・サクセス・サービス部門が支援した。 Copyright &copy; ITmedia, Inc. All Rights Reserved. キーマンズネットに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。 IT初心者から上級者まで、企業内の情報システムにかかわるキーパーソンを対象に、皆さま",
+      "description": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。"
+    },
+    "trending-b6bb9341088f": {
+      "id": "trending-b6bb9341088f",
+      "kind": "trending",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "published": "2026-12-29T02:57:08.854Z",
+      "metrics": {
+        "stars": 128810,
+        "starsToday": 2232,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/1246abd80866e2db7646adb94e447552d80b89e011612c00ba6bf95db5987faa/Panniantong/Agent-Reach",
+      "ogTitle": "GitHub - Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "ogDescription": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. - Panniantong/Agent-Reach",
+      "excerpt": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 English 日本語 한국어 Español Português (Brasil) العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎： 接上 Agent Reach 之后，你不用记任何命令，直接用大白话问 AI： 把这句话直接发给你的 Agent（安装和升级都是这一句话）： 支持远程 MCP 的 Agent，直接把这句话发给它——它会为你准备好配置并打开授权页面，由你确认授权后先做一次免费的连接检查（不会自动发起收费查询）： 用的是 ChatGPT / Claude 网页或 App 等不支持自动改配置的客户端？在平台的「连接器 / Apps」设置里手动添加远程 MCP 地址 https://agent-reach.ai/mcp/ 并完成 OAuth 授权即可，详见 网页版 Agent 接入指南 （也支持 HTTP API Key）。 需要抖音、TikTok、微信公众号/视频号等更多平台，或不想维护本地环境？ Agent Reach Cloud 额外提供 60+ 云端数据源 → 查看完整平台清单 。 关于登录：部分平台会直接复用你电脑上已有的登录。想换成某个特定账号（比如小号），跟 Agent 说一声就行。Agent 从不替你登录，也不会要你的密码。 ⚠️ PyPI 上叫 agent-reach 的包不是本项目，请勿从 PyPI 安装，只用 install.md 里的 GitHub 地址。 Agent Reach 装的所有东西（各渠道的工具、登录、设置）都放在你电脑上同一个文件夹里（ ~/.agent-reach/ ），不散落到别处。所以升级、管理、删除都很省事，一句话就行。 出了问题，Agent 会告诉你是哪个平台、什么原因、下一步怎么做。常见问题见 troubleshooting.md 。 跟 Agent 说\"卸载 Agent Reach\"。它会先列出要删的东西，你确认后再删。只删 Agent Reach 自己装的东西，你的其他文件和浏览器都不动。最后它会告诉你怎么删掉程序本身。 OpenCLI · bili-cli · boss-agent-cli · yt-dlp · Jina Reader · Exa Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。 Agent Skills Hub — 找 Claude 技能和 MCP 服务器，不用猜哪个安全：133,000+ 个条目全部安全分级、质量评分，每 8 小时刷新。 AtomGit 镜像 — Agent Reach 的 AtomGit 同步镜像，便于国内访问与克隆。",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python"
+    },
+    "trending-eeed1c410282": {
+      "id": "trending-eeed1c410282",
+      "kind": "trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "published": "2026-12-29T02:57:08.854Z",
+      "metrics": {
+        "stars": 22791,
+        "starsToday": 1853,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/bb7e3563828533ce3f3638a53f7d08b66157d426d7ae5bda171823056a53c34c/Thysrael/Horizon",
+      "ogTitle": "GitHub - Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "ogDescription": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+      "excerpt": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English · 简体中文 · 日本語 · Français Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write. Pin a profile to a source, pass a candidate list, or let AI choose automatically. Want your own criteria? Copy a profile folder and edit Markdown—no Python changes required. Customize a profile → Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP ( client setup ). With Node.js 22.20+, insta",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-29T02:57:08.854Z",
+      "metrics": {
+        "stars": 28443,
+        "starsToday": 1546,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/449cd060982d2ae8bbc2c75302d5c0cf97f699b5495a5334c69d5b61cb4a566e/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev . Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server . The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and Linux . Join the waitlist to be among the first notified when early access opens. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Product priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, not a release date. The interactive preview below is a site preview. It is not the OSS installer, and it is not a release ahead of the desktop app. Required: Docker with Compose v2, running. onboard sets up your model and API key. Manual install: setup guide . Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start of the current line. Use /queue to review waiting messages before /new . /new preserves saved conversations and terminal scrollback; it does not create another engagement or ",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-359808d7ce0b": {
+      "id": "trending-359808d7ce0b",
+      "kind": "trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published": "2026-12-29T02:57:08.854Z",
+      "metrics": {
+        "stars": 11043,
+        "starsToday": 1492,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/08583f7a6390672c489e516b40234b77b3e6190cd537d7cc5f7e086a75c15666/0x0funky/agent-sprite-forge",
+      "ogTitle": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ogDescription": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+      "excerpt": "Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog ▶ Films: what is new in v1.1 (75 s) · what each AI can do (66 s) · the three games above (1:43) Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X or write to hello@suixu.ai . Codex, Grok or Antigravity can each do it alone. Claude Code directs very well but cannot paint, so it needs one of them beside it. Here four set-ups got the same finished sprite and the same request, a flying side kick. All they had to go by was ASF's guides: One sentence is enough as well. Each of these two otters, sprite and blow, was made by one AI alone from \"A stout otter lumberjack in a checked shirt with a big axe, true pixel art for a side-view action game: standing and breathing, and one heavy blow with the axe.\" Codex: 5 pictures, 13 minutes. Grok: 6 pictures and a clip, 30 minutes. One run each, so this shows what each set-up can do and is no ranking. The stage, the posts and logs, the light, the blow effects and the slow motion were added by us. To get our pick , sign",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python"
+    },
+    "trending-a00764589e23": {
+      "id": "trending-a00764589e23",
+      "kind": "trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "published": "2026-12-29T02:57:08.854Z",
+      "metrics": {
+        "stars": 88442,
+        "starsToday": 1071,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c",
+      "ogTitle": "GitHub - opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ogDescription": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. - opendatalab/MinerU",
+      "excerpt": "Make complex documents AI-ready English · 简体中文 | Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro | Community Discord · WeChat Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data . Try the web demo or run MinerU locally . To choose between flash , basic , standard , and advanced , see the MinerU 4.x Parsing Tiers Guide for guidance on quality, speed, and resource trade-offs. Try MinerU in your browser without installing it locally: Ask your agent to read long documents a few pages at a time, check tables and formulas against the original, and cite the page or passage behind each answer. You can also convert a folder of PDFs, scans, and Office files to Markdown or structured JSON. Copy this request into your agent's chat. You can also install the Skill from your terminal. If npx is unavailable, save SKILL.md as mineru/SKILL.md in your agent's global skills directory. The Skill guides your agent through document tasks. The MinerU CLI runs them. To make MinerU your default for reading local documents, add that preference separately in your agent's settings. For one-time conversions, mineru-kit parse processes all PDF pages by default and needs no library service. The first run may download models. For library commands, start Doclib with mineru server start . The local parse server is initially disabled. For default-quality PDF and image reading, check mineru server status --json for standard or basic . If neither is available,",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python"
+    },
+    "usage-9393fd1eda0cd5e7": {
+      "id": "usage-9393fd1eda0cd5e7",
+      "kind": "usage",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-27T10:25:29+09:00",
+      "published": "2026-12-27T10:25:29+09:00",
+      "metrics": {
+        "observedAt": "2026-12-29T02:57:08.854Z",
+        "hb": 69,
+        "likes": 172,
+        "saves": 80
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-27T23:50:48.868Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセス解析を開いても、アクティブユーザーは自分ひとり。皮肉なことに、アプリ本体を紹介した記事よりも「そのアプリを3時間で作らせたプロンプトと設定ファイル解説」のほうが10倍読まれていたりする。 そしてふと、自分のタイムラインを遡って気づく。「 昨日タイムラインに流れてきた他人のすごい個人開発アプリ、自分も1つもインストールしていないな 」と。理由は単純だ。自分の次のアプリをエージェントに作らせるのに忙しかったからである。 ステージの上は満員だが、客席には誰も座っていない——2026年末の個人開発を象徴する光景 このなんとも言えない違和感を真っ向から言語化した投稿が、Hacker Newsで大きな議論を巻き起こした。投稿からわずか6時間で 1,022 points・748 comments を集めたスレッド（ Tell HN: Everyone is building something and no one is using anything ）だ。 本記事では、この748件に及ぶ議論と日本の個人開発シーンの現実を突き合わせながら、以下の3点を徹底的に整理する。 構造の原因 ：なぜ今、まともな個人開発でも誰も使ってくれないのか（4つのメカニズム） 視点の転換 ：趣味のDIYと商業プロダクトを混同しない「ソフトウェアの3類型」 2026–2027年の生存戦略 ：全員が魔法のランプ（AI）を持つ時代に選ばれる「5つの堀」と、最初の10人を獲る具体戦術・コピペ用テンプレート この記事の要点 「誰も使わない」原因は供給爆発だけではない。一般ユーザーへ橋渡ししていた 技術系アーリーアダプター層が全員「作る側」に回ったこと で、口コミと選別のフィルターが機能不全を起こしている。 個人開発で心が折れる最大の理由は、 Type 1（自分専用）の作り方と保守体制のまま公開し、Type 3（一般製品）の成果（ユーザー数や収益）を期待するミスマッチ にある。 他人に使われる Type 3 を狙うなら、コード単体ではなく「 全員が同じAIを持つ時代に、なぜ自作せずあなたのソフトを選ぶのか 」への明確な答え（5つの堀）と配布戦略の設計が不可欠になる。 1. 何が起きているのか：消えたのは「一般ユーザー」ではなく「最初の観客」だ Hacker Newsでスレ主 thelamer が投げかけた問題提起は、驚くほど簡潔だった。 ソフトウェア界隈は現在、深刻な需給バランスの崩壊に陥っている。 雑な生成物ではない「本当に優れたプロジェクト」が毎日何千も公開されているのに、実際には誰もインストールして使っていない。 かつてニッチなコミュニティの受け手だった人たちが、今は全員「コミュニティ向けの自作ツール」を作るのに時間を使っている。しかし同じコミュニティの仲間も全員自作に没頭しているため、結局誰も他人のものを試さない。 ここで鋭い読者なら、こう反論したくなるはずだ。「 ちょっと待ってくれ。世の中の95%の一般人（営業、経理、医師、教師、ゲーマー）は週末にV",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "yangon",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/5dee7bc92749e8f714a1",
+        "source": "hatena",
+        "count": 69
+      }
+    },
+    "usage-651f81fc60faad23": {
+      "id": "usage-651f81fc60faad23",
+      "kind": "usage",
+      "title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+      "source": "hatena",
+      "host": "forest.watch.impress.co.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-28T14:52:00+09:00",
+      "published": "2026-12-28T14:52:00+09:00",
+      "metrics": {
+        "observedAt": "2026-12-29T02:57:08.854Z",
+        "hb": 30
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-29T02:57:08.854Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "生成AIストリーム マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する 定額契約と並行して、“秘書役”の支払いだけ従量課金に分けたい 白井暁彦（しらいはかせ） 2026年12月28日 14:52 「Claude Code」の1セッションだけをAPI鍵で動かす ～［apiKeyHelper］と［--settings］の使い方 こんにちは、しらいはかせです。今日はちょっとマニアックな「Claude」の話です。企業のAI・DX開発を支援していると、連絡に使うツールは「Microsoft Teams」「Slack」「Google Chat」と会社ごとに違い、業務システムとのコピペも加わって、腕が何本あっても足りません。そこで筆者は、それぞれの環境に“秘書役AI”の「Claude Code」を置いています。 ふだんの開発は定額契約のまま、この秘書役だけをAPIの従量課金に分けるのが今回の目的です。作業フォルダーと鍵を分けておけば、秘書役にいくらかかったかが見えるうえ、ほかの仕事の情報も混ざりにくくなります。 「Claude」の使い方には、「Claude Code」のアプリ、コマンドラインのエージェント、APIの利用という、ちょっと進んだ3つのアプローチがあります。この記事では「PowerShell」を使い、コマンドラインの秘書役の支払いをAPIに分けます。最後に、秘書役から別のAPIを呼ぶ例も紹介します。 ちょっと進んだ3つのアプローチ。このイラストも「AICU API」経由で「GPT-Image-2.6」に描かせています。 「Claude」のTeamプランには、毎月のAPIクレジットが付きます。Standardは1席あたり月20ドル、Premiumは月100ドルで、合わせて月500ドルが上限です。使い残しは繰り越せません。加入から7日たつと、Teamのオーナーが「Claude Console」の組織に紐付けて受け取れます（Console側にもAdminかBillingの権限が必要です）。 ただし、 このクレジットは「Claude Code」との対話には使えません 。使えるのは、［claude -p］（1回だけ実行するモード）や自作のプログラムなどです。譲渡や販売もできず、自社での利用に限られます。実際に試すと、同じ鍵でも［claude -p］は動き、対話では「Credit balance too low」（クレジットの残高不足）と表示されて止まりました。対話で使う秘書役には、別に購入したクレジットが必要です。 結論から言うと、 ［apiKeyHelper］設定だけを書いた設定ファイルを1つ作り、起動するときに［--settings］オプションで渡す とできました！ほかのセッションには影響しません。2026年12月19日に、Windows 11、「Claude Code」v2.1.348、モデルは「Haiku 5.5」で確かめ、12月24日と25日にv2.1.353で測り直しました。 コマンドラインの秘書役をAPI鍵で動かす手順 鍵は「.env」ファイルに置く 「git」に入らないプロジェクト直下の「.env」ファイルに、鍵を1行で書きます。「.env」は「.gitignore」にも入れておきます。 CLAUDE_API_KEY=（自分の鍵） 鍵を出すだけのスクリプトを作る プロジェクト内に「scripts¥claude_api_key.ps1」のような名前で、「PowerShell」のスクリプトを作ります。鍵は書",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "株式会社インプレス",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+        "source": "hatena",
+        "count": 30
+      }
+    },
+    "usage-da169e62f624ff01": {
+      "id": "usage-da169e62f624ff01",
+      "kind": "usage",
+      "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと",
+      "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+      "source": "hatena",
+      "host": "product.st.inc",
+      "language": "ja",
+      "publishedAt": "2026-12-28T16:51:08+09:00",
+      "published": "2026-12-28T16:51:08+09:00",
+      "metrics": {
+        "observedAt": "2026-12-29T02:57:08.854Z",
+        "hb": 28
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-29T02:57:08.854Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは。技術推進本部の soh です。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージェント「aka」を開発し、社内で運用しています。akaは、使い捨ての環境でコードを動かし、見つけた候補を実際に攻撃して検証します。 この記事では、akaの仕組みと運用の状況に加えて、内製して分かったことを、AIによる攻撃が本当に成立したかを判定する方法と、作業ごとのモデルの使い分けを中心に紹介します。 akaとは 開発の背景 対象とする脆弱性 開発の経緯 akaの仕組み Discover（候補の探索） Exploratory Scan Property Scan Verify（候補の反証） Exploit（攻撃による検証） Mirageの利用 攻撃時の安全対策 Remediate（修正と再検証） Memory（診断結果の蓄積） 連携しているシステム Web画面とキャラクター 運用の状況 攻撃とテストで再現できた割合 攻撃結果の判定 攻撃役の能力と判定 失敗した攻撃の原因 修正後の再攻撃 モデルの使い分け モデルの変更による探索の変化 既製品との違い 手動の診断との違いと費用 今の課題 見逃しの測定 判定の精度 攻撃の前提になるデータの準備 修正PRの品質 おわりに akaとは akaは、攻撃者の視点で、STORESのサービスを継続的に診断するAIエージェントです。ソースコードを読んで脆弱性の候補を探索し、使い捨ての開発環境での攻撃や、攻撃を再現するテストで検証します。 そのうえで、再現できた問題や、コード上の根拠が十分にそろった問題についてIssueを作成し、修正のPull Request（PR）まで作成します。現在は、PRをmergeするかどうかを各サービスの開発者が判断しています。 開発の背景 STORESでは、これまで全サービスの脆弱性診断を定期的に、主に内製で行ってきました。また、新しいプロダクトや機能については、必要に応じてリリース前の診断も実施してきました。診断や修正への取り組みは、以前 「STORES におけるセキュリティエンジニアの仕事」 で紹介しました。 しかし、AIの活用によってソフトウェアの開発が加速し、脆弱性が見つかるペースも上がっています。さらに、誰もがAIエージェントを利用して、より洗練された攻撃を実施できるようになりました。 少人数の体制で、変更のたびに人が診断することは難しく、脆弱性診断などのセキュリティ業務にもAIを活用しなければ、こうした変化に追いつくことはほぼ不可能だと感じています。そのため、診断から修正までをAIで自動化する仕組みとして、今年の5月にakaの開発を始めました。 LLMにコードを読ませるだけでも、脆弱性の候補は数多く出てきます。しかし、その中には誤検知も多く含まれ、候補を1件ずつ人が確認する運用では、診断の範囲を広げるほど人の作業量が増加します。 そこでakaは、候補の洗い出しから検証、修正の作成までを自動で行います。現在は、人が主にPRのレビューとmergeを担当していますが、最終的には、修正PRのmergeまで自動化することを目標にしています。 対象とする脆弱性 akaは、外部の第三者が攻撃でき、利用者や事業者に被害が出る脆弱性を対象にしています。探索する脆弱性には、たとえば次の",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/product.st.inc/entry/aka-vulnerability-ai-agent",
+        "source": "hatena",
+        "count": 28
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "pipeline_tag": "automatic-speech-recognition",
+      "likes": 1153,
+      "downloads": 0,
+      "createdAt": "2026-12-17T03:48:21.000Z",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3083,
+      "downloads": 55069,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 724,
+      "downloads": 14797,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "forbidden",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Usage request timed out",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

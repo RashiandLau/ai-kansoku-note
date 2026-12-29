@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "id": "hn-cd9c7ff0f350",
+      "category": "industry",
+      "headline": "Anthropicが研究成果を盗用しアカウントを停止したのか、Hacker Newsで疑問の声",
+      "summary": "Hacker Newsの投稿は、Anthropicが研究者の成果を盗用しているのかと問いかけた。同社がその研究者らのアカウントを停止しているのかも問うている。"
+    },
+    {
+      "id": "official-bb655b0433d7",
+      "category": "tools",
+      "headline": "Google、検索のAI Modeで新年の目標を続ける6つの方法を紹介",
+      "summary": "Googleは、2027年の目標に合わせて検索のAI Modeを使う方法を紹介した。同社によると、普段使うアプリと連携し、運動の予定を組んだり、買い物リスト付きの週間献立を作ったりできる。"
+    },
+    {
+      "id": "hn-0032b46613aa",
+      "category": "tools",
+      "headline": "Rokas、Claude Desktopの端末チェックの実行履歴を調べるスクリプトを公開",
+      "summary": "RokasのスクリプトはClaude Desktopの記録とログを読み、端末チェック用モジュールUmber Finchの起動やサーバーによる報告の受理を調べる。紹介文によると、Anthropicの技術者は一部のアカウントを対象とした試験で、すでに停止したと説明した。"
+    },
+    {
+      "id": "hn-7454ec2c90fa",
+      "category": "oss",
+      "headline": "Fraude、Anthropicに関する一次資料と利用者の報告を2言語で公開",
+      "summary": "FraudeはAnthropicに関する資料を集めた公開アーカイブである。サイトの説明によると、一次資料とコミュニティーからの報告を収録し、2言語で提供している。"
+    },
+    {
+      "id": "hn-098daeb30475",
+      "category": "industry",
+      "headline": "DeepSeekの研究者Liu Shengyu氏、年末の回顧で米中のAI開発競争を考察",
+      "summary": "記事はDeepSeekでカーネルの開発と最適化を手掛けるLiu Shengyu氏の年末の回顧を紹介した。オープンソースとクローズドソースのモデルを巡る議論や、米中のAI開発競争における自身の立場を取り上げている。"
+    },
+    {
+      "id": "japan-c9278811e2bc",
+      "category": "japan",
+      "headline": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "summary": "ITmedia AI＋によると、2024年8月創業のai&は、9月末時点でTenstorrent製チップの保有数がおそらく世界最多だと説明した。共同創業者の原信平氏は、ベネットCEOが半導体企業と築いた関係が調達に役立ったと話した。"
+    },
+    {
+      "id": "japan-17345b9c1e78",
+      "category": "japan",
+      "headline": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "summary": "ITmedia AI＋は、2026年1月1日から12月23日までの独自記事の閲覧数を集計した。首位はセブンイレブンの店舗でAIを使って作った掲示物を巡る記事だった。編集部は上位50本から、AIの効果とどこにAIを置くかに読者の関心が集まったと分析した。"
+    },
+    {
+      "id": "japan-50d7222a6e2f",
+      "category": "japan",
+      "headline": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "summary": "LightResearchが中堅・中小企業1300社に調査したところ、AIエージェントを導入済みの318社のうち27.0％が、利用が一部の社員に偏り全社に広がらないと回答した。業務での使い方が分からないと答えた企業は18.6％だった。"
+    },
+    {
+      "id": "japan-affa47094824",
+      "category": "japan",
+      "headline": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
+      "summary": "＠ITは2026年に公開したセキュリティ記事から、アクセスや反響を基に10本を選んだ。LLMで攻撃を自動化し、Amazon S3への侵入から8分で管理者権限を奪った事例や、PHPの脆弱性php2shellへの対応を取り上げた。"
+    },
+    {
+      "id": "japan-72ab5c93a930",
+      "category": "japan",
+      "headline": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "summary": "ITmedia AI＋によると、ダイキン工業の化学事業部は海外から年間約4000件の問い合わせを受ける。Oracle Integrationで問い合わせを取り込み、OCI Enterprise AIで翻訳や要約、企業調査を行うことで、関連作業を月約75時間削減したという。"
+    },
+    {
+      "id": "usage-9393fd1eda0cd5e7",
+      "category": "usage",
+      "headline": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "summary": "筆者は、Claude Codeなどと週末の2日間でアプリを作り、公開翌日にアクセス解析を見ると利用者は自分だけだったという例を挙げる。Hacker Newsでの議論と日本の個人開発の状況を照らし合わせ、利用者が集まらない理由を考察している。"
+    },
+    {
+      "id": "usage-651f81fc60faad23",
+      "category": "usage",
+      "headline": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する",
+      "summary": "筆者は支援先ごとにClaude Codeを秘書役として使っているという。普段の開発は定額契約のまま、秘書役の1セッションだけをAPIの従量課金に切り替えるため、PowerShellでapiKeyHelperと--settingsを使う方法を紹介している。"
+    },
+    {
+      "id": "usage-da169e62f624ff01",
+      "category": "usage",
+      "headline": "脆弱性診断AIエージェント「aka」を内製して分かったこと",
+      "summary": "筆者のsoh氏によると、STORESは脆弱性診断AIエージェントのakaを開発し、社内で運用している。akaは使い捨ての環境でコードを動かし、脆弱性の候補が実際に悪用できるかどうかの確認まで自動化するという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-b6bb9341088f",
+      "summary": "PanniantongのAgent-Reachは、AIエージェントが一つのCLIからRedditやYouTubeなどを検索し、内容を読み取れるようにする。Claude CodeやCodexなどにローカルで導入できる。"
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "ThysraelのHorizonはフィードやフォーラムから記事を集め、内容を絞り込んで重複を除く。背景情報やコミュニティーでの議論を添え、英語と中国語で日々のニュースをまとめる。"
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurityのDecepticonはレッドチーム向けの自律型エージェントである。OSS版はCLIとDocker Composeの構成を提供し、デスクトップ版は未公開である。"
+    },
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "0x0funkyのagent-sprite-forgeは、指示に応じて2Dゲームのキャラクターや動き、マップを作るスキル集である。Claude CodeやCodexなどに対応し、ブラウザーで遊べるゲームも作れる。"
+    },
+    {
+      "id": "trending-a00764589e23",
+      "summary": "opendatalabのMinerUは、複雑なPDFや画像、Office文書をLLMで扱えるMarkdownやJSONに変換する。Webデモで試せるほか、ローカルでも実行できる。"
+    }
+  ]
+}

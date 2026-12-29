@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "id": "hn-cd9c7ff0f350",
+      "category": "industry",
+      "headline": "Hacker News post asks if Anthropic steals researchers' work and bans their accounts",
+      "summary": "A post on Hacker News asks whether Anthropic is stealing researchers' work. It also asks whether the company is banning those researchers' accounts."
+    },
+    {
+      "id": "official-bb655b0433d7",
+      "category": "tools",
+      "headline": "Google outlines six ways to use Search to keep 2027 resolutions",
+      "summary": "Google describes how to use AI Mode in Search to plan for goals such as exercising more and saving money. The company says users can connect their apps to schedule workouts and build weekly meal plans with shopping lists."
+    },
+    {
+      "id": "hn-0032b46613aa",
+      "category": "tools",
+      "headline": "Rokas publishes a script to check whether Claude Desktop ran a hidden device check",
+      "summary": "The script reads local Claude Desktop records and logs for signs that the Umber Finch module started and whether the server accepted a report. According to the project, an Anthropic engineer said the test ran on some accounts and has since been turned off."
+    },
+    {
+      "id": "hn-7454ec2c90fa",
+      "category": "oss",
+      "headline": "Fraude brings together primary sources and community reports on Anthropic",
+      "summary": "Fraude describes itself as a public archive of material about Anthropic. It collects primary sources and reports from the community and presents the collection in two languages."
+    },
+    {
+      "id": "hn-098daeb30475",
+      "category": "industry",
+      "headline": "DeepSeek researcher Liu Shengyu reflects on model openness and the US-China AI race",
+      "summary": "The article shares a year-end reflection by Liu Shengyu, who develops and optimizes kernels at DeepSeek. Liu discusses the debate over open- and closed-source models and his place in the AI race between China and the US."
+    },
+    {
+      "id": "japan-c9278811e2bc",
+      "category": "japan",
+      "headline": "How does a Japanese firm just 2½ years old secure what it says may be the most Tenstorrent chips worldwide?",
+      "summary": "ITmedia AI＋ reports that ai&, founded in August 2024, believes it held more Tenstorrent chips than anyone else as of late September. A co-founder credited the CEO's ties to chip companies for helping secure supplies."
+    },
+    {
+      "id": "japan-17345b9c1e78",
+      "category": "japan",
+      "headline": "ITmedia AI＋ finds readers focus on AI results and where to deploy it in 2026",
+      "summary": "ITmedia AI＋ ranked its original reporting by page views from January 1 through December 23. A story on AI-generated signs at 7-Eleven stores topped the list. Editors identified strong interest in AI results and deployment choices across the top 50 stories."
+    },
+    {
+      "id": "japan-50d7222a6e2f",
+      "category": "japan",
+      "headline": "Survey of 1,300 firms finds smaller businesses struggle more with AI agent uptake than how to use them",
+      "summary": "LightResearch surveyed 1,300 small and midsize companies, including 318 that had adopted AI agents. Of those 318, 27.0% said use was confined to a subset of staff and 18.6% said they did not know how to use agents at work."
+    },
+    {
+      "id": "japan-affa47094824",
+      "category": "japan",
+      "headline": "From LLM attacks to php2shell workarounds, security speeds up in 2026. What comes next in 2027?",
+      "summary": "＠IT ranked ten security stories by traffic and reader response. They include an automated attack using an LLM that gained administrator privileges eight minutes after an Amazon S3 breach and coverage of responses to the php2shell vulnerability in PHP."
+    },
+    {
+      "id": "japan-72ab5c93a930",
+      "category": "japan",
+      "headline": "How does Daikin use Oracle AI to handle 4,000 inquiries a year as manual sorting hits its limits?",
+      "summary": "ITmedia AI＋ reports that Daikin's chemicals division receives about 4,000 overseas inquiries each year. The division uses Oracle Integration to retrieve inquiries and OCI Enterprise AI to translate and summarize them and research the companies, reportedly saving about 75 hours a month."
+    },
+    {
+      "id": "usage-9393fd1eda0cd5e7",
+      "category": "usage",
+      "headline": "Everyone builds something, but nobody uses anything in indie development",
+      "summary": "The author describes a developer who builds an app over a weekend with Claude Code and other coding agents, only to find they are the sole active user the next day. The author compares a Hacker News discussion with experiences in Japan to explore why indie apps struggle to attract users."
+    },
+    {
+      "id": "usage-651f81fc60faad23",
+      "category": "usage",
+      "headline": "A Claude power user runs a personal assistant via the API while keeping a subscription",
+      "summary": "The author reports using Claude Code as an assistant in each client's environment. The article explains how to use apiKeyHelper and --settings in PowerShell to bill one assistant session by API usage while keeping regular development on a subscription."
+    },
+    {
+      "id": "usage-da169e62f624ff01",
+      "category": "usage",
+      "headline": "What building the AI vulnerability assessment agent aka in-house teaches us",
+      "summary": "The author, soh, reports that STORES developed an AI agent called aka and uses it internally for vulnerability assessments. The agent runs code in disposable environments to check automatically whether suspected vulnerabilities are exploitable."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-b6bb9341088f",
+      "summary": "Panniantong's Agent-Reach gives AI agents a single CLI to search and read content on services including Reddit and YouTube. It supports local installation for Claude Code and Codex."
+    },
+    {
+      "id": "trending-eeed1c410282",
+      "summary": "Thysrael's Horizon collects, filters and deduplicates stories from feeds and forums. It produces daily briefings in English and Chinese with background information and community discussion."
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurity's Decepticon is an autonomous agent for red teams. The open-source release provides a terminal CLI and a Docker Compose stack. The desktop app has yet to ship."
+    },
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "0x0funky's agent-sprite-forge provides skills for Claude Code, Codex and other agents to create 2D characters, moves and maps from prompts. It can also produce games that run in a browser."
+    },
+    {
+      "id": "trending-a00764589e23",
+      "summary": "opendatalab's MinerU converts complex PDFs, images and Office documents into Markdown or JSON for use with language models. The project offers a web demo and supports local processing."
+    }
+  ]
+}

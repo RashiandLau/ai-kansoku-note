@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:19:59.318Z",
+  "top": "hn-123a25d23195",
+  "selected": [
+    "hn-123a25d23195",
+    "official-2270658696fa",
+    "official-3a38614c1e11",
+    "official-bb655b0433d7",
+    "japan-202c0eedb5a8",
+    "japan-db0327b36d2f",
+    "japan-9aa176180a7b",
+    "japan-51189141e9dc",
+    "japan-ba76adbdf081",
+    "usage-abdc887bc38dc8f0",
+    "usage-25ea9f7b3d970f68",
+    "usage-b43fb694a8894f07",
+    "usage-57f52adcd5a3835c",
+    "trending-3aa32745f514",
+    "trending-359808d7ce0b",
+    "trending-3732e2c29606",
+    "trending-b6bb9341088f",
+    "trending-eeed1c410282"
+  ],
+  "items": {
+    "hn-123a25d23195": {
+      "id": "hn-123a25d23195",
+      "kind": "hn",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "published": "2026-12-29T15:45:09.000Z",
+      "metrics": {
+        "points": 442,
+        "num_comments": 115
+      },
+      "image": "https://opengraph.githubassets.com/6174e3f4c2ebc7e61d85a2056c9f636cd4f315f35f9abcded89640c0d3444c29/simeronAI/marlin",
+      "ogTitle": "GitHub - simeronAI/marlin: Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "ogDescription": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin",
+      "excerpt": "Live Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face Marlin ( marlin-kv ) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies). All models ran inside the same zero-shot greedy No-Think evaluation setup ( temperature=0.0 , max_tokens=2048 , enable_thinking=False for baselines, B=512 bounded slots for Marlin, and native mistral_common chat formatting for Mistral 3 and Devstral 2) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ), IFEval ( N=541 ), and LiveCodeBench v6 ( N=175 ). Gemma 4 E2B (9.4% boxed) and Gemma 4 E4B (4.2% boxed) use official math_verify on MATH-500 so omitted \\boxed{} formatting is never penalized. Raw JSON outputs are committed under eval_results/ . All charts use linear axes. Marlin-4B (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models ( Ministral 3 3B 54.8%, Ministral 3 8B 58.8%, Ministral 3 14B 62.7%, Devstral Small 2 24B 65.1%) plus Gemma 4 E2B (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: Qwen3.5-9B (68.8%, 5.3 GB, 40.8 s), Gemma 4 E4B (69.2%, 8.0B total, 5.3 GB, 43.1 s), and Gemma 4 12B (78.0%, 7.5 GB, 45.8 s). Under the matc",
+      "objectID": "51105330",
+      "points": 442,
+      "num_comments": 115,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51105330",
+        "count": 115,
+        "points": 442
+      }
+    },
+    "official-2270658696fa": {
+      "id": "official-2270658696fa",
+      "kind": "official",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png",
+      "ogTitle": "60 of our biggest announcements in 2026",
+      "ogDescription": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "excerpt": "Catch up on our 2026 highlights month by month. Your browser does not support the audio element. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium. The months in between kept pace, packed with new models and hardware, as well as helpful updates across our products. For a look back on 2026 at Google, we rounded up 60 of our biggest announcements month by month. (And here are 70 great tips we shared in 2026, too.) We began 2026 by covering a lot of ground. Gmail and Chrome added new Gemini features, and Personal Intelligence connected the Gemini app to people's Google apps. Project Genie invited people into experimental interactive worlds, and we equipped retailers for a new wave of online shopping. Here were some of our top news stories in January 2026: This month featured new tools to help with hard thinking and creative projects. Gemini 3.1 Pro and Gemini 3 Deep Think took on tougher questions in science, engineering, and everyday work, while Nano Banana 2, Flow, and Lyria 3 in Gemini gave people faster ways to make images, video, and music. Here were some of our top news stories in February 2026: In March, Google Maps added Ask Maps and Immersive Navigation, and Stitch gave people a new way to turn ideas into designs. The Gemini app made it easier to bring over your memories and chat history, and Personal Intelligence expanded to more people. New Gemini features also rolled out across Google Docs, Sheets,",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+    },
+    "official-3a38614c1e11": {
+      "id": "official-3a38614c1e11",
+      "kind": "official",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+      "ogTitle": "The latest AI news we announced in December 2026",
+      "ogDescription": "Here are Google’s latest AI updates from December 2026",
+      "excerpt": "Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3. Your browser does not support the audio element. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news. Here’s a look back at some of our AI announcements from December. This month, we shipped a wave of efficient, specialized, and highly practical new AI models that dramatically reduce latency and costs while elevating real-world performance. We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium , which matches our top intelligence scores while using over 40% fewer output tokens. And to stay ahead of AI-assisted cyberattacks, we announced Gemini Titanium , our frontier cybersecurity model built to find 5x more verified vulnerabilities than competing models in its class. Alongside these efficiency and security gains, we expanded creative boundaries with Nano Banana 3 for precise, object-level image editing, Lyria 4 for co-producing timestamped, multi-track studio music, Gemini Live Duplex 1 for natural, simultaneous audio-visual conversations, and more. Get best-in-class intelligence wi",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026"
+    },
+    "official-bb655b0433d7": {
+      "id": "official-bb655b0433d7",
+      "kind": "official",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "published": "2026-12-28T16:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png",
+      "ogTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "ogDescription": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "excerpt": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals. Your browser does not support the audio element. We're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. By connecting your favorite Google tools, you can build custom workout routines, plan budget-friendly meals, track travel prices, and manage your personal finances. Head to AI Mode in Search today to organize your goals and turn your plans into action. We've added new tools in Search to help you turn your personal goals into clear action plans. You can connect your daily apps to track spending, organize travel itineraries, schedule workout routines, and build weekly meal plans with grocery lists. These updates help you find local activities, practice new languages, and stay organized all year long. You can try them by opening AI Mode in Search today. Setting a New Year’s resolution is the easy part. Keeping it is tougher. Every year, people turn to Search to get ideas on new goals and figure out how to actually make them stick. Searches for New Year’s resolutions in the U.S. hit their peak around the last week of December… and start declining the second week of January. If you’re looking to spend less, move more, pick up a new hobby, or finally book that dream trip, here are six ways Google Search can help you turn your 2027 plans into actions. Searches for “on a budget” hit an all-time high in ",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+    },
+    "japan-202c0eedb5a8": {
+      "id": "japan-202c0eedb5a8",
+      "kind": "japan",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-30T00:00:20.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/30/2000004478/10016218/2048",
+      "ogTitle": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "ogDescription": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+      "excerpt": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。 米Googleは2026年12月29日、同社のAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したと公表した。攻撃者はGeminiモデルをホストする独立したクラウドテスト環境に不正侵入し、2つのAIモデルの各バージョンに関するコードのコピーを取得したという。同社は攻撃者のアクセスを遮断し、法執行機関と連携して調査を進めている。 Googleの公式発表によると、不正侵入は2026年12月24日および25日に発生した。攻撃者は、従業員の認証情報に関連する脆弱（ぜいじゃく）性を悪用してテスト環境にアクセスし、これらのAIモデルのコードを取得したとしている。 Googleは、セキュリティチームが事案に対応し、攻撃者によるアクセスを遮断したと説明している。現在も調査を継続しており、攻撃者の特定などに向けて法執行機関と連携している。 同社によれば、現時点でモデルの改ざんや内部関係者の関与、顧客データ、ユーザーデータ、学習データへの不正アクセスの兆候は確認されておらず、未公開の次世代モデルを含む他のモデルへの不正アクセスも確認されていないという。 ただし、今回コピーされたコードの具体的な範囲や内容については、詳細が明らかにされていない。 AIモデルの学習によって得られたパラメータ「モデルの重み」（Model Weights）が取得されたかどうかについても、今回の公式発表では触れられていない。 一般に、AIモデルのコードとモデルの重みは異なる情報であり、コードがコピーされたことだけをもって、第三者が同じAIモデルを完全に再現できる状態になったとは判断できない。コードの流出とモデルの重みの流出は区別する必要がある。今回のGoogleの発表ではモデルの重みの取得について言及されておらず、Geminiのモデルそのものが流出したかどうかは明らかになっていない。 Googleは今回の発表で、同社や他のAI企業のモデルを対象に、アクセスや蒸留、コードの外部持ち出しを試みる攻撃が複数発生していると説明している。 AIモデルの蒸留（Distillation）は、あるモデルの出力などを利用して、別のモデルに能力を学習させる技術だ。AI開発において一般的に用いられる手法だが、モデル提供者の許可なく出力を大量に取得し、独自モデルの学習に利用するような行為は、知的財産や利用規約の観点から問題となる場合がある。 こうした背景を踏まえ、Googleは自動検知や蒸留対策、問題のあるアカウントへの迅速な対応など、複数のセキュリティ対策を実施していると説明している。また、独自のセキュリティフレームワーク「Secure AI Framework」（SAIF）に基づく多層的な防御にも取り組んでいるという。 生成AIの高度化に伴い、AIモデルのソースコードや学習に関する情報、モデルの重みなどは、AI事業者にとって重要な知的財産だ。こうした情報を保護するためには、モデルそのものの防御だけでなく、開発や検証環境へのアクセス管理、従業員アカウントの保護も重要になる。 なお、現時点で日本国内のGoogle Cloud利用企業や、国内企業の顧客データに影響が及んだことを証明する公式情報は確認されていない。今回の事案がGoogle Cloudの一般利用",
+      "description": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+    },
+    "japan-db0327b36d2f": {
+      "id": "japan-db0327b36d2f",
+      "kind": "japan",
+      "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news017.jpg",
+      "ogTitle": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "ogDescription": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+      "excerpt": "かつてないAIブームの中、半導体業界は激動の時代を迎えている。AI需要を商機と捉えて業績を伸ばす企業がある一方で、半導体材料からチップまでサプライチェーン全体に供給不安が広がっている。データセンター投資に対する減速の懸念も、半導体業界にとっては逆風になりかねない。 半導体業界はこれからどこへ向かい、関連企業はビジネスの軸をどこに定めるのか。半導体製造装置大手の東京エレクトロン、半導体材料を手掛ける富士フイルムやTOTO、三井化学によるJSR買収――半導体関連企業を取材した記事のうち、特に読まれた記事をまとめてお届けする。 AI需要による半導体不足が叫ばれている。その裏側で何が起こっているのか。東京エレクトロン デバイスの幹部が語った要点をまとめた。 半導体開発の競争が加速している。半導体材料で世界トップ級の市場シェアを誇る富士フイルムのキーマンは「半導体メーカーに優劣が付いている」と、開発の現状を語る。 富士通の国産CPU「モナカ」の性能について、同社CTOは「断トツでNo.1」と自信を見せた。NVIDIAなどの他社CPUに対しても強気だ。CPU事業にかける富士通の覚悟とは。 AIの普及を背景に急成長を続ける半導体産業。東京エレクトロンの河合社長は、製造装置市場が2035年に5000億ドル規模へ拡大すると予測する。過去50年の技術進化を振り返るとともに、今後の半導体の未来と同社の戦略を語った。 “トイレの会社”として知られるTOTOが、半導体ビジネスで化けている。半導体製造装置に使う材料が、営業利益の7割をかせぐまでに成長している。急成長の裏側を社長が語った。 孫正義氏が3.3兆円で買収した、半導体設計企業のArm。AI時代に欠かせない存在となった同社は、一体どのような企業なのか。 三井化学が、半導体材料大手JSRを約1.8兆円で買収する。市村社長は「単なるM＆Aではない」と説明する。巨額を投じた買収の狙いは。 AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。 ビジネスホテルを展開するスーパーホテルが、広島県東広島市に新ホテルを開業した。同社は、熊本県や北海道にも相次いで出店している。狙うのは、半導体工場の「宿泊需要」だ。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。"
+    },
+    "japan-9aa176180a7b": {
+      "id": "japan-9aa176180a7b",
+      "kind": "japan",
+      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news007.jpg",
+      "ogTitle": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "ogDescription": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+      "excerpt": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月14日、文中の記述は掲載当時のまま。 生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。 インフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。 政府は2025年12月23日の閣議で、AIの開発・利活用に関する初の「基本計画」を決定した。人工知能基本計画にはAIとロボットを組み合わせた「フィジカルAI」と呼ぶ新技術の開発に、国が本格的に取り組むことも掲げている。 近年のAI技術の進歩は目覚ましく、これまでは主にデジタル空間で発展してきた。業務システム、検索、翻訳、生成AIなどはその代表例だ。そして今、AIをロボットや車両などに組み込み、現実世界で動かす「フィジカルAI」への関心が急速に高まっている。 富士通の時田隆仁社長（隆は「生」の上に「一」）が、「ロボットが人に応じて振る舞う技術を、共通プラットフォームとしてあらゆる産業に展開することが重要」と話すように、少子高齢化による労働力不足、産業現場の省人化、都市の安全性向上といった社会課題を背景に、フィジカルAIは次の産業インフラになり得る存在として期待されている。 【 富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発 】に引き続き、フィジカルAIが直面する本質的な課題、富士通が描く展望を見ていく。 富士通が2025年12月の「Fujitsu Technology Update 2025」で打ち出したフィジカルAIは、AIエージェントとロボットを米NVIDIAの技術によってシームレスに連携させ、製造・インフラ現場の業務を自動化させる技術である。今後のビジネス戦略の要となりそうだ。 フィジカルAIは、すでに工場や倉庫、自動運転の実証などで活用が進んでいる。しかし、それらの多くは、通路や動線、作業手順があらかじめ決められた、いわば「管理された現実」においてだ。 これに対し、人が生活する住宅、オフィス、商業施設、公共空間とは、本質的に非構造的なものといえる。人は予測不能に動く。物の配置も頻繁に変わり、突発的な出来事が常に起こる。そのような空間の中でロボットが安全に、かつ効率的に動くためには、単なる障害物を回避するだけでは不十分なのだ。つまり「誰が、何を、なぜしているのか」を理解する必要がある。 複数の人やロボットが同時に存在する環境では、他者の行動が自分の行動の前提条件になる。従来型のロボットでは、自身のセンサーで見えている範囲を元に最適化を行うため、空間全体としての調和を取ることが難しい。 つまりフィジカルAIの課題は、「精度」や「計算能力」ではなく、「空間理解」にあるのだ。このような課題に対し、富士通のヴィヴェック・マハジャン副社長は、「単体ロボットではなく、複数ロボットのコアな行動と制御を実現するため、空間全体を拡張的に捉えるワールドモデルの研究開発を進め",
+      "description": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。"
+    },
+    "japan-51189141e9dc": {
+      "id": "japan-51189141e9dc",
+      "kind": "japan",
+      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news001.jpg",
+      "ogTitle": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "ogDescription": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+      "excerpt": "アニス・ウッザマン ペガサス・テック・ベンチャーズ 創業者 兼 CEO スタートアップワールドカップ 創業者 兼 会長 米シリコンバレーに本社を置くグローバルVC「ペガサス・テック・ベンチャーズ」創業者兼CEO。世界14カ国以上に展開し、40社超の一流企業と連携しながら46本以上のファンドを運用、総運用資産は3000億円超。AI、ロボティクス、宇宙テックなどの先端領域で300社以上に投資し、SpaceX、OpenAI、Anthropicなどの成長を支援。また、世界200以上の国と地域で開催されるピッチコンテスト「スタートアップワールドカップ」の創業者兼会長も務める。東京工業大学（現・東京科学大学）卒業後、東京都立大学で博士号を取得し、IBMなどを経て米国で起業。京都大学経営管理大学院特命教授や上場企業の社外取締役を務める。著書に『シリコンバレーは日本企業を求めている』（ダイヤモンド社）など。 2026年の“主役”は「AI」でした。AIエージェントによる業務効率化や、AIとロボットを融合させるフィジカルAIの社会実装が期待された一方で、「AIが既存のITビジネスモデルを破壊する」「AIを悪用したサイバー攻撃が広がる」といった警戒感も強まりました。 2027年は、技術の「可能性」だけでなく、実社会でどれだけの価値を生み出せるかが問われる年になります。AI企業が勝機をつかむには、AIを使う顧客の生産性の向上、確かな価値提供、持続可能な事業モデルが欠かせません。 ビジネスチャンスはAI開発にとどまりません。データセンター、電力、半導体など、AIを支えるインフラ領域が熱を帯びています。また、ロボティクス、防衛、創薬、サイバーセキュリティなどの産業・社会へAIを応用する領域にも注目です。さらには脳と機械をつなぐBCI（ブレイン・コンピュータ・インタフェース）や宇宙といった次世代フロンティアまで、成長の舞台は大きく広がっています。 では、こうした潮流の中で日本企業はどのようなチャンスを手にできるのでしょうか。米OpenAIや米Anthropic、米SpaceXなどの先端テック企業やスタートアップに出資してきた筆者が注目する「2027年のテクノロジートレンド」をAIとインフラ、産業・社会への応用、次世代フロンティアの順に紹介します。 AIのビジネス活用方法として期待が集まるAIエージェント。多くの企業が実証実験（PoC）に取り組んでいますが、本格的に導入・活用している企業は一部にとどまっています。2027年は、特定の業務を効率化し、成果を出せるエージェントの実運用が広がるでしょう。 米McKinsey & Companyの調査 によると、AIエージェントを1つ以上の業務機能で広く展開していると答えた大企業（年間売上高10億ドル超）の割合は2025年の27％から、2026年には40％に増加しました。 米Salesforceは、営業支援エージェント「Agentforce」のARR（年間経常収益）が2027年度第1四半期（2026年2～4月）時点で12億ドル（約1942億円）に達したと 発表しました 。スタートアップでは、カスタマーサービス支援用エージェントを構築する米Sierraや、コーディング支援エージェント「Cursor」を手掛ける米Anysphere（※2026年8月にSpaceXが買収）などが市場から高く評価され、企業価値を伸ばしています。 日本では、富士通、NEC、日立製作所が業務向けAIエージェントを開発しています。スタートアップでは、国産AI開発を手掛",
+      "description": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。"
+    },
+    "japan-ba76adbdf081": {
+      "id": "japan-ba76adbdf081",
+      "kind": "japan",
+      "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-29T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/29/cover_news010.jpg",
+      "ogTitle": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "ogDescription": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
+      "excerpt": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。 年末特別企画「2026年 年間記事ランキング」の今回のテーマは、大企業のAI活用です。企業や自治体、大学といった大規模な組織のAI導入と活用を扱った記事を対象に、ページビューと会員登録数を基に編集部が集計しました（集計期間：2026年1月1日～12月23日）。取材記事に加え、発表資料や調査結果を基にしたニュース記事も対象としています。 トップ10には、生成AIを数千人から数万人の規模で導入した組織の記事が並びました。導入した後、各組織は何に取り組んでいるのでしょうか。 1位は「 結局、M365 Copilotって元取れるの？ グループ9000人に導入した住友商事に聞いた 」でした。住友商事は2024年4月、Microsoftの生成AIアシスタント「Microsoft 365 Copilot」を、海外のグループ会社を含む約9000人に一斉導入しました。同社は2024年度の見込みとして、年間約12億円のコスト削減効果を算出しました。この数字を、同社はどのように検証したのでしょうか。 2位は「 M365利用中の京都市が職員7000人に『NotebookLM』を配ったワケ 利用者の8割が『業務の質向上』 」です。京都市は2026年1月、Googleの生成AIツール「NotebookLM Enterprise」を市長部局の全職員約7000人に展開しました。「Microsoft 365」を利用している同市が、なぜ別の企業のAIツールを選んだのでしょうか。 4位は「 慶応大はなぜNotionを選んだのか 『世界最高峰のAIキャンパス』に向けて全教職員に導入 」です。慶應義塾はNotion Labs Japanと包括的連携覚書を締結し、タスク管理やデータベース機能を備えたメモアプリケーション「Notion」を全教職員に導入すると発表しました。慶應義塾の伊藤公平氏（塾長）が挙げた3つの選定理由とは何でしょうか。 5位は「 損保ジャパン、Gemini Enterpriseを従業員約2万人に展開 標準機能の制約をどう補っている？ 」です。損害保険ジャパンは2026年1月、Google Cloudの企業向けAIプラットフォーム「Gemini Enterprise」を全従業員約2万人に展開しました。標準機能だけでは社内の利用ルールの通りに権限を制御できないという制約を、同社はどう補ったのでしょうか。 2026年、筆者は業務にAIを組み込んだ企業に取材しました。取材を通じて感じたのは、AI活用の成否はツール選びよりも、業務知識の整理と、AI活用を前提にしたデータ整備で決まるということです。 6位は「 業務の30％をAIエージェントがこなすIT運用部門、なぜ『パワポ文書』を禁止したのか？ 」です。NTTドコモソリューションズのプラットフォームサービス部は、IT運用業務の約30％をAIエージェントに任せています。同社の駒沢健氏（ネットワーククラウド事業本部 プラットフォームサービス部 部長）は2024年7月、同部がAI活用に取り組み始めた時期に、日報や週報で図解や箇条書きを多用する「パワポ文書」を禁じ、テキストだけで書くルールに切り替えました。AIを業務に適用する前に、なぜ報告書の書き方を変える必要があったのでしょうか。 10",
+      "description": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-30T01:19:59.318Z",
+      "metrics": {
+        "stars": 30431,
+        "starsToday": 2508,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/2be03a201745445764665637baa4af961956370121d84341fe92c4112dbaf97e/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev . Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server . The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and Linux . Join the waitlist to be among the first notified when early access opens. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Product priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, not a release date. The interactive preview below is a site preview. It is not the OSS installer, and it is not a release ahead of the desktop app. Required: Docker with Compose v2, running. onboard sets up your model and API key. Manual install: setup guide . Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start of the current line. Use /queue to review waiting messages before /new . /new preserves saved conversations and terminal scrollback; it does not create another engagement or ",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-359808d7ce0b": {
+      "id": "trending-359808d7ce0b",
+      "kind": "trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published": "2026-12-30T01:19:59.318Z",
+      "metrics": {
+        "stars": 13071,
+        "starsToday": 2086,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/84892a4f5171cb9af8458a12802aee7941b365470c54698e1ec8a90b90ae88c0/0x0funky/agent-sprite-forge",
+      "ogTitle": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ogDescription": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+      "excerpt": "Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Grok clip. ▶ Play the game in the film: HUNDRED BONES, in your browser A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence. Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X or write to hello@suixu.ai . Everything the film shows, one piece at a time. The pictures move by themselves, so there is nothing to press. The art is from HUNDRED BONES, our game in the making; a script sets it up for the camera. One fight, eleven layers Backdrop, ground, gate, trees, lanterns, plants, moon, boss, companions, heroine and effects: taken apart, then put back together. How it's made Flat paintings, real light The shrine: the painting, its depth, its relief, then the ligh",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python"
+    },
+    "trending-3732e2c29606": {
+      "id": "trending-3732e2c29606",
+      "kind": "trending",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "published": "2026-12-30T01:19:59.318Z",
+      "metrics": {
+        "stars": 5160,
+        "starsToday": 1877,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/e95ab2609cc555f9e226a7edecddb1fc12b1a46e89c535ee8003dda44f9af80e/thisnick/agent-wechat",
+      "ogTitle": "GitHub - thisnick/agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "ogDescription": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 - thisnick/agent-wechat",
+      "excerpt": "Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads Official WeChat client chatting with Agent WeChat. See the desktop guide and platform status . In a second terminal, sign in (or pass --official to attach a backed-up, closed WeChat for Linux profile): See install options (pnpm, binaries, Docker), CLI usage , HTTP API , and server hosting . Install FFmpeg on the daemon host for voice and video. Connect an AI agent to WeChat with the official plugin: Follow OpenClaw setup to pick an account and configure DM/group allowlists (disabled by default). Agents get multimodal text, vision images, transcribed & native voice notes, video/file attachments, stickers, voice calls, @mention gating, and 21 structured tools ( wechat_history , wechat_search , wechat_media , wechat_forward , wechat_contacts , wechat_official_accounts , wechat_stickers , wechat_call , optional wechat_archive_* , and more). See agent tools and access policies . Search covers locally stored history. Paid sticker packs are unsupported and OpenClaw calling is voice-only. S",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust"
+    },
+    "trending-b6bb9341088f": {
+      "id": "trending-b6bb9341088f",
+      "kind": "trending",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "published": "2026-12-30T01:19:59.318Z",
+      "metrics": {
+        "stars": 130288,
+        "starsToday": 1676,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/1fa872462602dde0d370a1092b48f8419cfdc4a9085000363effc3799057e223/Panniantong/Agent-Reach",
+      "ogTitle": "GitHub - Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "ogDescription": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. - Panniantong/Agent-Reach",
+      "excerpt": "让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 简体中文 English 日本語 한국어 Español Português (Brasil) العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎： 接上 Agent Reach 之后，你不用记任何命令，直接用大白话问 AI： 把这句话直接发给你的 Agent（安装和升级都是这一句话）： 支持远程 MCP 的 Agent，直接把这句话发给它——它会为你准备好配置并打开授权页面，由你确认授权后先做一次免费的连接检查（不会自动发起收费查询）： 用的是 ChatGPT / Claude 网页或 App 等不支持自动改配置的客户端？在平台的「连接器 / Apps」设置里手动添加远程 MCP 地址 https://agent-reach.ai/mcp/ 并完成 OAuth 授权即可，详见 网页版 Agent 接入指南 （也支持 HTTP API Key）。 需要抖音、TikTok、微信公众号/视频号等更多平台，或不想维护本地环境？ Agent Reach Cloud 额外提供 60+ 云端数据源 → 查看完整平台清单 。 关于登录：部分平台会直接复用你电脑上已有的登录。想换成某个特定账号（比如小号），跟 Agent 说一声就行。Agent 从不替你登录，也不会要你的密码。 ⚠️ PyPI 上叫 agent-reach 的包不是本项目，请勿从 PyPI 安装，只用 install.md 里的 GitHub 地址。 Agent Reach 装的所有东西（各渠道的工具、登录、设置）都放在你电脑上同一个文件夹里（ ~/.agent-reach/ ），不散落到别处。所以升级、管理、删除都很省事，一句话就行。 出了问题，Agent 会告诉你是哪个平台、什么原因、下一步怎么做。常见问题见 troubleshooting.md 。 跟 Agent 说\"卸载 Agent Reach\"。它会先列出要删的东西，你确认后再删。只删 Agent Reach 自己装的东西，你的其他文件和浏览器都不动。最后它会告诉你怎么删掉程序本身。 OpenCLI · bili-cli · boss-agent-cli · yt-dlp · Jina Reader · Exa Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。 Agent Skills Hub — 找 Claude 技能和 MCP 服务器，不用猜哪个安全：133,000+ 个条目全部安全分级、质量评分，每 8 小时刷新。 AtomGit 镜像 — Agent Reach 的 AtomGit 同步镜像，便于国内访问与克隆。",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python"
+    },
+    "trending-eeed1c410282": {
+      "id": "trending-eeed1c410282",
+      "kind": "trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "published": "2026-12-30T01:19:59.318Z",
+      "metrics": {
+        "stars": 23817,
+        "starsToday": 1197,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/ca70ee1dc12814ad7e7acf32c56a60a7dc2fc4c9887930ada6ea3341be0fa90e/Thysrael/Horizon",
+      "ogTitle": "GitHub - Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "ogDescription": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+      "excerpt": "Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English · 简体中文 · 日本語 · Français Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write. Pin a profile to a source, pass a candidate list, or let AI choose automatically. Want your own criteria? Copy a profile folder and edit Markdown—no Python changes required. Customize a profile → Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP ( client setup ). With Node.js 22.20+, insta",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python"
+    },
+    "usage-abdc887bc38dc8f0": {
+      "id": "usage-abdc887bc38dc8f0",
+      "kind": "usage",
+      "title": "Claude Academyとは？無料講座32本と始め方",
+      "url": "https://www.skillty.jp/article/claude-academy",
+      "source": "hatena",
+      "host": "www.skillty.jp",
+      "language": "ja",
+      "publishedAt": "2026-12-26T16:08:55+09:00",
+      "published": "2026-12-26T16:08:55+09:00",
+      "metrics": {
+        "observedAt": "2026-12-30T01:19:59.318Z",
+        "hb": 229
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-29T02:57:08.854Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Claude・AI 2026.12.26(Sat) Claude Academyとは｜Anthropic公式の無料講座32本を日本語で一覧に。最初の1本と、修了バッジの取り方 Claude Academy（旧Anthropic Academy）の無料講座32本を日本語で一覧に。立場べつの最初の1本、人事が使える実例、修了バッジと認定資格の違い、会社から見える範囲まで。 目次（タップで開く） 結論：最初の1本は、1.5時間の「Claude 101」 Claude Academyとは（旧Anthropic Academy） どこまで無料？ お金がかかるのはどこ？ 日本語で学べる？ 英語のまま残っている所 公式講座32本の一覧（12月26日時点） 講座だけじゃない：教材は全部で437件。人事が使える実例7つ 始める前に確かめる「まもなく終了」の5本 立場べつ：最初の1本と、次の1本 始め方5ステップと、修了バッジの取り方 修了バッジと「Claude認定資格」の違い 会社の研修に使うとき、会社から見えるもの 社内で回す30日プラン 「見ただけ」で終わらせないコツ よくある質問 Claude Academy（クロード アカデミー） は、Claudeを開発しているAnthropicが公開している、 無料の公式学習サイト です。以前は「Anthropic Academy」という名前でした。日本語のページがあり、講座は2026年12月26日の時点で32本あります。 ただ、32本もあると、どれから始めるかで止まります。しかも、調べてみると、 32本のうち5本には「まもなく提供を終了します」と書かれていました 。知らずに始めると、途中で受け直しになるかもしれません。 この記事では、公式サイトの日本語ページと、よくある質問を1つずつ開いて確かめた内容をもとに、32本の一覧、無料の範囲、日本語の対応、最初の1本の選び方、修了バッジの取り方、そして会社の研修で使う方法までをまとめます。 この記事の確かめ方 2026年12月26日に、Claude Academyの日本語ページで32の講座を1本ずつ開き、レッスンの数、時間、日本語かどうか、終了の予告があるかを確認しました。あわせて、よくある質問の全文と、認定資格の公式ページを読んでいます。 「AIの公式講座」シリーズ ・ 【一覧】有名AI14の公式講座、ある？ない？ ・ Claude Academyとは（Claude）（この記事） ・ OpenAI Academyとは（ChatGPT・日本語で学べる範囲） ・ Geminiの公式講座（Google） ・ Copilotの公式講座（Microsoft） ・ Grok Universityとは（Grok） ・ Museの公式レッスン（Meta） 結論：最初の1本は、1.5時間の「Claude 101」 無料です。 有料プランも、会社のアカウントもいりません。講座の一覧は、サインインしなくても見られます。 はじめての人は「Claude 101」。 9レッスン・約1.5時間で、日本語です。次は、仕事の任せ方を学ぶ「AI活用力：フレームワーク&基礎」（約4時間）へ進みます。 修了バッジは、クイズに合格するともらえます。 レッスンを最後まで読んだだけでは出ません。落ちても、クイズだけを何度でも受け直せます。 迷ったら、まず左の列の1本だけを選んでください。 Claude Academyとは（旧Anthropic Academy） Claude Academyは、AIとClaudeについて",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "中塚 敏明",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/www.skillty.jp/article/claude-academy",
+        "source": "hatena",
+        "count": 229
+      }
+    },
+    "usage-25ea9f7b3d970f68": {
+      "id": "usage-25ea9f7b3d970f68",
+      "kind": "usage",
+      "title": "自分専用 IME は良いぞという話",
+      "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
+      "source": "hatena",
+      "host": "nyaruru.hatenablog.com",
+      "language": "ja",
+      "publishedAt": "2026-12-28T18:19:23+09:00",
+      "published": "2026-12-28T18:19:23+09:00",
+      "metrics": {
+        "observedAt": "2026-12-30T01:19:59.318Z",
+        "hb": 159
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。 — V (@voluntas) December 27, 2026 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。 — V (@voluntas) December 27, 2026 うーん、自分にとっては入力が ATOK より快適なのまずい。 — V (@voluntas) December 27, 2026 あとは予測変換と打ち間違えの対応か。これが積まれればもう困ることなさそう。快適で辛い。 — V (@voluntas) December 27, 2026 誤字を修正する「もしかして」機能を作ろう。 — V (@voluntas) December 27, 2026 自分専用でいいのは気が楽だな。 — V (@voluntas) December 27, 2026 もう完全に期待値を満たした IME ができてしまい辛い。部分変換も自分の期待通りの挙動になった。 — V (@voluntas) December 27, 2026 推論エンジンの高速化と打ち間違い周りを改善。変換の選択も自分が望む方式にしたので、自分だけが使いやすい IME ができてしまった。 — V (@voluntas) December 27, 2026 完全クローズドなので公開予定はありません ... すみません。自分専用です。 — V (@voluntas) December 27, 2026 さようなら ATOK 今まで長い間ありがとう。 https://t.co/GAXPJruZaV https://t.co/Yp7wqEweqR — V (@voluntas) December 27, 2026 んー、なるほどなぁ。いかに今まで使っていた IME が「我慢して使っていた」かがわかってしまうのか。つらい。汎用ソフトウェアの難しさよ。 — V (@voluntas) December 28, 2026 自作 IME に切り替えた https://t.co/Qvg2tMrABx 自作 IME に切り替えた話を人間が自作 IME で書きました。 — V (@voluntas) December 28, 2026 この流れは、とてもよく分かるというか、日本語 IME 開発の難しさについて事前予想と、実際にやってみての印象の違いで思い当たる節があるので、現在の自分の考えを少し文章にまとめてみたいと思います。 突き詰めれば以下の二点です。 最近の Coding Agent なら、かな漢字変換から複雑な IME API を正しく使いこなし、利用者の要望に応じて改善ループを回すところまで十分やってくれる 長年提供が続く万人向けに IME にとって、機能追加コストやメンテナンスコストこそが問題である 特に、機能の組み合わせ爆発は思った以上に開発を圧迫する。ある人からの機能リクエストを先に入れてしまうと、別の人からその後に来た機能リクエストの追加が難しくなるという現象が多々ある (個人的に『スキルツリー問題』と呼んでいます) プライバシーインシデントやセキュリティインシデント発生時だけでなく、単に機能を削除したり変更したりするだけで、不特定多数に対する対話が必要になり、その対処とヘッジに利用可能な開発コストのかなりの割合を費やす羽目になる (コードレビュー、設計レビュー、脆弱性対応、実装解説、ユーザ",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/nyaruru.hatenablog.com/entry/2026/12/28/181923",
+        "source": "hatena",
+        "count": 159
+      }
+    },
+    "usage-b43fb694a8894f07": {
+      "id": "usage-b43fb694a8894f07",
+      "kind": "usage",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source": "simon",
+      "host": "simonwillison.net",
+      "language": "en",
+      "publishedAt": "2026-12-29T20:24:35+00:00",
+      "published": "2026-12-29T20:24:35+00:00",
+      "metrics": {
+        "observedAt": "2026-12-30T01:19:59.318Z",
+        "hb": 1
+      },
+      "route": "C",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Datasette video advent calendar retrospective 29th December 2026 From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here’s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia’s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette’s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you’ve built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I’d like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future. That’s absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Simon Willison",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+        "source": "hatena",
+        "count": 1
+      }
+    },
+    "usage-57f52adcd5a3835c": {
+      "id": "usage-57f52adcd5a3835c",
+      "kind": "usage",
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-29T03:53:37.342+09:00",
+      "published": "2026-12-29T03:53:37.342+09:00",
+      "metrics": {
+        "observedAt": "2026-12-30T01:19:59.318Z",
+        "hb": 93,
+        "likes": 25,
+        "saves": 15
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "クラウド環境を使わない手はない こんにちは、 株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（ @cutsome ）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも限界が来てファンが唸り始めます。 一方、クラウド環境なら独立した専用スペック（通常は4vCPU, 15GiB前後のRAM）のコンテナがそのまま手に入ります。 複数タスクの並列実行も、Docker を立ち上げた重い統合テストや CI 相当のチェックも、ローカルの負荷を一切気にせず躊躇なく回せるんですよね。 正直、これだけの環境が使えるなら利用しない手はないと思っています。 ! ローカルで 3 つくらい worktree を並べてテストとビルドを同時実行して、Mac がカクつき始めた瞬間に「あ、これクラウドに逃がそう」と決めました。 ただ、クラウド環境を日常のメイン戦場にするなら、 最初からリモート前提の設計 にしておく必要があります。 手元の Mac に溜め込んだルール・スキル・認証・開発ツールといった資産が、クラウドへ移った瞬間に使えなくなると結局手元に戻ってしまうからです。 手元の資産をそのままクラウドでも動く形にしておき、どのクラウドを立ち上げても 1 本の bootstrap.sh で同じ環境を再現する。 これが今回作った仕組みのゴールです。 導入して変わったことは、ざっくり次の 3 つ。 ローカル PC の負荷を気にせず、並列タスクや重いテスト・CI 相当のチェックをクラウドへそのまま逃がせるようになった 新しいクラウド環境を増やす作業が、設定画面に 30 行のスクリプトと環境変数 2 つを貼るだけ（5 分ほど）で終わるようになった コンテナに常駐させる秘密は OP_SERVICE_ACCOUNT_TOKEN 1 本だけ で、保管庫の Cloudflare 側も個人利用ならほぼ無料枠〜月数ドルで収まっている まずは全体像からどうぞ。 ここからは社名や業務リポジトリ名などの固有情報は省き、なぜこの形にしたのか、自分の環境でどう組めばいいのか、構築時に踏みがちな地雷は何かを順番に書いていきます。 なぜこの設計にしたのか（よくある 3 つの疑問） Q1. なぜ設定リポと業務リポを分けるのか 自分のスキルや認証ラッパーはすべて非公開の設定リポジトリ（ここでは my-agent-stack と呼びます）に集め、業務リポジトリ（ org/app-repo ）側には個人の設定や Vault 名を 1 行も書きません。 業務リポジトリを汚さないためでもありますが、実は クラウドごとの制約の違い を吸収する意味も大きいです。 3 社のクラウド環境には、リポジトリの扱いとキャッシュ挙動に次の違いがあります。 クラウド環境 別オーナー private リポの同時マウント 設定リポの取得方式 Setup 時の特徴・クセ Claude Code Cloud 可能 （起動後の追加も可） 同時マウント（ PAT 不要 ） 指定パスにそのまま生える。付け忘れても起動後に自己追加するフォールバックが組める Codex Cloud 不可（1 環境 1 リポ） 一時 PAT で GIT_ASKPASS clone コンテナがキャッシュされるため、2 回目以降（Maintenance script）は既存ディレクトリを fetch して最新化す",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "kotosearch",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/kotosearch/articles/57131cd72a43f8",
+        "source": "hatena",
+        "count": 93
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "pipeline_tag": "automatic-speech-recognition",
+      "likes": 1964,
+      "downloads": 0,
+      "createdAt": "2026-12-17T03:48:21.000Z",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 1019,
+      "downloads": 17366,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline_tag": "image-text-to-text",
+      "likes": 3178,
+      "downloads": 57587,
+      "createdAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "ok",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    }
+  ]
+}

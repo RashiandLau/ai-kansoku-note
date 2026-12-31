@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "id": "hn-45196804f947",
+      "category": "industry",
+      "headline": "SpaceXがGrokの訓練にAnthropicのAIを使用と報道",
+      "summary": "SpaceXがGrokの訓練にAnthropicのAIを使ったと米紙The New York Timesが報じた。Hacker Newsに同紙の記事へのリンクが投稿された。"
+    },
+    {
+      "id": "official-2270658696fa",
+      "category": "tools",
+      "headline": "Google、2026年の主な発表60件を月別に紹介",
+      "summary": "Googleは2026年の主な発表60件を月ごとにまとめた。1月にGmailに加わったGeminiの新機能のほか、Gemini 4やPixel 11も取り上げた。"
+    },
+    {
+      "id": "official-3a38614c1e11",
+      "category": "models",
+      "headline": "Google、Gemini Heliumなど12月のAI関連の発表を総括",
+      "summary": "Googleは12月の発表を振り返り、Gemini Heliumは同社の最高スコアに並びながら出力トークンを40％超削減したと説明した。画像内の対象を個別に編集できるNano Banana 3も紹介した。"
+    },
+    {
+      "id": "hn-0c33e5b94be3",
+      "category": "oss",
+      "headline": "Shrooms.md、AIエージェントに同じ文脈を別の視点から捉え直させる",
+      "summary": "xraymemoryのShrooms.mdは、AIエージェントが同じ処理を繰り返すときなどに新たな発想を促すことを狙う。開発元は、作業中か作業の終わりに同じウィンドウでMIXTURE.mdを使う方法を紹介している。"
+    },
+    {
+      "id": "japan-f178712f538d",
+      "category": "japan",
+      "headline": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "summary": "ITmediaによると、池田泉州銀行では顧客情報がExcelや担当者の記憶に分散し、営業記録の詳しさにも差があった。同行はbellSalesAIとSalesforceのFinancial Services Cloudを連携させ、商談から抽出した情報を自動で記録する仕組みを整えた。"
+    },
+    {
+      "id": "japan-b4044c9f4b63",
+      "category": "japan",
+      "headline": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "summary": "ITmediaは生成AIの仕組みを3層に分けて解説した。モデルは指示を解釈して出力内容を決め、ハーネスは外部データとの連携や情報の受け渡しを担う。利用者が操作するのがアプリだ。"
+    },
+    {
+      "id": "japan-b0392c6a0b58",
+      "category": "japan",
+      "headline": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "summary": "ITmediaは生成AIの発展を支えた技術を解説した。大量のデータを並列に学習できるTransformerに加え、Web上の文章や画像の蓄積、GPUやクラウドの進歩を挙げた。"
+    },
+    {
+      "id": "japan-10a05aa95052",
+      "category": "japan",
+      "headline": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、開発者は何を問われたか",
+      "summary": "＠ITはアクセス数や反響を基に、2026年の開発分野の記事10本をランキングにまとめた。AIコーディングに伴う理解負債と認知負債の解説や、若手の育成が途切れることを懸念するまつもとゆきひろさんの発言を紹介した。"
+    },
+    {
+      "id": "japan-202c0eedb5a8",
+      "category": "japan",
+      "headline": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "summary": "ITmediaによると、Googleは独立したクラウドテスト環境に侵入した攻撃者がGemini 4 HydrogenとGemini 4 Carbonに関するコードをコピーしたと公表した。モデルの重みも取得されたかどうかには言及していない。"
+    },
+    {
+      "id": "usage-af527eb9d2d48482",
+      "category": "usage",
+      "headline": "2026年 AIハーネスの学びをまとめてみた",
+      "summary": "筆者はAIがAGENTS.mdの決まりを読んでも破ることがあり、機械的に判定できる操作をフックで止めるようにしたと報告している。例えば、lintの警告を抑えるコメントの書き込みを止め、原因の修正を促す。レビューの観点など判断が必要な内容はスキルに記すという。"
+    },
+    {
+      "id": "usage-28a714fd6e57b8e5",
+      "category": "usage",
+      "headline": "24時間止まらないハーネスの始まりは2行の手順書",
+      "summary": "筆者はノートアプリJotteoの開発を始めて約3カ月で、24時間動き続けるハーネスを構築したと報告している。当初は人が主導してAIと対話しながら仕様を決め、次第にAIが開発を主導する仕組みに変えたという。"
+    },
+    {
+      "id": "usage-ee6e8b48c79dd8d6",
+      "category": "usage",
+      "headline": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
+      "summary": "筆者はSharePointのCopilotで、3つのリストに分かれたデータをどこまで一つの画面にまとめられるか試した。リスト内に作るダッシュボードビューと、サイトに保存するHTMLページの違いを解説している。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "0x0funkyのagent-sprite-forgeは、依頼に応じて2Dゲームのキャラクターやマップを作るスキル集だ。ブラウザで遊べるゲームも作成できるという。"
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurityのDecepticonはレッドチーム向けの自律型エージェントだ。OSS版にはターミナル用CLIとDocker Composeの構成が含まれる。"
+    },
+    {
+      "id": "trending-637c99109af3",
+      "summary": "mattpocockが日々の開発で使うエージェント向けスキル集だ。個々のスキルを小さく保ち、用途に合わせて変更したり組み合わせたりできるようにしている。"
+    },
+    {
+      "id": "trending-ec673bd7694d",
+      "summary": "pbakausのImpeccableは、コーディングエージェントでデザインを調整するためのスキル集だ。critiqueやauditで仕上がりを点検できる。"
+    },
+    {
+      "id": "trending-3732e2c29606",
+      "summary": "thisnickはagent-wechatの開発を休止し、リリース版のダウンロードを取り下げた。12月27日に一部の利用者からアカウント制限の報告があったとして、既存の利用者に注意を促している。"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "id": "hn-45196804f947",
+      "category": "industry",
+      "headline": "Report says SpaceX used Anthropic AI to train Grok",
+      "summary": "The New York Times reports that SpaceX used Anthropic AI to train Grok. A Hacker News post links to the newspaper’s account."
+    },
+    {
+      "id": "official-2270658696fa",
+      "category": "tools",
+      "headline": "Google revisits 60 announcements from 2026 in a monthly timeline",
+      "summary": "Google compiled a month-by-month review of 60 announcements from 2026. It covers new Gemini features in Gmail in January, along with Gemini 4 and Pixel 11."
+    },
+    {
+      "id": "official-3a38614c1e11",
+      "category": "models",
+      "headline": "Google highlights Gemini Helium and Nano Banana 3 in its December AI roundup",
+      "summary": "Google says Gemini Helium matched its top intelligence scores while using over 40% fewer output tokens. Its December roundup also covers Nano Banana 3, which lets users edit individual objects in images."
+    },
+    {
+      "id": "hn-0c33e5b94be3",
+      "category": "oss",
+      "headline": "Shrooms.md prompts AI agents to reconsider the context of a session",
+      "summary": "The xraymemory project aims to spark new ideas when an agent gets stuck in a loop. It describes using MIXTURE.md in the same window during a session or at its end."
+    },
+    {
+      "id": "japan-f178712f538d",
+      "category": "japan",
+      "headline": "How Ikeda Senshu Bank records sales activity without relying on manual transfers to Excel",
+      "summary": "ITmedia reports that customer information at Ikeda Senshu Bank was split between Excel and staff recollections. The bank linked bellSalesAI to Salesforce Financial Services Cloud to automatically record details extracted from sales conversations."
+    },
+    {
+      "id": "japan-b4044c9f4b63",
+      "category": "japan",
+      "headline": "How do models, harnesses and apps differ in a generative AI system?",
+      "summary": "ITmedia breaks generative AI systems into three layers. The model interprets a prompt and decides what to output, while the harness connects it to external data and controls information flows. Users interact with the app."
+    },
+    {
+      "id": "japan-b0392c6a0b58",
+      "category": "japan",
+      "headline": "Why can generative AI write like a human? A guide to the basics",
+      "summary": "ITmedia reviews the advances behind generative AI. It highlights parallel training with the Transformer architecture, the growing volume of text and images on the web, and advances in GPUs and cloud computing."
+    },
+    {
+      "id": "japan-10a05aa95052",
+      "category": "japan",
+      "headline": "AI coding in 2026 raises questions about comprehension debt, cognitive debt and the need for junior developers",
+      "summary": "＠IT ranked ten development articles from 2026 based on traffic and reader response. The list includes an explainer on comprehension and cognitive debt in AI coding and Yukihiro Matsumoto’s concerns about a break in training for junior engineers."
+    },
+    {
+      "id": "japan-202c0eedb5a8",
+      "category": "japan",
+      "headline": "Google discloses code leak affecting two Gemini 4 models after a cloud test environment breach",
+      "summary": "ITmedia reports that Google disclosed a breach of an isolated cloud test environment. Google said an attacker copied code related to Gemini 4 Hydrogen and Gemini 4 Carbon. The disclosure did not address whether the attacker obtained model weights."
+    },
+    {
+      "id": "usage-af527eb9d2d48482",
+      "category": "usage",
+      "headline": "What I learned about AI harnesses in 2026",
+      "summary": "The author reports that AI sometimes broke rules even after reading AGENTS.md, prompting a switch to hooks for checks that can be automated. One hook blocks comments that suppress lint warnings and asks for a fix to the underlying problem. The author reserves skills for matters of judgment such as what to look for in a review."
+    },
+    {
+      "id": "usage-28a714fd6e57b8e5",
+      "category": "usage",
+      "headline": "A harness that runs around the clock starts with two lines of instructions",
+      "summary": "The author reports building a harness that runs around the clock in about three months of developing the Jotteo note-taking app. Initially, the author led the work and defined specifications through conversations with AI. Over time, AI took the lead in development."
+    },
+    {
+      "id": "usage-ee6e8b48c79dd8d6",
+      "category": "usage",
+      "headline": "I test whether Copilot in SharePoint can build a dashboard across multiple lists",
+      "summary": "The author describes testing how much data from three lists Copilot in SharePoint could bring together on one screen. The article compares a dashboard view within a list with an HTML page saved on the site."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-359808d7ce0b",
+      "summary": "The agent-sprite-forge skills from 0x0funky turn prompts into 2D game characters, moves and maps. The project says the skills can also produce complete browser games."
+    },
+    {
+      "id": "trending-3aa32745f514",
+      "summary": "BitterSecurity describes Decepticon as an autonomous agent for red teams. Its open-source release includes a terminal CLI and a Docker Compose stack."
+    },
+    {
+      "id": "trending-637c99109af3",
+      "summary": "The skills repository collects agent skills that mattpocock uses in daily engineering work. The author keeps each skill small so developers can adapt and combine them."
+    },
+    {
+      "id": "trending-ec673bd7694d",
+      "summary": "Impeccable by pbakaus adds design skills to coding agents. Its critique and audit tools let users review the resulting designs."
+    },
+    {
+      "id": "trending-3732e2c29606",
+      "summary": "The maintainer of agent-wechat, thisnick, has paused development and removed release downloads. The maintainer cautions existing users after some reported account restrictions on December 27."
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:01:42.089Z",
+  "top": "hn-45196804f947",
+  "selected": [
+    "hn-45196804f947",
+    "official-2270658696fa",
+    "official-3a38614c1e11",
+    "hn-0c33e5b94be3",
+    "japan-f178712f538d",
+    "japan-b4044c9f4b63",
+    "japan-b0392c6a0b58",
+    "japan-10a05aa95052",
+    "japan-202c0eedb5a8",
+    "usage-af527eb9d2d48482",
+    "usage-28a714fd6e57b8e5",
+    "usage-ee6e8b48c79dd8d6",
+    "trending-359808d7ce0b",
+    "trending-3aa32745f514",
+    "trending-637c99109af3",
+    "trending-ec673bd7694d",
+    "trending-3732e2c29606"
+  ],
+  "items": {
+    "hn-45196804f947": {
+      "id": "hn-45196804f947",
+      "kind": "hn",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "published": "2026-12-30T18:09:34.000Z",
+      "metrics": {
+        "points": 443,
+        "num_comments": 376
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51121955",
+      "points": 443,
+      "num_comments": 376,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51121955",
+        "count": 376,
+        "points": 443
+      }
+    },
+    "official-2270658696fa": {
+      "id": "official-2270658696fa",
+      "kind": "official",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png",
+      "ogTitle": "60 of our biggest announcements in 2026",
+      "ogDescription": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "excerpt": "Catch up on our 2026 highlights month by month. Your browser does not support the audio element. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium. The months in between kept pace, packed with new models and hardware, as well as helpful updates across our products. For a look back on 2026 at Google, we rounded up 60 of our biggest announcements month by month. (And here are 70 great tips we shared in 2026, too.) We began 2026 by covering a lot of ground. Gmail and Chrome added new Gemini features, and Personal Intelligence connected the Gemini app to people's Google apps. Project Genie invited people into experimental interactive worlds, and we equipped retailers for a new wave of online shopping. Here were some of our top news stories in January 2026: This month featured new tools to help with hard thinking and creative projects. Gemini 3.1 Pro and Gemini 3 Deep Think took on tougher questions in science, engineering, and everyday work, while Nano Banana 2, Flow, and Lyria 3 in Gemini gave people faster ways to make images, video, and music. Here were some of our top news stories in February 2026: In March, Google Maps added Ask Maps and Immersive Navigation, and Stitch gave people a new way to turn ideas into designs. The Gemini app made it easier to bring over your memories and chat history, and Personal Intelligence expanded to more people. New Gemini features also rolled out across Google Docs, Sheets,",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+    },
+    "official-3a38614c1e11": {
+      "id": "official-3a38614c1e11",
+      "kind": "official",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00.000Z",
+      "metrics": {},
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+      "ogTitle": "The latest AI news we announced in December 2026",
+      "ogDescription": "Here are Google’s latest AI updates from December 2026",
+      "excerpt": "Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3. Your browser does not support the audio element. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news. Here’s a look back at some of our AI announcements from December. This month, we shipped a wave of efficient, specialized, and highly practical new AI models that dramatically reduce latency and costs while elevating real-world performance. We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium , which matches our top intelligence scores while using over 40% fewer output tokens. And to stay ahead of AI-assisted cyberattacks, we announced Gemini Titanium , our frontier cybersecurity model built to find 5x more verified vulnerabilities than competing models in its class. Alongside these efficiency and security gains, we expanded creative boundaries with Nano Banana 3 for precise, object-level image editing, Lyria 4 for co-producing timestamped, multi-track studio music, Gemini Live Duplex 1 for natural, simultaneous audio-visual conversations, and more. Get best-in-class intelligence wi",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026"
+    },
+    "hn-0c33e5b94be3": {
+      "id": "hn-0c33e5b94be3",
+      "kind": "hn",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "published": "2026-12-30T16:34:35.000Z",
+      "metrics": {
+        "points": 383,
+        "num_comments": 123
+      },
+      "image": "https://opengraph.githubassets.com/d8675790dd8f53f41e70bddef3229db5c6f43bcf6843e5533e4c32d19393d43c/xraymemory/shrooms.md",
+      "ogTitle": "GitHub - xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT",
+      "ogDescription": "LOG IN, TURN ON, FREAK OUT. Contribute to xraymemory/shrooms.md development by creating an account on GitHub.",
+      "excerpt": "Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it! Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment. Hip your agent to it like a true friend: MIXTURE.md is what the agents dose on, directly into the third eye. Take it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking. Harman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211–227. https://doi.org/10.2466/pr0.1966.19.1.211 MIT license. Everybody must get stoned The numbers in the almanac are CC BY-SA 4.0. Who said so",
+      "objectID": "51120843",
+      "points": 383,
+      "num_comments": 123,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51120843",
+        "count": 123,
+        "points": 383
+      }
+    },
+    "japan-f178712f538d": {
+      "id": "japan-f178712f538d",
+      "kind": "japan",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T00:23:52.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/31/2000004480/10016225/2048",
+      "ogTitle": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "ogDescription": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+      "excerpt": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。 顧客課題やニーズを捉えた提案には、過去の面談内容や取引状況など、営業活動で得た情報を組織内で共有し、次の提案に生かすことが重要だ。だが、顧客情報が担当者の記憶や「Excel」、CRMなどに分散していると、情報を探す手間が増えるだけでなく、記録の内容や量にも担当者ごとの差が出やすい。営業活動で得た情報を、組織全体でどう活用するかも課題だ。 池田泉州銀行でも、ソリューション営業の浸透に伴い、顧客情報の管理方法や営業記録のばらつきが課題となっていた。そこで同行は、CRMをSalesforceの「Financial Services Cloud」（FSC）へ刷新。既に利用していたSalesforce入力エージェント「bellSalesAI」との自動連携により、商談内容から情報を抽出し、FSCへ記録する仕組みを整えた。 狙いは、行員が記録作成に費やす時間を抑えながら、顧客に関する情報をより詳しく残すことだ。 池田泉州銀行では、顧客ごとの課題やニーズに応じた提案を重視し、ソリューション営業に取り組んできた。こうした営業活動を支えるには、面談で得た情報を担当者個人の管理のほか、組織全体で共有できる仕組みが重要だった。同行は第五次中期経営計画のDX戦略に沿ってCRMの刷新を進め、対面と非対面の顧客情報を集約しやすいSalesforceのFinancial Services Cloudを選定した。 ただ、CRMの刷新だけでは、営業担当者による入力作業は残る。記録する情報を増やしながら、現場の作業負担を抑えるにはどうすればよいか。同行はその解決策として、これまで利用していたbellSalesAIとFSCを自動連携させることにした。 旧CRMではbellSalesAIとの自動連携に対応しておらず、AIが要約した情報を担当者がコピー＆ペーストで転記していた。記録項目を増やすほど転記の手間も増え、AIに抽出させる情報を絞らざるを得なかった。 Financial Services Cloudへの刷新後は、bellSalesAIから営業情報を自動連携できるようになった。これにより、記録項目を増やしても、担当者が行う連携操作は従来と変わらない。顧客理解に役立つ情報を、より細かく残せるようになった。 Financial Services Cloudの項目ごとにbellSalesAIの抽出指示を設定。商談内容から必要な情報を取り出し、それぞれの項目へ記録する運用とした。担当者が一から入力するのではなく、商談で得た情報をAIが整理し、CRMに蓄積する流れだ。 自動連携だけでなく、AIが作成する要約や抽出内容の精度も、現場で使い続ける上で重要だ。同行の担当者によると、現場からは「要約の部分はほぼ修正が必要ないレベル」との声が届いているという。 また、面談内容を記録する応接記録については、長時間の商談から必要な情報を的確に取り出せるよう、ベルフェイスと連携して指示文（プロンプト）の見直しを進めている。実際の商談内容に照らしながら抽出方法を調整し、記録の使いやすさを高めている。 同行は、導入後の取り組みを「定着・活用・高度化」の3段階で考えている。まずは記録作成の効率化と標準化を進め、FSCに蓄積した情報を日々の営業活動で使える状態にする。その先には、データを基に",
+      "description": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    "japan-b4044c9f4b63": {
+      "id": "japan-b4044c9f4b63",
+      "kind": "japan",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-30T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/31/cover_news004.jpg",
+      "ogTitle": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "ogDescription": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 「新しいChatGPTの性能がいいらしい」「では社内でもChatGPTが使えるようにしましょう」という会話は一見問題ないように思いますが、しばしば食い違ったまま進みます。 原因は、私たちが「AI」と一言で呼ぶものが、実は「モデル」「ハーネス」「アプリ」の3つのレイヤーで構成されているからです。 まず モデル は、AIの頭脳そのものです。プロンプトを理解して、出力する内容を考えます。「GPT-6.3 Astra」「Fable 5.2」「Gemini 4 Neon」といった名前は、頭脳の品番を指しています。 次に ハーネス は、その頭脳に「道具」「記憶」「画面」「権限」を取り付けて実際に動かす器（足回り）です。モデルが考えるために必要な外部データとの連携や、モデルが受け渡しする情報の制御などを担います。自社で構築した社員向けAIシステムの基盤などが、これに当たります。 そして アプリ（サービス） は、利用者が実際に触れる入り口です。多くの場合、1つの入り口があり、その内側で複数のモデル（頭脳）を用途に応じて選ぶことができます。 この3レイヤーを分けて考えると、冒頭の会話のすれ違いの正体が見えます。 「ChatGPTの性能がいい」はモデル（頭脳）の話、「社内でChatGPTが使える」はハーネス（器）の話で、両者は独立しています。そのため、前者が「社内の独自システムで新しいモデルを使えること」を期待していたとしても、後者は「Webブラウザで使える公式のChatGPTツールを導入しようとする」という具合に、すれ違いが生じる恐れがあります。 性能を語るときは「どのモデルか」、使い勝手や安全管理を語るときは「どのハーネスに載せるか」と問いを分けて考えることが大切です。この「頭脳は共通、器はさまざま」という関係を押さえておくと、AIエージェントの構造も無理なく理解できます。 AI技術の急速な発展は、私たちの生活や働き方を大きく変えつつあります。 しかし、その進化の速さゆえに「どこから学べばよいのか」「何が正しいのか」と戸惑うことも少なくありません。本書は、そうした疑問に答える総合入門書です。 従来のAIとの違いから、ChatGPTに代表される対話型AI、自律的に動くAIエージェントまで、基礎的な知識を体系的に分かりやすく解説します。 LLMの仕組み、RAGやMCPなどの関連技術、主要サービスとツールの比較、企業導入のポイント、AI特有のセキュリティリスクと対策、法律・規約を網羅しているため、利用者から管理者・IT担当者まで、AIを正しく理解して安全に活用したい全ての方に向けた一冊となっています。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS",
+      "description": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+    },
+    "japan-b0392c6a0b58": {
+      "id": "japan-b0392c6a0b58",
+      "kind": "japan",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-30T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/31/cover_news003.jpg",
+      "ogTitle": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "ogDescription": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 生成AIは、ある日突然生まれて、日常的に利用されるインフラへと発展したわけではありません。「何が起きたか」よりも「なぜ起きたか」に目を向け、技術と社会の両面から、その背景を整理します。 まず、発展した背景の1つ目の側面である「技術的な研究成果」について、大きな転換点ごとに解説します。 （1） Transformer ：米Googleが発表した仕組みで、大量のデータを効率よく並列に学習できる土台として、以降の言語モデルや画像生成の共通基盤になりました。 （2） 大規模データ ：Web上の膨大な量のテキストや画像が、学習の材料として利用できるほど蓄積されました。 （3） 計算資源 ：大量の計算を一度に並列でこなせる演算装置（GPU：Graphics Processing Unit）や、クラウドの進歩により、現実的な投資で巨大なモデルを学習できるようになりました。 さらに「規模を大きくするほど性能が伸びる」という経験則（ スケーリング則 ）が確かめられたことも、巨額投資を後押ししました。近年は、答えを出す 推論時 にも計算を増やすほど精度が高くなることが分かっており、すさまじい速度で研究が進んでいます。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。"
+    },
+    "japan-10a05aa95052": {
+      "id": "japan-10a05aa95052",
+      "kind": "japan",
+      "title": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、開発者は何を問われたか",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/31/news008.html",
+      "source": "＠IT",
+      "published": "2026-12-30T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/31/cover_news008.jpg",
+      "ogTitle": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、開発者は何を問われたか",
+      "ogDescription": "2026年に公開された記事の中から、「開発」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "excerpt": "2026年に公開された記事の中から、「開発」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。 ＠ITでは、アプリケーション開発やAI、セキュリティ、クラウド、ネットワーク、サーバ＆ストレージなど、ITに関わるさまざまなテーマの記事を日々取り上げています。こうした中で、どのような動向や技術が関心を集めたのでしょうか。 本稿では2026年に公開された記事の中から、「開発」分野で特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。 米国MS開発の最前線では「コーディングエージェントブーム」は既に終息し、AIは日常の文房具に。AI時代に本当に求められる「人間の本体の強さ」と、思考を手放さない新たなAI活用術について、シニアソフトウェアエンジニアの牛尾剛さんに聞いた。 AIの進化で若手エンジニアの仕事が消滅しつつある。「ジュニアはいらない」と切り捨てた先に待つのは、技術継承が途絶えた「焼け野原」だ。Rubyの父 まつもとゆきひろさんが語ったのは、プログラミング言語の存続以上に深刻な、人材育成の断絶への危機感だった――。 AIコーディングが普及する中で注目され始めた「理解負債」と「認知負債」。従来の技術負債と合わせた「AIコーディング時代の三大負債」を整理し、なぜ開発が後から苦しくなるのかを分かりやすく解説する。 Stack Overflowは、年次ソフトウェア開発者調査「2026 Stack Overflow Developer Survey」の結果を発表した。 「音声入力は使えない」と思い込んでいた私が、1カ月使って考えを改めた理由。AIコーディング時代のプログラミングでは、入力そのものの常識が変わり始めています。Aqua Voiceを実際に使い込んだ体験から、その実力と使いどころを正直に紹介します。 生成AIの普及で「コードを書く力」の意味が変わりつつあります。新人であれば、どのプログラミング言語を学ぶべきなのでしょうか。人気や話題性、求人数、案件単価といった視点から、最新ランキングを基に「学んで損しない言語」を整理します。 プログラミング言語の人気ランキング「TIOBEインデックス」の2026年1月版が公開された。2025年の「プログラミング言語オブ・ザ・イヤー」はランキングにおいて前年比で最大の増率（2.94ポイント増）を記録したという。 JetBrainsは、開発者エコシステムの現状を調査した年次レポートの最新版を発表した。プログラミング言語のシェアにおける10年間の変動や、AIの活用状況、雇用などを分析している。 AIが作るUIは、毎回デザインがバラバラになることがある。この課題を解決するかもしれない新標準が登場した。Googleが提唱する「DESIGN.md」の概要と書き方、AIコーディングにおける.mdファイル運用に関する筆者の考え、さらに開発者コミュニティーでの広がりをまとめる。 「一生コードを書きたい」と願っていた元技術オタクのボク。でもいまは、エンジニアの世界を離れています。技術という鎧を脱いだいま、エンジニア時代の能力はどのように生きているのでしょうか――。 生成AIによるコーディング支援が開発現場に深く浸透した2026年。一過性のブームが落ち着きを見せる一方で、エンジニアたちの視点はより本質的な課題へと向かい始めています。AIが生成したコードをそのまま受け入れることで生じる「理解負債」「認知負債」への警戒感、そして「ジュニア不要論」がもたらす長期的なリスクな",
+      "description": "2026年に公開された記事の中から、「開発」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    "japan-202c0eedb5a8": {
+      "id": "japan-202c0eedb5a8",
+      "kind": "japan",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-30T00:00:20.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/30/2000004478/10016218/2048",
+      "ogTitle": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "ogDescription": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+      "excerpt": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。 米Googleは2026年12月29日、同社のAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したと公表した。攻撃者はGeminiモデルをホストする独立したクラウドテスト環境に不正侵入し、2つのAIモデルの各バージョンに関するコードのコピーを取得したという。同社は攻撃者のアクセスを遮断し、法執行機関と連携して調査を進めている。 Googleの公式発表によると、不正侵入は2026年12月24日および25日に発生した。攻撃者は、従業員の認証情報に関連する脆弱（ぜいじゃく）性を悪用してテスト環境にアクセスし、これらのAIモデルのコードを取得したとしている。 Googleは、セキュリティチームが事案に対応し、攻撃者によるアクセスを遮断したと説明している。現在も調査を継続しており、攻撃者の特定などに向けて法執行機関と連携している。 同社によれば、現時点でモデルの改ざんや内部関係者の関与、顧客データ、ユーザーデータ、学習データへの不正アクセスの兆候は確認されておらず、未公開の次世代モデルを含む他のモデルへの不正アクセスも確認されていないという。 ただし、今回コピーされたコードの具体的な範囲や内容については、詳細が明らかにされていない。 AIモデルの学習によって得られたパラメータ「モデルの重み」（Model Weights）が取得されたかどうかについても、今回の公式発表では触れられていない。 一般に、AIモデルのコードとモデルの重みは異なる情報であり、コードがコピーされたことだけをもって、第三者が同じAIモデルを完全に再現できる状態になったとは判断できない。コードの流出とモデルの重みの流出は区別する必要がある。今回のGoogleの発表ではモデルの重みの取得について言及されておらず、Geminiのモデルそのものが流出したかどうかは明らかになっていない。 Googleは今回の発表で、同社や他のAI企業のモデルを対象に、アクセスや蒸留、コードの外部持ち出しを試みる攻撃が複数発生していると説明している。 AIモデルの蒸留（Distillation）は、あるモデルの出力などを利用して、別のモデルに能力を学習させる技術だ。AI開発において一般的に用いられる手法だが、モデル提供者の許可なく出力を大量に取得し、独自モデルの学習に利用するような行為は、知的財産や利用規約の観点から問題となる場合がある。 こうした背景を踏まえ、Googleは自動検知や蒸留対策、問題のあるアカウントへの迅速な対応など、複数のセキュリティ対策を実施していると説明している。また、独自のセキュリティフレームワーク「Secure AI Framework」（SAIF）に基づく多層的な防御にも取り組んでいるという。 生成AIの高度化に伴い、AIモデルのソースコードや学習に関する情報、モデルの重みなどは、AI事業者にとって重要な知的財産だ。こうした情報を保護するためには、モデルそのものの防御だけでなく、開発や検証環境へのアクセス管理、従業員アカウントの保護も重要になる。 なお、現時点で日本国内のGoogle Cloud利用企業や、国内企業の顧客データに影響が及んだことを証明する公式情報は確認されていない。今回の事案がGoogle Cloudの一般利用",
+      "description": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+    },
+    "trending-359808d7ce0b": {
+      "id": "trending-359808d7ce0b",
+      "kind": "trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published": "2026-12-31T01:01:42.089Z",
+      "metrics": {
+        "stars": 14780,
+        "starsToday": 2326,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/9558dce6ab0c39d0258c8cd28844a6ce40d3cc1e3f133b9464aa3c26c3800d18/0x0funky/agent-sprite-forge",
+      "ogTitle": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ogDescription": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+      "excerpt": "Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Grok clip. ▶ Play the game in the film: HUNDRED BONES, in your browser A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence. Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X or write to hello@suixu.ai . Everything the film shows, one piece at a time. The pictures move by themselves, so there is nothing to press. The art is from HUNDRED BONES, our game in the making; a script sets it up for the camera. One fight, eleven layers Backdrop, ground, gate, trees, lanterns, plants, moon, boss, companions, heroine and effects: taken apart, then put back together. How it's made Flat paintings, real light The shrine: the painting, its depth, its relief, then the ligh",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python"
+    },
+    "trending-3aa32745f514": {
+      "id": "trending-3aa32745f514",
+      "kind": "trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "published": "2026-12-31T01:01:42.089Z",
+      "metrics": {
+        "stars": 32109,
+        "starsToday": 2052,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/bfba82a79bcdd96fbff71e6d09fcf2626d211bc2069207307a88e60fc6d2865e/BitterSecurity/Decepticon",
+      "ogTitle": "GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "ogDescription": "Autonomous Hacking Agent for Red Team. Contribute to BitterSecurity/Decepticon development by creating an account on GitHub.",
+      "excerpt": "Required: Docker with Compose v2, running. onboard sets up your model and API key. Manual install: setup guide . What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev . Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server . The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Type / to browse commands, select with Up/Down, then press Enter. Tab completes the selected command; aliases also appear in help and autocomplete. Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input history at the first/last input row; Ctrl+R searches it. Esc closes focused UI first, then pauses active work; /resume continues it. Ctrl+A moves to the start of the current line. Use /queue to review waiting messages before /new . /new preserves saved conversations and terminal scrollback; it does not create another engagement or change target authorization. /plan and /new take no arguments. The new shortcuts and slash conveniences above describe current main , including unreleased changes. A source merge does not update installed images. See version history , the complete CLI reference and upgrade behavior . After starting Decepticon, register its MCP server in your coding agent: Use the command for the coding agent you have installed, then run decepticon skill install t",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2026-12-31T01:01:42.089Z",
+      "metrics": {
+        "stars": 362400,
+        "starsToday": 1689,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/da574d7653352aaa236730570570e3e08e34c391e531e6334c340d6beec71905/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-ec673bd7694d": {
+      "id": "trending-ec673bd7694d",
+      "kind": "trending",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source": "GitHub Trending",
+      "published": "2026-12-31T01:01:42.089Z",
+      "metrics": {
+        "stars": 134018,
+        "starsToday": 1065,
+        "language": "Rust"
+      },
+      "image": "https://opengraph.githubassets.com/7918624032f15714e36a3d7f1b6abf866f29d269ac4938d0f30a76046cd105a7/pbakaus/impeccable",
+      "ogTitle": "GitHub - pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "ogDescription": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. - pbakaus/impeccable",
+      "excerpt": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit . It installs the skills for your coding tools. No account needed. Reload your coding tool, then run /impeccable init in your agent ( $impeccable init on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impeccable.style/docs . Same model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, pill buttons. With it, the page is built around one picture: the house at night, seen from the water. For a full project, see the Neo Mirai case study : a conference site taken from mockup to shipped page. Inter for everything. Purple-to-blue gradients. Cards nested in cards, gray text on colored backgrounds, a rounded-square icon tile above every heading. Ask an agent for a page with no other guidance and these show up again and again, across models and projects. Impeccable is strongest on interfaces that already exist: point it at a page or a component and iterate. It builds new pages too; see Build something new for how to get the most out of that harder mode. To start, pick one component:",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust"
+    },
+    "trending-3732e2c29606": {
+      "id": "trending-3732e2c29606",
+      "kind": "trending",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "published": "2026-12-31T01:01:42.089Z",
+      "metrics": {
+        "stars": 5778,
+        "starsToday": 1024,
+        "language": "HTML"
+      },
+      "image": "https://opengraph.githubassets.com/9653e52274e236ad00be5c4f07e55cceb2f1f975a9fade13f1ff7a9716fab91a/thisnick/agent-wechat",
+      "ogTitle": "GitHub - thisnick/agent-wechat: Paused. Updates: thisnick.me/updates",
+      "ogDescription": "Paused. Updates: thisnick.me/updates. Contribute to thisnick/agent-wechat development by creating an account on GitHub.",
+      "excerpt": "I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some users reported account restrictions on December 27. Thank you to everyone who tried it, reported problems and sent code. You made it far better than I could have alone. I'm still writing and building. To hear what I work on next, sign up at thisnick.me/updates , or follow me on X: @NicholaiYu . 我已暂停这个项目的开发，并移除了发布版下载。Issue 和 Pull Request 也暂停处理。目前没有更多可以分享的信息。 如果你还在使用已安装的版本，请谨慎：12 月 27 日有用户反馈账号受到限制。 感谢每一位试用、反馈问题和贡献代码的朋友。因为有你们，它比我一个人能做到的好得多。 我还会继续写作、做东西。想知道我接下来做什么，欢迎在 thisnick.me/updates 订阅，也可以在 X 上关注 @NicholaiYu 。",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML"
+    },
+    "usage-af527eb9d2d48482": {
+      "id": "usage-af527eb9d2d48482",
+      "kind": "usage",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-29T21:00:05.105+09:00",
+      "published": "2026-12-29T21:00:05.105+09:00",
+      "metrics": {
+        "observedAt": "2026-12-31T01:01:42.089Z",
+        "hb": 324,
+        "likes": 74,
+        "saves": 44
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 https://code.claude.com/docs/en/hooks 公式ドキュメント も、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook に移すサインです。 https://code.claude.com/docs/ja/best-practices 同じ失敗を防ぎたいときは、skill に書くより先に、hook で止められないかを考えます。 skill に書いても、AI が読まなかったり、読んだうえで守らなかったりするからです。 機械で判定できること → hook（例：lint を黙らせるコメント） 判断が必要なこと → skill（例：レビューの観点） Codex にも hooks があります。 ただし公式ドキュメントによると、ガードレールとしては役立つものの、完全な防御とは考えないほうがよいそうです。 https://learn.chatgpt.com/docs/hooks 実際に動かしている hook の一部です。 AI がやりがちなこと hook がすること うれしいこと 警告を直さず、lint を黙らせるコメントを書く 書き込みを止めて「原因を直して」と返す 隠れた警告がたまらない .env や秘密鍵を開こうとする 読み取りを止める 鍵が会話の記録に入りにくい 書いたメールをそのまま送ろうとする 下書きは許し、送信だけを止める 取り消せない操作は人が実行できる デザインが決まる前に画面を作り始める 確認済みの Figma の URL がない依頼を止める 実装の作り直しが減る 人が確かめる前に作業を「完了」にする 完了への変更を止める 確認の漏れに気づける 使用量が上限に近いのに Claude に作業を渡す 起動を止めて「Codex で始めて」と返す 上限に届いて全部が止まることが減る たとえば、使っていない変数があると lint が警告します。 すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。 // biome-ignore lint/correctness/noUnusedVariables: あとで使う const total = 0 hook があれば、こうしたコメントを書こうとした時点で止まります。 止めるときは、直し方も一緒に返します。 たとえば、先ほどの lint のコメントなら、次のように返します。 lint を黙らせるコメントは追加できません。使っていない変数は削除してください。必要な変数なら、実際に使う処理まで書いてください。ルールが合わない場合は、理由を添えて相談してください。 何がダメで、次に何をすればよいかまで書くと、AI は自分で直して先に進みます。 AI に任せるための検査 コードが正しく動くかは、検査を使い分けて確かめます。 型検査と lint：書き間違い E2E テスト：画面を操作したときの不具合 ミューテーションテスト：テストの抜け 形式検証：設計の矛盾 ミューテーションテストは、コードをわざと壊して、テストがちゃんと失敗するかを見る検査です。 AI が書いたテストには、通るだけで",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "kamo_tomoki",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+        "source": "hatena",
+        "count": 324
+      }
+    },
+    "usage-28a714fd6e57b8e5": {
+      "id": "usage-28a714fd6e57b8e5",
+      "kind": "usage",
+      "title": "24時間止まらないハーネスの始まりは2行の手順書",
+      "url": "https://note.com/lirispp/n/n3459cb7298d4",
+      "source": "hatena",
+      "host": "note.com",
+      "language": "ja",
+      "publishedAt": "2026-12-29T13:11:57.000+09:00",
+      "published": "2026-12-29T13:11:57.000+09:00",
+      "metrics": {
+        "observedAt": "2026-12-31T01:01:42.089Z",
+        "hb": 185
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "始まりのとき Jotteo の開発を始めて3ヶ月ぐらいになります。開発環境はこの3ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、0から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。つい先日の変更もすぐに陳腐化します。モデルの進化で構築した仕組みはそもそも必要としないどころか、モデルの性能の足枷にさえなりえることもあります。常に変化にさらされ、その変化を楽しむことがハーネスを構築する上での最も重要なことだと思います。 この文書はAIに過去の会話から事実を抜き出してもらってまとめ直したものです。 さて、Jotteoを開発するきっかけは、かなり前に入手したSurface Proです。入手したのはいいですが、タブレットとしてはiPadの下位互換で、開発環境としてのWindowsはMacに負けているように感じていました。眠らせておくのはもったいないので、ペンもあるしヌルヌル動くノートアプリを作ろう、Claudeのサブスクリプションにも入っているので、開発環境でなければ実行環境として利用することにしました。 最初のプロンプト 今の時代はAIでの開発が主流です。多くの現場ですでに直接コードを書くことは少なくなっています。初期のJotteoの開発もAIを使って開発しています。「初期のJotteoの開発」と書いたのは、最初期は主導権が人にあったからです。そして、次第にAIを使うことから、AIが主になってAIが開発するシステムに変わっていきました。 最初のプロンプトは、一言、次のものです。 iPadのGoodNotesみたいに、Windowsでヌルヌル動くノートアプリを作りたいんだけど… 最初は対話的に実行しました。僕は仕事と同様の進め方をしています。AIの使用の有無に関わらず、まずは、上のプロンプトから始まって、外部仕様を決めます。プロンプトを見てわかる通り、ベンチマークとしてGoodNotesを使っていました。ベンチマークしたアプリから機能を抜粋してリスト化しました。現在は、機能単位でベンチマークするアプリを変えています。 外部仕様ができると、内部設計を実行しています。内部設計は技術選定から始めています。開発言語はRustということだけは決めていました。Rustの話はここでは割愛します。それ以外のライブラリなどはAIと対話的に候補を出しながら、メリット・デメリット、今後の拡張性（他のプラットフォームのサポート）などを検討しています。この時点でクレート（モジュール）構成や依存関係も定義しています。初期の内部設計は構成が変わることもありますが、より手戻りが少ない設計にしています。引き返すことが困難なところは最初に慎重に設計して、先送りにできることや後戻りの工数が低いところは実装時に検討するようにしています。 この文書を書くまではもう少し、雑に設計していた印象だったのですが、資料を読み返すと最初に時間をとって設計していました。 ハーネスの始まりは2行 外部仕様、内部設計では次の成果物を作っています。 機能ごとの外部仕様書16本とUIのモック11画面 内部設計書の開発言語、基本設計 そして、最初のCLAUDE.mdに「進め方」として次の2行を設定しています。 ## 進め方 - 未決事項は 1 つずつ、背景・選択肢・推奨を示して、ユーザーに決めてもらう - 開発機は macOS。Windows 実機でしか確認できない項目（ペン、IME、ナレーター",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "おーたに",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/note.com/lirispp/n/n3459cb7298d4",
+        "source": "hatena",
+        "count": 185
+      }
+    },
+    "usage-ee6e8b48c79dd8d6": {
+      "id": "usage-ee6e8b48c79dd8d6",
+      "kind": "usage",
+      "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
+      "url": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-28T10:38:34+09:00",
+      "published": "2026-12-28T10:38:34+09:00",
+      "metrics": {
+        "observedAt": "2026-12-31T01:01:42.089Z",
+        "hb": 18,
+        "likes": 14,
+        "saves": 11
+      },
+      "route": "A",
+      "firstQualifiedAt": "2026-12-30T01:19:59.318Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに SharePoint の Copilot では、チャットで依頼するだけで、リストの中身をグラフや数字で見せる画面を作れるようになってきました。作り方は大きく2つあります。 ダッシュボード ビュー ：リストのビューの1つとして作る HTML ページ ：サイトのページとして作る 1つのリストの状況を見せるだけであれば、どちらも簡単に作れます。ただ、リストを業務で使っていると、「設備マスタ」と「不具合報告」のように、データが複数のリストに分かれていることが多いと思います。そうなると気になるのが、 複数のリストをまたいだ画面も作れるのか という点です。 そこで本記事では、まず2つの機能がどのようなもので、どうやって作るのかを紹介します。その上で、3つのリストに分かれたデータを例に、どこまで作れるのかを試していきます。 ※本記事は 2026/12 時点の検証結果です。更新の早い機能のため、今後動きが変わる可能性があります。 まずは2つの機能の作り方 ここでは「不具合報告」という1つのリストを使って、基本の作り方を紹介します。設備の不具合を1件ずつ記録しているリストです。 ダッシュボード ビュー どんなものか SharePoint のリストには、同じデータの見せ方を切り替える「ビュー」という機能があります。並び順や絞り込みを変えた一覧や、予定表、ギャラリーなどです。 ダッシュボード ビューは、このビューの1つとして、件数の集計やグラフを並べた画面を Copilot が作ってくれるものです。リストを開いて、ビューを切り替えるだけで見られます。 作り方 1. リストを開き、右上の［ビューの追加］を選ぶ 2. ［ダッシュボード］を選び、ビュー名を入力して［作成］を押す 3. Copilot が作成するのを待つ 右側に Copilot が開き、依頼文が自動で送信されます。 ここで自分の依頼文に書き換えるのかと思っていたのですが、書き換える間もなく作成が始まりました。出したい数字やグラフを細かく指定したい場合は、リストの画面で Copilot を開き、直接依頼するのが良さそうです。 4. できあがったビューを確認する 1分ほどで、以下のようなビューができました。 入力したのはビューの名前だけですが、件数、停止時間、月別の推移、絞り込みまで付いています。正直、名前を付けるだけでここまで出てくるとは思っていませんでした。 HTML ページ どんなものか HTML ページは、サイトの中に作るページの一種です。通常のページは、用意された部品（Web パーツ）を並べて作りますが、HTML ページは、伝えた内容に合わせて Copilot がページ全体のデザインを作ります。リストのデータを読み込んで、数字やグラフを表示することもできます。 ビューとの大きな違いは、 特定のリストの中ではなく、サイトのページとして作られる 点です。できたページは、サイトの「サイトのページ」ライブラリに保存されます。 作り方 1. サイトの［新規］→［HTML ページ］を選ぶ 2. 作りたいページの内容を入力して送信する ダッシュボード ビューと違い、こちらは依頼文を自分で書きます。今回は以下のように依頼しました。 「不具合の状況ページ」という名前のHTMLページを、このサイトに作ってください。 使うリスト: 不具合報告 画面に出すもの: ・数字: 不具合の総件数、未完了の件数(状態が「完了」以外)、停止時間の合計(分) ・棒グラフ: 状態別の件数 ・一覧: 未完了の不具合(報告番号、発生日、",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Takashi_Masumori",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/Takashi_Masumori/items/b77b584b6494fa056356",
+        "source": "hatena",
+        "count": 18
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "pipeline_tag": "automatic-speech-recognition",
+      "likes": 3091,
+      "downloads": 0,
+      "createdAt": "2026-12-17T03:48:21.000Z",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 1169,
+      "downloads": 19361,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "openbmb/MiniCPM-o-5_5",
+      "pipeline_tag": "any-to-any",
+      "likes": 733,
+      "downloads": 702,
+      "createdAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Source paused: forbidden",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

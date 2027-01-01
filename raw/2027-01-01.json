@@ -1,0 +1,566 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T01:23:55.146Z",
+  "top": "hn-d6da1f75ced8",
+  "selected": [
+    "hn-d6da1f75ced8",
+    "hn-37ed4be5160f",
+    "hn-61c0c50aa96c",
+    "hn-527fc1b08972",
+    "hn-6503424f519c",
+    "hn-47bc13f02e6a",
+    "japan-2d5e41c8863f",
+    "japan-3f805eef497c",
+    "japan-e3f8a6bca005",
+    "japan-f178712f538d",
+    "japan-b4044c9f4b63",
+    "usage-79c39e0f07ab0c70",
+    "usage-f60b902953376a9c",
+    "usage-56452e74c18e556b",
+    "trending-637c99109af3",
+    "trending-359808d7ce0b",
+    "trending-e9dbf459bd01",
+    "trending-a00764589e23",
+    "trending-63f784d06acc"
+  ],
+  "items": {
+    "hn-d6da1f75ced8": {
+      "id": "hn-d6da1f75ced8",
+      "kind": "hn",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "published": "2026-12-31T16:22:24.000Z",
+      "metrics": {
+        "points": 633,
+        "num_comments": 532
+      },
+      "image": "https://opengraph.githubassets.com/8a76af57977f4aa55396b78b1fc3bc718f79c7bf60525f18e321ae91fbfce071/DavidBellamy/claude-sift-beacon-evidence",
+      "ogTitle": "GitHub - DavidBellamy/claude-sift-beacon-evidence",
+      "ogDescription": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+      "excerpt": "Unedited Chromium Simple Cache ( *_0 ) files extracted from macOS Claude Desktop ( ~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking ( s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com , and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon. I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift. Anyone who has used Claude Desktop on macOS can independently check their own local cache: Note: If you share your own terminal output publicly, scrub S= , ui= , and uu= first (append | sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1<REDACTED>/g' ).",
+      "objectID": "51134890",
+      "points": 633,
+      "num_comments": 532,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51134890",
+        "count": 532,
+        "points": 633
+      }
+    },
+    "hn-37ed4be5160f": {
+      "id": "hn-37ed4be5160f",
+      "kind": "hn",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "published": "2026-12-31T18:35:42.000Z",
+      "metrics": {
+        "points": 553,
+        "num_comments": 129
+      },
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "ogTitle": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+      "ogDescription": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
+      "excerpt": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. Developed in the United States, River-1-Base advances two core goals at River: Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining: Dense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token. Public open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU. With River-1-Base , we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token , paired with Engram conditional memory , reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity) , the highest sparsity of any public autoregressive foundation model. Even at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour good",
+      "objectID": "51136885",
+      "points": 553,
+      "num_comments": 129,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "count": 129,
+        "points": 553
+      }
+    },
+    "hn-61c0c50aa96c": {
+      "id": "hn-61c0c50aa96c",
+      "kind": "hn",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "published": "2026-12-31T21:12:35.000Z",
+      "metrics": {
+        "points": 331,
+        "num_comments": 127
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51138850",
+      "points": 331,
+      "num_comments": 127,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51138850",
+        "count": 127,
+        "points": 331
+      }
+    },
+    "hn-527fc1b08972": {
+      "id": "hn-527fc1b08972",
+      "kind": "hn",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "Hacker News",
+      "published": "2026-12-31T14:04:36.000Z",
+      "metrics": {
+        "points": 249,
+        "num_comments": 148
+      },
+      "image": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png",
+      "ogTitle": "“Good Enough” Local Inference on Mac",
+      "ogDescription": "(See also our Feb 2026 post on this topic) TLDR Due to recent improvements in model and runtimes, using Splash desktop on consumer Mac hardware (M4 CPU, 24 GB RAM) with Qwen 3.6 and the Pi harness …",
+      "excerpt": "(See also our Feb 2026 post on this topic) Due to recent improvements in model and runtimes, using Splash desktop on consumer Mac hardware (M4 CPU, 24 GB RAM) with Qwen 3.6 and the Pi harness gets “good enough” local inference (70-80 tokens/second) to supplement, but not replace a subscription with one of the frontier labs. Be on the lookout for more improvements in the local inference space. In 2026, being a technology consultancy is becoming impossible without the use of GenAI models. Recently, there has been an explosion in research and projects around new model architectures and new inference engines. Tricks to avoid loading the entire model intro memory, streaming to and from SSD, different approaches to caching, draft models and quantization have all led to inference being usable locally. In this post, we will discuss one of our recent lab setups that successfully enabled local inference at a rate that is usable for AI-assisted coding – not agentic swarms or software factories, but having a model that is able to implement functions, do simple refactoring and other smaller software engineering tasks. Our requirement was to use recent, off the shelf consumer hardware and software that was simple to install and use, and getting performance that was usable enough for one user in one session. We tested on the following hardware: There are a lot of engines out there for Mac inference but we wanted something that was open-source, had a GUI, easy to setup and use, and had some ",
+      "objectID": "51132881",
+      "points": 249,
+      "num_comments": 148,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51132881",
+        "count": 148,
+        "points": 249
+      }
+    },
+    "hn-6503424f519c": {
+      "id": "hn-6503424f519c",
+      "kind": "hn",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "published": "2026-12-31T22:05:10.000Z",
+      "metrics": {
+        "points": 121,
+        "num_comments": 86
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "",
+      "objectID": "51139415",
+      "points": 121,
+      "num_comments": 86,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51139415",
+        "count": 86,
+        "points": 121
+      }
+    },
+    "hn-47bc13f02e6a": {
+      "id": "hn-47bc13f02e6a",
+      "kind": "hn",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "published": "2026-12-31T22:05:00.000Z",
+      "metrics": {
+        "points": 112,
+        "num_comments": 60
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Good Alternatives to Claude? 113 points by Michelangelo11 3 hours ago | past | favorite | 64 comments OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? help Hobadee 0 minutes ago | next [–] Not OP, but this question is vague, and as someone with a similar question I would like to flush it (my version) out a bit and hopefully get a few answers: What AI agent should I replace Claude with, for my family ? Eventually I would love to have my own running in my homelab for my family, but I'm not there yet, so in the meantime, what's the best alternative to Claude for my wife, kids, relatives, etc? Wife uses it to proofread her writing, kids use it for homework help, etc... reply FistfulOfHaws 11 minutes ago | prev | next [–] I have an openrouter account which I put like 20 bucks of credits into a month. I have it integrated with opencode so I have access to the paid models as well as free ones from openrouter and",
+      "objectID": "51139409",
+      "points": 112,
+      "num_comments": 60,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51139409",
+        "count": 60,
+        "points": 112
+      }
+    },
+    "japan-2d5e41c8863f": {
+      "id": "japan-2d5e41c8863f",
+      "kind": "japan",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2701/01/cover_news005.jpg",
+      "ogTitle": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "ogDescription": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 AI導入を阻む大企業特有の構造を乗り越えるには、考え方の土台を入れ替える必要があります。そのよりどころが AX （AI Transformation：AI変革）です。AXとは AIを前提に業務そのものを作り直す ことです。 DXは、デジタル技術を活用して既存の業務を効率化させることなので、AXは発想が異なります。 DXとAXの違いは「学びの主体」「業務の捉え方」「育成」「成果のものさし」「組織運営」という、いくつもの面に表れます（下図）。 中でも本質的なのが、 成果のものさし の違いです。DXではコスト削減やデータの可視化、利便性の向上などが主な指標でした。これに対し、AXで問うのは「人が行う業務そのものの削減」「意思決定の高速化」「顧客体験の変化」という点です。作業効率を上げるだけではなく、仕事の組み立て方を設計し直す、 業務の再設計 がAXの核心です。 業務の再設計を進めるには、まず既存業務を分解して、AIに委ねられる作業を洗い出します。主に、影響が小さいものや、手順が決まっているものが移管しやすい作業です。そうして、人が関わる作業を例外的な対応や意思決定のみに絞っていきます。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+    },
+    "japan-3f805eef497c": {
+      "id": "japan-3f805eef497c",
+      "kind": "japan",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T03:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/31/2000004461/830627/2048",
+      "ogTitle": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "ogDescription": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+      "excerpt": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「 Seamless 」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・ おね 氏が手掛けている。X： ＠shiropen2 【本記事は、2026年に特に反響の大きかった記事を再掲したものです。初出は6月15日で、内容は掲載当時から変更していません。】 米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「 Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning 」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。 生成AIの普及により、調べ物のやり方は、検索エンジンを使ったキーワード検索からチャットbotへの質問へと移行しつつある。この変化が学習にどのような影響を与えるのかを調べるため、研究チームが「栄養と食事の計画」をテーマにした比較実験を行った。 参加者80人（最終35人）をChatGPTを使うグループと、従来のGoogle検索を使うグループに分けて8日間の学習を行わせた。なおGoogle検索はAIによる要約を無効化させて行った。 その結果、ChatGPTを使ったグループの方がGoogle検索を使うグループよりも学習効果が低い傾向が示された。特に、学んだ知識を応用したり、複数の情報を比較評価したりする力に差が表れた。 ChatGPTを使ったグループの学習効果が低かった背景には、生成AIならではの情報の偏りと、ユーザーの行動変化という2つの要因が関係している可能性を指摘している。 第1に、ChatGPTは基礎的な仕組みよりも完成された成果物を優先して出力する傾向がある。例えば、バランスの良い食事とは何かと調べた際、Google検索では栄養素の適切な割合やその根拠を解説する記事にたどり着きやすい。 一方、ChatGPTはいきなり具体的な献立案や買い物リストを提示してしまいがちだった。手軽に解決策が得られる半面、なぜそうなるのかという原理原則を学ぶステップが飛ばされてしまう。 第2に、対話型の画面はユーザーの視野を狭め、情報を精査する行動を減らしてしまう。ChatGPTを使うと、ユーザーは自分に合った食事は？といった狭く個人的な質問から調べ物を始めがちになる。 また、AIがきれいに要約された一つの答えを返してくれるため、自ら様々なWebサイトを見比べて情報の信頼性を確認したり、別の視点を探ったりする手間をかけなくなる。その結果、与えられた情報をそのまま受け入れるだけの受け身の学習に陥りやすくなる。 皮肉なことに、AIに検索を任せて楽になるはずが、ChatGPTを使った参加者は学習の過程でかえってフラストレーションを感じていた。自分が望む詳細度や形式で情報を引き出すために何度も質問の仕方を工夫しなければならず、自分のペースで情報をより分けながら学習を進められないことにフラストレーションを抱えていた。 Source and Image Credits: Shravika Mittal, Su Lin Blodgett, Q. Vera Liao. Learning by Chatting? Investigating the Impa",
+      "description": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
+    },
+    "japan-e3f8a6bca005": {
+      "id": "japan-e3f8a6bca005",
+      "kind": "japan",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T01:00:00.000Z",
+      "metrics": {},
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/31/2000004474/10016195/2048",
+      "ogTitle": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "ogDescription": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。（1/3 ページ）",
+      "excerpt": "「Genspark」は、複数のAIモデルを束ねて業務を自動化するAIエージェントプラットフォームだ。2025年からオートパイロット型のエージェントやAIブラウザなどをリリースしてきたが、26年1月にしゃべったものを整形して文章入力位置に流し込む音声入力エンジン「Speakly」をリリースしたあたりから、音声入力用のハードウェアも積極的に展開するようになった。 最初のハードウェア製品「 SecondBrain Note 」は、よくあるカード型ボイスレコーダーだった。そしてハードウェア第2弾としてクラウドファンディングされていたのが、5つのボタンとマイクが付いた「 SecondBrain VoicePad 」だ。ネットではかなり広告を投下していたので、ご覧になった方もあるかもしれない。製品の配送予定は27年2月だが、先行してサンプルをお送りいただいたので、いろいろテストしているところだ。 5つのキーは、いわゆるマクロが登録できるようになっており、特定のアプリの起動から、それに続いて音声入力もできる。単押しで起動、長押しで音声入力といった具合に、1ボタンで2アクションも利用できる。また単体でもAI文字起こし機能付きボイスレコーダー的にも使える。 VoicePadのポイントは、コンピュータ用のマイク入力デバイスに特化したところだろう。スマホはマイクがあるし片手で持てるので、音声入力はスマホを口元に持っていけば可能だ。だがPCはそうもいかない。割と重めのタスクはPCでやらせるのが普通だが、そこに音声入力を絡めるとなると、どうしてもこうした専用ハードが欲しくなるところである。 Gensparkのサービスをユニークなものにしているのは、背後に「SecondBrain」というサービスが動いているところだ。これはAIの記憶庫のようなもので、メールや会議、ファイル、Gensparkでの作業履歴などをつなぎ、以前の文脈を踏まえて使えるようにする。よって、毎回AIチャットを開くたびに「はじめまして」的な関係ではなく、継続的かつ系統的な利用が可能になる。 1つの仕事をまとめて実行するのは「Genspark Super Agent」だ。1つの指示を元に、段取りから成果物までを自動でやり切る自律型アシスタントだ。 一方、複数の成果物が絡む複雑なタスクは、「GPT」「Claude」「Gemini」からなる「スーパーチーム」が使える。統括するのは、独自エージェントの「Spark AI」だ。各AIはそれぞれ専門分野が割り振られており、Claude＝分析と実装（正確さ・コード）／GPT＝文章化（伝える）／Gemini＝ビジュアル（画像） という分担になっている。ただこの分野固定というわけではなく、タスクの種類によって柔軟に使い分けられる。例えば調査案件であれば、ClaudeではなくGeminiが担当することもある。 このスーパーチームを使って、サービスの全体像を図解してもらった。この図ではVoicePadはSuper Agentにしか使えないように見えるが、実際には音声入力はスーパーチームに対しても同様に行える。ボタンにアサインできるマクロも、Super Agentを起動するか、スーパーチームを起動するかを使い分けられる。 Copyright &copy; ITmedia, Inc. All Rights Reserved. ベテランのテクノロジーライターである小寺信良さんがIT分野全般にわたって考察する。 ITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお",
+      "description": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
+    },
+    "japan-f178712f538d": {
+      "id": "japan-f178712f538d",
+      "kind": "japan",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T00:23:52.000Z",
+      "metrics": {},
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/31/2000004480/10016225/2048",
+      "ogTitle": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "ogDescription": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+      "excerpt": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。 顧客課題やニーズを捉えた提案には、過去の面談内容や取引状況など、営業活動で得た情報を組織内で共有し、次の提案に生かすことが重要だ。だが、顧客情報が担当者の記憶や「Excel」、CRMなどに分散していると、情報を探す手間が増えるだけでなく、記録の内容や量にも担当者ごとの差が出やすい。営業活動で得た情報を、組織全体でどう活用するかも課題だ。 池田泉州銀行でも、ソリューション営業の浸透に伴い、顧客情報の管理方法や営業記録のばらつきが課題となっていた。そこで同行は、CRMをSalesforceの「Financial Services Cloud」（FSC）へ刷新。既に利用していたSalesforce入力エージェント「bellSalesAI」との自動連携により、商談内容から情報を抽出し、FSCへ記録する仕組みを整えた。 狙いは、行員が記録作成に費やす時間を抑えながら、顧客に関する情報をより詳しく残すことだ。 池田泉州銀行では、顧客ごとの課題やニーズに応じた提案を重視し、ソリューション営業に取り組んできた。こうした営業活動を支えるには、面談で得た情報を担当者個人の管理のほか、組織全体で共有できる仕組みが重要だった。同行は第五次中期経営計画のDX戦略に沿ってCRMの刷新を進め、対面と非対面の顧客情報を集約しやすいSalesforceのFinancial Services Cloudを選定した。 ただ、CRMの刷新だけでは、営業担当者による入力作業は残る。記録する情報を増やしながら、現場の作業負担を抑えるにはどうすればよいか。同行はその解決策として、これまで利用していたbellSalesAIとFSCを自動連携させることにした。 旧CRMではbellSalesAIとの自動連携に対応しておらず、AIが要約した情報を担当者がコピー＆ペーストで転記していた。記録項目を増やすほど転記の手間も増え、AIに抽出させる情報を絞らざるを得なかった。 Financial Services Cloudへの刷新後は、bellSalesAIから営業情報を自動連携できるようになった。これにより、記録項目を増やしても、担当者が行う連携操作は従来と変わらない。顧客理解に役立つ情報を、より細かく残せるようになった。 Financial Services Cloudの項目ごとにbellSalesAIの抽出指示を設定。商談内容から必要な情報を取り出し、それぞれの項目へ記録する運用とした。担当者が一から入力するのではなく、商談で得た情報をAIが整理し、CRMに蓄積する流れだ。 自動連携だけでなく、AIが作成する要約や抽出内容の精度も、現場で使い続ける上で重要だ。同行の担当者によると、現場からは「要約の部分はほぼ修正が必要ないレベル」との声が届いているという。 また、面談内容を記録する応接記録については、長時間の商談から必要な情報を的確に取り出せるよう、ベルフェイスと連携して指示文（プロンプト）の見直しを進めている。実際の商談内容に照らしながら抽出方法を調整し、記録の使いやすさを高めている。 同行は、導入後の取り組みを「定着・活用・高度化」の3段階で考えている。まずは記録作成の効率化と標準化を進め、FSCに蓄積した情報を日々の営業活動で使える状態にする。その先には、データを基に",
+      "description": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    "japan-b4044c9f4b63": {
+      "id": "japan-b4044c9f4b63",
+      "kind": "japan",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-30T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2612/31/cover_news004.jpg",
+      "ogTitle": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "ogDescription": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 「新しいChatGPTの性能がいいらしい」「では社内でもChatGPTが使えるようにしましょう」という会話は一見問題ないように思いますが、しばしば食い違ったまま進みます。 原因は、私たちが「AI」と一言で呼ぶものが、実は「モデル」「ハーネス」「アプリ」の3つのレイヤーで構成されているからです。 まず モデル は、AIの頭脳そのものです。プロンプトを理解して、出力する内容を考えます。「GPT-6.3 Astra」「Fable 5.2」「Gemini 4 Neon」といった名前は、頭脳の品番を指しています。 次に ハーネス は、その頭脳に「道具」「記憶」「画面」「権限」を取り付けて実際に動かす器（足回り）です。モデルが考えるために必要な外部データとの連携や、モデルが受け渡しする情報の制御などを担います。自社で構築した社員向けAIシステムの基盤などが、これに当たります。 そして アプリ（サービス） は、利用者が実際に触れる入り口です。多くの場合、1つの入り口があり、その内側で複数のモデル（頭脳）を用途に応じて選ぶことができます。 この3レイヤーを分けて考えると、冒頭の会話のすれ違いの正体が見えます。 「ChatGPTの性能がいい」はモデル（頭脳）の話、「社内でChatGPTが使える」はハーネス（器）の話で、両者は独立しています。そのため、前者が「社内の独自システムで新しいモデルを使えること」を期待していたとしても、後者は「Webブラウザで使える公式のChatGPTツールを導入しようとする」という具合に、すれ違いが生じる恐れがあります。 性能を語るときは「どのモデルか」、使い勝手や安全管理を語るときは「どのハーネスに載せるか」と問いを分けて考えることが大切です。この「頭脳は共通、器はさまざま」という関係を押さえておくと、AIエージェントの構造も無理なく理解できます。 AI技術の急速な発展は、私たちの生活や働き方を大きく変えつつあります。 しかし、その進化の速さゆえに「どこから学べばよいのか」「何が正しいのか」と戸惑うことも少なくありません。本書は、そうした疑問に答える総合入門書です。 従来のAIとの違いから、ChatGPTに代表される対話型AI、自律的に動くAIエージェントまで、基礎的な知識を体系的に分かりやすく解説します。 LLMの仕組み、RAGやMCPなどの関連技術、主要サービスとツールの比較、企業導入のポイント、AI特有のセキュリティリスクと対策、法律・規約を網羅しているため、利用者から管理者・IT担当者まで、AIを正しく理解して安全に活用したい全ての方に向けた一冊となっています。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS",
+      "description": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2027-01-01T01:23:55.146Z",
+      "metrics": {
+        "stars": 363616,
+        "starsToday": 1489,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/092495eec8a667916ca3db00d0807478d0827b1d25bf9d220b4c5defe066fbaa/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-359808d7ce0b": {
+      "id": "trending-359808d7ce0b",
+      "kind": "trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published": "2027-01-01T01:23:55.146Z",
+      "metrics": {
+        "stars": 15968,
+        "starsToday": 1260,
+        "language": "Python"
+      },
+      "image": "https://opengraph.githubassets.com/7aff80104d10770e5ea58b820be509be4a9877592eafeb15bb142afe03fa57db/0x0funky/agent-sprite-forge",
+      "ogTitle": "GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ogDescription": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+      "excerpt": "Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt | Türkçe Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Eight styles · See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Grok clip. ▶ Play the game in the film: HUNDRED BONES, in your browser A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence. Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X or write to hello@suixu.ai . Say which style your game should have, or show a picture of it. Here the same hunter meets the same beast in eight of them, and each style has its own figures, place, moves and effects. Every blow opens the next style Claude directs and mends single pixels, Codex paints. No video model. 8-bit and 16-bit The 8-bit hunter is 29 pixels tall and has 8 colours. The 16-bit one is 48 pixels tall and has 44. Cute handhe",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2027-01-01T01:23:55.146Z",
+      "metrics": {
+        "stars": 227384,
+        "starsToday": 1189,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "ogDescription": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Try it now, with no signup or API key: Pst. Hey, you, join our stargazers :) Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, Alexandria , Interact and Agent, all through a single API. Firecrawl Keyless works with no API key or signup across MCP, the CLI and the API, capped per IP address per day. A free account adds 1,000 credits a month. For an API key, sign up at firecrawl.dev and try it in the playground . Search the web and get full content from results. Get clean Markdown, structured JSON, screenshots and more from any page. Scrape a page, then interact with it using AI prompts or code. Describe what you need, and our AI agent searches, navigates and retrieves it with no URLs required. Pass a schema to get structured data back. The Agent documentation covers starting URLs, effort levels and the spark-2 model. Crawl an entire web",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript"
+    },
+    "trending-a00764589e23": {
+      "id": "trending-a00764589e23",
+      "kind": "trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "published": "2027-01-01T01:23:55.146Z",
+      "metrics": {
+        "stars": 90596,
+        "starsToday": 968,
+        "language": "Python"
+      },
+      "image": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c",
+      "ogTitle": "GitHub - opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ogDescription": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. - opendatalab/MinerU",
+      "excerpt": "Make complex documents AI-ready English · 简体中文 | Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro | Community Discord · WeChat Turn complex PDF/OFD files, images, and office documents into AI-ready Markdown and structured data . Try the web demo or run MinerU locally . Parse Microsoft Office, WPS Office ( .wps , .et , .dps ), OpenDocument, and Apple iWork files without converting them to PDF first. MinerU also supports RTF, CSV/TSV, LaTeX sources, EPUB e-books, and web documents. See supported formats and limitations . To choose between flash , basic , standard , and advanced , see the MinerU 4.x Parsing Tiers Guide for guidance on quality, speed, and resource trade-offs. Try MinerU in your browser without installing it locally: Ask your agent to read long documents a few pages at a time, check tables and formulas against the original, and cite the page or passage behind each answer. You can also convert a folder of PDFs, scans, and Office files to Markdown or structured JSON. Copy this request into your agent's chat. You can also install the Skill from your terminal. If npx is unavailable, save SKILL.md as mineru/SKILL.md in your agent's global skills directory. The Skill guides your agent through document tasks. The MinerU CLI runs them. To make MinerU your default for reading local documents, add that preference separately in your agent's settings. For one-time conversions, mineru-kit parse processes all PDF pages by default and needs no library service. The ",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python"
+    },
+    "trending-63f784d06acc": {
+      "id": "trending-63f784d06acc",
+      "kind": "trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending",
+      "published": "2027-01-01T01:23:55.146Z",
+      "metrics": {
+        "stars": 9589,
+        "starsToday": 318,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2",
+      "ogTitle": "GitHub - shinyobjectz/raea: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "ogDescription": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. - shinyobjectz/raea",
+      "excerpt": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea . The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code . Mac (Apple silicon) and Linux (x86_64): Windows 10 and 11, in PowerShell: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1. Linux uses the system's FFmpeg, and its sound for music: sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0 . Used raea before? See what changed . raea serve opens your work in the browser. Campaigns repeat themselves: the same footage under a different opening or price. Render Anything makes each part once and uses it in every ad that has it, so it draws 2,062 of the campaign's 12,084 frames. You don't set anything up. These are each tool's own render command on an M5 Pro. A script made for one campaign could have the others share parts too. The benchmark says how it was measured and where it won't help. Pip gives you a wink. Now watch the wingtips. As the plane rolls, the camera pulls back to keep them in frame. Both moves follow the same number, progress , which goes from 0 to 1 between frames 14 and 82. Try it yourself. Sa",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript"
+    },
+    "usage-79c39e0f07ab0c70": {
+      "id": "usage-79c39e0f07ab0c70",
+      "kind": "usage",
+      "title": "「AIくささ」の指摘まとめ 2026年版",
+      "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2026-12-30T12:26:12+09:00",
+      "published": "2026-12-30T12:26:12+09:00",
+      "metrics": {
+        "observedAt": "2027-01-01T01:23:55.146Z",
+        "hb": 96,
+        "likes": 49,
+        "saves": 28
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-01T01:23:55.146Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "「slop」がMerriam-Websterの今年の単語 1 に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白くても、文章の端々に違和感があったり、途中からだんだん意味が分からなくなってきたり、謎に押しが強くて胃もたれしはじめたり… 「この表現だ」と特定できる場合もあれば、自分は一体何を「嗅いで」いるのだろう？と疑問に思う場合もある。あちこちにある細かな違和感が積み重なって、全体としてAIくさいと感じられるのかもしれない。 巷ではどう言われているのかも気になる。自分は、他の人と同じものを「嗅いで」いるのだろうか？言葉のことなのだから、言語学に手がかりがあるんじゃないか？自然言語処理では、もう誰かが調べているんじゃないか？ 探そうとしたら結構大変だったので、Claudeに手伝ってもらうことにした。「AIくささ」に関連する記事を集めて読み、そこで指摘されている表現を整理した。 整理したのは、「自分はうすうす感じているけど、あまり言われていないな」というものを探すためでもある。みなさんも、ここにないものを思いついたら、ぜひ発信してほしい。推敲用のスキルの対象や方針を比較するのにも使えると思う。 言語学の研究も調べたので、「言語学の紹介」セクションでいくつか紹介する。 記事やスキルへのリンクは、最後の 対象の記事 にまとめてある。記事からの引用は 斜体 で示す。 長くてすみません。ざっとスクロールするか、目次や検索で気になるところへ飛んでください。 収集と分類の方法 ブログなどの記事28件とXの投稿6件から、「AIくさい」「AIっぽい」などと指摘されている表現を収集した。さらに、推敲エージェントスキル 2 8件から、修正の対象になっている表現を収集した。 似ている表現をまとめ、大まかな言語単位（記号、単語、文、文章）ごとにセクションを分けた。全体的な印象など、言語単位に当てはまらないものは後半に配置した。 記事・投稿は筆者のアカウントのID（会社のブログは会社名）、スキルはスキル名のラベルをつけて参照する。斜体は、原文のままの引用。（PJ）は筆者、（Claude）はClaudeによる観察や感想を示す。 「AIくさい」とは 「AIくさい」「AIっぽい」などが指すものは、記事ごとに異なる。AIが書いたと分かる特徴を指す記事もあれば、読みにくさを問題とする記事、筆者の主張が見えないことを指す記事もある。 判断方法 生成された文章を見て、人間の側が事後的かつ主観的に判断したもの 。「AI語」と呼ぶ（ktrmnm a） AIの出力だと分かってしまう癖。「AI tell」と呼ぶ。単語1つを根拠にAIだと決めつけないよう注意している（Outblox） 検証できず、感度も人によって違う（URAPRO） 何を指すのか 特徴的なパターン： Wikipediaのガイド にあるパターン（m0370）、パターンの集まり（rapls、TechLab0821）、文章の背後に テンプレが見える こと（fibujrsl） 日本語の読みにくさ：間違ってはいないのに、認知負荷が高い（meetsmore）、 日本語がおかしい文章の一種 （nasuvitz） 書き手や主張が見えないこと： 書き手の不在 （ikora）、 間違いうる何か具体的なことへのコミットメントの欠如 （kyosukehiguchi。A.C. Jokelaの説明の引用） 読者のほうを向いていないこと：読者より体裁を向いている（ktdatascience",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "piijey",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/piijey/items/5e60a15028b305d2f285",
+        "source": "hatena",
+        "count": 96
+      }
+    },
+    "usage-f60b902953376a9c": {
+      "id": "usage-f60b902953376a9c",
+      "kind": "usage",
+      "title": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録",
+      "url": "https://note.com/joyful_toucan209/n/na2961dee9c61",
+      "source": "hatena",
+      "host": "note.com",
+      "language": "ja",
+      "publishedAt": "2026-12-28T23:59:10.000+09:00",
+      "published": "2026-12-28T23:59:10.000+09:00",
+      "metrics": {
+        "observedAt": "2027-01-01T01:23:55.146Z",
+        "hb": 55
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-01T01:23:55.146Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "こんにちは、LEEです。 普段は現役のインフラエンジニアとしてネットワークやクラウド基盤のプロジェクトマネジメント（PM）を担当しています。PMP®や情報処理安全確保支援士の知見をもとに、自社ブログ『LEEの自宅サーバ運用記』の運営や業務ツールの個人開発も続けています。 プロジェクト管理の現場に身を置いていると、誰もが一度はこう思う瞬間があります。 「Excelのガントチャートはもう限界だ。かといって、BacklogやJiraを全案件に入れるわけにもいかない」 2026年12月、私はこの長年のモヤモヤを断ち切るため、「 Webサーバー不要・外部ライブラリ0件・HTMLファイル1枚 」で動く自分専用のPMツール（次世代『Simple PM』）をAIエージェントと一緒に作り始めました。 12月7日に最初のバージョン（v1.0.0）を動かしてから、実際の会社PCで使い倒しながら改善を重ね、12月27日に v2.4.0 へ到達しました。 この記事では、単なるツールの自慢話ではなく、「 実務の現場に投入して初めて気づいた設計の落とし穴 」と「 AIが足しがちな装飾を削ぎ落とした引き算の記録 」を、実測データと実機スクリーンショット付きでそのまま共有します。 ※追記：この記事で育てたツールの完成版「Simple PM 2.0」を公開しました。すぐ画面イメージを見たい・ダウンロードしたい方はこちらからどうぞ。 1. なぜ「HTMLファイル1枚」なのか？現場にある4つの壁 中小規模のシステム開発やインフラ構築の現場でプロジェクト管理をしようとすると、ツール選びはほぼ2択になります。 Excel / Googleスプレッドシートで管理する Backlog / Jira / Asana などの有料SaaSを導入する しかし、どちらを選んでも現場には特有の壁が立ちはだかります。 Excelやスプレッドシートの場合、少し案件が長引くだけで以下の問題が起きます。 ガントチャートのセル結合や条件付き書式が、誰かのコピペ一発で崩れる WBS（タスク一覧）と課題管理表が別ファイルに分断され、片方が更新されなくなる 「誰が・いつ・どの進捗を書き換えたのか」を追跡できない では有料SaaSを入れれば解決するかというと、そう簡単ではありません。 プロジェクトごとにアカウント課金や情シスへの導入稟議が求められる 社外の協力ベンダーや他部署の関係者を気軽に招待できない そもそも設定項目が多すぎて、メンバーが更新を億劫がる そこで私が選んだのが、「 index.html 1ファイル ＋ データ用の pm_data.json 1ファイル 」という極限の割り切りでした。 Webサーバーの構築は不要（ローカルでHTMLをダブルクリックするだけ） 外部CDNや外部ライブラリへの依存は 0件 （完全オフラインで動作） ブラウザの File System Access API を使い、フォルダ内の pm_data.json を直接読み書きする 初版（v1.0.0）のファイルサイズは 145.74 KB 。 ブラウザで直接開いた際の初回描画はわずか 30ミリ秒 でした。Chart.jsや外部ガントライブラリを一切使わず、純粋なCSSとSVGだけでタスク一覧・ガントチャート・課題管理・変更履歴を1枚に収めています。 ※共有フォルダ（Google DriveやOneDrive等）での複数人運用には、リアルタイムの同時編集（CRDT）ではないという技術的な制約があります。そこは隠さず、「3〜5名程度のチームで",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "LEE ｜ PMP × 現役インフラエンジニア",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/note.com/joyful_toucan209/n/na2961dee9c61",
+        "source": "hatena",
+        "count": 55
+      }
+    },
+    "usage-56452e74c18e556b": {
+      "id": "usage-56452e74c18e556b",
+      "kind": "usage",
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "source": "zenn",
+      "host": "zenn.dev",
+      "language": "ja",
+      "publishedAt": "2026-12-31T10:02:40.500+09:00",
+      "published": "2026-12-31T10:02:40.500+09:00",
+      "metrics": {
+        "observedAt": "2027-01-01T01:23:55.146Z",
+        "hb": 41,
+        "likes": 20,
+        "saves": 9
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-01T01:23:55.146Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛盾があったとしても、私には検知できる自信がありません。 だからこそ、振る舞いを数式にして機械的に検査してやろうという発想は、非常にエレガントだと思います。 ただ、Leanが何に気づけて何に気づけないのかを、私はわかっていません。もっと噛み砕いていうと、何やってんのかわからないのです。 自然言語の仕様書では気づけない、どんな穴を埋めてくれるのでしょうか？ 逆に、Leanでも気づけず人間に残される部分は何で、その中に重要なことはあるのでしょうか。 それを把握しないままLeanを導入し、見つかった矛盾を修正して安心するのは、楽しいとは思いますが、仕事でやるには違う気もします。何が苦手なのかをわかっていれば、それを補う仕組みも検討できます。 何かいい題材はないか。 というわけで、今回はデカルトによる神の存在証明をLeanのコンパイルに通して、Leanの活用と限界について考察してみます。 冒頭調子良かったのにまた文章の方向性がおかしくなってきたぞと心配されそうです。ただ、冒頭からおかしなことを書くつもりで書き進めており、僕自身自分が心配ではあります。 仮にダメだった時に死後400年近く経ってコンパイルエラーを出されるデカルトも気の毒ですし。 ただ、このテーマを選んだのには明確な理由があります。 提示されている論理がシンプルであること 論理の問題点が明確に指摘されていること 内容が親しみやすいこと 厨二感があり私がやる気を出すこと このようなものに対して、Leanが何に気づけて、何に気づけないのかを見ていくにはもってこいと思ったのです。 ものすごく長くなるので先に結果を書いておきます。 できたこと：理屈のおかしな所を見つける できなかったこと：神がいるかどうかを決める 実際、どこまでが機械の仕事で、どこからが人間の仕事なのかは、かなりはっきり見えました。 この記事はその話です。数学や哲学の予備知識は要りません。コードはすべてLean 4.15.0で動作確認しています。 Leanの文法 Leanの文法になじみがない方もいると思うので、先に前提知識を書きます。 関数 Leanはふつうのプログラミング言語でもあります。数を2倍にする関数はこう書きます。 def double (n : Nat) : Nat := n * 2 #eval double 5 -- 10 : は「〜という型の」、 := は「中身はこれ」と読みます。 (n : Nat) が引数で、 Nat は自然数です。呼び出すときは double(5) ではなく double 5 と、空白で区切って渡します。 TypeScriptならこうです。 const double = ( n : number ) : number => n * 2 ; console. log ( double ( 5 )); // 10 証明 証明もほとんど同じ形です。 def の代わりに theorem （定理）を使います。 theorem two_plus_two : 2 + 2 = 4 :",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "uzuraming",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/uzuraming/articles/22b705a5d94195",
+        "source": "hatena",
+        "count": 41
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "openbmb/MiniCPM-o-5_5",
+      "pipeline_tag": "any-to-any",
+      "likes": 954,
+      "downloads": 3182,
+      "createdAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 1242,
+      "downloads": 21384,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "sand-ai/MAGI-2",
+      "pipeline_tag": "text-to-video",
+      "likes": 686,
+      "downloads": 1919,
+      "createdAt": "2026-12-20T10:55:29.000Z",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "forbidden",
+    "hatenaGeneral": "missing",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Qiita article absent from bounded list responses; no per-item request",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN pending body cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

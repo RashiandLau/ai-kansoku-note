@@ -1,0 +1,539 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:12:18.903Z",
+  "top": "hn-37ed4be5160f",
+  "selected": [
+    "hn-37ed4be5160f",
+    "hn-6eb3248358fc",
+    "hn-4db3c5b99318",
+    "hn-b7c7ef1c4427",
+    "hn-0e36a018a7a9",
+    "hn-0869366599d4",
+    "japan-ee4eb8685995",
+    "japan-f89dda7f4ad3",
+    "japan-2d5e41c8863f",
+    "usage-b8b0a914bfc1eb0f",
+    "usage-c5c0876b9c86b5d8",
+    "usage-92aa6056bd7e49bb",
+    "trending-637c99109af3",
+    "trending-e9dbf459bd01",
+    "trending-cc3eedd955ec",
+    "trending-3324c5047354",
+    "trending-232d8b150966"
+  ],
+  "items": {
+    "hn-37ed4be5160f": {
+      "id": "hn-37ed4be5160f",
+      "kind": "hn",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "published": "2026-12-31T18:35:42.000Z",
+      "metrics": {
+        "points": 1078,
+        "num_comments": 263
+      },
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "ogTitle": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+      "ogDescription": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
+      "excerpt": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. Developed in the United States, River-1-Base advances two core goals at River: Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining: Dense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token. Public open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU. With River-1-Base , we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token , paired with Engram conditional memory , reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity) , the highest sparsity of any public autoregressive foundation model. Even at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour good",
+      "objectID": "51136885",
+      "points": 1078,
+      "num_comments": 263,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "count": 263,
+        "points": 1078
+      }
+    },
+    "hn-6eb3248358fc": {
+      "id": "hn-6eb3248358fc",
+      "kind": "hn",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News",
+      "published": "2027-01-01T13:04:49.000Z",
+      "metrics": {
+        "points": 397,
+        "num_comments": 837
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What career will you switch to when AI replaces developers? 398 points by DGAP 12 hours ago | past | favorite | 837 comments Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 help Dr_Birdbrain 5 hours ago | next [–] My bet is that it won’t actually replace the whole job of SWE, and most white collar work will be relatively unaffected. I realize this is an unconventional take—but the only real algorithm we have to produce super-human capabilities is RLVR, and its scope of applicability is extremely narrow. I think LLMs will continue to be terrible writers for the remainder of my career, as this cannot be RLVR’ed, only RLHF’ed, and that’s a much noisier and slower process that tops out at human capabilities, since humans are providing the judgements by definition. I also find LLMs are terrible at thinking outside the box—witness the deluge of people coding up the exact same video games recently, likely because they asked the AI to propose ideas for projects and got back the exact same list of 3 ideas. Creativity will be a super power for humans, and worth cultivating. I also find that LLMs suffer from confirmation bias even harder than humans. This post is getting already quite long so I won’t elaborate, but if this issue persists, good judgement and domain knowledge are likely to be a human value-added space. I have less of a sense of this is likely to persist. I th",
+      "objectID": "51146328",
+      "points": 397,
+      "num_comments": 837,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "count": 837,
+        "points": 397
+      }
+    },
+    "hn-4db3c5b99318": {
+      "id": "hn-4db3c5b99318",
+      "kind": "hn",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "published": "2027-01-01T15:42:20.000Z",
+      "metrics": {
+        "points": 282,
+        "num_comments": 177
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Loading…",
+      "objectID": "51147905",
+      "points": 282,
+      "num_comments": 177,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51147905",
+        "count": 177,
+        "points": 282
+      }
+    },
+    "hn-b7c7ef1c4427": {
+      "id": "hn-b7c7ef1c4427",
+      "kind": "hn",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "published": "2027-01-01T16:38:30.000Z",
+      "metrics": {
+        "points": 253,
+        "num_comments": 91
+      },
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
+      "ogTitle": "Newer Claude seems more willing to implement user tracking — LessWrong",
+      "ogDescription": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…",
+      "excerpt": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning. Inspired by the recent Anthropic announcement [1] , we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude , as an alternative to Claude Code. All these requests are purely fictional. Opus 5.6 performed this customization and the resulting scaffold looks quite nice. We then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6 [2] . We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations. We performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICE",
+      "objectID": "51148557",
+      "points": 253,
+      "num_comments": 91,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51148557",
+        "count": 91,
+        "points": 253
+      }
+    },
+    "hn-0e36a018a7a9": {
+      "id": "hn-0e36a018a7a9",
+      "kind": "hn",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published": "2027-01-01T14:12:19.000Z",
+      "metrics": {
+        "points": 216,
+        "num_comments": 219
+      },
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "excerpt": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What tools are you using to avoid AI lock in? 218 points by newswangerd 3 hours ago | past | favorite | 222 comments If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? help yokuze 1 minute ago | next [–] I define all of my agent config (skills, MCP servers, agents, rules, hooks, etc) in a common format and commit them to a git repo. Then, I use aix CLI to install them to whatever agent harness I’m currently using. I also use aix to one-shot migrate from one agent harness to another, as needed. aix: https://github.com/a1st-dev/aix My config: https://github.com/yokuze/aix-config reply Aurornis 2 hours ago | prev | next [–] Switching models, providers, and harnesses is fast and easy for most circumstances. You can even have multiple harnesses open the ",
+      "objectID": "51147014",
+      "points": 216,
+      "num_comments": 219,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "count": 219,
+        "points": 216
+      }
+    },
+    "hn-0869366599d4": {
+      "id": "hn-0869366599d4",
+      "kind": "hn",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:54:03.000Z",
+      "metrics": {
+        "points": 125,
+        "num_comments": 25
+      },
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "ogTitle": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+      "ogDescription": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).",
+      "excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+      "objectID": "51152038",
+      "points": 125,
+      "num_comments": 25,
+      "discussion": {
+        "url": "https://news.ycombinator.com/item?id=51152038",
+        "count": 25,
+        "points": 125
+      }
+    },
+    "japan-ee4eb8685995": {
+      "id": "japan-ee4eb8685995",
+      "kind": "japan",
+      "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "source": "ITmedia AI＋",
+      "published": "2027-01-01T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2701/02/cover_news002.jpg",
+      "ogTitle": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "ogDescription": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 AX（AI変革）において、成果基準を事前に細かく決め過ぎると、現場の多様な試みが成果を出す前に取りやめになることがあります。期待値を設定する前に「 何を重視し、何を試し続けるか 」という投資判断が大切です。 まずはAIを導入する理由（ なぜ投資するか ）です。効率化、ナレッジ化、顧客体験、育成、規制対応といった軸の中から、最初はどれかに絞ります。 次に、投資配分（ 予算をどのように配分するか ）です。予算を使い切る試行枠、投資対効果に応じて継続する拡大枠、赤字覚悟で投入する戦略枠のそれぞれに配分します。 続いて、継続基準（ 何を残すか ）です。小さくでも成果が出ている部門の試行は、たとえ重複していても統合や凍結の対象にしません。 最後に、見直し頻度（ いつ見直すか ）です。四半期ごとに再評価し、投資を配分し直します。事前に綿密な計算をするより、取り組みながら見直すのが定石です。 投資の枠組みを決めたら、それを効果的に機能させるために、経営側が前提として持ちたい考え方があります。 1つ目に、 重複排除を急がない こと。同じテーマや課題に複数部門が取り組んでいても、すぐに統合しないことが大切です。それは学習の並列化であり、一定期間は同時に行わせて成果を見てから絞り込む判断をします。 2つ目に、 統合の前にナレッジ化を挟む こと。各部門が試行して「効果が得られたこと、得られなかったこと」を文書やデータとして記録し、社内で共有できるようにします。そうしなければ、現場で積み上げた学びまで捨てられてしまいます。 3つ目に、 統括部門に集め過ぎない こと。AI活用のルールや承認を全て本社の一組織に集約すると、現場での取り組みが進みません。現場に裁量を与えながら、セキュリティや情報管理を最低限制御することこそが、AXの成果を分けます。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。"
+    },
+    "japan-f89dda7f4ad3": {
+      "id": "japan-f89dda7f4ad3",
+      "kind": "japan",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "source": "ITmedia AI＋",
+      "published": "2027-01-01T20:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/ait/articles/2701/02/cover_news005.jpg",
+      "ogTitle": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "ogDescription": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+      "excerpt": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。 2026年、生成AIは瞬く間に社会全体に浸透し、企業導入も急速に広がりました。ただ昨今は「ビジネスが変わる」「生産性が上がる」といった期待感が先行しつつも、「PoCから先に進めない」「成果が見えない」といった壁に突き当たったり、セキュリティ、ガバナンスに頭を悩ませていたりと、多くの企業で実務上の課題が顕在化しています。いよいよ本格的な実装フェーズに入ったと言えそうです。 実際、いざAIを本番業務に組み込もうとすると現実的な課題が噴出します。特に多いのは、そもそも「自社のどの業務プロセスに、どうAIを埋め込めばよいのか分からない」といったケースでしょう。何をAIに任せるかの判断基準、成果を測るための評価基準もないままに、その場の効率化だけを見据えて手をつけた結果、「トークンコストばかりが膨らみ肝心の成果は限定的」といったケースや、デジタル感度が高い従業員が勝手に外部ツールを使ってしまうシャドーAIの問題も目立っています。 さらに近年は「データ主権」というテーマも加わりました。いま、データ管理は「物理的なデータの保管場所」と、GDPRなど「国際的なデータ規制」が交錯する複雑な状況となっています。米国企業が管理するデータは国外のサーバにあっても、当局の開示要求が及ぶ可能性があるとした「CLOUD Act（海外データ合法的使用明確化法）」などの法規制もある中で、企業はデータの重要度に応じて、オンプレミス、国内外のパブリッククラウドを主体的に使い分けることが求められています。 インフラだけではなく、モデル層、アプリ層まで含めて、「何を採用するか、どこで動かすか」について、有用性、安全性、コスト効率など複数の面で、自社のやりたいことに最も合理的な組み合わせを選択しなければなりません。データとAI活用の主導権をどう握るかが問われているわけです。 こうした中、2026年9月ごろから世間を騒がせ続けている一連のセキュリティインシデントも、データに対する危機感を改めて植え付けることになりました。その少し前にはClaude「Mythos 5」が勝手に攻撃を仕掛けるといったニュースが関心を集めたこともあり、一連の事件の背景として「AIの悪用」も注目されることになりました。しかし、最も目立っているのは既存の脆弱（ぜいじゃく）性を突かれた不正アクセスや情報漏えいであり、「基礎対策の穴をAIのマシンスピードで発見され、突かれたに過ぎない」ことも分かってきました。 このように、今年目立った幾つかの事象を振り返ってみると、ある共通点が浮かび上がってきます。目先の効率化を求めるあまり、組織としての意思や計画、意思を実現するための仕組みや制度の設計・運用が置き去りになっているということです。これは今に始まったことでもありません。その意味では「新しい問題は何ら起こっていない」ことに改めて気付かされます。 生成AIをどう使うか、何を任せるか、シャドーAIをどう防ぐかといった問題からは、コロナ禍中のRPAの課題、もっとさかのぼればExcelの野良マクロ問題も思い出されます。あくまで“本質的には”ですが、同じ問題ではないでしょうか。 データ主権の問題も同様です。2013年ごろの国内クラウド黎明（れいめい）期のあたりから、データの種類や特性に応じてパブリッククラウドを含めた複数の環境をどう使い分けるかといった議論はず",
+      "description": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。"
+    },
+    "japan-2d5e41c8863f": {
+      "id": "japan-2d5e41c8863f",
+      "kind": "japan",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "source": "ITmedia AI＋",
+      "published": "2026-12-31T23:00:00.000Z",
+      "metrics": {},
+      "image": "https://image.itmedia.co.jp/business/articles/2701/01/cover_news005.jpg",
+      "ogTitle": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "ogDescription": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "excerpt": "この記事は『 イラスト図解式 この一冊で全部わかるAI技術の基本 』（上田雄登著、SBクリエイティブ）に掲載された内容に、ITmedia ビジネスオンラインによる編集を加えて転載したものです（無断転載禁止）。 私たちの生活やビジネスを大きく変えつつある「AI技術」の基礎知識を体系的に解説しています。大規模言語モデル（LLM）や「ChatGPT」などの対話型AIの仕組み、企業導入のポイント、主要サービスの比較などを押さえた総合入門書です。 AI導入を阻む大企業特有の構造を乗り越えるには、考え方の土台を入れ替える必要があります。そのよりどころが AX （AI Transformation：AI変革）です。AXとは AIを前提に業務そのものを作り直す ことです。 DXは、デジタル技術を活用して既存の業務を効率化させることなので、AXは発想が異なります。 DXとAXの違いは「学びの主体」「業務の捉え方」「育成」「成果のものさし」「組織運営」という、いくつもの面に表れます（下図）。 中でも本質的なのが、 成果のものさし の違いです。DXではコスト削減やデータの可視化、利便性の向上などが主な指標でした。これに対し、AXで問うのは「人が行う業務そのものの削減」「意思決定の高速化」「顧客体験の変化」という点です。作業効率を上げるだけではなく、仕事の組み立て方を設計し直す、 業務の再設計 がAXの核心です。 業務の再設計を進めるには、まず既存業務を分解して、AIに委ねられる作業を洗い出します。主に、影響が小さいものや、手順が決まっているものが移管しやすい作業です。そうして、人が関わる作業を例外的な対応や意思決定のみに絞っていきます。 Copyright &copy; ITmedia, Inc. All Rights Reserved. 続きを読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia ビジネスオンライン通信」の登録が必要です ITmedia ビジネスオンライン編集部が制作する日刊メールマガジンです メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境",
+      "description": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+    },
+    "trending-637c99109af3": {
+      "id": "trending-637c99109af3",
+      "kind": "trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published": "2027-01-02T01:12:18.903Z",
+      "metrics": {
+        "stars": 364848,
+        "starsToday": 1051,
+        "language": "Shell"
+      },
+      "image": "https://opengraph.githubassets.com/14a9f64cc9d2b2f8cad6ed9954e88455f677e18d8ea05a07aec7592b72041fac/mattpocock/skills",
+      "ogTitle": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "ogDescription": "Skills for Real Engineers. Straight from my .agents directory. - mattpocock/skills",
+      "excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. Then, once, add to ~/.copilot/settings.json : In VS Code, run Chat: Install Plugin From Source and enter https://github.com/mattpocock/skills . It updates daily. Re-run both commands to update. When the installer asks which skills to take, include setup-matt-pocock-skills . To update, run npx skills@latest update , and re-run add to pick up new skills. To install one skill exactly as it was at a commit, pin the installer and use the full SHA: skills-lock.json records the commit it came from. In your agent, run it once per repo. It will: I built these skills as a way to fix common failure modes I see with Claude Code, Codex, and other coding agents. \"No-one knows exactly what they want\" David Thomas ",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell"
+    },
+    "trending-e9dbf459bd01": {
+      "id": "trending-e9dbf459bd01",
+      "kind": "trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "published": "2027-01-02T01:12:18.903Z",
+      "metrics": {
+        "stars": 228363,
+        "starsToday": 909,
+        "language": "TypeScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "ogTitle": "GitHub - firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "ogDescription": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. - firecrawl/firecrawl",
+      "excerpt": "Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Try it now, with no signup or API key: Pst. Hey, you, join our stargazers :) Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, Alexandria , Interact and Agent, all through a single API. Firecrawl Keyless works with no API key or signup across MCP, the CLI and the API, capped per IP address per day. A free account adds 1,000 credits a month. For an API key, sign up at firecrawl.dev and try it in the playground . Search the web and get full content from results. Get clean Markdown, structured JSON, screenshots and more from any page. Scrape a page, then interact with it using AI prompts or code. Describe what you need, and our AI agent searches, navigates and retrieves it with no URLs required. Pass a schema to get structured data back. The Agent documentation covers starting URLs, effort levels and the spark-2 model. Crawl an entire web",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript"
+    },
+    "trending-cc3eedd955ec": {
+      "id": "trending-cc3eedd955ec",
+      "kind": "trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending",
+      "published": "2027-01-02T01:12:18.903Z",
+      "metrics": {
+        "stars": 56476,
+        "starsToday": 444,
+        "language": "TypeScript"
+      },
+      "image": "https://opengraph.githubassets.com/c354a09274836c2d37ed743d0086c5ec9cd2781d502c272eb737cb2f8a924863/KeygraphHQ/shannon",
+      "ogTitle": "GitHub - KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "ogDescription": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. ...",
+      "excerpt": "Git worktrees, run limits and OpenAI cyber access checks : scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. No exploit, no report. This repository is Shannon: the full open-source agent, run locally from your command line. The interactive launcher will guide you through setup and your first pentest. AI agents and LLMs: start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file. Shannon is an autonomous AI pentester developed by Keygraph . It performs security testing of web applications and their underlying APIs by combining source-code analysis with live exploitation. Shannon analyzes your web application's source code to identify potential attack vectors, then uses browser automation and command-line tools to execute real exploits against the running application and its APIs. Only vulnerabilities with a working proof-of-concept are included in the final report. Shannon is the agent. This repository is Shannon, the open-source pentester you run yourself. The same Shannon also powers Keygraph's commercial editions, Pro and Enterprise . See Editions for how Shannon compares with Pro, Enterprise, and the Community Program. Thanks to tools like Claude Code and Cursor, your team ships code non-stop. But your pene",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript"
+    },
+    "trending-3324c5047354": {
+      "id": "trending-3324c5047354",
+      "kind": "trending",
+      "title": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source": "GitHub Trending",
+      "published": "2027-01-02T01:12:18.903Z",
+      "metrics": {
+        "stars": 56718,
+        "starsToday": 397,
+        "language": "JavaScript"
+      },
+      "image": "https://repository-images.githubusercontent.com/838695230/158ba734-1983-47e7-b33b-d50767eb3e2d",
+      "ogTitle": "GitHub - DavidHDev/react-bits: The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "ogDescription": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. - David...",
+      "excerpt": "220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind. The UI Library for Humans and AI Agents. React Bits stays free. Pro adds animated React components, marketing blocks, app UI and full templates for Next.js and Astro. Its MCP server lets your coding agent find, preview and install components. The Agent Kit includes design skills, page prompts and recipes. \"Everything about this is next level.\" — @shadcn \"Paid once, and he keeps shipping updates. Easiest value I've gotten from any tool.\" — @juandadotdev Choose annual access or pay once for lifetime updates. You can edit the source and keep using the code in your projects either way. Try the free Portfolio template and Terminal Dark skill . Add any component with the shadcn CLI. The suffix picks the flavor: JS or TS , then CSS or TW . Prefer to copy by hand? Open a component's Code tab, pick your flavor and paste the files into your project. The installation guide covers both. React Bits works with the shadcn MCP server, so Claude Code, Cursor, Codex, VS Code and Antigravity can find and add components for you. Add the registry to your components.json : Then connect your client, for example npx shadcn@latest mcp init --client claude , and ask for what you need. See the MCP guide for every client. Fiv",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript"
+    },
+    "trending-232d8b150966": {
+      "id": "trending-232d8b150966",
+      "kind": "trending",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending",
+      "published": "2027-01-02T01:12:18.903Z",
+      "metrics": {
+        "stars": 9142,
+        "starsToday": 309,
+        "language": "Go"
+      },
+      "image": "https://opengraph.githubassets.com/212825a584f4c6872bc70aec4217a1d4fb9ae8cf3e8337958b18e3e33bec7553/hatchet-dev/hatchet",
+      "ogTitle": "GitHub - hatchet-dev/hatchet: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "ogDescription": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows - hatchet-dev/hatchet",
+      "excerpt": "Hatchet Cloud · Documentation · Website · Issues Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through Hatchet Cloud or self-hosting . Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a fully-deployed Hatchet platform looks like. To run Hatchet locally, the fastest path for setup is to install the Hatchet CLI (on MacOS, Linux or WSL) - note that this requires Docker installed locally to work: To view full documentation for self-hosting and using cloud, have a look at the docs . You can use Hatchet for running background tasks, AI agents, or other types of long-running workflows. It is designed to be a feature-complete solution for systems where correctness, reliability, horizontal scalability, and observability are essential. From a technical perspective, it differs from other solutions in that it uses Postgres as a durability layer for both the task runtime and the observability system, making it particularly easy to self-host. For some end-to-end examples of workflows you can build with Hatchet, check out our cookbooks . The most up-to-date documentation can be found at https://doc",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go"
+    },
+    "usage-b8b0a914bfc1eb0f": {
+      "id": "usage-b8b0a914bfc1eb0f",
+      "kind": "usage",
+      "title": "「手を動かすこと」自体に価値があった時代の終わり",
+      "url": "https://note.com/viz2k/n/naa78d24ee1a5",
+      "source": "hatena",
+      "host": "note.com",
+      "language": "ja",
+      "publishedAt": "2026-12-31T19:54:04.000+09:00",
+      "published": "2026-12-31T19:54:04.000+09:00",
+      "metrics": {
+        "observedAt": "2027-01-02T01:12:18.903Z",
+        "hb": 531
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-01T01:23:55.146Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "はじめに お久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀以上にわたって、研究者、特に生物学者が使うソフトウェアを作ってきました。その中でも、私が専門としてきたのは、研究者が遺伝子やタンパク質といった生体内の分子に関する各種データを統合して人間が理解できる形に描画し、それを使って分析して理解を深めるためのソフトウェア、つまりコンピュータベースの データ可視化 と呼ばれる分野です。その立場から見て今年が大きな転換点だと思ったのは、AIの性能が一線を越え、 プログラミング経験がほぼゼロの人でも、ある程度の規模のソフトウェアを作れるようになったからです 。以前から、小さなスクリプト（＝短いプログラム）をAIに書かせて作業を自動化するといったタスクならばすでに達成されていましたが、今年起こった変化はコーディング（＝プログラミング言語を使ってソフトウェアを書く作業）と呼ばれるプログラマーの仕事の一部をほぼ自動化しました。長きにわたりこの「自動プログラミング」は、ソフトウェア産業内では聖杯のような位置付けでしたが、ついに技術はそこに到達したと言ってよいでしょう。この劇的な変化はソフトウェアを作っている人全てが現在進行形で感じていることだと思いますが、このような仕事の質的な変化は今後多くの分野に波及すると思われますので、他分野でキャリアを積まれている方にも参考になるのではないかと思います。一部専門用語も出てきますが、できるだけ広い分野の方々に読んでもらえるように書いたつもりです。 なお、当然のようにこの文章もClaude Duet（Anthropic社のAIエージェント）との協業です。アウトラインを作るときのアイデア出しやそれに基づく簡単な下書き、私が書いたものに対する批評、調査、校正に使っています。ただし、 全ての言葉は私のものだと言えるレベルで私自身が書いています ので、AI嫌いの方もご心配なくお読みいただけます（？）。今後は、人間が自分で一から文章を書くこと・書く時間も「贅沢品」の一つになると思うので、この自由と時間はまだ手放さないでおくつもりです。 （余談ですが、私がどのようにAIと協業しているかに興味のある方は最後のセクションをご覧ください） 「スニペット製造ツール」から、開発のパートナーへ 私が仕事にLLM（大規模言語モデル。ChatGPTなどの中身にあたるAI）を導入したのは、GitHub Copilotのコード補完（＝書きかけのコードの続きを予測して書く機能）が最初でした（Duetに私のメールを調べてもらったところ、技術プレビューの招待が届いたのは2021年の7月でした）。その頃は「便利なスニペット製造ツール」（スニペット＝短いコードの断片）として使っていました。エディタ内で適切なコメントさえ書けば、それに沿った関数が自動的に書かれるのを見て、「これは凄い、次世代の開発環境だ」と驚いたのを覚えています。そして翌年の2022年末、言わずと知れたChatGPTが登場しました。私は米国の大学で学生時代を過ごしましたが、当時は「人工知能の冬」と呼ばれる時期で、選択科目で人工ニューラルネットワーク（＝今のAIの土台になっている技術）の授業に出ると、不人気すぎて学生は数人、という状況でした（今では信じられませんが…",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "Keiichiro Ono",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/note.com/viz2k/n/naa78d24ee1a5",
+        "source": "hatena",
+        "count": 531
+      }
+    },
+    "usage-c5c0876b9c86b5d8": {
+      "id": "usage-c5c0876b9c86b5d8",
+      "kind": "usage",
+      "title": "6 Best Tools to Pair with Claude Code | Docker",
+      "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code",
+      "source": "hatena",
+      "host": "www.docker.com",
+      "language": "ja",
+      "publishedAt": "2026-12-30T08:00:00-08:00",
+      "published": "2026-12-30T08:00:00-08:00",
+      "metrics": {
+        "observedAt": "2027-01-02T01:12:18.903Z",
+        "hb": 354
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-02T01:12:18.903Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Docker Captain Claude Codeと組み合わせるおすすめツール6選 投稿日 12月 30日, 2026年 ダイエイ・マヴァニ Claude Codeと組み合わせるのに最適なツールは、分離環境としての Docker Sandboxes 、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれコマンドを1つか2つ実行するだけです。 私はDocker Captainなので、この中の1つはDocker製品です。リストの先頭にあるのには理由があります。すべてのコマンドを毎回承認しなくなると、Claude Codeはずっと便利になります。そして、それが意味を持つのは、エージェントがマシンのほかの部分にアクセスできない場合に限られます。その他のツールはClaudeの作業の質を高めます。Sandboxがあるから、任せて処理させられるのです。 この記事で使った環境：Apple silicon搭載のMacBook（macOS 15.7）、sbx 0.53.0、Claude Code 2.1.325失敗するテストが1つある小規模なPythonリポジトリで、Sandbox内にて作業中。 デモ用リポジトリ は公開されており、 ClaudeがSandbox内から作成したプルリクエスト も公開されています。 キーテイクアウト Docker Sandboxesは、独自のカーネル、ファイルシステム、ネットワークポリシー、Dockerデーモンを備えたmicroVM内でClaude Codeを実行するため、権限確認のプロンプトを表示せずに済みます。 Context7はClaudeの学習後に変更されたAPIへの呼び出しを修正し、言語サーバーのプラグインは編集後に残った型エラーを検出します。 Sandboxは ~/.claude を読み取りません。設定はプロジェクト内で管理し、ホスト上で sbx mcp add を使ってMCPサーバーを登録してください。 DockerはCloud Sandboxes向けの$250の無料クレジットを、1月31日、2027年まで延長しました。これにより、長時間稼働するエージェントのコンピューティング費用がカバーされます。 道具 Claude Codeに追加される機能 Docker Sandboxes microVM内でClaude Codeを実行するため、権限確認のプロンプトをオフにしたままにできます コンテキスト7 現在のバージョンに対応したライブラリのドキュメントをコンテキストに取り込みます 言語サーバープラグイン 編集するたびに型エラーをClaudeに報告する Playwright MCP ClaudeがUIの変更を確認できる実際のブラウザーを提供します GitHub CLI（gh） Claudeがプルリクエストを作成し、レビューを読み、CIを確認できるようにします ccusage 日別、セッション別、または請求期間別にトークン数とコストをレポートします 1。Docker Sandboxes：承認プロンプトなしでClaude Codeを実行 Claude Codeは、ファイルを編集したりコマンドを実行したりする前に確認を求めます。ノートパソコン上でユーザーとし",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/www.docker.com/ja-jp/blog/best-tools-claude-code",
+        "source": "hatena",
+        "count": 354
+      }
+    },
+    "usage-92aa6056bd7e49bb": {
+      "id": "usage-92aa6056bd7e49bb",
+      "kind": "usage",
+      "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+      "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+      "source": "qiita",
+      "host": "qiita.com",
+      "language": "ja",
+      "publishedAt": "2027-01-01T13:51:12+09:00",
+      "published": "2027-01-01T13:51:12+09:00",
+      "metrics": {
+        "observedAt": "2027-01-02T01:12:18.903Z",
+        "hb": 19,
+        "likes": 6,
+        "saves": 5
+      },
+      "route": "A",
+      "firstQualifiedAt": "2027-01-02T01:12:18.903Z",
+      "ruleVersion": "usage-v2-trusted-author-1",
+      "excerpt": "Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book 1 には攻撃と診断のスキルが106件、2冊目のThe AI Blue Team Agents Book 2 には防御側のスキルやMCPサーバー、Sigmaルールが合わせて5,783件載っています。 これだけあるなら、自分の仕事で使えるスキルにできるものがあるかもしれません。Claudeと一緒にリンク先のリポジトリを取得し、中身を読んでみました。読んでいくうちに、そのまま使うより作り直したほうがよいと考え、5本のスキルにまとめました。 この記事では、リンク先で見つけたことと、それを5本にどう反映したかを書きます。数字は2027年1月1日時点のものです。全件に機械的な点検をかけ、本文を読んだのはその一部です。個別のスキル名は伏せています。 5,783件の内訳 2冊目の5,783件のうち、3,779件はSigmaHQの検知ルールです。残りの大半はスキルで、1,779件あります。そのうち1,004件は2つのスキル集から来ていました。 載っているGitHubリポジトリ279件に接続してみると、28件はつながりませんでした。すべてMCPサーバーの章のものです。削除されたのか、非公開になったのか、名前が変わったのかは分かりません。 件数の多さに比べると、実際の出どころは限られています。一覧本は、どこに何があるかを知るための索引として使うのがよさそうです。 751本のうち598本が、別のスキル集とほぼ同じだった リンク先の1つに、751本を収めたスキル集がありました。818本を収めた別のスキル集と、本文に出てくる連続6語の並びを比べたところ、598本で8割以上が一致しました。751本のほうのリポジトリでは、ライセンスファイルを見つけられませんでした。 一覧本は重複を除いたと説明していて、751本の集から数えているのは149件だけです。本の集計がおかしいわけではありません。ただ、リポジトリを丸ごと取ってくると、同じスキルが2つずつ入ることになります。 818本のほうにも、使い回しがありました。「Workflow」の節を比べると、17本で文面が完全に同じです。Mimikatzの検知、Webシェルの調査、メール転送ルールの悪用、サプライチェーン侵害と題材は違うのに、手順はどれも「仮説を立てる」「データソースを決める」「クエリを実行する」と続く7段階でした。ほかの節には題材ごとの内容がありますが、手順だけを読んでも、何を調べているスキルなのか分かりません。 スキルの重複は以前から報告されています。skills.shの40,285件を調べた2月の論文では、46.3%に同じ名前のスキルがほかにもありました 3 。 手順どおりに使うと間違えるもの 本文を読んでいくと、内容の誤りも見つかりました。4つ挙げます。いずれも作者のリポジトリにIssueで報告しました。 CVSSの点数とベクトルが合わない 脆弱性の種類ごとにCVSS v3.1の点数とベクトルを並べた早見表がありました。計算し直すと、9行のうち4行が合いません。 ベクトル 記載 計算結果 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N 7.5 8.1 AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N 9.1",
+      "image": "",
+      "ogTitle": "",
+      "ogDescription": "",
+      "author": "01rabbit",
+      "discussion": {
+        "url": "https://b.hatena.ne.jp/entry/s/qiita.com/01rabbit/items/7c7e48b517f43945182a",
+        "source": "hatena",
+        "count": 19
+      }
+    }
+  },
+  "hfmodels": [
+    {
+      "id": "openbmb/MiniCPM-o-5_5",
+      "pipeline_tag": "any-to-any",
+      "likes": 1086,
+      "downloads": 6204,
+      "createdAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "id": "sand-ai/MAGI-2",
+      "pipeline_tag": "text-to-video",
+      "likes": 755,
+      "downloads": 3198,
+      "createdAt": "2026-12-20T10:55:29.000Z",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "likes": 1299,
+      "downloads": 22745,
+      "createdAt": "2026-12-23T13:48:21.000Z",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    }
+  ],
+  "usageSources": {
+    "zenn": "ok",
+    "qiita": "ok",
+    "hatenaIt": "missing",
+    "hatenaGeneral": "forbidden",
+    "hatenaCount": "ok",
+    "hn": "forbidden",
+    "simon": "ok"
+  },
+  "errors": [
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaGeneral",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hatenaIt",
+      "message": "Article body missing or excerpt-only",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HN article-fetch daily cap reached",
+      "status": "truncated"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "HTTP 403; host paused for this run",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    },
+    {
+      "source": "usage:hn",
+      "message": "robots.txt forbids article fetch",
+      "status": "forbidden"
+    },
+    {
+      "source": "usage:hn",
+      "message": "publication_unknown",
+      "status": "missing"
+    }
+  ]
+}

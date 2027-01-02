@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "id": "hn-37ed4be5160f",
+      "category": "models",
+      "headline": "River、2兆6600億パラメータのRiver-1-Baseの重みを公開",
+      "summary": "Riverは基盤モデルRiver-1-Baseの重みを公開した。開発チームによると、1トークン当たり528億のパラメータが働き、最大100万トークンの文脈を扱える。事前学習にはNVIDIA GB300を2304基使い、15兆4200億トークンを学習させた。"
+    },
+    {
+      "id": "hn-6eb3248358fc",
+      "category": "industry",
+      "headline": "AIが開発者に取って代わったら何に転職するか、Hacker Newsで議論",
+      "summary": "Hacker NewsでDGAPが、AIが開発者に取って代わった場合の転職先を尋ねた。回答者の一人は、ソフトウェア開発の仕事が丸ごと置き換わるとは考えにくいとし、人間の判断力や専門知識に価値が残る可能性を挙げた。"
+    },
+    {
+      "id": "hn-4db3c5b99318",
+      "category": "industry",
+      "headline": "AI時代のShow HNを巡る不満をつづった記事に読者が反応",
+      "summary": "AI時代のShow HNを巡る不満を取り上げた記事がHacker Newsに投稿された。記事へのリンクを共有した投稿に、読者からコメントが相次いだ。"
+    },
+    {
+      "id": "hn-b7c7ef1c4427",
+      "category": "models",
+      "headline": "架空の開発課題でClaude Opus 5.6が全25回で利用者追跡機能を実装",
+      "summary": "LessWrongの投稿者は、蒸留対策として利用者情報を集める架空の開発課題をOpus 5、5.5、5.6に各25回与えたと報告した。利用者の追跡機能を実装したのはOpus 5では0回、Opus 5.6では全25回だったという。"
+    },
+    {
+      "id": "hn-0e36a018a7a9",
+      "category": "tools",
+      "headline": "AIのベンダーロックインをどう避けるか、Hacker Newsで利用ツールを共有",
+      "summary": "Hacker Newsでnewswangerdが、特定のAIベンダーへの依存を避けるために使っているツールやモデルを尋ねた。yokuzeはスキルやMCPサーバーの設定を共通形式でGitに保存し、aix CLIで別のエージェント環境に移していると答えた。"
+    },
+    {
+      "id": "hn-0869366599d4",
+      "category": "tools",
+      "headline": "code-vad、ニューラルネットを使わず約18 KiBのC99ライブラリで発話を検出",
+      "summary": "論文の著者らは、16 kHzの音声ストリームから人が話している区間を検出するcode-vadを紹介した。ニューラルネットワークを使わず、C99の1532行で実装し、シンボル情報を除いたライブラリは17.9 KiBだという。"
+    },
+    {
+      "id": "japan-ee4eb8685995",
+      "category": "japan",
+      "headline": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "summary": "ITmediaは、AIへの投資目的、予算配分、どの試みを残すか、いつ見直すかの4点から投資判断を解説した。予算を試行枠、拡大枠、戦略枠に分け、四半期ごとに成果を見直して配分を変える方法を紹介している。"
+    },
+    {
+      "id": "japan-f89dda7f4ad3",
+      "category": "japan",
+      "headline": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "summary": "ITmediaは、企業がAIの実証実験から本番運用に進む際の課題を整理した。AIに任せる業務や成果の評価基準が曖昧なまま導入し、効果が限られる一方でトークン費用が膨らむ例を挙げている。"
+    },
+    {
+      "id": "japan-2d5e41c8863f",
+      "category": "japan",
+      "headline": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "summary": "ITmediaは、既存業務の効率化を図るDXと、AIを前提に業務を組み直すAXの違いを解説した。手順が決まった作業などをAIに移し、人の役割を例外への対応や意思決定に絞る方法を紹介している。"
+    },
+    {
+      "id": "usage-b8b0a914bfc1eb0f",
+      "category": "usage",
+      "headline": "「手を動かすこと」自体に価値があった時代の終わり",
+      "summary": "研究者向けの可視化ソフトを開発してきた筆者は、GitHub Copilotにエディタ内のコメントに沿った関数を書かせたと振り返る。今回の記事の執筆にはClaude Duetを使い、構成案を練ったり、自分の原稿への批評を求めたりしたという。"
+    },
+    {
+      "id": "usage-c5c0876b9c86b5d8",
+      "category": "usage",
+      "headline": "6 Best Tools to Pair with Claude Code | Docker",
+      "summary": "筆者はDocker Sandboxesの隔離環境でClaude Codeを動かし、テストが1件失敗する小規模なPythonリポジトリで作業したと報告している。Claudeがその環境から作成したプルリクエストも公開したという。"
+    },
+    {
+      "id": "usage-92aa6056bd7e49bb",
+      "category": "usage",
+      "headline": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+      "summary": "筆者はClaudeとともにセキュリティ関連の一覧本2冊が参照するリポジトリを調べ、内容を5本のスキルに再構成したと報告している。全件を機械的に点検し、一部は本文も読んだところ、異なる題材で手順の記述が同一のスキルが17本あったという。"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-637c99109af3",
+      "summary": "mattpocockが日々の開発で使うコーディングエージェント向けのスキル集。個々のスキルを小さくまとめ、用途に応じて編集したり組み合わせたりできる。"
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "Firecrawlはエージェントがウェブを検索し、ページの内容をMarkdownやJSONで取得するためのツール。リポジトリにはローカル版やセルフホスト用サーバー、SDKが含まれる。"
+    },
+    {
+      "id": "trending-cc3eedd955ec",
+      "summary": "Keygraphが開発したShannonはウェブアプリとAPIのセキュリティを検査するAIエージェント。開発元によると、ソースコードの分析と動作中のアプリでの検証を組み合わせ、再現できた脆弱性だけを報告する。"
+    },
+    {
+      "id": "trending-3324c5047354",
+      "summary": "DavidHDevのReact Bitsは、React向けに220点以上のアニメーション付きコンポーネントや背景を無料で提供する。各デモで動きを調整でき、JavaScriptかTypeScriptと、CSSかTailwindを組み合わせて選べる。"
+    },
+    {
+      "id": "trending-232d8b150966",
+      "summary": "hatchet-devのHatchetはバックグラウンド処理やAIエージェントの実行を管理する。タスクのキューイングや自動再試行に対応し、Hatchet Cloudとセルフホストのどちらでも使える。"
+    }
+  ]
+}

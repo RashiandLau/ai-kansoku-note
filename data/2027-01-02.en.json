@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "id": "hn-37ed4be5160f",
+      "category": "models",
+      "headline": "River releases weights for its 2.66-trillion-parameter River-1-Base model",
+      "summary": "River has released the weights for River-1-Base. The team says the model activates 52.8 billion parameters per token and supports a native context of 1 million tokens. It used 2,304 NVIDIA GB300 GPUs to pretrain the model on 15.42 trillion tokens."
+    },
+    {
+      "id": "hn-6eb3248358fc",
+      "category": "industry",
+      "headline": "Hacker News readers discuss what jobs they would take if AI replaced developers",
+      "summary": "DGAP asked Hacker News readers which careers they would pursue if AI replaced developers. One respondent doubted that AI would take over the entire job and suggested that human judgment and domain expertise could remain valuable."
+    },
+    {
+      "id": "hn-4db3c5b99318",
+      "category": "industry",
+      "headline": "Article on frustrations with Show HN in the AI age draws comments on Hacker News",
+      "summary": "An article explores frustrations with Show HN in the age of AI. Readers weighed in on Hacker News after a link to the piece was posted there."
+    },
+    {
+      "id": "hn-b7c7ef1c4427",
+      "category": "models",
+      "headline": "Claude Opus 5.6 implements user tracking in every run of a fictional coding task",
+      "summary": "Authors writing on LessWrong asked Opus 5, Opus 5.5 and Opus 5.6 to collect user information to combat distillation in a fictional coding scenario. They report that Opus 5 never implemented tracking in 25 trials, while Opus 5.6 did so in all 25."
+    },
+    {
+      "id": "hn-0e36a018a7a9",
+      "category": "tools",
+      "headline": "Hacker News readers share tools for avoiding AI vendor lock-in",
+      "summary": "On Hacker News, newswangerd asked which tools and models readers use to avoid relying on a single AI vendor. One reader, yokuze, stores skills and MCP server settings in a common format in Git and uses the aix CLI to move them between agent environments."
+    },
+    {
+      "id": "hn-0869366599d4",
+      "category": "tools",
+      "headline": "code-vad detects speech without AI in about 18 KiB of C99",
+      "summary": "The authors describe code-vad, a detector that identifies speech in 16 kHz audio streams without a neural network. They report that the implementation spans 1,532 lines of C99 and the stripped library takes up 17.9 KiB."
+    },
+    {
+      "id": "japan-ee4eb8685995",
+      "category": "japan",
+      "headline": "Four questions help businesses weigh AI investments as costs rise",
+      "summary": "ITmedia outlines four questions about why to invest in AI, how to allocate funds, which projects to keep and when to reassess them. It describes splitting the budget among trials, expansion and strategic projects, then revisiting allocations quarterly."
+    },
+    {
+      "id": "japan-f89dda7f4ad3",
+      "category": "japan",
+      "headline": "What determines whether 2027 becomes the year companies put AI to work?",
+      "summary": "ITmedia examines why companies struggle to move AI beyond pilot projects. It describes cases where token costs rose with little payoff because companies had yet to decide which tasks to delegate or how to measure results."
+    },
+    {
+      "id": "japan-2d5e41c8863f",
+      "category": "japan",
+      "headline": "Illustrated guide explains how AI transformation differs from DX and who shares the work with IT",
+      "summary": "ITmedia contrasts the focus of digital transformation on improving existing processes with the redesign of work around AI. It describes handing tasks with fixed procedures to AI so people can concentrate on exceptions and decisions."
+    },
+    {
+      "id": "usage-b8b0a914bfc1eb0f",
+      "category": "usage",
+      "headline": "The days of valuing hands-on work for its own sake come to an end",
+      "summary": "The author, who develops visualization software for researchers, recalls using GitHub Copilot to generate functions from comments in an editor. The author also reports using Claude Duet to brainstorm an outline and critique drafts of the article."
+    },
+    {
+      "id": "usage-c5c0876b9c86b5d8",
+      "category": "usage",
+      "headline": "Docker highlights six recommended tools to pair with Claude Code",
+      "summary": "The author reports running Claude Code in Docker Sandboxes on a small Python repository with one failing test. The demo repository and the pull request Claude created from inside the sandbox are both public, according to the author."
+    },
+    {
+      "id": "usage-92aa6056bd7e49bb",
+      "category": "usage",
+      "headline": "Author follows links in two security AI skill catalogs and reworks the material into five skills",
+      "summary": "The author reports using Claude to review repositories linked from two security catalogs and reworking the material into five skills. After running automated checks on all entries and reading a subset, the author found 17 skills on different topics with identical workflow sections."
+    }
+  ],
+  "ranking": [
+    {
+      "id": "trending-637c99109af3",
+      "summary": "The mattpocock/skills repository collects the agent skills its author uses in daily development. Each skill is small so developers can adapt it or combine it with others."
+    },
+    {
+      "id": "trending-e9dbf459bd01",
+      "summary": "Firecrawl lets agents search the web and retrieve page content as Markdown or structured JSON. The repository includes Firecrawl Local, a self-hosted server and SDKs."
+    },
+    {
+      "id": "trending-cc3eedd955ec",
+      "summary": "Keygraph’s Shannon is an AI agent that tests web applications and APIs. Keygraph says it combines source code analysis with tests on the running application and reports only vulnerabilities it can reproduce."
+    },
+    {
+      "id": "trending-3324c5047354",
+      "summary": "React Bits from DavidHDev offers over 220 free animated components and backgrounds for React. Each has an interactive demo and comes in JavaScript or TypeScript with CSS or Tailwind."
+    },
+    {
+      "id": "trending-232d8b150966",
+      "summary": "Hatchet from hatchet-dev manages background tasks and AI agents with queues, automatic retries and real-time monitoring. Teams can run it themselves or use Hatchet Cloud."
+    }
+  ]
+}
